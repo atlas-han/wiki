@@ -5,9 +5,9 @@ category: theory
 tags: [jobs, labor, automation, tasks-vs-jobs, policy, bill-gates, andrew-ng, openai, nvidia, tesla, robotics]
 related: [agi-definition, cognitive-offloading, regulatory-capture, frontier-engineering, agent-org-adoption, goal-level-delegation, humanoid-robot-scaling, data-center-local-backlash, high-agency]
 first-seen: tech-bridge-altman-agi-superintelligence
-sources: [tech-bridge-altman-agi-superintelligence, tech-bridge-jensen-huang-g20-agi, tech-bridge-bill-gates-ai-warning, tech-bridge-andrew-ng-ai-opportunity, tech-bridge-elon-musk-g20-ai-future, tech-bridge-altman-g20-economic-boom, tech-bridge-brockman-agi-era-defender-window, tech-bridge-jensen-huang-cbs-interview, tech-bridge-altman-devday-dots, tech-bridge-white-house-superintelligence-panel, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-laurie-voss-product-engineer, tech-bridge-musk-abundance-work-control, tech-bridge-tlc-ai-job-anxiety, tech-bridge-garry-tan-agents-two-years, tech-bridge-peter-steinberger-2027-developer, tech-bridge-alex-karp-wealth-tax-surveillance, tech-bridge-bill-gates-cbs-more-dangerous-than-nukes]
+sources: [tech-bridge-altman-agi-superintelligence, tech-bridge-jensen-huang-g20-agi, tech-bridge-bill-gates-ai-warning, tech-bridge-andrew-ng-ai-opportunity, tech-bridge-elon-musk-g20-ai-future, tech-bridge-altman-g20-economic-boom, tech-bridge-brockman-agi-era-defender-window, tech-bridge-jensen-huang-cbs-interview, tech-bridge-altman-devday-dots, tech-bridge-white-house-superintelligence-panel, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-laurie-voss-product-engineer, tech-bridge-musk-abundance-work-control, tech-bridge-tlc-ai-job-anxiety, tech-bridge-garry-tan-agents-two-years, tech-bridge-peter-steinberger-2027-developer, tech-bridge-alex-karp-wealth-tax-surveillance, tech-bridge-bill-gates-cbs-more-dangerous-than-nukes, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]
 created: 2026-09-06
-updated: 2026-11-20
+updated: 2026-11-29
 ---
 
 # AI와 일자리 — 다섯 입장 (AI Jobs Impact)
@@ -212,3 +212,14 @@ G20의 *"직업은 남고 작업이 자동화"*, CBS·백악관 패널의 *블�
 - **과세의 근거.** 8월의 *노동세 → 자본세* 가 *AI 토큰과 로봇에 세금* 으로 구체화됐다 — *"사람을 뽑으면 급여세를 내는데 로봇을 사면 비용 처리로 끝나니까요."*(11:39~11:42)
 - **휴먼 리저브드.** *"자연 보호 구역처럼 어떤 일은 일부러 사람에게만 남겨두자는 겁니다."*(11:44~11:48) — 8월의 human-reserved 직군과 같은 제안이고 비유가 새로 붙었다.
 - ⚠️ 표의 *2~4년* 대체 시점은 이 편에 다시 나오지 않는다. 이 편의 *4년* 은 위험과 혜택 중 어느 쪽이 크게 남을지 가를 시간이다.
+
+## 2026-11-29 — 대체 걱정을 뒤집은 물음: *접어 둔 분야는 무엇입니까* ([[tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]])
+
+[[jason-liu|Jason Liu]]([[openai|OpenAI]] 개발자 경험 팀)의 [[ai-engineer|AI Engineer]] Code Summit 발표의 한국어 해설(내레이션 전달, 본인 원음 인용 0).
+
+- *"마지막 걱정. AI가 나를 대체할까요?"*(08:16~08:18) *"그는 질문을 뒤집습니다. 소프트웨어를 하느라 접어둔 분야는 무엇입니까?"*(08:19~08:22)
+- 분야를 건너기 어려웠던 까닭과 바뀐 것: *"그런데 기술이 복잡해지면서 분야를 건너기가 아주 어려워졌습니다. 박사 학위를 네 개씩 딸 수는 없으니까요."*(08:35~08:39) *"AI는 그 벽을 낮춥니다."*(08:53)
+- 사례로 든 것: *"머신러닝 컨설턴트 폴 커닝햄은 분자 생물학을 배워 반려견 로지의 치료를 도왔습니다."*(08:55~08:59) *"홋카이도의 도미야스 히로키는 챗 GPT와 코덱스로 브로콜리 농장을 운영합니다."*(09:00~09:03)[=ChatGPT · Codex] ⚠️ 이름 철자 미상 · 사실관계 미대조.
+- 답: *"그래서 그는 대체를 걱정하기보다 당신 같은 사람이 모든 곳에서 필요하다고 말합니다."*(09:05~09:08) *"다시 아이가 되되 소프트웨어에서 기른 판단력은 그대로 들고 가는 겁니다."*(09:31~09:35)
+
+일자리 수에 대한 예측이 아니라 개인에게 건네는 권유다. 근거는 일화 둘과 과학사의 이름 몇이고 수치는 없다. ⚠️ 뒤(09:13~09:32)는 무캡션.

@@ -3,11 +3,11 @@ title: OpenAI
 type: entity
 category: org
 tags: [ai-lab, gpt, codex, frontier-lab]
-sources: [openai-nextdoor-codex, tech-bridge-altman-frontier-rl-pause, tech-bridge-altman-agi-superintelligence, tech-bridge-altman-astra-hardware, tech-bridge-altman-g20-economic-boom, tech-bridge-dario-amodei-cbs-interview, tech-bridge-brockman-agi-era-defender-window, tech-bridge-rlhf-assistance-vs-automation, tech-bridge-altman-benioff-dreamforce, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-nadella-copilot-autopilot, tech-bridge-death-of-code-review, tech-bridge-altman-devday-dots, tech-bridge-brockman-start-building-before-ready, tech-bridge-cooking-with-codex, tech-bridge-stigg-ai-companies-building-banks, tech-bridge-codex-app-server, tech-bridge-chieng-lee-ai-video-production, tech-bridge-gpt-6-1-terra-first-look, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-peter-steinberger-2027-developer, tech-bridge-openai-gpt-6-cyber-keynote, tech-bridge-codex-agents-that-dont-quit, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-kokotajlo-diary-of-a-ceo-two-million-signature]
+sources: [openai-nextdoor-codex, tech-bridge-altman-frontier-rl-pause, tech-bridge-altman-agi-superintelligence, tech-bridge-altman-astra-hardware, tech-bridge-altman-g20-economic-boom, tech-bridge-dario-amodei-cbs-interview, tech-bridge-brockman-agi-era-defender-window, tech-bridge-rlhf-assistance-vs-automation, tech-bridge-altman-benioff-dreamforce, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-nadella-copilot-autopilot, tech-bridge-death-of-code-review, tech-bridge-altman-devday-dots, tech-bridge-brockman-start-building-before-ready, tech-bridge-cooking-with-codex, tech-bridge-stigg-ai-companies-building-banks, tech-bridge-codex-app-server, tech-bridge-chieng-lee-ai-video-production, tech-bridge-gpt-6-1-terra-first-look, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-peter-steinberger-2027-developer, tech-bridge-openai-gpt-6-cyber-keynote, tech-bridge-codex-agents-that-dont-quit, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-kokotajlo-diary-of-a-ceo-two-million-signature, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]
 links:
   - "https://openai.com/"
 created: 2026-06-27
-updated: 2026-11-21
+updated: 2026-11-29
 ---
 
 # OpenAI
@@ -261,3 +261,15 @@ GPT 모델 패밀리와 ChatGPT·[[codex|Codex]]를 만드는 AI 연구·제품 
 - **바뀐 이야기(해설 전달)** — *"왜 그렇게 위험한 걸 만드냐는 질문이 쏟아지자 회사가 하는 이야기가 바뀌었다고 합니다. 사실 별로 안 위험하다고요."*(01:39~01:45) 원음은 캡션에 없다.
 - **퇴사 서류(2024)** — *"I got the exit paperwork and it included this clause that said you basically have to agree not to criticize the company again."*(02:00~02:06) 서명하지 않으면 지분을 잃는다. 해설(Vox 2024-05 보도, 미열람): *"보도가 나가자 직원들이 산내 메신저에서 묶기 시작했고 회사는 물러섰습니다."*(03:13~03:17)[=사내 메신저에서 묻기]
 - 위키의 기존 OpenAI 소스는 대부분 회사 · 경영진의 1인칭이었다. 이것은 **나간 사람의 서술** 로 따로 둔다 — [[training-time-risk]]의 *훈련 앞에 게이트를 세운다* 는 자기 서술과 나란히 읽을 것.
+
+## 2026-11-29 — 개발자 경험 팀의 발표: 토큰 대신 책임 · 언어 · 호기심 ([[tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]])
+
+개발자 경험 팀 [[jason-liu|Jason Liu]]의 [[ai-engineer|AI Engineer]] Code Summit 발표를 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0).
+
+- 화자와 자리: *"제이슨 리오는 오픈 AI 개발자 경험 팀에서 일합니다. 이 발표는 11월 AI 엔지니어 코드 서밋의 한 트랙을 여는 자리였습니다."*(00:34~00:40)[=Jason Liu · OpenAI · AI Engineer Code Summit] *"오픈 AI 개발자 제이슨 리오는 토큰을 사실상 무제한으로 씁니다."*(00:00~00:02)[=OpenAI · Jason Liu]
+- 발표가 띄운 올해의 일: *"2월 코덱스 앱으로 코딩, 4월에는 생물학, 9월에는 컴퓨터 사용. 그리고 나비에 스토크스 방정식 같은 수학과 양자 장론 같은 물리학까지 나옵니다."*(00:45~00:52)[=Codex] *"몇 년 전에는 초등학교 수학을 풀던 모델이었습니다."*(00:54~00:55) ⚠️ 내레이션이 옮긴 발표 화면이다. 위키의 앞선 소스와 대조하지 않았다.
+- 팀 이름에 대한 농담: *"그래서 그는 자기가 개발자 경험 팀이 아니라 모든 것 경험 팀에서 일하는 것 같다고 했습니다. 이제 누구나 AI로 개발자가 될 수 있으니까요."*(00:57~01:04)
+- 안에서 일하는 방식으로 불린 것: *"오픈 AI 안에서도 그렇다고 합니다. 코덱스 팀은 쓰는 사람들과 온라인에서 이야기하며 무엇이 깨졌는지 듣고 고칩니다."*(04:07~04:15)[=OpenAI · Codex 팀] *"PM이 엔지니어링을 하고 엔지니어링이 디자인과 시제품을 만듭니다."*(10:28~10:30) *"그 제품들이 좋은 건 사람들이 진심으로 신경 썼기 때문이라고요."*(10:32~10:33)
+- 주장: *"그런데 그는 무대에서 에이전트 1,000개를 돌리는 건 요점이 아니라고 했습니다. 토큰을 더 쓰는 게 야망은 아니라고요."*(00:13~00:18) *"그의 정리는 이렇습니다. 실행이 공짜일 때 야망의 한계를 정하는 건 세 가지다."*(01:13~01:16) *"내가 책임지는 것, 내가 말로 설명할 수 있는 것, 그리고 끝까지 파고들 만큼 궁금한 것."*(01:18~01:21)
+
+⚠️ 회사의 입장이 아니라 한 직원의 발표다. 토큰이 *사실상 무제한* 이라는 말은 내레이션 · 설명란의 표현이다. → [[generator-discriminator-gap]]

@@ -1390,5 +1390,9 @@
   "02.wiki/sources/tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code.md": "LiVideo",
   "02.wiki/sources/tech-bridge-nick-saraev-claude-artifacts-install-as-app.md": "LiVideo",
   "02.wiki/concepts/shadow-traffic-verification.md": "LiCopy",
-  "02.wiki/entities/claude-artifact-apps.md": "LiBoxes"
+  "02.wiki/entities/claude-artifact-apps.md": "LiBoxes",
+  "01.raw/articles/2026-11-28_무제한 토큰을 가진 OpenAI 개발자가 대신 늘린 것 Jason Liu.md": "LiNewspaper",
+  "02.wiki/sources/tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead.md": "LiVideo",
+  "02.wiki/entities/jason-liu.md": "LiUser",
+  "02.wiki/concepts/generator-discriminator-gap.md": "LiEye"
 }

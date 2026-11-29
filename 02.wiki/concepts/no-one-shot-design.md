@@ -6,9 +6,9 @@ tags: [design, iteration, elicitation, human-in-the-loop, auto-mode, intent]
 aliases: [multi-shot design, no auto mode, 원샷 불가, 멀티샷 디자인]
 related: [steering-altitude, adjective-verb-steering, fuzzy-intent-discovery, intent-md, decision-quality, ai-slop, generator-evaluator-pattern, privacy-auto-mode, anthropic-claude-code-auto-mode, no-silent-write, product-polish-patterns]
 first-seen: tech-bridge-impeccable-design-steering
-sources: [tech-bridge-impeccable-design-steering, tech-bridge-taste-labs-measuring-slop, tech-bridge-one-designer-plus-ai, tech-bridge-kent-beck-craft-augmented-development, tech-bridge-railway-polished-internal-tools]
+sources: [tech-bridge-impeccable-design-steering, tech-bridge-taste-labs-measuring-slop, tech-bridge-one-designer-plus-ai, tech-bridge-kent-beck-craft-augmented-development, tech-bridge-railway-polished-internal-tools, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]
 created: 2026-09-12
-updated: 2026-10-19
+updated: 2026-11-29
 ---
 
 # 디자인은 원샷할 수 없다
@@ -98,3 +98,13 @@ updated: 2026-10-19
 - [[tech-bridge-impeccable-design-steering]] (first-seen) · [[paul-bakaus]] · [[impeccable]]
 - [[tech-bridge-taste-labs-measuring-slop]] — 낮은 의도 = 원샷
 - 관련: [[steering-altitude]] · [[adjective-verb-steering]] · [[fuzzy-intent-discovery]] · [[decision-quality]] · [[privacy-auto-mode]]
+
+## 2026-11-29 — *훌륭한 작업은 한 번에 나오지 않는다* ([[tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]])
+
+[[jason-liu|Jason Liu]]([[openai|OpenAI]] 개발자 경험 팀)의 [[ai-engineer|AI Engineer]] Code Summit 발표의 한국어 해설(내레이션 전달, 본인 원음 인용 0).
+
+- *"그리고 이 문장. 훌륭한 작업은 한 번에 나오지 않는다."*(04:02~04:04) *"온라인에서 보는 멋진 사례들도 오래 고쳐온 결과라는 겁니다."*(04:05~04:07)
+- 습관으로: *"엔지니어에게 이건 구체적인 습관입니다. 직접 써 보고 어디가 깨지는지 알아차리고 한 번 더 손볼 지 정하는 것."*(03:55~04:01)
+- 자기 회사의 예: *"오픈 AI 안에서도 그렇다고 합니다. 코덱스 팀은 쓰는 사람들과 온라인에서 이야기하며 무엇이 깨졌는지 듣고 고칩니다."*(04:07~04:15)[=OpenAI · Codex 팀]
+
+디자인에 한정하지 않고 작업 일반에 대해 한 말이다. 근거로 든 것은 고쳐 온 과정이 **보이지 않는다** 는 점 — 온라인의 사례는 결과만 보인다. ⚠️ 이 대목 바로 앞(03:28~03:55)은 무캡션.

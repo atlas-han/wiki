@@ -3147,3 +3147,23 @@ IBM 편은 **수치·사례·자사 제품이 하나도 없는** 10분 프레이
 ### 운영 메모
 
 2편을 영상마다 fork 서브에이전트 하나씩 병렬로 돌리고(`.scratch/tb1128/<id>/`, 약 6분 · 5.5분), 병합은 본 세션이 `merge_all.py` → `shared.py`로 했다. 인용은 전부 `(@)` 자리표시 → `q.py fill`, 두 편 `check` 합계 260건(158 + 102) 불일치 0. 두 편 모두 `ko` = `ko-orig`(한국어 내레이션)이고 `en-orig`는 영어 더빙의 ASR이다(인용하지 않음). ⚠️ **두 편 모두 원음은 한 마디도 캡션에 없다** — 본인 인용 0건, 인용은 전부 내레이션이다. Lesse 편은 무캡션 다섯 곳(약 3분 57초 — 챕터 *PR 80%는 꼼꼼히 읽지 않았다* 의 본문 전체, 코딩 면접을 없앤 이유 포함), 아티팩트 앱 편은 열 곳(약 4분 37초, 영상의 48% — *권한 세 단계* 의 설명과 *SaaS* 주장의 논거 포함)이 빈다. 빈 구간의 내용은 적지 않았다. ⚠️ **오디오 트랙 구성 미확인** — info.json의 `formats`가 비어 있어(`--ignore-no-formats-error`) 더빙 여부는 캡션 내용으로만 판정했다. ⚠️ 아티팩트 앱 편의 제품 사실(11월 24일 · 요금제 조건 · *최대 20분* 등)은 내레이션 발화 그대로이고 앤트로픽 공지 · 도움말과 대조하지 않았다.
+
+## [2026-11-29] ingest | Tech Bridge — 11-28 업로드 1편 (무제한 토큰을 가진 OpenAI 개발자가 대신 늘린 것)
+
+목록 `--playlist-end 20`(`--skip-download --ignore-no-formats-error` 포함, yt-dlp 2026.03.17) → **20줄**(stderr ERROR 없음, 19편 `public` + 1편 `subscriber_only`). 신규 공개 1편: `Fx1Dau02v0U`(11-28 18:00 KST). 이 회차(09:10 KST) 시점에 11-29 아침 게시분은 목록에 없었다. 신규 멤버 전용 없음. `Axljw6ngT6A`(목록 줄 `subscriber_only`) · `Yhck-x6VuLs`(목록 범위 밖 · 단건 조회 `subscriber_only` 줄) 지속. 대기 목록은 둘. 자막 429 없음.
+
+**신규 source 1 · entity 1 · concept 1**, 기존 페이지 보강 11개(+ tech-bridge), index **1099 → 1102**(실측 일치).
+
+- `Fx1Dau02v0U`(11:14, 챕터 11) → [[tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]]: [[jason-liu|Jason Liu]]의 AI Engineer Code Summit 발표(`bFcob2p6u3A`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=gemini`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 11-28 18:00 KST 게시(`upload_date` 20261128).
+  - 신규: [[jason-liu]] · [[generator-discriminator-gap]]
+  - 보강: [[openai]](개발자 경험 팀의 발표 · 올해의 일정으로 불린 것 · 일하는 방식) · [[codex]](만든 사람들이 먼저 자기를 위해 만들었다) · [[ai-engineer]](Code Summit 트랙 개막 발표 — 공장 이야기들과 다른 축) · [[ai-slop]](슬롭은 늘 것이다 · 기준은 무엇을 붙잡았느냐 · 보라색) · [[taste-vs-judgment]](취향의 정의 — 설명하고 예측하는 능력) · [[cognitive-offloading]](*더 하고 있다* 는 자기 보고) · [[no-one-shot-design]](*훌륭한 작업은 한 번에 나오지 않는다*) · [[generator-evaluator-pattern]](평가자가 사람일 때) · [[adjective-verb-steering]](어휘를 배운 사람의 사례) · [[ai-jobs-impact]](접어 둔 분야) · [[named-human-accountability]](만드는 건 우리 · 핵심 메인테이너)
+  - ⭐ **Jason Liu의 원음은 한 마디도 캡션에 없다** — 본인 인용 0. 인용 212건 전부 ko-orig 내레이션, 기계 대조 불일치 0. `en-orig`의 더빙 문장은 쓰지 않았다(첫 줄부터 내레이션의 번역 · 화자를 3인칭 *Jason Rio* 로 부름).
+  - ⚠️ **무캡션 열 곳 약 3분 11초**(en-orig 00:05~00:13 · 02:24~02:47 · 03:28~03:55 · 04:46~05:06 · 06:01~06:23 · 06:56~07:08 · 07:30~07:53 · 09:13~09:32 · 09:44~10:08 · 10:53~11:07). **적지 않은 것**: 생성자 판별자 간극을 화자가 직접 설명하는 자리(06:01~06:23) · 도입부 발췌 · *그게 슬롭일 수도* 뒤 · *구경꾼 · 참여자* 뒤 · 스케치 이야기 뒤 · 보라색 앱 화면 · *먹어야 한다* 뒤 · *남의 분야의 언어* 뒤 · 다시 초보가 된 이야기의 본문 · 맺음 직전.
+  - ⚠️ **판독하지 못한 것 — 정하지 않음**: *그는 미래 시절로 들어갑니다*(04:31, *미대 시절* 로 읽힐 만함 · 더빙 *his past days*) · *폴 커닝햄*(더빙 *Paul Cunningham*) · *도미야스 히로키*(더빙 *Hiroki Domiya* — 두 트랙이 다르다) · *스티브 루이지*(더빙 *Steve Ruiz*, 미확인) · 벤야민 인용의 출전과 *그 무렵*.
+  - ⚠️ ASR 판독: *제이슨 리오* → Jason Liu(제목 · 설명란 · tags, 더빙 *Jason Rio*) · *일이 너무 하들은* → 일이던 화가들은 · *천 장 좀* → 천 장쯤 · *공구에서 디월트가* → 공구 회사 DeWalt가 · *어떻게 할까요* → 어떻게 알까요 · *피트 게인스타인* → 비트겐슈타인 · *보라색 캡들* → 보라색 앱들 · *어디서 볼까요* → 어디서 올까요 · *임스 부분* → 임스 부부 · *막스 델브뤼에* → Max Delbrück · *메모의 앱* → 메모 앱 · *접어든* → 접어 둔.
+  - 발표 속 OpenAI 일정(2월 Codex 앱 · 4월 생물학 · 9월 컴퓨터 사용) · 인용 · 사례는 내레이션이 옮긴 대로이고 대조하지 않았다. 발표 제목은 설명란 · 캡션에 없다.
+- [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).
+
+### 운영 메모
+
+1편이라 서브에이전트 없이 본 세션이 직접 처리했다(`.scratch/tb1129/Fx1Dau02v0U/` — 인용 문장을 `gen.py`의 표 하나에 모아 두고 소스 · 신규 · 보강 절이 모두 그 표에서 가져다 쓴다). 병합은 `merge_all.py` → `shared.py`. 인용은 전부 `(@)` 자리표시 → `q.py fill`, `check` 212건 불일치 0. `ko` = `ko-orig`(한국어 내레이션)이고 `en-orig`는 영어 더빙의 ASR이다(인용하지 않음). ⚠️ **원음은 한 마디도 캡션에 없다** — 본인 인용 0건, 인용은 전부 내레이션이다. 무캡션 열 곳(약 3분 11초, 영상의 28% — 생성자 판별자 간극을 화자가 직접 설명하는 자리 포함)의 내용은 적지 않았다. ⚠️ **오디오 트랙 구성 미확인** — info.json의 `formats`가 비어 있어(`--ignore-no-formats-error`) 더빙 여부는 캡션 내용으로만 판정했다. ⚠️ 신규 개념 [[generator-discriminator-gap]]의 *위키의 읽기*([[generator-evaluator-pattern]] · [[taste-encoded-evals]]와의 연결)는 위키의 것이고 소스의 말이 아니다.

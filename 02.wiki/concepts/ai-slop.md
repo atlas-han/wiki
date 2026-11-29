@@ -4,11 +4,11 @@ type: concept
 category: theory
 tags: [ai-slop, design, quality, homogenization, generation, taste]
 aliases: [slop, 슬롭, AI slop]
-related: [taste-vs-judgment, slop-probes, intentional-out-of-distribution, structured-brand-context, no-one-shot-design, signal-layer, generator-evaluator-pattern, cognitive-offloading, adjective-verb-steering, agent-state-machine, human-provenance-value, slopcodebench, compressed-review-surface, high-agency, no-ai-slop-manifesto]
+related: [taste-vs-judgment, slop-probes, intentional-out-of-distribution, structured-brand-context, no-one-shot-design, signal-layer, generator-evaluator-pattern, cognitive-offloading, adjective-verb-steering, agent-state-machine, human-provenance-value, slopcodebench, compressed-review-surface, high-agency, no-ai-slop-manifesto, generator-discriminator-gap]
 first-seen: tech-bridge-taste-labs-measuring-slop
-sources: [tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-lauren-tan-trusting-agents, tech-bridge-ambitious-software-agent-era, tech-bridge-one-designer-plus-ai, tech-bridge-brockman-agi-era-defender-window, tech-bridge-skill-engineering-dark-arts, tech-bridge-conductor-orchestras-not-factories, tech-bridge-death-of-code-review, tech-bridge-goodbye-slop-state-machines, tech-bridge-hassabis-fry-creativity-future, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-g2i-generation-cheap-evaluation-expensive, tech-bridge-peter-steinberger-2027-developer, tech-bridge-theo-coding-is-gardening, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-dex-horthy-twelve-rules-no-slop-factory]
+sources: [tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-lauren-tan-trusting-agents, tech-bridge-ambitious-software-agent-era, tech-bridge-one-designer-plus-ai, tech-bridge-brockman-agi-era-defender-window, tech-bridge-skill-engineering-dark-arts, tech-bridge-conductor-orchestras-not-factories, tech-bridge-death-of-code-review, tech-bridge-goodbye-slop-state-machines, tech-bridge-hassabis-fry-creativity-future, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-g2i-generation-cheap-evaluation-expensive, tech-bridge-peter-steinberger-2027-developer, tech-bridge-theo-coding-is-gardening, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]
 created: 2026-09-12
-updated: 2026-11-26
+updated: 2026-11-29
 ---
 
 # AI 슬롭
@@ -244,3 +244,16 @@ Paul의 정의는 Thais의 *낮은 의도* 를 한 문장으로 압축한다.
 - 누적의 새 수치: [[slopcodebench|SlopCodeBench]]를 이끄는 Gabe Orlanski의 정리로 전해진 말 — *"슬롭은 사라진 게 아니라 설계 결정으로 자리를 옮겼다."*(04:14~04:16) Horthy 원음(en-orig 단일 트랙): *"the slop is amplifying over time."*(04:48)
 
 위키의 읽기: 이 페이지의 앞선 정의들이 물건의 성질(평균 쏠림 · 누적 · 주의 포획)을 말했다면 이것은 **관계의 정의** 다 — 같은 글 · 같은 PR이 누구에게 어떻게 넘겨지느냐에 따라 슬롭이 되기도 하고 아니기도 하다. 11-17 절의 *내 것만 빼고* 가 풍자한 자리에 기준을 하나 놓은 셈이다. ⚠️ 문구는 전부 내레이션의 한국어 옮김이다.
+
+## 2026-11-29 — 슬롭은 늘 것이다, 기준은 *내가 무엇을 붙잡았느냐* ([[tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]])
+
+[[jason-liu|Jason Liu]]([[openai|OpenAI]] 개발자 경험 팀)의 [[ai-engineer|AI Engineer]] Code Summit 발표의 한국어 해설(내레이션 전달, 본인 원음 인용 0). 슬롭을 막는 이야기가 아니라 받아들이고 기준을 옮기는 이야기다.
+
+- 물음과 답: *"첫 번째 걱정. AI 때문에 슬롭, 그러니까 대충 찍어낸 결과물이 더 늘어날까요?"*(01:32~01:36) *"의외로 그는 아마 그럴 거라고 답했습니다."*(01:38~01:39)
+- 카메라의 비유: *"이제 누구나 카메라를 갖고 있습니다. 사진첩에는 다시 보지 않은 사진이 천 장 좀 쌓여 있죠. 그게 슬롭일 수도 있습니다."*(02:16~02:21)[=천 장쯤]
+- 옮겨진 기준: *"슬롭이 늘어나는 건 피할 수 없을지도 모릅니다. 중요한 건 그 안에서 남겨야 할 순간을 내가 붙잡았느냐 입니다."*(02:47~02:52)
+- 진짜 위험으로 꼽은 것: *"그가 보는 진짜 위험은 슬롭이 늘어나는 게 아닙니다. 내가 구경꾼으로 남느냐, 참여자가 되느냐입니다."*(03:21~03:26)
+- 답: *"그래서 슬롭에 대한 그의 답은 하나입니다. 이 일이 내 것이라고 믿는 것."*(04:17~04:20)
+- *보라색*: *"어디선가 한 번쯤 보셨을 보라색 캡들입니다."*(06:52~06:53)[=보라색 앱들] *"언어가 있으면 차별화도 할 수 있습니다. 다들 비슷한 보라색 화면에서 벗어나려면 무엇이 다른지 말로 설명할 수 있어야 한다는 겁니다."*(07:08~07:15)
+
+[[no-ai-slop-manifesto]]가 내보내는 쪽의 규칙을 세운 것과 달리 여기서는 장치가 아니라 태도가 답이다. 비슷한 화면이 나오는 까닭도 모델의 기본값보다 **무엇이 다른지 말하지 못하는 사람** 쪽에 둔다 → [[generator-discriminator-gap]]. ⚠️ 받는 쪽이 치르는 비용은 이 편에서 다뤄지지 않는다. *그게 슬롭일 수도 있습니다* 뒤(02:24~02:47)와 보라색 화면에 대한 말(06:56~07:08)은 무캡션.

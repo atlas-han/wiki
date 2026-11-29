@@ -4,11 +4,11 @@ type: concept
 category: theory
 tags: [taste, judgment, design, differentiation, learning, scarcity, ai-slop]
 aliases: [taste, judgment, 취향, 판단력, amplified craft]
-related: [signal-layer, ai-slop, decision-quality, cognitive-offloading, multimodal-elicitation, slop-probes, no-one-shot-design, sutton-bitter-lesson, dhh, lena-hall, human-provenance-value, primitives-before-features, high-agency]
+related: [signal-layer, ai-slop, decision-quality, cognitive-offloading, multimodal-elicitation, slop-probes, no-one-shot-design, sutton-bitter-lesson, dhh, lena-hall, human-provenance-value, primitives-before-features, high-agency, generator-discriminator-gap]
 first-seen: tech-bridge-taste-labs-measuring-slop
-sources: [tech-bridge-dhh-agent-productivity, tech-bridge-signal-layer, tech-bridge-multimodal-commerce-agent, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-lauren-tan-trusting-agents, tech-bridge-one-designer-plus-ai, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-skill-engineering-dark-arts, tech-bridge-introspection-loop-is-the-product, tech-bridge-hassabis-fry-creativity-future, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-chieng-lee-ai-video-production, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-peter-steinberger-2027-developer]
+sources: [tech-bridge-dhh-agent-productivity, tech-bridge-signal-layer, tech-bridge-multimodal-commerce-agent, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-lauren-tan-trusting-agents, tech-bridge-one-designer-plus-ai, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-skill-engineering-dark-arts, tech-bridge-introspection-loop-is-the-product, tech-bridge-hassabis-fry-creativity-future, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-chieng-lee-ai-video-production, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-peter-steinberger-2027-developer, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]
 created: 2026-09-12
-updated: 2026-11-10
+updated: 2026-11-29
 ---
 
 # 취향과 판단
@@ -166,3 +166,16 @@ Paul의 것이 가장 구조적이다 — 학습 가능 여부의 문제가 아�
 ## "무엇을 만들지 아는 것" (2026-11-10 · [[tech-bridge-peter-steinberger-2027-developer]])
 
 [[peter-steinberger|Peter Steinberger]](해설 전달)는 앞으로 2년의 사람 몫으로 *"끈기, 취향, 제품 지식"*(04:51~04:54)을 든다. 그리고 *"무엇을 만들지 아는 것. 그 분야의 경험은 여전히 아주 어려운 기술이고 그게 빨리 바뀔 것 같지는 않다고."*(05:14~05:20) 이 페이지의 구분으로는 취향보다 **판단** 쪽에 가깝다(위키의 읽기). → [[high-agency]]
+
+## 2026-11-29 — 취향의 정의: 설명하고 예측하는 능력 ([[tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]])
+
+[[jason-liu|Jason Liu]]([[openai|OpenAI]] 개발자 경험 팀)의 [[ai-engineer|AI Engineer]] Code Summit 발표의 한국어 해설(내레이션 전달, 본인 원음 인용 0). *취향이 남는다* 는 말에 정의를 붙인 소스다.
+
+- 표어에 대한 불만: *"흔히 취향이 해자라고 합니다. 남이 쉽게 따라오지 못하는 경쟁력이라는 뜻이죠."*(05:13~05:17) *"그는 이 말을 싫어한다고 했습니다. 취향이 뭔지는 알려주지 않으니까요."*(05:18~05:21)
+- **정의**: *"그의 정의는 이렇습니다. 내가 좋아하는 것을 설명하고 남이 좋아할 것을 예측하는 능력."*(05:22~05:26)
+- 말로 짚지 못하면: *"모델에게 더 멋지게 해달라고 백 번 말해도 뭐가 문제인지 말하지 못하면 제자리입니다."*(05:08~05:12)
+- 천장: *"그래프로 보면 이렇습니다. 파란 선인 결과물은 점선인 내 취향까지만 올라갑니다."*(06:23~06:27) *"모델이 내 취향을 따라잡는 순간부터는 더 나아지지 않습니다."*(06:28~06:30) *"우리가 쥔 것은 판별자, 곧 내 눈과 판단뿐입니다."*(06:31~06:33)
+- 기르는 법: *"그럼 새 언어는 어디서 볼까요? 그 답은 짧습니다. 취향을 원하면 먹어야 한다."*(07:16~07:20)[=어디서 올까요] *"게임을 바이브 코딩한다면 모델에게 더 잘하라고만 하지 말고 게임을 직접 해 보라는 겁니다."*(07:21~07:25)
+- 화자가 한 일: *"그래서 그는 지난 1년 동안 단어를 배웠습니다."*(06:35~06:37) *"타이포그래피의 커닝과 행간, 레이아웃의 시각적 무게와 여백, 모션의 이징과 스프링."*(06:41~06:45)
+
+이 페이지의 논쟁(취향인가 판단인가 · 기계가 배울 수 있는가)에서 이 소스는 취향을 **언어의 문제** 로 옮긴다 — 설명할 수 있어야 취향이고, 설명은 배울 수 있다. 마지막 문장은 *판단* 이라는 말도 함께 쓴다(*내 눈과 판단*). ⚠️ 정의의 뒤쪽 절반(*남이 좋아할 것을 예측*)을 어떻게 확인하는지는 캡션에 없다. → [[generator-discriminator-gap]]

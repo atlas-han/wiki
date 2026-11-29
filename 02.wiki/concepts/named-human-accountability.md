@@ -6,9 +6,9 @@ tags: [accountability, attribution, wiki, governance, audit, authorship]
 aliases: [사람 이름 규칙, human-backed changes]
 related: [no-silent-write, company-brain, behavior-validated-trust, agent-action-record, decision-quality, agentic-misbehavior, cognitive-debt]
 first-seen: tech-bridge-company-brain-security
-sources: [tech-bridge-company-brain-security, tech-bridge-three-level-agent-review, tech-bridge-anthropic-30k-merges-verification, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code]
+sources: [tech-bridge-company-brain-security, tech-bridge-three-level-agent-review, tech-bridge-anthropic-30k-merges-verification, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]
 created: 2026-09-10
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 모든 변경에 사람의 이름
@@ -81,3 +81,14 @@ updated: 2026-11-28
 - *"PM이 만들었던 사람 없는 에이전트가 고쳤든 시스템을 지키는 건 결국 사람으로 된 팀이라는 겁니다."*(08:26~08:33)[=PM이 만들었든 사람 없이 에이전트가 고쳤든]
 
 이 페이지의 규칙은 *모든 변경은 사람의 이름으로* 였다. 여기서는 사람 없이 병합되는 변경이 있으므로 그 규칙을 따르지 않는다 — 대신 **시스템을 맡은 팀** 이 호출을 받는다. 변경 단위의 서명이 아니라 소유 단위의 책임이다. ⚠️ 지식 저장소와 프로덕션 코드라는 대상 차이가 있어 모순으로 적지 않는다.
+
+## 2026-11-29 — *만드는 건 우리*: 도구가 아니라 사람이 지는 품질 ([[tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]])
+
+[[jason-liu|Jason Liu]]([[openai|OpenAI]] 개발자 경험 팀)의 [[ai-engineer|AI Engineer]] Code Summit 발표의 한국어 해설(내레이션 전달, 본인 원음 인용 0). 변경 단위의 책임 장치가 아니라 태도로서의 책임이다.
+
+- *"사진처럼 그리는 솜씨는 더 이상 귀하지 않을 수 있습니다. 하지만 붓도, 카메라도, 코드도, 점토도 결국 도구이고 만드는 건 우리라는 겁니다."*(02:59~03:06)
+- *"탁자를 만들고 나서 공구에서 디월트가 만들었다고 하지 않습니다."*(03:07~03:10)[=공구 회사 DeWalt가] *"촬영장에 천 명이 있어도 영화는 감독의 것이고요."*(03:11~03:13)
+- *"오픈 소스의 기여자수가 수천 명, 이제는 에이전트까지 있어도 품질을 책임지는 건 핵심 메인테이너입니다."*(03:15~03:18)
+- *"그래서 슬롭에 대한 그의 답은 하나입니다. 이 일이 내 것이라고 믿는 것."*(04:17~04:20)
+
+오픈 소스의 예만이 이 페이지의 주제(누가 이름을 걸고 책임지는가)에 곧게 닿는다 — 기여자와 에이전트가 늘어도 품질은 핵심 메인테이너가 진다. ⚠️ 어떤 프로젝트를 가리켰는지는 캡션에 없다.

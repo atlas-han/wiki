@@ -5,9 +5,9 @@ category: technique
 tags: [education, llm, learning]
 related: [regulatory-capture, retrieval-practice, ai-assisted-learning, ai-flipped-classroom, ai-engineering-skills-map, ai-learning-polarization]
 first-seen: tech-bridge-andrew-ng-ai-opportunity
-sources: [tech-bridge-andrew-ng-ai-opportunity, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-learn-anything-with-ai, tech-bridge-hassabis-fry-creativity-future, tech-bridge-andrew-ng-ai-engineering-skills-map, tech-bridge-lex-fridman-mathematicians-advice-ai-era, tech-bridge-lombrozo-learning-by-thinking-ai-tutor, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding]
+sources: [tech-bridge-andrew-ng-ai-opportunity, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-learn-anything-with-ai, tech-bridge-hassabis-fry-creativity-future, tech-bridge-andrew-ng-ai-engineering-skills-map, tech-bridge-lex-fridman-mathematicians-advice-ai-era, tech-bridge-lombrozo-learning-by-thinking-ai-tutor, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]
 created: 2026-08-31
-updated: 2026-11-25
+updated: 2026-11-29
 ---
 
 # Cognitive Offloading
@@ -62,3 +62,14 @@ IBM Technology 영상([[grace-ableidinger|Grace Ableidinger]])의 한국어 해�
 - *"생각을 AI에 너무 많이 넘기면 기본기가 조용히 깎여 나갈 수 있고 그러니 이해를 자동화로 대신하지 말라고요."*(08:21~08:27)
 
 근거가 되는 측정은 이 소스에 없다 — 권고 한 문장이다. 이 페이지의 실험 수치들과 방향은 같다. → [[vibe-vs-agentic-coding]](신규)
+
+## 2026-11-29 — *생각을 덜 하는 게 아니라 더 하고 있다*: 한 사람의 자기 보고 ([[tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]])
+
+[[jason-liu|Jason Liu]]([[openai|OpenAI]] 개발자 경험 팀)의 [[ai-engineer|AI Engineer]] Code Summit 발표의 한국어 해설(내레이션 전달, 본인 원음 인용 0). 이 페이지의 실험 결과들과 방향이 다른 진술이라 따로 적는다.
+
+- 걱정: *"두 번째 걱정. AI가 우리의 생각하는 힘을 망가뜨릴까요?"*(04:21~04:24)
+- 화자의 답: *"그는 요즘 시간을 이렇게 씁니다. 내가 왜 이걸 좋아하는지, 왜 이게 좋게 느껴지는지 생각하는데."*(07:53~07:57)[=생각하는 데] *"그래서 생각을 덜 하는 게 아니라 더 하고 있다고 말합니다. 토큰 대신 그가 늘린 건 생각하는 시간입니다."*(07:59~08:03)
+- 맺음: *"토큰을 더 쓰는 대신 그는 생각하는 데 시간을 더 썼습니다."*(10:48~10:49)
+- 배우는 법에 대한 조언: *"그는 코딩을 배우고 싶다는 사람에게 늘 같은 조언을 했다고 합니다. 교과서를 읽지 말고 문제를 풀어라. 날씨 앱이든 메모의 앱이든 만들어 보라."*(10:08~10:16)[=메모 앱] *"달라진 건 이제 그 문제의 크기가 훨씬 커졌다는 점입니다."*(10:17~10:19)
+
+위키의 읽기: 넘긴 것은 구현이고 남긴 것은 *왜 이게 좋게 느껴지는가* 를 따지는 일이다 — 넘기는 대상을 고른 경우다. 앞선 소스들이 잰 것(시험 점수 · retention)과 재는 것이 다르므로 반박으로 읽지 않는다. ⚠️ 자기 보고 하나, 토큰이 사실상 무제한인 사람의 처지. → [[generator-discriminator-gap]] · [[learning-by-thinking]]

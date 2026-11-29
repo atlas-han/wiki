@@ -3,11 +3,11 @@ title: Codex
 type: entity
 category: product
 tags: [openai, coding-agent, gpt, fast-mode]
-sources: [openai-nextdoor-codex, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-brockman-agi-era-defender-window, tech-bridge-lopopolo-agent-harness, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-death-of-code-review, tech-bridge-altman-devday-dots, tech-bridge-cooking-with-codex, tech-bridge-brockman-start-building-before-ready, tech-bridge-codex-app-server, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-codex-agents-that-dont-quit]
+sources: [openai-nextdoor-codex, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-brockman-agi-era-defender-window, tech-bridge-lopopolo-agent-harness, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-death-of-code-review, tech-bridge-altman-devday-dots, tech-bridge-cooking-with-codex, tech-bridge-brockman-start-building-before-ready, tech-bridge-codex-app-server, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-codex-agents-that-dont-quit, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]
 links:
   - "https://openai.com/index/nextdoor/"
 created: 2026-06-27
-updated: 2026-11-15
+updated: 2026-11-29
 ---
 
 # Codex
@@ -161,3 +161,14 @@ DevDay 2026 발표 *"What Will You Build With Coding Agents That Don't Quit?"* �
 [[vaibhav-srivastav|VB]]가 정리한 기능 여섯: goal(`/goal` 판독 추정 · AGENTS.md · 진행 메모 · 자동 compaction, *석 달째 도는 스레드*) · 원격 환경(SSH · 이날 새 버전의 Codex 클라우드) · 플러그인(GitHub 이슈 · Slack) · 자식 스레드(worktree) · **Ultra**(어려운 한 문제에 긴 사고 시간 + 하위 에이전트들이 서로 다른 가설 — 위키 첫 기록) · 예약 작업(**heartbeat, 30분마다** 같은 스레드로 복귀). 위 10-11 표의 기능 묶음에 **6주 운영 수치** 와 Ultra가 붙은 셈이다.
 
 비용: 챕터 제목만 *시간당 약 32달러 → 16달러*(캡션 무캡션), 캡션에는 *발표 한 주 전에 나온 GPT 6 솔 기준 절반* 만. 사람 리뷰 시간 · CI 자원은 별도. ⚠️ 모델 이름(GPT-5.6 Sol · GPT-6.x Sol)은 ASR · 태그 판독이고 더빙은 `GPT-4` · `GPT-4o`로 바꾼다.
+
+## 2026-11-29 — 만든 사람들이 먼저 자기를 위해 만들었다 ([[tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]])
+
+[[jason-liu|Jason Liu]]([[openai|OpenAI]] 개발자 경험 팀)의 [[ai-engineer|AI Engineer]] Code Summit 발표의 한국어 해설(내레이션 전달, 본인 원음 인용 0). Codex는 주제가 아니라 예로 나온다.
+
+- 올해의 일정으로: *"2월 코덱스 앱으로 코딩, 4월에는 생물학, 9월에는 컴퓨터 사용. 그리고 나비에 스토크스 방정식 같은 수학과 양자 장론 같은 물리학까지 나옵니다."*(00:45~00:52)[=Codex]
+- 고치는 방식: *"오픈 AI 안에서도 그렇다고 합니다. 코덱스 팀은 쓰는 사람들과 온라인에서 이야기하며 무엇이 깨졌는지 듣고 고칩니다."*(04:07~04:15)[=OpenAI · Codex 팀]
+- 나온 경위: *"그는 코덱스 앱과 사이트도 그렇게 나왔다고 말합니다."*(10:20~10:22)[=Codex] *"만든 사람들이 먼저 자기를 위해 만들었고 쓰는 사람들과 직접 이야기했습니다."*(10:24~10:27) *"PM이 엔지니어링을 하고 엔지니어링이 디자인과 시제품을 만듭니다."*(10:28~10:30) *"그 제품들이 좋은 건 사람들이 진심으로 신경 썼기 때문이라고요."*(10:32~10:33)
+- 바깥의 사용 예: *"홋카이도의 도미야스 히로키는 챗 GPT와 코덱스로 브로콜리 농장을 운영합니다."*(09:00~09:03)[=ChatGPT · Codex] ⚠️ 이름 철자 미상 · 사실관계 미대조.
+
+⚠️ 전부 한 직원이 자기 회사 제품에 대해 한 말의 전달이다. [[tech-bridge-ben-davis-codex-product-cohesion]]이 바깥에서 본 제품 표면의 이음매와 나란히 읽을 것.

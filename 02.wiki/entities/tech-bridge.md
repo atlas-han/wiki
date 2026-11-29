@@ -215,8 +215,9 @@ sources:
   - tech-bridge-chase-ai-mcp-2-0-biggest-upgrade
   - tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code
   - tech-bridge-nick-saraev-claude-artifacts-install-as-app
+  - tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead
 created: 2026-06-03
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # Tech Bridge
@@ -2060,3 +2061,16 @@ updated: 2026-11-28
 - 게시 시각 **11-28 07:00 KST**(`upload_date` 20261127, UTC 기준). Nick Saraev는 여덟 번째 소스이고 11-11 편에 이어 원음 인용이 없는 두 번째 편이다.
 
 **멤버 전용**: 신규 없음. `Axljw6ngT6A`(*AI 시대의 병목은 토큰이 아니라 야망이다 | Thariq Shihipar*, 12:28 — 목록 줄 · 단건 조회 모두 `subscriber_only`) · `Yhck-x6VuLs`(목록 범위 밖, 단건 조회 `subscriber_only` 줄) 지속. **대기 목록은 둘.** 목록 20편 요청 → **20줄**(stderr ERROR 없음, 19편 `public` + 1편 `subscriber_only`).
+
+## 2026-11-28 업로드 — Jason Liu(토큰 대신 책임 · 언어 · 호기심 · 취향의 정의 · 생성자 판별자 간극, AI Engineer Code Summit 발표 해설) (2026-11-29 ingest)
+
+[[tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead|무제한 토큰을 가진 OpenAI 개발자가 대신 늘린 것 | Jason Liu]](`Fx1Dau02v0U`, 11:14, 공식 챕터 11) — 한국어 해설, OpenAI 개발자 경험 팀 Jason Liu의 AI Engineer Code Summit 발표를 따라간다 ([[jason-liu]](신규) · [[generator-discriminator-gap]](신규) · [[openai]] · [[codex]] · [[ai-engineer]] · [[ai-slop]] · [[taste-vs-judgment]] · [[cognitive-offloading]] · [[no-one-shot-design]] · [[generator-evaluator-pattern]] · [[adjective-verb-steering]] · [[ai-jobs-impact]] · [[named-human-accountability]])
+
+- 구성: `ko` = `ko-orig`(`variant=gemini`)는 한국어 내레이션, `en-orig`는 영어 더빙의 ASR(더빙 문장은 인용하지 않음). ⚠️ 이 회차에도 영상 포맷 목록을 받지 못해(info.json `formats` 비어 있음) 오디오 트랙 구성 · 메타 `language`를 확인하지 못했다 — 트랙 성격은 자막 내용으로 판정.
+- ⭐ **Jason Liu의 원음은 한 마디도 잡히지 않았다** — 본인 인용 0. 발췌 자리는 두 트랙 모두 무캡션: en-orig 열 곳 약 3분 11초(00:05~00:13 · 02:24~02:47 · 03:28~03:55 · 04:46~05:06 · 06:01~06:23 · 06:56~07:08 · 07:30~07:53 · 09:13~09:32 · 09:44~10:08 · 10:53~11:07). 인용 212건은 전부 ko-orig 내레이션.
+- ⚠️ **캡션에 없는 것**: **생성자 판별자 간극을 화자가 직접 설명하는 자리(06:01~06:23)** · 도입부 발췌 · 보라색 앱 화면에 대한 말 · 다시 초보가 된 이야기의 본문 · 그 밖의 발췌 여섯 곳. 빈 구간의 내용은 적지 않았다.
+- ⭐ 이 학회(AI Engineer Code Summit) 발표의 네 번째 편(11-25 Horthy · Ronacher, 11-26 Yegge에 이어)이고, 내레이션에 따르면 화자는 오래 도는 작업 · 다크 팩토리 · 멀티 에이전트를 *야망이라고 부르지 않았다*. 신규 개념 [[generator-discriminator-gap]]은 [[generator-evaluator-pattern]]과 같은 GAN 비유를 사람과 모델 사이에 놓은 것으로 읽었다.
+- 판독하지 못한 것: *그는 미래 시절로 들어갑니다*(04:31 — *미대 시절* 로 읽힐 만하나 정하지 않음) · *폴 커닝햄* · *도미야스 히로키*(더빙 *Hiroki Domiya*)의 철자 · *스티브 루이지*(더빙 *Steve Ruiz*, 미확인) · 벤야민 인용의 출전.
+- 게시 시각 **11-28 18:00 KST**(`upload_date` 20261128). 설명란의 원본 발표(`bFcob2p6u3A`)는 미열람. 발표 제목은 설명란 · 캡션에 없다.
+
+**멤버 전용**: 신규 없음. `Axljw6ngT6A`(*AI 시대의 병목은 토큰이 아니라 야망이다 | Thariq Shihipar*, 12:28 — 목록 줄 `subscriber_only`, 이 회차에는 단건 조회를 따로 하지 않았다) · `Yhck-x6VuLs`(목록 범위 밖, 단건 조회 `subscriber_only` 줄) 지속. **대기 목록은 둘.** 목록 20편 요청 → **20줄**(stderr ERROR 없음, 19편 `public` + 1편 `subscriber_only`).

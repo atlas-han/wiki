@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [design, steering, vocabulary, agent-skills, language, control]
 aliases: [Leitwort, designing at the speed of adjectives, 형용사 조향]
-related: [steering-altitude, no-one-shot-design, agent-skills, generator-evaluator-pattern, context-engineering, structured-brand-context, intentional-out-of-distribution, multimodal-elicitation, impeccable]
+related: [steering-altitude, no-one-shot-design, agent-skills, generator-evaluator-pattern, context-engineering, structured-brand-context, intentional-out-of-distribution, multimodal-elicitation, impeccable, generator-discriminator-gap]
 first-seen: tech-bridge-impeccable-design-steering
-sources: [tech-bridge-impeccable-design-steering]
+sources: [tech-bridge-impeccable-design-steering, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]
 created: 2026-09-12
-updated: 2026-09-12
+updated: 2026-11-29
 ---
 
 # 형용사·동사 조향
@@ -69,3 +69,13 @@ updated: 2026-09-12
 
 - [[tech-bridge-impeccable-design-steering]] (first-seen) · [[paul-bakaus]] · [[impeccable]]
 - 관련: [[steering-altitude]] · [[no-one-shot-design]] · [[agent-skills]] · [[generator-evaluator-pattern]]
+
+## 2026-11-29 — 어휘를 배운 사람의 사례: 커닝 · 행간 · 이징 ([[tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]])
+
+[[jason-liu|Jason Liu]]([[openai|OpenAI]] 개발자 경험 팀)의 [[ai-engineer|AI Engineer]] Code Summit 발표의 한국어 해설(내레이션 전달, 본인 원음 인용 0).
+
+- 왜: *"직접 만든 웹사이트들이 너무 못생겨 보였기 때문입니다."*(06:38~06:40) *"모델에게 더 멋지게 해달라고 백 번 말해도 뭐가 문제인지 말하지 못하면 제자리입니다."*(05:08~05:12)
+- 무엇을: *"그래서 그는 지난 1년 동안 단어를 배웠습니다."*(06:35~06:37) *"타이포그래피의 커닝과 행간, 레이아웃의 시각적 무게와 여백, 모션의 이징과 스프링."*(06:41~06:45) *"AI에게 더 잘 설명하려고 배운 말들입니다."*(06:47~06:49)
+- 디자인 밖의 예: *"스티브 루이지가 X에 올린 프롬프트. 내 앱의 암묵적인 상태 기계를 전부 찾아줘."*(05:34~05:39)[=Steve Ruiz(더빙 표기, 미확인)] *"제이슨도 그게 뭔지 검색해 봤답니다."*(05:41) *"그런데 댓글에는 앱이 20% 빨라졌다는 이야기가 이어졌다고 그는 전했습니다."*(05:43~05:46) ⚠️ 20%는 전해 들은 댓글 이야기다.
+
+이 페이지가 스킬 쪽에서 어휘를 정의하는 방법을 다뤘다면, 여기서는 **사람이 어휘를 익히는** 쪽이다. 왜 어휘가 결과의 높이를 정하는지는 → [[generator-discriminator-gap]].
