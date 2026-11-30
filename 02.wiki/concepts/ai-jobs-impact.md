@@ -5,9 +5,9 @@ category: theory
 tags: [jobs, labor, automation, tasks-vs-jobs, policy, bill-gates, andrew-ng, openai, nvidia, tesla, robotics]
 related: [agi-definition, cognitive-offloading, regulatory-capture, frontier-engineering, agent-org-adoption, goal-level-delegation, humanoid-robot-scaling, data-center-local-backlash, high-agency]
 first-seen: tech-bridge-altman-agi-superintelligence
-sources: [tech-bridge-altman-agi-superintelligence, tech-bridge-jensen-huang-g20-agi, tech-bridge-bill-gates-ai-warning, tech-bridge-andrew-ng-ai-opportunity, tech-bridge-elon-musk-g20-ai-future, tech-bridge-altman-g20-economic-boom, tech-bridge-brockman-agi-era-defender-window, tech-bridge-jensen-huang-cbs-interview, tech-bridge-altman-devday-dots, tech-bridge-white-house-superintelligence-panel, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-laurie-voss-product-engineer, tech-bridge-musk-abundance-work-control, tech-bridge-tlc-ai-job-anxiety, tech-bridge-garry-tan-agents-two-years, tech-bridge-peter-steinberger-2027-developer, tech-bridge-alex-karp-wealth-tax-surveillance, tech-bridge-bill-gates-cbs-more-dangerous-than-nukes, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]
+sources: [tech-bridge-altman-agi-superintelligence, tech-bridge-jensen-huang-g20-agi, tech-bridge-bill-gates-ai-warning, tech-bridge-andrew-ng-ai-opportunity, tech-bridge-elon-musk-g20-ai-future, tech-bridge-altman-g20-economic-boom, tech-bridge-brockman-agi-era-defender-window, tech-bridge-jensen-huang-cbs-interview, tech-bridge-altman-devday-dots, tech-bridge-white-house-superintelligence-panel, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-laurie-voss-product-engineer, tech-bridge-musk-abundance-work-control, tech-bridge-tlc-ai-job-anxiety, tech-bridge-garry-tan-agents-two-years, tech-bridge-peter-steinberger-2027-developer, tech-bridge-alex-karp-wealth-tax-surveillance, tech-bridge-bill-gates-cbs-more-dangerous-than-nukes, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]
 created: 2026-09-06
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # AI와 일자리 — 다섯 입장 (AI Jobs Impact)
@@ -223,3 +223,14 @@ G20의 *"직업은 남고 작업이 자동화"*, CBS·백악관 패널의 *블�
 - 답: *"그래서 그는 대체를 걱정하기보다 당신 같은 사람이 모든 곳에서 필요하다고 말합니다."*(09:05~09:08) *"다시 아이가 되되 소프트웨어에서 기른 판단력은 그대로 들고 가는 겁니다."*(09:31~09:35)
 
 일자리 수에 대한 예측이 아니라 개인에게 건네는 권유다. 근거는 일화 둘과 과학사의 이름 몇이고 수치는 없다. ⚠️ 뒤(09:13~09:32)는 무캡션.
+
+## 2026-11-30 — 자동화되는 것은 손일, 남는 것은 고르고 설득하는 일 (Thariq Shihipar) ([[tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]])
+
+[[thariq-shihipar|Thariq Shihipar]]의 Latent Space 대담을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 대담 원음 열두 곳 약 6분 25초 — 영상의 51%가 무캡션).
+
+- *"그런데도 그는 GDP가 10%씩 크거나 노동 시장이 크게 흔들리는 걸 보지는 못했다고 말합니다."*(10:20~10:24)
+- *"휴대폰이 모두의 손에 들어온 15년처럼 세상은 달라지지만 사람의 문제는 사람의 문제로 남는다고 봅니다."*(10:28~10:34)
+- 남는 일: *"생물학 실험실의 손일 같은 어려운 기술 작업은 자동화되고 남는 건 어떤 실험을 할지, 대표를 어떻게 설득할지 같은 지식 노동입니다."*(11:16~11:22)
+- 비유: *"로봇이 일하는 식당이라면 사장은 메뉴와 마진을 고민하는 화이트 칼라가 된다는 비유까지 들었습니다."*(11:24~11:28)
+
+눈에 띄는 것은 방향이다 — 자동화되는 쪽으로 *어려운 기술 작업* 을, 남는 쪽으로 화이트칼라의 판단을 든다. 지식 노동이 먼저 흔들린다는 이 페이지의 여러 소스와 결이 다르다. ⚠️ 근거는 비유 하나이고 수치는 없다. 답의 앞부분(10:41~11:16)은 무캡션이라 이 말이 어떤 물음(AI의 자기 연구 개선)에 어떻게 이어지는지는 다 보이지 않는다.

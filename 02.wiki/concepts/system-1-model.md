@@ -6,9 +6,9 @@ tags: [system-1-model, classifier, typed-output, structured-decisions, agent-har
 aliases: [System 1 model, 시스템 1 모델, typed decision model, 분류형 결정 모델]
 related: [jev, typesafe-ai, agent-harness-design, harness-engineering, model-mixing-economics, transcript-classifier, generator-evaluator-pattern, slop-probes, post-training-northstars, privacy-auto-mode, model-calibration, risk-proportional-human-review, prompt-injection, agent-state-machine, inference-speed-as-capability, cross-model-prior-intersection, pareto-surfing]
 first-seen: tech-bridge-jev-agent-harness
-sources: [tech-bridge-jev-agent-harness, tech-bridge-jev-calibrated-decisions, tech-bridge-altman-devday-dots, tech-bridge-goodbye-slop-state-machines, tech-bridge-just-in-time-ontology]
+sources: [tech-bridge-jev-agent-harness, tech-bridge-jev-calibrated-decisions, tech-bridge-altman-devday-dots, tech-bridge-goodbye-slop-state-machines, tech-bridge-just-in-time-ontology, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]
 created: 2026-09-26
-updated: 2026-10-18
+updated: 2026-11-30
 ---
 
 # System 1 모델
@@ -102,3 +102,16 @@ updated: 2026-10-18
 - [[tech-bridge-jev-calibrated-decisions]] — 두 번째 소스 (IBM 계열: RLCD · 임계값 · 워크플로 · 한계) · [[model-calibration]]
 - [[tech-bridge-altman-devday-dots]] — 프론티어 랩의 응답(Decisions API, Altman) · [[inference-speed-as-capability]]
 - [[tech-bridge-goodbye-slop-state-machines]] — 상태 머신의 다음 이벤트 선택자 · [[agent-state-machine]]
+
+## 2026-11-30 — *결정 모델*: 하드코딩과 추론 루프 사이 (Thariq Shihipar) ([[tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]])
+
+[[thariq-shihipar|Thariq Shihipar]]의 Latent Space 대담을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 대담 원음 열두 곳 약 6분 25초 — 영상의 51%가 무캡션). ⚠️ **내레이션의 낱말은 *결정 모델* 뿐이다.** 화자가 *System 1* 이라는 용어나 [[jev|Jev]] 같은 특정 제품을 말했는지는 캡션에 없다 — 이 절은 설명된 구조가 이 페이지의 것과 같아 여기에 붙였고, 그 판단은 위키의 것이다.
+
+- *"모델과 일하는 방식으로 그가 요즘 가장 꽂혀 있는 건 결정 모델입니다."*(06:53~06:54)
+- 자리: *"게임 AI로 예를 들면 한쪽 끝은 전부 하드코딩이고 다른 끝은 메탄 도구를 부르는 추론 루프입니다."*(06:57~07:01) *"결정 모델은 그 사이에서 지금 게임 상태를 보고 정해진 선택지 중 하나를 고릅니다."*(07:03~07:07) ⚠️ *메탄 도구* 는 판독하지 못했다(더빙 *meta-tools*).
+- 왜 되는가에 대한 비유: *"마지막 문장 범인은 누구다. 모델은 한 번 계산하면 이미 답을 압니다."*(07:09~07:11) *"그러니 문장을 길게 풀어낼 필요 없이 용의자 목록 중 하나를 고르게 하면 된다는 거죠."*(07:14~07:17)
+- 쓰고 싶은 곳: *"그래서 지금 해보고 싶은 건 결정 모델 기반 고객 지원 봇입니다. 지원 봇은 결국 갈림길로 된 나무고 필요할 때만 추론으로 넘기면 되니까요."*(07:18~07:24)
+- 반박과 답: *"진행자는 싸고 빠르면 결국 덜 똑똑하지 않냐고 반박했습니다."*(07:25~07:27) *"그가 관심 있는 건 바로 그 한 번 계산의 지능입니다."*(07:29~07:31)
+- 실제로 쓴 곳: *"에이전트가 모드를 직접 고치고 결정 모델로 내 활동과 알림을 실시간 분류에 대응합니다. 앞에서 본 그 결정 모델이죠."*(07:49~07:55)[=분류해 대응합니다] *"행사장에서는 트위터를 봐도 되지만 친구들과 있을 땐 보지 말자. 이런 판단을 결정 모델에 맡기는 식입니다."*(09:09~09:13)
+
+이 페이지의 유보(*유일한 소스는 벤더 영상*)에 견주면, 벤더가 아닌 사람이 같은 구조를 **자기 앱에 썼다** 는 전달이 하나 더해졌다. 다만 그 앱을 그는 쓰지 않게 됐고(까닭은 무캡션) 성능 · 비용 수치는 없다. *필요할 때만 추론으로 넘긴다* 는 이 페이지의 라우팅 용법과 같다.

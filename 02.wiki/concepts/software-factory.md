@@ -3,11 +3,11 @@ title: "소프트웨어 팩토리 (Software Factory)"
 type: concept
 category: architecture
 tags: [software-factory, autonomy, sdlc, orchestrator-worker-validator, model-routing, verification, continuous-improvement, agent-org, factory-engineering, skill-loop, data-plane, open-source]
-related: [orchestras-not-factories, defense-factory, loop-is-the-product, automatic-model-routing, deferred-tool-context, agent-readiness, generator-evaluator-pattern, sprint-contract, agent-swarm, verifiable-goals, reward-hacking, agent-org-adoption, outcome-engineering, codebase-gardening, model-mixing-economics, verification-bottleneck, factory-engineering, build-in-the-open, skill-self-improvement, spec-driven-development, risk-proportional-human-review, slop-cannon, automated-code-review, inner-outer-meta-loops, agent-trust-curve, back-pressure, expected-pain-planning, agent-platform-layers, model-swap-acid-test, tactical-vs-strategic-programming, no-ai-slop-manifesto, workshop-before-factory]
+related: [orchestras-not-factories, defense-factory, loop-is-the-product, automatic-model-routing, deferred-tool-context, agent-readiness, generator-evaluator-pattern, sprint-contract, agent-swarm, verifiable-goals, reward-hacking, agent-org-adoption, outcome-engineering, codebase-gardening, model-mixing-economics, verification-bottleneck, factory-engineering, build-in-the-open, skill-self-improvement, spec-driven-development, risk-proportional-human-review, slop-cannon, automated-code-review, inner-outer-meta-loops, agent-trust-curve, back-pressure, expected-pain-planning, agent-platform-layers, model-swap-acid-test, tactical-vs-strategic-programming, no-ai-slop-manifesto, workshop-before-factory, factory-and-renaissance]
 first-seen: tech-bridge-factory-software-factory
-sources: [tech-bridge-factory-software-factory, tech-bridge-conductor-orchestras-not-factories, tech-bridge-warp-factory-engineering, tech-bridge-pocock-pr-bottleneck, tech-bridge-kent-beck-craft-augmented-development, tech-bridge-agentcraft-strategy-game, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-tessl-harness-engineering-factory, tech-bridge-cooking-with-codex, tech-bridge-horthy-state-of-software-factory, tech-bridge-factory-bug-report-to-production, tech-bridge-anthropic-30k-merges-verification, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-nadella-pragmatic-engineer-after-code-is-cheap, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-walden-yan-cognition-no-laptop-development, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-steve-yegge-software-factories-trash-mountain]
+sources: [tech-bridge-factory-software-factory, tech-bridge-conductor-orchestras-not-factories, tech-bridge-warp-factory-engineering, tech-bridge-pocock-pr-bottleneck, tech-bridge-kent-beck-craft-augmented-development, tech-bridge-agentcraft-strategy-game, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-tessl-harness-engineering-factory, tech-bridge-cooking-with-codex, tech-bridge-horthy-state-of-software-factory, tech-bridge-factory-bug-report-to-production, tech-bridge-anthropic-30k-merges-verification, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-nadella-pragmatic-engineer-after-code-is-cheap, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-walden-yan-cognition-no-laptop-development, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]
 created: 2026-10-02
-updated: 2026-11-27
+updated: 2026-11-30
 ---
 
 # 소프트웨어 팩토리 (Software Factory)
@@ -355,3 +355,14 @@ Lightcone 인터뷰 해설: *"진행자들은 이걸 소프트웨어 공장이�
 - 결론(마지막 슬라이드, 내레이션이 옮김): *"그러니 사람은 여전히 많이 필요하다."*(11:31)
 
 위키의 읽기: 이 페이지의 회의론은 대개 공장 밖에서 나왔다. 이 절은 **가장 크게 굴려 본 쪽의 내부 보고** 다 — 그리고 결론이 회의론자들과 같은 곳(사람)에 닿는다. Horthy(규칙 열둘)가 공장을 고치는 법을, Ronacher(공방 먼저)가 순서를 말했다면 Yegge는 **허물고 다시 짓는 주기** 를 말한다: *"그래서 그는 오늘도 두 달마다 공장을 허물고 다시 짓습니다."*(11:51~11:53)(해설의 맺음) ⚠️ 한 사람의 공장 하나이고 수치는 자기 보고다. 구독 계정 스물두 개라는 전제는 본인도 회사에서는 못 한다고 한다. 발표 발췌 여덟 곳(약 4분 2초)은 무캡션.
+
+## 2026-11-30 — 공장을 부정하지 않고 층을 나눈다: 엔진은 공장, 위층은 사람 ([[tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]])
+
+[[thariq-shihipar|Thariq Shihipar]]의 Latent Space 대담을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 대담 원음 열두 곳 약 6분 25초 — 영상의 51%가 무캡션).
+
+- 틀: *"그가 꺼낸 틀은 산업혁명과 르네상스 두 단어입니다."*(00:38~00:41)
+- *"공장은 같은 품질을 싸게 많이 찍어냅니다. 르네상스는 조금 더 다듬을 때마다 그만큼 가치가 올라가는 시대입니다."*(01:30~01:35)
+- *"둘 중 하나를 고르라는 말은 아닙니다. 한 프로젝트 안에서 엔진은 공장처럼 그 위층은 사람이 다듬으면 된다고 했습니다."*(01:37~01:42)
+- 르네상스 쪽 일: *"진행자도 맞장구쳤습니다. 모델은 기본값을 잘 만듭니다."*(03:36~03:38) *"그 기본값을 넘어서는 게 르네상스 쪽 일이라는 겁니다."*(03:44~03:46)
+
+설명란은 *2026년이 소프트웨어 공장의 해였다면 다음은 사람이 루프에 남아 한 번 더 다듬는 시대* 라고 적는다(캡션에는 없음). 공장을 지을지 말지가 아니라 한 제품 안에서 어디까지를 공장에 맡길지의 문제로 옮긴 것이다 → [[factory-and-renaissance]] · [[human-readable-folder]]. ⚠️ 화자가 틀을 직접 푸는 자리(00:43~01:30)는 무캡션.

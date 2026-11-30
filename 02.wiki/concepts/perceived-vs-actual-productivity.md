@@ -6,9 +6,9 @@ tags: [developer-productivity, perception-gap, self-report, measurement, change-
 aliases: [체감 vs 실제 생산성, perception gap, 체감 생산성, perceived productivity, change confidence, 변경 확신]
 related: [ai-measurement-framework, dora-metrics, agent-roi-measurement, frontier-engineering, verification-bottleneck, trusted-throughput, agent-trust-curve]
 first-seen: tech-bridge-dx-ai-impact-trends
-sources: [tech-bridge-dx-ai-impact-trends, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-jonathan-blow-30-years-zero-progress]
+sources: [tech-bridge-dx-ai-impact-trends, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-jonathan-blow-30-years-zero-progress, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]
 created: 2026-10-03
-updated: 2026-11-20
+updated: 2026-11-30
 ---
 
 # 체감 생산성과 실제 생산성의 괴리
@@ -79,3 +79,13 @@ Salesforce 해설은 측정 쪽 처방 하나를 전한다: 줄 수는 주석만
 위 세 어긋남은 모두 개발 조직 **안쪽** 의 측정이다. [[jonathan-blow|Jonathan Blow]]의 물음은 바깥에서 온다 — 10배가 3년 이어졌다면 쓰는 사람 눈에 30년치 소프트웨어 발전이 보여야 한다: *"10배에 3년이면 30년치. 그런데 블로거가 본 건 대략 0년입니다."*(02:05~02:07)[블로거=블로] 낮춰 잡아도 — *"1년 반 전부터 다섯 배만 올랐다고 쳐도 7, 8년치. 그것도 안 보인다고 합니다."*(02:12~02:16) 진행자의 가설은 *생산성은 정말 올랐는데 소프트웨어 산업이 블랙홀처럼 삼킨다* 였고, Blow의 답은 *소프트웨어는 원래부터 쌓이기만 했다* 다([[technical-debt]]).
 
 체감이 생기는 자리도 짚는다. 본인의 5시간 → 1시간(엑셀 Visual Basic 30줄)을 두고 — *"블로는 사람들이 AI가 코딩을 잘한다고 믿게 되는 이유가 이런 경험이라고 봅니다."*(04:11~04:15) 조건은 처음 보는 언어 · 서른 줄 · 쓰고 버릴 코드였다. ⚠️ *"이건 통계가 아니라 블로거 한 사람의 관찰입니다."*(03:03~03:05)[블로거=블로] — 설명란도 30년/0년 · 5시간/1시간을 *암산과 추정* 이라고 적는다. *발전 몇 년치* 는 단위가 정의되지 않았다. 한국어 해설 전달.
+
+## 2026-11-30 — 45배 늘었다는 코드, 움직이지 않은 GDP (Thariq Shihipar) ([[tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]])
+
+[[thariq-shihipar|Thariq Shihipar]]의 Latent Space 대담을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 대담 원음 열두 곳 약 6분 25초 — 영상의 51%가 무캡션).
+
+- 진행자가 꺼낸 숫자: *"진행자는 엔트로픽 상장 서류의 숫자를 꺼냅니다."*(10:13~10:15)[=Anthropic] *"엔지니어 한 명이 하루에 만드는 코드 양이 45배 넘게 늘었다는 수치입니다."*(10:16~10:19)
+- 화자의 말: *"그런데도 그는 GDP가 10%씩 크거나 노동 시장이 크게 흔들리는 걸 보지는 못했다고 말합니다."*(10:20~10:24) *"소프트웨어는 여전히 어렵다는 거죠."*(10:26)
+- *"휴대폰이 모두의 손에 들어온 15년처럼 세상은 달라지지만 사람의 문제는 사람의 문제로 남는다고 봅니다."*(10:28~10:34)
+
+이 페이지의 괴리(체감과 실제)와는 층이 다르다 — 여기서는 **한 회사의 산출 수치와 거시 지표** 사이다. ⚠️ 45배는 서류 → 진행자 → 내레이션의 세 겹 전달이고 정의가 없다. GDP · 노동 시장에 대한 말은 화자의 관찰이지 자료가 아니다. 올 한 해를 돌아본 답의 본문(09:43~10:13)은 무캡션.

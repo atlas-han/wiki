@@ -5,9 +5,9 @@ category: theory
 tags: [compute, scaling, growth, efficiency, demand, data-center, bubble, openai]
 related: [intelligence-as-infrastructure, trusted-throughput, token-roles, sutton-bitter-lesson, training-time-risk, agi-definition, power-shortfall, intelligence-abundance]
 first-seen: tech-bridge-altman-agi-superintelligence
-sources: [tech-bridge-altman-agi-superintelligence, tech-bridge-altman-astra-hardware, tech-bridge-jensen-huang-g20-agi, tech-bridge-altman-g20-economic-boom, tech-bridge-elon-musk-g20-ai-future, tech-bridge-brockman-agi-era-defender-window, tech-bridge-nadella-copilot-autopilot, tech-bridge-zuckerberg-wang-muse-wonder-cheeky-pint, tech-bridge-musk-spacex-ai-compute-outlook, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code]
+sources: [tech-bridge-altman-agi-superintelligence, tech-bridge-altman-astra-hardware, tech-bridge-jensen-huang-g20-agi, tech-bridge-altman-g20-economic-boom, tech-bridge-elon-musk-g20-ai-future, tech-bridge-brockman-agi-era-defender-window, tech-bridge-nadella-copilot-autopilot, tech-bridge-zuckerberg-wang-muse-wonder-cheeky-pint, tech-bridge-musk-spacex-ai-compute-outlook, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]
 created: 2026-09-06
-updated: 2026-11-28
+updated: 2026-11-30
 ---
 
 # Compute-Constrained Growth (성장은 컴퓨팅 배분의 함수)
@@ -153,3 +153,12 @@ G20에서 Altman이 *"효율은 수요가 삼킨다"* 에 **숫자를 붙였다.
 - 그래서 고른 것이 언어 교체였다: *"결국 한 엔지니어가 말을 꺼냈습니다. 완전히 다른 걸 해 보자고. 러스트를 써 보자고요."*(01:18~01:21)
 
 *효율 개선은 수요에 흡수된다* 는 이 페이지의 명제와 나란히 읽힌다 — 자원을 더 사는 길이 막히자 재작성이 선택지가 됐고, 구현이 싸져서 그 선택을 감당할 수 있었다는 설명이다. ⚠️ 한 회사의 한 층 이야기다. → [[rust]]
+
+## 2026-11-30 — 개인의 토큰은 남고, 연구의 컴퓨트는 정해져 있다 (Thariq Shihipar) ([[tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]])
+
+[[thariq-shihipar|Thariq Shihipar]]의 Latent Space 대담을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 대담 원음 열두 곳 약 6분 25초 — 영상의 51%가 무캡션). 한 편 안에 서로 다른 두 층의 말이 있다.
+
+- 개인 쪽: *"200달러 요금제를 두 개나 쓰는데 한도에 걸린적이 한 번도 없답니다. 토큰은 병목이 아니라는 거죠."*(00:00~00:04) *"정리하면 토큰은 남고 진행도 충분합니다. 모자란 건 야망 그리고 모델과 함께 일하는 방식입니다."*(06:01~06:06) ⚠️ *진행도* 는 판독하지 못했다(*지능도* 로 읽힐 만함).
+- 연구 쪽: *"그는 누구에게나 컴퓨터 예산은 정해져 있다고 말합니다. 그걸 어디에 쓰고 쉬면 되죠."*(11:30~11:33)[=컴퓨트 예산으로 보인다] ⚠️ 끝 문장은 판독하지 못했다.
+
+이 페이지의 주장(성장은 컴퓨트 배분의 함수)과 부딪히지 않는다 — 한 사람이 200달러 요금제 둘로 한도에 닿지 않는다는 말과 연구소의 실험 예산이 한정돼 있다는 말은 규모가 다르다. ⚠️ 다만 *한도에 걸린 적이 없다* 는 한 사람의 사용 경험이고, 요금제 이야기의 본문(05:36~06:01)은 무캡션이다.

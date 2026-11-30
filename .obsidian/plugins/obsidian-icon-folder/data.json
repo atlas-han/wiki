@@ -1394,5 +1394,9 @@
   "01.raw/articles/2026-11-28_무제한 토큰을 가진 OpenAI 개발자가 대신 늘린 것 Jason Liu.md": "LiNewspaper",
   "02.wiki/sources/tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead.md": "LiVideo",
   "02.wiki/entities/jason-liu.md": "LiUser",
-  "02.wiki/concepts/generator-discriminator-gap.md": "LiEye"
+  "02.wiki/concepts/generator-discriminator-gap.md": "LiEye",
+  "01.raw/articles/2026-11-29_AI 시대의 병목은 토큰이 아니라 야망이다 Thariq Shihipar.md": "LiNewspaper",
+  "02.wiki/sources/tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens.md": "LiVideo",
+  "02.wiki/entities/latent-space.md": "LiBuilding",
+  "02.wiki/concepts/factory-and-renaissance.md": "LiLayers"
 }

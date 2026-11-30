@@ -3,11 +3,11 @@ title: OpenAI
 type: entity
 category: org
 tags: [ai-lab, gpt, codex, frontier-lab]
-sources: [openai-nextdoor-codex, tech-bridge-altman-frontier-rl-pause, tech-bridge-altman-agi-superintelligence, tech-bridge-altman-astra-hardware, tech-bridge-altman-g20-economic-boom, tech-bridge-dario-amodei-cbs-interview, tech-bridge-brockman-agi-era-defender-window, tech-bridge-rlhf-assistance-vs-automation, tech-bridge-altman-benioff-dreamforce, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-nadella-copilot-autopilot, tech-bridge-death-of-code-review, tech-bridge-altman-devday-dots, tech-bridge-brockman-start-building-before-ready, tech-bridge-cooking-with-codex, tech-bridge-stigg-ai-companies-building-banks, tech-bridge-codex-app-server, tech-bridge-chieng-lee-ai-video-production, tech-bridge-gpt-6-1-terra-first-look, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-peter-steinberger-2027-developer, tech-bridge-openai-gpt-6-cyber-keynote, tech-bridge-codex-agents-that-dont-quit, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-kokotajlo-diary-of-a-ceo-two-million-signature, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]
+sources: [openai-nextdoor-codex, tech-bridge-altman-frontier-rl-pause, tech-bridge-altman-agi-superintelligence, tech-bridge-altman-astra-hardware, tech-bridge-altman-g20-economic-boom, tech-bridge-dario-amodei-cbs-interview, tech-bridge-brockman-agi-era-defender-window, tech-bridge-rlhf-assistance-vs-automation, tech-bridge-altman-benioff-dreamforce, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-nadella-copilot-autopilot, tech-bridge-death-of-code-review, tech-bridge-altman-devday-dots, tech-bridge-brockman-start-building-before-ready, tech-bridge-cooking-with-codex, tech-bridge-stigg-ai-companies-building-banks, tech-bridge-codex-app-server, tech-bridge-chieng-lee-ai-video-production, tech-bridge-gpt-6-1-terra-first-look, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-peter-steinberger-2027-developer, tech-bridge-openai-gpt-6-cyber-keynote, tech-bridge-codex-agents-that-dont-quit, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-kokotajlo-diary-of-a-ceo-two-million-signature, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]
 links:
   - "https://openai.com/"
 created: 2026-06-27
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # OpenAI
@@ -273,3 +273,13 @@ GPT 모델 패밀리와 ChatGPT·[[codex|Codex]]를 만드는 AI 연구·제품 
 - 주장: *"그런데 그는 무대에서 에이전트 1,000개를 돌리는 건 요점이 아니라고 했습니다. 토큰을 더 쓰는 게 야망은 아니라고요."*(00:13~00:18) *"그의 정리는 이렇습니다. 실행이 공짜일 때 야망의 한계를 정하는 건 세 가지다."*(01:13~01:16) *"내가 책임지는 것, 내가 말로 설명할 수 있는 것, 그리고 끝까지 파고들 만큼 궁금한 것."*(01:18~01:21)
 
 ⚠️ 회사의 입장이 아니라 한 직원의 발표다. 토큰이 *사실상 무제한* 이라는 말은 내레이션 · 설명란의 표현이다. → [[generator-discriminator-gap]]
+
+## 2026-11-30 — Thariq Shihipar의 합류 (내레이션 · 설명란 전달) ([[tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]])
+
+[[thariq-shihipar|Thariq Shihipar]]의 Latent Space 대담을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 대담 원음 열두 곳 약 6분 25초 — 영상의 51%가 무캡션).
+
+- *"말한 사람은 얼마 전까지 엔트로픽에서 클로드 코드를 만들던 타리크 시파르."*(00:14~00:16)[=Anthropic · Claude Code · Thariq Shihipar] *"대담이 공개된 날 그는 오픈 AI 합류를 발표했습니다."*(00:35~00:37)[=OpenAI]
+- 설명란: *Claude Code를 만들다 OpenAI로 옮긴 Thariq Shihipar* · *Thariq X, OpenAI 합류 (2026.11.25)*.
+- 그는 두 회사의 요금제를 함께 쓴다고 전해진다: *"처음 거는 요금제 이야기로 돌아가면 그는 코덱스와 클로드 두 회사에 200달러 요금제를 함께 씁니다."*(05:28~05:32)[=처음 꺼낸 · Codex · Claude]
+
+⚠️ 합류는 내레이션과 설명란의 표기이고 위키는 X 글을 열지 않았다. 맡은 일 · 팀은 소스에 없다. 대담은 합류 발표와 같은 날 공개됐다고 하나 녹화는 그 전([[ai-engineer|AI Engineer]] CODE 행사장)이다. → [[thariq-shihipar]]

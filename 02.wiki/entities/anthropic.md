@@ -4,11 +4,11 @@ type: entity
 category: org
 tags: [ai-lab, frontier-lab, claude]
 aliases: [앤트로픽]
-sources: [anthropic-project-glasswing-update-2026-05, anthropic-claude-code-auto-mode, anthropic-harness-design-long-running-apps, anthropic-managed-agents, anthropic-dynamic-workflows, tech-bridge-altman-frontier-rl-pause, tech-bridge-altman-astra-hardware, tech-bridge-cursor-legacy-refactoring, tech-bridge-company-brain-security, tech-bridge-agent-to-agent-as-search, tech-bridge-mousepower-measuring-agents, tech-bridge-dario-amodei-cbs-interview, tech-bridge-tokens-should-have-jobs, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-anthropic-dreaming-memory, tech-bridge-death-of-code-review, tech-bridge-white-house-superintelligence-panel, tech-bridge-stigg-ai-companies-building-banks, tech-bridge-horthy-state-of-software-factory, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-claude-duet-proactive-assistant, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-anthropic-30k-merges-verification, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-claude-fable-5-2-announcement, tech-bridge-alex-karp-wealth-tax-surveillance, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-bill-gates-cbs-more-dangerous-than-nukes, tech-bridge-anthropic-founders-secret-making-of-anthropic, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-nick-saraev-claude-artifacts-install-as-app]
+sources: [anthropic-project-glasswing-update-2026-05, anthropic-claude-code-auto-mode, anthropic-harness-design-long-running-apps, anthropic-managed-agents, anthropic-dynamic-workflows, tech-bridge-altman-frontier-rl-pause, tech-bridge-altman-astra-hardware, tech-bridge-cursor-legacy-refactoring, tech-bridge-company-brain-security, tech-bridge-agent-to-agent-as-search, tech-bridge-mousepower-measuring-agents, tech-bridge-dario-amodei-cbs-interview, tech-bridge-tokens-should-have-jobs, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-anthropic-dreaming-memory, tech-bridge-death-of-code-review, tech-bridge-white-house-superintelligence-panel, tech-bridge-stigg-ai-companies-building-banks, tech-bridge-horthy-state-of-software-factory, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-claude-duet-proactive-assistant, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-anthropic-30k-merges-verification, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-claude-fable-5-2-announcement, tech-bridge-alex-karp-wealth-tax-surveillance, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-bill-gates-cbs-more-dangerous-than-nukes, tech-bridge-anthropic-founders-secret-making-of-anthropic, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-nick-saraev-claude-artifacts-install-as-app, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]
 links:
   - "https://www.anthropic.com"
 created: 2026-05-25
-updated: 2026-11-28
+updated: 2026-11-30
 ---
 
 # Anthropic
@@ -314,3 +314,13 @@ ko는 20:48 *Anthropic's code reviewer* 를 **"인류는 확신할 수 있다"**
 - 요금제: 무료부터 기업까지 베타 · 팀은 기본 켜짐(전체 접근은 꺼짐) · 엔터프라이즈는 소유자가 켠다 · HIPAA에 맞춘 조직과 하이브리드 배포는 불가(08:48~09:08, 내레이션).
 
 ⚠️ 공지 · 도움말의 문구는 대조하지 않았다. *SaaS* 시장 전망은 Saraev의 것이고 해설도 *"엔트로픽의 한 말은 아닙니다"*(05:52~05:54) 라고 떼어 놓는다.
+
+## 2026-11-30 — 상장 서류의 숫자로 불린 것: 하루 코드 양 45배 (진행자 전언) ([[tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]])
+
+[[thariq-shihipar|Thariq Shihipar]]의 Latent Space 대담을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 대담 원음 열두 곳 약 6분 25초 — 영상의 51%가 무캡션).
+
+- *"진행자는 엔트로픽 상장 서류의 숫자를 꺼냅니다."*(10:13~10:15)[=Anthropic] *"엔지니어 한 명이 하루에 만드는 코드 양이 45배 넘게 늘었다는 수치입니다."*(10:16~10:19)
+- 그 숫자에 대한 화자의 말: *"그런데도 그는 GDP가 10%씩 크거나 노동 시장이 크게 흔들리는 걸 보지는 못했다고 말합니다."*(10:20~10:24) *"소프트웨어는 여전히 어렵다는 거죠."*(10:26)
+- 떠난 사람: *"말한 사람은 얼마 전까지 엔트로픽에서 클로드 코드를 만들던 타리크 시파르."*(00:14~00:16)[=Anthropic · Claude Code · Thariq Shihipar]
+
+⚠️ **45배는 세 겹의 전달이다** — 서류 → 진행자의 말 → 내레이션. 위키는 서류를 열지 않았고, 무엇을(줄 수 · 커밋 · 병합된 변경) 어느 기간에 견준 값인지는 캡션에 없다. 11-20 절의 *위험 요인 세 문장* 에 이어 상장 서류가 내용으로 불린 두 번째 자리다. → [[perceived-vs-actual-productivity]]

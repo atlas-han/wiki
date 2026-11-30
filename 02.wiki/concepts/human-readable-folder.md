@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [codebase-structure, vibe-coding, comprehension, lint, comments, dsl, game-development, thariq-shihipar]
 aliases: [human folder, spec folder, 휴먼 폴더, 사람이 읽는 폴더, engine / human split]
-related: [cognitive-debt, read-fluency-for-agent-output, domain-specific-scripts, hard-vs-soft-enforcement, jagged-capability-frontier, harness-pruning]
+related: [cognitive-debt, read-fluency-for-agent-output, domain-specific-scripts, hard-vs-soft-enforcement, jagged-capability-frontier, harness-pruning, factory-and-renaissance]
 first-seen: tech-bridge-thariq-shihipar-human-folder-unacceptable
-sources: [tech-bridge-thariq-shihipar-human-folder-unacceptable]
+sources: [tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-11-30
 ---
 
 # 사람이 읽는 폴더 (Human Folder)
@@ -43,3 +43,15 @@ updated: 2026-11-23
 ## References
 
 - [[tech-bridge-thariq-shihipar-human-folder-unacceptable]] · [[thariq-shihipar]] · [[cognitive-debt]] · [[read-fluency-for-agent-output]] · [[domain-specific-scripts]]
+
+## 2026-11-30 — 폴더 이름과 린트 규칙이 캡션에 잡혔다 ([[tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]])
+
+[[thariq-shihipar|Thariq Shihipar]]의 Latent Space 대담을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 대담 원음 열두 곳 약 6분 25초 — 영상의 51%가 무캡션). 첫 소스에서 무캡션이던 **규칙의 내용** 이 내레이션으로 들어왔다. ⚠️ 다른 자리(발표가 아니라 대담)에서 한 말의 전달이다.
+
+- 이름: *"그래서 폴더를 하나 따로 만들었습니다. 이름은 /human."*(03:14~03:16) — 첫 소스는 *spec 혹은 human* 이라고 했다.
+- **규칙**: *"이 폴더에만 아주 다른 린트 규칙을 겁니다. 주석은 빽빽하게, 한 글자 변수 이름은 금지, 줄 길이도 제한합니다."*(03:18~03:24)
+- 읽히는 모양: *"파일 하나하나가 스펙처럼 읽히지만 문소가 아니라 실제로 돌아가는 코드입니다."*(03:25~03:28)[=문서가 아니라] — 스펙처럼 읽히되 실행되는 코드라는 점이 [[spec-driven-development|스펙 문서]]를 따로 두는 방식과 다르다.
+- 분업: *"모델은 밑바닥 엔진을 만들고 그는 그 위에서 이 캐릭터가 불덩이를 세 개 한꺼번에 쏘면 어떨까 하며 직접 만져봅니다."*(03:29~03:35)
+- 이 구조가 놓이는 틀: *"둘 중 하나를 고르라는 말은 아닙니다. 한 프로젝트 안에서 엔진은 공장처럼 그 위층은 사람이 다듬으면 된다고 했습니다."*(01:37~01:42) → [[factory-and-renaissance]]
+
+첫 소스의 *분업*(기본 블록은 모델, 엮는 것은 사람)과 같은 말이고, 이번에는 그것이 공장 층과 르네상스 층이라는 이름을 얻었다. ⚠️ 격투 게임 이야기의 본문(02:50~03:15)은 무캡션. 유보는 그대로다 — 사례는 혼자 만드는 게임 하나다.

@@ -6,9 +6,9 @@ tags: [automated-ai-research, recursive-self-improvement, speedrun, optimizer-sp
 aliases: [automated AI research, AI 연구 자동화, 자동화된 AI 연구, recursive self-improvement, 재귀적 자기 개선, optimizer speedrun, 옵티마이저 스피드런, research speedrun]
 related: [generator-evaluator-pattern, verifiable-goals, self-harness, reward-hacking, context-resets-and-compaction, taste-vs-judgment, jagged-capability-frontier, claude-code, codex, nanogpt, prime-intellect, production-trace-eval-flywheel, differential-capability-limitation, agentic-misbehavior]
 first-seen: tech-bridge-agents-vs-humans-optimizer-speedrun
-sources: [tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-introspection-loop-is-the-product, tech-bridge-wandb-aria-self-improving-agent, tech-bridge-parakhin-shopify-ai-cost-barbell, tech-bridge-claude-fable-5-2-announcement, tech-bridge-kokotajlo-diary-of-a-ceo-two-million-signature]
+sources: [tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-introspection-loop-is-the-product, tech-bridge-wandb-aria-self-improving-agent, tech-bridge-parakhin-shopify-ai-cost-barbell, tech-bridge-claude-fable-5-2-announcement, tech-bridge-kokotajlo-diary-of-a-ceo-two-million-signature, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]
 created: 2026-09-28
-updated: 2026-11-21
+updated: 2026-11-30
 ---
 
 # 자동화된 AI 연구 (Automated AI Research)
@@ -138,3 +138,14 @@ Google의 **AlphaEvolve**와 후속 논문에서 영감받은 **멀티에이전�
 - ⭐ 해설의 보정: 그의 팀은 2026-11-10 *초인적 AI 연구자* 의 중간값을 2027년 5월로 당겼다(인터뷰 때는 2029년이라 했다 — 같은 지표인지는 미확인).
 
 ⚠️ 이 페이지의 앞선 절들은 스피드런 · 제품 속 auto research처럼 **잴 수 있는 것** 이었다. 이것은 예측가의 시나리오이고 측정이 아니다. 위키는 AI 2027도 타임라인 업데이트도 열지 않았다.
+
+## 2026-11-30 — 자기 개선 물음에 대한 답: 어떤 실험을 할지는 사람이 고른다 ([[tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]])
+
+[[thariq-shihipar|Thariq Shihipar]]의 Latent Space 대담을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 대담 원음 열두 곳 약 6분 25초 — 영상의 51%가 무캡션).
+
+- 물음: *"마지막 질문은 AI가 자기 연구를 스스로 개선하는 문제였습니다."*(10:35~10:37)
+- 답으로 전해진 것: *"생물학 실험실의 손일 같은 어려운 기술 작업은 자동화되고 남는 건 어떤 실험을 할지, 대표를 어떻게 설득할지 같은 지식 노동입니다."*(11:16~11:22)
+- *"그는 누구에게나 컴퓨터 예산은 정해져 있다고 말합니다. 그걸 어디에 쓰고 쉬면 되죠."*(11:30~11:33)[=컴퓨트 예산으로 보인다] ⚠️ 끝 문장은 판독하지 못했다.
+- 해설의 맺음: *"게임의 재미는 사람이 정하고 내가 원하는 건 직접 써봐야 알고 컴퓨터를 어디에 쓸지도 사람이 고릅니다."*(12:14~12:18)[=컴퓨트를]
+
+이 페이지가 따져 온 *기록 경신 ≠ 발견* 과 같은 쪽의 말이다 — 실험을 돌리는 손은 자동화돼도 **어느 실험에 한정된 컴퓨트를 걸지** 는 남는다는 것. ⚠️ 설명란은 *수십억 달러짜리 실험을 누가 고를지* 라고 적으나 그 금액은 캡션에 없다. **답의 앞부분(10:41~11:16)과 뒤(11:36~12:10)가 무캡션** 이라 논증은 가운데 토막뿐이다. 화자 자신의 예는 따로 있다 — *"그래도 모델과 대화하면서 해석 가능성 실험을 합니다."*(06:14~06:16) → [[compute-constrained-growth]]

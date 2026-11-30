@@ -4,10 +4,10 @@ type: entity
 category: model
 tags: [anthropic, claude, opus, flagship, secondhand-claims]
 aliases: [Opus 5.5, 오푸스 5.5]
-sources: [tech-bridge-white-house-superintelligence-panel, tech-bridge-claude-duet-proactive-assistant, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-nick-saraev-karpathy-ai-habits, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-claude-fable-5-2-announcement, tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-addy-osmani-which-claude-model, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-fable-5-2-start-with-opus, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-armin-ronacher-workshop-before-software-factory]
+sources: [tech-bridge-white-house-superintelligence-panel, tech-bridge-claude-duet-proactive-assistant, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-nick-saraev-karpathy-ai-habits, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-claude-fable-5-2-announcement, tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-addy-osmani-which-claude-model, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-fable-5-2-start-with-opus, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]
 links: []
 created: 2026-10-09
-updated: 2026-11-26
+updated: 2026-11-30
 ---
 
 # Claude Opus 5.5
@@ -150,3 +150,12 @@ GPT-6.2 [[openai-astra|Astra]] 반응 모음(⚠️ 해설 전달 + 원음 발�
 - 사람이 고치는 횟수: *"프롬프트 100개당 그가 바로잡은 횟수는 8.5에서 3.9로 줄었습니다."*(02:12~02:16) ⚠️ 이 문장과 ESC 횟수(13 → 7)는 어느 모델에서 어느 모델로인지 캡션이 밝히지 않는다 — 앞뒤 문맥으로 Opus 4.6 → 5.5로 보이나 정하지 않았다.
 
 ⚠️ 한 사람의 자기 계측이고 계측 방법 · 세션 수 · 기간은 캡션에 없다. *상위 10% 기준* 이 백분위인지 평균인지도 모른다. 벤치마크가 아니다. Ronacher의 결론은 모델 칭찬이 아니라 그 반대편이다 — *"에이전트는 여섯 배 오래 일하지만 사람의 주의력은 그대로입니다."*(10:05~10:06)(해설의 정리)
+
+## 2026-11-30 — *한 번 계산의 지능* 의 예로 불린 것: 위도 경도마다 땅인지 물인지 ([[tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]])
+
+[[thariq-shihipar|Thariq Shihipar]]의 Latent Space 대담을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 대담 원음 열두 곳 약 6분 25초 — 영상의 51%가 무캡션).
+
+- *"그가 관심 있는 건 바로 그 한 번 계산의 지능입니다."*(07:29~07:31)
+- *"위도 경도마다 땅인지 물인지 물어 점을 찍으면 오퍼스 5.5는 지구 모양을 거의 다 압니다."*(07:32~07:36)[=Opus 5.5]
+
+결정 모델(→ [[system-1-model]])이 싸고 빠른 대신 덜 똑똑하지 않느냐는 진행자의 반박에 대한 답의 자리에서 나왔다. ⚠️ **측정이 아니다** — 누가 한 실험인지 · 어떤 해상도였는지 · *거의 다* 가 얼마인지는 캡션에 없고, 더빙도 같은 문장을 옮길 뿐이다. 이 페이지의 `secondhand-claims` 에 하나를 더한다.

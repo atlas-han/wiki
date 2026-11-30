@@ -3167,3 +3167,23 @@ IBM 편은 **수치·사례·자사 제품이 하나도 없는** 10분 프레이
 ### 운영 메모
 
 1편이라 서브에이전트 없이 본 세션이 직접 처리했다(`.scratch/tb1129/Fx1Dau02v0U/` — 인용 문장을 `gen.py`의 표 하나에 모아 두고 소스 · 신규 · 보강 절이 모두 그 표에서 가져다 쓴다). 병합은 `merge_all.py` → `shared.py`. 인용은 전부 `(@)` 자리표시 → `q.py fill`, `check` 212건 불일치 0. `ko` = `ko-orig`(한국어 내레이션)이고 `en-orig`는 영어 더빙의 ASR이다(인용하지 않음). ⚠️ **원음은 한 마디도 캡션에 없다** — 본인 인용 0건, 인용은 전부 내레이션이다. 무캡션 열 곳(약 3분 11초, 영상의 28% — 생성자 판별자 간극을 화자가 직접 설명하는 자리 포함)의 내용은 적지 않았다. ⚠️ **오디오 트랙 구성 미확인** — info.json의 `formats`가 비어 있어(`--ignore-no-formats-error`) 더빙 여부는 캡션 내용으로만 판정했다. ⚠️ 신규 개념 [[generator-discriminator-gap]]의 *위키의 읽기*([[generator-evaluator-pattern]] · [[taste-encoded-evals]]와의 연결)는 위키의 것이고 소스의 말이 아니다.
+
+## [2026-11-30] ingest | Tech Bridge — 11-29 공개 1편 (AI 시대의 병목은 토큰이 아니라 야망이다, 멤버 전용 → 공개 전환)
+
+목록 `--playlist-end 20`(`--skip-download --ignore-no-formats-error` 포함, yt-dlp 2026.03.17) → **20줄**(stderr ERROR 없음, 전부 `public`). 신규 공개 1편: `Axljw6ngT6A` — 11-27 회차부터 사흘 `subscriber_only`였던 편이 `public`으로 풀렸다(`upload_date` 20261126 → 20261129, 11-29 18:00 KST). 그 밖의 새 업로드는 없었다 — 이 회차(09:10 KST) 시점에 11-30 아침 게시분은 목록에 없었다. 신규 멤버 전용 없음. `Yhck-x6VuLs`(목록 범위 밖 · 단건 조회 `subscriber_only` 줄) 지속. 대기 목록은 하나. 자막 429 없음.
+
+**신규 source 1 · entity 1 · concept 1**, 기존 페이지 보강 12개(+ tech-bridge), index **1102 → 1105**(실측 일치).
+
+- `Axljw6ngT6A`(12:28, 챕터 11) → [[tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]]: [[thariq-shihipar|Thariq Shihipar]]의 Latent Space 대담(`Qe9d9dWyED0`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=gemini`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. **멤버 전용(11-27~11-29 회차) → 공개 전환**, 11-29 18:00 KST(`upload_date` 20261126 → 20261129).
+  - 신규: [[latent-space]] · [[factory-and-renaissance]]
+  - 보강: [[thariq-shihipar]](OpenAI 합류 · 주장 · 버린 앱 · 지금 만드는 것) · [[human-readable-folder]](폴더 이름 · 린트 규칙 — 첫 소스에서 무캡션이던 내용) · [[system-1-model]](*결정 모델* — 하드코딩과 추론 루프 사이, 벤더 아닌 사용 전언) · [[software-factory]](공장을 부정하지 않고 층을 나눈다) · [[openai]](합류, 내레이션 · 설명란) · [[anthropic]](상장 서류의 45배 — 세 겹 전달) · [[ai-jobs-impact]](자동화되는 것은 손일, 남는 것은 고르고 설득하는 일) · [[automated-ai-research]](어떤 실험을 할지는 사람이) · [[compute-constrained-growth]](개인의 토큰은 남고 연구의 컴퓨트는 정해져 있다) · [[claude-opus-5-5]](*한 번 계산의 지능* 의 예 — 측정 아님) · [[perceived-vs-actual-productivity]](45배와 GDP) · [[ai-engineer]](CODE 행사장에서 녹화된 대담)
+  - ⭐ **대담 원음은 한 마디도 캡션에 없다** — 본인 인용 0. 인용 162건 전부 ko-orig 내레이션, 기계 대조 불일치 0. `en-orig`의 더빙 문장은 쓰지 않았다(첫 줄부터 내레이션의 번역 · 화자를 3인칭 *Tariq* 로 부름).
+  - ⚠️ **무캡션 열두 곳 약 6분 25초 — 영상의 51%**(en-orig 00:07~00:14 · 00:43~01:30 · 01:56~02:38 · 02:50~03:15 · 03:54~04:19 · 04:35~05:09 · 05:36~06:01 · 06:25~06:53 · 08:08~09:03 · 09:43~10:13 · 10:41~11:16 · 11:36~12:10). **적지 않은 것**: 틀을 화자가 직접 푸는 자리 · 예측 둘이 빗나간 까닭(챕터 *모델은 넓어진다* 의 내용) · 격투 게임 이야기 · 밸런스를 AI에게 맡기면 되느냐에 대한 답 · 진행자의 카드 게임에서 벌어진 일 · 요금제 이야기의 본문 · 해석 가능성 실험 뒤 · 앱을 쓰지 않게 된 까닭(55초) · 올해를 돌아본 답 · 자기 개선에 대한 답의 앞부분 · 컴퓨트 예산 뒤.
+  - ⚠️ **판독하지 못한 것 — 정하지 않음**: *진행도 충분합니다*(06:01, *지능도* 로 읽힐 만함 · 더빙 *progress*) · *메탄 도구*(06:59, 더빙 *meta-tools*) · *그 같은 비유는*(07:08) · *어디에 쓰고 쉬면 되죠*(11:33) · 진행자의 카드 게임 이름(*프런티어 랩* / 더빙 *Frontier Labs*).
+  - ⚠️ ASR 판독: *엔트로픽* → Anthropic · *타리크 시파르* → Thariq Shihipar(제목 · 설명란, 더빙 *Tariq Shifa*) · *소익스* → swyx · *문소가* → 문서가 · *처음 거는* → 처음 꺼낸 · *쿠다* → CUDA · *버린 랩* → 버린 앱 · *맥 툴* → 맥 독(Dock)으로 보인다(설명란 *AI Dock*) · *분류에 대응* → 분류해 대응 · *계속 않았다* → 계속 쓰지 않았다 · *넘는 시대* → 남는 시대 · *컴퓨터 예산* → 컴퓨트 예산으로 보인다.
+  - 위키의 판단 둘: 내레이션의 *결정 모델* 을 [[system-1-model]]에 붙였다(화자가 그 용어 · 제품을 말했는지는 캡션에 없음) · 신규 [[factory-and-renaissance]]의 [[generator-discriminator-gap]] 연결은 위키의 읽기다. 설명란에만 있는 문장(*2026년이 소프트웨어 공장의 해였다면…* · *수십억 달러짜리 실험*)은 설명란이라고 밝혀 적었다.
+- [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).
+
+### 운영 메모
+
+1편이라 서브에이전트 없이 본 세션이 직접 처리했다(`.scratch/tb1130/Axljw6ngT6A/` — 인용 문장을 `gen.py`의 표 하나에 모아 두고 소스 · 신규 · 보강 절이 모두 그 표에서 가져다 쓴다). 병합은 `merge_all.py` → `shared.py`. 인용은 전부 `(@)` 자리표시 → `q.py fill`, `check` 162건 불일치 0. `ko` = `ko-orig`(한국어 내레이션)이고 `en-orig`는 영어 더빙의 ASR이다(인용하지 않음). ⚠️ **대담 원음은 한 마디도 캡션에 없다** — 본인 인용 0건, 인용은 전부 내레이션이다. **무캡션 열두 곳이 약 6분 25초로 영상의 51%** 다 — 이 편의 소스 페이지는 발췌 사이의 이음말만으로 적혔고, 화자가 틀을 푸는 자리 · 앱을 버린 까닭 같은 논증의 본문은 적지 않았다. ⚠️ **오디오 트랙 구성 미확인** — info.json의 `formats`가 비어 있어(`--ignore-no-formats-error`) 더빙 여부는 캡션 내용으로만 판정했다. ⚠️ 내레이션의 *결정 모델* 을 [[system-1-model]]에 붙인 것과 신규 [[factory-and-renaissance]]의 *위키의 읽기* 는 위키의 판단이고 소스의 말이 아니다. 같은 화자의 11-23 ingest분([[tech-bridge-thariq-shihipar-human-folder-unacceptable]])에서 비어 있던 두 자리(린트 규칙의 내용 · 지금의 소속)가 이번 편으로 채워졌다 — 옛 절은 고치지 않고 새 절에서 가리켰다.

@@ -216,8 +216,9 @@ sources:
   - tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code
   - tech-bridge-nick-saraev-claude-artifacts-install-as-app
   - tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead
+  - tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens
 created: 2026-06-03
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # Tech Bridge
@@ -2074,3 +2075,17 @@ updated: 2026-11-29
 - 게시 시각 **11-28 18:00 KST**(`upload_date` 20261128). 설명란의 원본 발표(`bFcob2p6u3A`)는 미열람. 발표 제목은 설명란 · 캡션에 없다.
 
 **멤버 전용**: 신규 없음. `Axljw6ngT6A`(*AI 시대의 병목은 토큰이 아니라 야망이다 | Thariq Shihipar*, 12:28 — 목록 줄 `subscriber_only`, 이 회차에는 단건 조회를 따로 하지 않았다) · `Yhck-x6VuLs`(목록 범위 밖, 단건 조회 `subscriber_only` 줄) 지속. **대기 목록은 둘.** 목록 20편 요청 → **20줄**(stderr ERROR 없음, 19편 `public` + 1편 `subscriber_only`).
+
+## 2026-11-29 공개 — Thariq Shihipar(토큰도 지능도 남는다 · 산업혁명과 르네상스 · /human 폴더 · 결정 모델 · 만들고도 안 쓴 앱, Latent Space 대담 해설 — 멤버 전용에서 공개 전환) (2026-11-30 ingest)
+
+[[tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens|AI 시대의 병목은 토큰이 아니라 야망이다 | Thariq Shihipar]](`Axljw6ngT6A`, 12:28, 공식 챕터 11) — 한국어 해설, Claude Code를 만들다 OpenAI로 옮긴 Thariq Shihipar의 Latent Space 대담을 따라간다 ([[latent-space]](신규) · [[factory-and-renaissance]](신규) · [[thariq-shihipar]] · [[human-readable-folder]] · [[system-1-model]] · [[software-factory]] · [[openai]] · [[anthropic]] · [[ai-jobs-impact]] · [[automated-ai-research]] · [[compute-constrained-growth]] · [[claude-opus-5-5]] · [[perceived-vs-actual-productivity]] · [[ai-engineer]])
+
+- ✅ **멤버 전용 → 공개 전환.** 2026-11-27 회차에서 `subscriber_only`(목록 `upload_date` 20261126)로 처음 보였고 11-28 · 11-29에도 멤버 전용이었다. 11-30 회차에서 `public` 확인 — `upload_date` 20261129, `timestamp` 기준 **11-29 18:00 KST**, 제목 그대로.
+- 구성: `ko` = `ko-orig`(`variant=gemini`)는 한국어 내레이션, `en-orig`는 영어 더빙의 ASR(더빙 문장은 인용하지 않음). ⚠️ 이 회차에도 영상 포맷 목록을 받지 못해(info.json `formats` 비어 있음) 오디오 트랙 구성 · 메타 `language`를 확인하지 못했다 — 트랙 성격은 자막 내용으로 판정.
+- ⭐ **대담 원음은 한 마디도 잡히지 않았다** — 본인 인용 0. 발췌 자리는 두 트랙 모두 무캡션: en-orig 열두 곳 **약 6분 25초, 영상의 51%**(00:07~00:14 · 00:43~01:30 · 01:56~02:38 · 02:50~03:15 · 03:54~04:19 · 04:35~05:09 · 05:36~06:01 · 06:25~06:53 · 08:08~09:03 · 09:43~10:13 · 10:41~11:16 · 11:36~12:10). 인용 162건은 전부 ko-orig 내레이션. **무캡션 비율이 최근 편들(28~40%대)보다 높다 — 대담 발췌가 절반을 넘는 편이다.**
+- ⚠️ **캡션에 없는 것**: 산업혁명과 르네상스 틀을 화자가 직접 푸는 자리(00:43~01:30) · 틀린 예측 둘이 빗나간 까닭(01:56~02:38) · 진행자의 카드 게임에서 벌어진 일(04:35~05:09) · **만든 앱을 쓰지 않게 된 까닭(08:08~09:03, 55초)** · 올 한 해를 돌아본 답(09:43~10:13) · AI의 자기 개선에 대한 답의 앞부분(10:41~11:16) · 그 밖의 여섯 곳. 빈 구간의 내용은 적지 않았다.
+- ⭐ 같은 화자의 두 번째 편이다(11-22 업로드 발표 해설 [[tech-bridge-thariq-shihipar-human-folder-unacceptable]]에 이어). 그 편에서 무캡션이던 **/human 폴더의 린트 규칙** 이 이번에 내레이션으로 들어왔고, *지금의 소속은 소스에 없다* 던 자리에 **OpenAI 합류**(내레이션 · 설명란)가 들어왔다. 내레이션의 *결정 모델* 은 [[system-1-model]]에 붙였다 — 화자가 그 용어를 썼는지는 캡션에 없고 판단은 위키의 것이다.
+- 판독하지 못한 것: *토큰은 남고 진행도 충분합니다*(06:01 — *지능도* 로 읽힐 만하나 더빙 *progress*) · *메탄 도구를 부르는 추론 루프*(06:59, 더빙 *meta-tools*) · *그 같은 비유는*(07:08) · *그걸 어디에 쓰고 쉬면 되죠*(11:33) · 진행자의 카드 게임 이름(*프런티어 랩* / 더빙 *Frontier Labs*).
+- 설명란의 원본 대담(`Qe9d9dWyED0`) · AI Engineer CODE 키노트(`xRJMiaUoD_8`) · X 글 세 건은 미열람. 45배(Anthropic 상장 서류)는 서류 → 진행자 → 내레이션의 세 겹 전달이다.
+
+**멤버 전용**: 신규 없음. ✅ `Axljw6ngT6A` **공개 전환**(위). `Yhck-x6VuLs`(목록 범위 밖, 단건 조회 `subscriber_only` 줄) 지속. **대기 목록은 다시 하나.** 목록 20편 요청 → **20줄**(stderr ERROR 없음, 전부 `public`). 11-30 아침 게시분은 이 회차(09:10 KST) 시점에 목록에 없었다.
