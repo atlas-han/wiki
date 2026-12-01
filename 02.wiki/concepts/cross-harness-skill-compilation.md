@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [agent-skills, harness, portability, distribution, model-differences, overfitting, weakest-model, gates, claude-code, codex, cursor]
 aliases: [compile to every harness, write once ship to all, design for the weakest model, lowest common denominator, 하네스별 빌드, 모델별 과적합, gate]
-related: [agent-skills, harness-engineering, scripts-that-talk-back, hook-enforced-workflow, hard-vs-soft-enforcement, skill-evals, agent-client-protocol, model-context-protocol]
+related: [agent-skills, harness-engineering, scripts-that-talk-back, hook-enforced-workflow, hard-vs-soft-enforcement, skill-evals, agent-client-protocol, model-context-protocol, connector-skill-plugin-layers]
 first-seen: tech-bridge-skill-engineering-dark-arts
-sources: [tech-bridge-skill-engineering-dark-arts]
+sources: [tech-bridge-skill-engineering-dark-arts, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]
 created: 2026-09-28
-updated: 2026-09-28
+updated: 2026-12-01
 ---
 
 # 하네스별 스킬 컴파일과 가장 약한 모델 기준 설계
@@ -86,3 +86,15 @@ Codex/GPT에게만 즉석 로드되는 Codex MD(47:40~47:44)가 좋아하는 단
 
 - [[tech-bridge-skill-engineering-dark-arts]] (기법 8·9, 39:56~48:40 · 배포 Q&A 1:02:14~1:04:06)
 - [[impeccable]] · [[paul-bakaus]] · [[agent-skills]] · [[hook-enforced-workflow]] · [[hard-vs-soft-enforcement]] · [[skill-evals]]
+
+## 2026-12-01 — 스킬이 아니라 묶음의 형식이 갈린다 ([[tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]])
+
+[[rob-shocks|Rob Shocks]]의 영상을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 발췌 자리 여섯 곳 약 2분 4초 — 영상의 24%가 무캡션. 원본 영상 · Anthropic 글 · 문서는 미열람).
+
+- *"롭이 가장 짜증난다고 한 부분이 있습니다. AI마다 플러그인 형식이 다르다는 겁니다."*(05:10~05:14)
+- *"올해 8월에는 오픈 AI, 커서, 마이크로소프트, AWS, 버셀이 에이전트 플러그인 1.0을 냈고 구글도 합류했습니다."*(05:15~05:22)[=OpenAI · Cursor · Microsoft · AWS · Vercel] *"플러그인 설정, 스킬, MCP 설정을 한 폴더에 담는 공동 형식입니다."*(05:22~05:26)
+- *"그런데 클라우드는 롭이 아는 한 여기 없고 자기 형식인 클라우드 플러그인을 씁니다."*(05:28~05:32)[=Claude는 · Claude 플러그인]
+- *"스킬 롭 MCP는 이 싸움을 비켜 갑니다. 폴더 형식을 맞추는 대신 스킬을 서버에서 선을 타고 바로 보내니까요."*(05:34~05:39)[=Skills over MCP는]
+- *"서버에서 한번 고치면 팀원 모두가 어떤 AI를 쓰든 새 절차를 받습니다."*(06:37~06:41)
+
+이 페이지는 스킬 형식이 옮겨져도 **하네스 · 모델별 동작** 이 다르니 빌드를 나누라고 했다. 이 편의 갈림은 한 층 위 — 스킬 · MCP 설정 · 플러그인 설정을 담는 **폴더(묶음) 형식** — 이고, 해설의 답은 묶음을 맞추지 않고 서버로 보내는 것이다. ⚠️ 그렇게 보낸 스킬 하나가 *어떤 AI를 쓰든* 같은 품질로 도는지는 이 편이 말하지 않는다 — 이 페이지의 본래 경고(가장 약한 모델 기준 gate)는 서버 배포에도 그대로 남는다(위키의 읽기). → [[connector-skill-plugin-layers]]

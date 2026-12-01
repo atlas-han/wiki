@@ -4,11 +4,11 @@ type: concept
 category: theory
 tags: [cognitive-load, code-review, human-in-the-loop, verification, spec-driven-development, agents]
 aliases: [cognitive debt, 인지 부채, AI fatigue, AI 피로]
-related: [verification-bottleneck, cognitive-offloading, read-fluency-for-agent-output, spec-driven-development, generator-evaluator-pattern, trusted-throughput, context-rot, agentic-inquiry, review-wip-limit, human-readable-folder, workshop-before-factory]
+related: [verification-bottleneck, cognitive-offloading, read-fluency-for-agent-output, spec-driven-development, generator-evaluator-pattern, trusted-throughput, context-rot, agentic-inquiry, review-wip-limit, human-readable-folder, workshop-before-factory, ai-mania]
 first-seen: tech-bridge-sdd-full-course
-sources: [tech-bridge-sdd-full-course, tech-bridge-kent-beck-craft-augmented-development, tech-bridge-sourcegraph-codebase-visibility, tech-bridge-vercel-rauch-agentic-workflow, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-armin-ronacher-workshop-before-software-factory]
+sources: [tech-bridge-sdd-full-course, tech-bridge-kent-beck-craft-augmented-development, tech-bridge-sourcegraph-codebase-visibility, tech-bridge-vercel-rauch-agentic-workflow, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-simon-willison-coding-solved-why-harder]
 created: 2026-09-27
-updated: 2026-11-26
+updated: 2026-12-01
 ---
 
 # 인지 부채와 AI 피로
@@ -95,3 +95,12 @@ updated: 2026-11-26
 - 조직의 증상: *"중요한 자리에서 다들 질문을 에이전트에게 돌리고 정작 자기 시스템이 뭘 하는지는 모르는 장면입니다."*(06:36~06:42) — 위 *조직 단위의 증상* 절과 같은 그림을 회의실에서 본 것이다.
 
 위키의 읽기: 인지 부채를 갚는 방법으로 이 페이지가 모은 것은 *읽기*(리뷰) · *구역 정하기*(11-23 절)였다. 이 편은 **끼어드는 시점**(검증 직전)과 **읽는 대상**(요약)을 바꾼다. ⚠️ 요약만 읽어도 이해가 유지되는지에 대한 근거는 없다 — 방법의 설명(06:56~07:25)이 무캡션이고, 엿새 전 편에서 [[mario-zechner|Mario Zechner]]는 자동 수정의 변경 내역까지 *꽤 많이 읽는다* 고 했다. 두 사람의 방식이 다른지는 이 소스로 가릴 수 없다.
+
+## 2026-12-01 — Simon Willison: 피로의 다른 원인 둘 — 멈출 수 없음과 남은 일의 무게 ([[tech-bridge-simon-willison-coding-solved-why-harder]])
+
+한국어 해설(내레이션 전달, 대담 원음의 글자는 캡션에 0 — 원음 자리 세 곳은 한국어 번역 투 캡션으로만 남았고 나머지 발췌 자리 열세 곳 약 5분 25초 — 영상의 45%가 무캡션).
+
+- 멈출 수 없음: *"몇 주 짜리라고 생각한 일이 반나절에 끝납니다. 짜릿하죠. 그런데 그래서 멈출 수가 없습니다."*(03:37~03:42) *"생산성이 오른 만큼 쉴 틈이 사라진 겁니다."*(03:42~03:44) → [[ai-mania]]
+- 남은 일의 무게: *"쉬웠던 쉬운 일이 사라지고 남은 건 무거운 결정뿐입니다."*(07:38~07:40) *"쉬운 일은 AI가 가져갔습니다. 사람에게는 어려운 일만 남았고 그래서 더 힘듭니다."*(11:34~11:38) → [[deep-blue-feeling]]
+
+이 페이지의 *AI 피로* 는 대량 검증에서 온다. 이 편이 말하는 힘듦은 검증량이 아니라 **보상이 끄는 과몰입** 과 **쉬운 일이 빠진 하루** 에서 온다 — 처방(작은 단계 · 고수준 리뷰)이 닿지 않는 자리다. ⚠️ 이 구분은 위키의 읽기이고 소스는 인지 부채라는 말을 쓰지 않는다.

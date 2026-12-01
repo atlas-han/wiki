@@ -3,9 +3,9 @@ title: Rust
 type: entity
 category: tool
 tags: [language, systems, type-system, borrow-checker, coding-agents]
-sources: [tech-bridge-ambitious-software-agent-era, tech-bridge-theo-coding-is-gardening, tech-bridge-claude-fable-5-2-announcement, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code]
+sources: [tech-bridge-ambitious-software-agent-era, tech-bridge-theo-coding-is-gardening, tech-bridge-claude-fable-5-2-announcement, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]
 created: 2026-09-14
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 # Rust
@@ -65,3 +65,14 @@ Rust의 대표적 진입 장벽은 **빌림 검사기(borrow checker)** 와 타�
 - 결과로 불린 수치: *"파이썬으로 된 핵심 층을 러스트로 옮기는 데 걸린 시간은 다섯에서 여섯 달. 핵심 팀은 몇 명 뿐이었습니다."*(00:10~00:14) *"CPU 사용량은 평균 1/3 정도로 줄었습니다."*(06:13~06:15) ⚠️ 1/3이 무엇의 CPU인지, 앞 문맥이 무캡션이라 이 재작성의 결과라고 단정할 수 없다.
 
 [[tech-bridge-ambitious-software-agent-era]]가 Rust를 *대담한 소프트웨어* 의 언어로 읽은 것과 같은 방향의 근거가 운영 사례로 붙었다 — 사람이 다루기 편한가보다 **기계가 검증해 주는가** 가 언어 선택의 기준으로 올라온다. ⚠️ 사례 하나, 자기 보고. → [[shadow-traffic-verification]]
+
+## 2026-12-01 — 다시 쓰자는 흔한 답과, Claude Code에는 쓰지 않은 까닭 ([[tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]])
+
+한국어 해설(내레이션 전달, 본인 원음 인용 0 — 발표 원음 일곱 곳(약 3분 47초 — 영상의 32%)이 무캡션, 원본 발표 `TvsF67C2F54` 미열람).
+
+- *"느린 프로그램을 빠르게 하려면 보통 러스트로 다시 쓰자고 합니다."*(01:24~01:26)
+- *"실제로 번 팀은 올 여름 번을 지그에서 러스트로 11일 만에 옮겼습니다."*(01:26~01:30)[=Bun · Zig · Rust]
+- 그런데 Claude Code는 Rust로 옮기지 않았다: *"클라우드 코드의 테스트는 다릅니다. 소스 코드를 직접 불러와서 러스트로 옮기면 테스트부터 다시 써야 합니다."*(01:44~01:48)[=Claude Code]
+- 대신 고른 길은 언어를 그대로 두고 **컴파일러를 바꾸는 것** 이었다(Bun의 AOT JavaScript 컴파일러) — *"자바스크립트 그대로 번호로 컴파일한 쪽이 4.2초, 고로 옮긴 쪽이 4.8초입니다."*(02:40~02:44)[=Bun으로] 는 TypeScript 팀이 컴파일러를 Go로 옮긴 것과 견준 수치다. ⚠️ 측정 조건은 캡션에 없다.
+
+재작성의 가부를 **테스트가 어디에 붙어 있느냐** 가 갈랐다는 설명이다 → [[model-proof-tests]] · [[legacy-code-modernization]].

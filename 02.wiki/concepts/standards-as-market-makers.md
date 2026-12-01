@@ -4,11 +4,11 @@ type: concept
 category: theory
 tags: [standards, ecosystem, network-effects, adoption, protocol]
 aliases: [표준이 생태계를 만든다, 보편 채택]
-related: [model-context-protocol, agent-client-protocol, agent-skills, openclaw, agentic-stack-decomposition, intelligence-as-infrastructure]
+related: [model-context-protocol, agent-client-protocol, agent-skills, openclaw, agentic-stack-decomposition, intelligence-as-infrastructure, connector-skill-plugin-layers]
 first-seen: tech-bridge-acp-universal-remote
-sources: [tech-bridge-acp-universal-remote, tech-bridge-agents-as-catalyst, tech-bridge-armin-ronacher-workshop-before-software-factory]
+sources: [tech-bridge-acp-universal-remote, tech-bridge-agents-as-catalyst, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]
 created: 2026-09-13
-updated: 2026-11-26
+updated: 2026-12-01
 ---
 
 # 시장을 만드는 표준
@@ -69,3 +69,14 @@ updated: 2026-11-26
 > ⚠️ Contradiction(부분): 09-27 절의 [[tech-bridge-agents-as-catalyst]]는 에이전트의 실패가 표준화를 부른다고 보고, 이 편은 에이전트가 구현 비용을 낮춰 각자 만들고 포크하게 해 표준을 약하게 한다고 본다. 서로 다른 층(에이전트가 *쓰는* 인터페이스 vs 에이전트로 *만드는* 소프트웨어)을 말하고 있어 직접 충돌은 아니나 방향은 반대다.
 
 ⚠️ 08:02~08:21은 무캡션 — 챕터 제목 *각자 만든 포토샵* 의 내용은 캡션에 없다. 수치 없음.
+
+## 2026-12-01 — 표준이 선 층과 서지 않은 층, 그리고 사용 한도로 미는 채택 ([[tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]])
+
+[[rob-shocks|Rob Shocks]]의 영상을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 발췌 자리 여섯 곳 약 2분 4초 — 영상의 24%가 무캡션. 원본 영상 · Anthropic 글 · 문서는 미열람).
+
+- 선 층: *"2년 전 엔트로픽이 공개했고 지금은 여러 회사가 함께 관리하는 공개 표준입니다."*(00:36~00:39)[=Anthropic] *"이 기능들은 MCP 공개 규격에 들어갑니다. 지원하는 서버라면 클라우드가 아닌 다른 AI에서도 똑같이 돌아갑니다."*(01:05~01:10)[=Claude가 아닌]
+- 서지 않은 층: *"롭이 가장 짜증난다고 한 부분이 있습니다. AI마다 플러그인 형식이 다르다는 겁니다."*(05:10~05:14) *"올해 8월에는 오픈 AI, 커서, 마이크로소프트, AWS, 버셀이 에이전트 플러그인 1.0을 냈고 구글도 합류했습니다."*(05:15~05:22)[=OpenAI · Cursor · Microsoft · AWS · Vercel] *"그런데 클라우드는 롭이 아는 한 여기 없고 자기 형식인 클라우드 플러그인을 씁니다."*(05:28~05:32)[=Claude는 · Claude 플러그인]
+- 건너뛰기: *"폴더 형식을 맞추는 대신 스킬을 서버에서 선을 타고 바로 보내니까요."*(05:36~05:39)
+- 채택을 미는 힘: *"내년 2월 1일부터 AI 에이전트는 레스트 API 대신 MCP를 쓰라고 요구합니다."*(07:59~08:02)[=REST API] *"레스트를 직접 부르는 에이전트는 막히는 건 아니지만 사용 한도가 기본 등급에 묶입니다."*(08:04~08:07)
+
+한 스택 안에서 아래층(MCP)은 표준이 됐고 위층(플러그인 묶음)은 공동 형식 대 자기 형식으로 갈려 있다. 위 11-26 절의 *구현이 싸지면 해석이 갈라진다* 와는 다른 갈림이다 — 여기서는 구현 비용이 아니라 배포 채널의 주인이 걸려 있다(위키의 읽기). 마지막 줄은 이 페이지에 없던 유형이다: 표준 채택이 금지가 아니라 **사용 한도의 차등** 으로 밀린다. ⚠️ Google Workspace의 정책 · 날짜는 내레이션 발화 그대로다. → [[connector-skill-plugin-layers]]

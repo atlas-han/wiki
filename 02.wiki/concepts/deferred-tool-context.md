@@ -5,9 +5,9 @@ category: technique
 tags: [tools, tool-bloat, progressive-disclosure, context-engineering, lazy-loading, mcp, tokens]
 related: [toolbox-pattern, context-engineering, agent-skills, context-rot, context-resets-and-compaction, model-context-protocol, agent-tool-design-practices, software-factory, push-vs-pull-context-retrieval, harness-as-platform, codex-app-server, embedded-agent-harness, prompt-caching, context-failure-modes, usage-based-tool-pruning]
 first-seen: tech-bridge-factory-software-factory
-sources: [tech-bridge-factory-software-factory, tech-bridge-uber-debug-assist, tech-bridge-composio-dashboard-is-dead, tech-bridge-codex-app-server, tech-bridge-lee-robinson-always-on-agents, tech-bridge-context-engineering-four-failure-modes, tech-bridge-ai-labs-token-economizer, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade]
+sources: [tech-bridge-factory-software-factory, tech-bridge-uber-debug-assist, tech-bridge-composio-dashboard-is-dead, tech-bridge-codex-app-server, tech-bridge-lee-robinson-always-on-agents, tech-bridge-context-engineering-four-failure-modes, tech-bridge-ai-labs-token-economizer, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]
 created: 2026-10-02
-updated: 2026-11-27
+updated: 2026-12-01
 ---
 
 # 지연 도구 컨텍스트 (Deferred Tool Context)
@@ -128,3 +128,16 @@ MCP에 대한 올해의 불만을 해설은 이렇게 옮긴다: *"도구 설명
 - 도구 검색: *"도구 검색은 도구 설명을 필요할 때만 불러와 서버를 열었으면 컨텍스트를 85% 넘게 줄입니다."*(06:07~06:11) ⚠️ *서버를 열었으면* 은 ASR 판독 불가이고 85%의 출처 · 측정 조건은 캡션에 없다. 위 10-14 · 10-18 절의 tool search와 같은 것으로 보이나 소스가 잇지 않는다.
 
 [[chase-ai|Chase]]가 CLI에서 MCP로 돌아설 근거로 드는 것도 이것이다 — *"just from sort of the context wins alone, it might be worth it to start transitioning from CLIs to MCPs"*(08:13~08:18).
+
+## 2026-12-01 — *MCP는 죽었다* 에 대한 답 셋이 모두 미루기다 ([[tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]])
+
+[[rob-shocks|Rob Shocks]]의 영상을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 발췌 자리 여섯 곳 약 2분 4초 — 영상의 24%가 무캡션. 원본 영상 · Anthropic 글 · 문서는 미열람).
+
+불만: *"도구 설명이 AI의 맥락을 너무 많이 잡아먹는다는 말입니다."*(03:34~03:36) 인정: *"롭도 그 불만은 맞았다고 인정합니다. 모든 도구 설명을 맥락에 쏟아부으면 지저분하고 AI가 헷갈리기도 했으니까요."*(03:38~03:44)
+
+- **코드 모드**: *"첫째는 코드 모드. 엔트로픽이 작년에 낸 연구에서 15만 토큰이 2,000 토큰으로 줄었습니다."*(03:46~03:51)[=Anthropic] *"AI가 도구를 하나하나 불러오는 대신 코드를 짜서 일을 끝내는 방식입니다."*(03:51~03:55) — 설명을 미루는 것이 아니라 호출 자체를 코드 안으로 옮긴다. 설명란은 *Anthropic, Code execution with MCP (2025.11.04)* 를 링크한다(미열람). ⚠️ 무엇을 잰 15만 · 2,000인지는 캡션에 없다.
+- **점진적 공개**: *"둘째는 점진적 공개. AI는 처음에 스킬 목록만 짧게 보고 필요할 때만 스킬 전문을 불러옵니다."*(03:57~04:01) *"MCP 규격 제안서 2,640번이 이 방식을 정했습니다."*(04:03~04:05) *"서버는 이름과 한줄 설명이 담긴 목록을 먼저 주고 본문은 쓸 때 읽게 합니다."*(04:07~04:10) — 스킬 쪽의 미루기가 규격 문서에 번호로 들어갔다(설명란 *SEP-2640*).
+- **툴 서치**: *"셋째는 툴 서치. 도구 설명도 필요할 때만 불러와서 여러 서버를 쓸 때 맥락을 85% 넘게 줄인다고 합니다."*(04:11~04:15) — 위 11-27 절과 같은 수치다. 그 절에서 판독하지 못한 *서버를 열었으면* 자리가 이 편에서는 *여러 서버를 쓸 때* 로 잡혔다(같은 문장을 옮긴 것인지는 위키가 확인하지 않았다). ⚠️ 출처 · 측정 조건은 여전히 캡션에 없다.
+- 파일: *"PDF나 표를 대화 맥락을 거치지 않고 서버로 바로 보냅니다."*(01:02~01:03) — File Uploads는 *곧 나올* 것으로만 불린다.
+
+⚠️ 뒤(04:19~04:40)는 무캡션이라 Rob이 이 셋을 두고 무슨 말을 했는지는 적지 못했다.

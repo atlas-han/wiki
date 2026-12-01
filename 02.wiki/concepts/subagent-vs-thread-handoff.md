@@ -6,9 +6,9 @@ tags: [subagents, delegation, multi-agent, threads, visibility, codex, context-i
 aliases: [thread-to-thread handoff, 스레드 간 핸드오프, side thread, 위임 가시성]
 related: [agent-swarm, orchestrator-searcher-split, persistent-agent-teams, goal-level-delegation, multiplayer-agent-context, agent-attention-management, dynamic-workflows, cross-harness-skill-compilation, always-on-agent-architecture, fork-subagent]
 first-seen: tech-bridge-cooking-with-codex
-sources: [tech-bridge-cooking-with-codex, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-lee-robinson-always-on-agents, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-codex-agents-that-dont-quit]
+sources: [tech-bridge-cooking-with-codex, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-lee-robinson-always-on-agents, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-codex-agents-that-dont-quit, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]
 created: 2026-10-11
-updated: 2026-11-15
+updated: 2026-12-01
 ---
 
 # 서브에이전트 vs 스레드 간 핸드오프
@@ -84,3 +84,13 @@ updated: 2026-11-15
 [[aaron-friel|Aaron Friel]]의 [[codex|Codex]] 에이전트는 처음 한 스레드에서 조사 · 수정을 다 했고, 어려운 문제 하나에 붙잡히면 다른 실패가 쌓였다. 나흘째 단 한 번의 개입(*잡일은 하위 에이전트에게*, 판독 추정) 이후 **메인 스레드 = 테스트 실행 · 실패 수집 · 사람에게 메시지**, **하위 에이전트 = 코드 내려받기 · 수정 · CI 재업로드**. 6주 동안 하위 에이전트 세션 5,800+(해설 전달). 원음(화자 미발화): *"I give an agent a job and then it manages a team of agents to get it done for me."*(03:23~03:27)<!--k-->
 
 [[vaibhav-srivastav|VB]]의 구분은 위 축에 하나를 더한다 — **병렬로 쪼갤 수 있는 일은 자식 스레드**(각자 worktree), **GPU 버그 같은 어려운 한 문제는 Ultra**(긴 사고 시간 안에서 하위 에이전트들이 서로 다른 가설). *넓게 쪼갤 것인가, 한 문제를 깊게 팔 것인가* 의 선택이다.
+
+## 2026-12-01 — 단계마다 새 에이전트에서, 아이디어 하나에 며칠 붙는 서브에이전트로 ([[tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]])
+
+한국어 해설(내레이션 전달, 본인 원음 인용 0 — 발표 원음 일곱 곳(약 3분 47초 — 영상의 32%)이 무캡션, 원본 발표 `TvsF67C2F54` 미열람).
+
+- *"일하는 방식도 바뀌었습니다. 예전엔 조사, 계획, 작성, 리뷰마다 새 에이전트를 띄웠습니다. 지금은 아이디어 하나에 서브 에이전트 하나가 며칠씩 붙습니다."*(08:41~08:48)
+- 까닭: *"관련 코드를 계속 기억하고 있어서 낭비가 적다고 합니다."*(08:50~08:51)
+- 다른 쓰임 — 파일 단위 병렬: *"세 번째 컴파일러는 하룻밤에 썼습니다. 설계 문서를 쓰고 검토한 다음 에이전트 140개가 파일을 하나씩 맡았습니다."*(05:33~05:38)
+
+두 가지 나눔이 한 프로젝트에 함께 있다. **단계별로 끊던 것**(조사 · 계획 · 작성 · 리뷰)은 맥락을 버리는 값이 커서 그만뒀고, **아이디어 단위로 오래 붙는 서브에이전트** 로 바꿨다. 한편 설계가 정해진 뒤의 대량 작성은 파일마다 에이전트 하나였다. 위 2026-11-03 절의 *fork vs fresh*(무엇을 들려 보내나)와 같은 축 — 맥락을 이어 가는 쪽의 손을 들어 준 사례다. ⚠️ 하네스의 구체(어떤 기능으로 며칠을 붙였는지)는 캡션에 없다.

@@ -4,11 +4,11 @@ type: entity
 category: product
 tags: [anthropic, agent, cli, coding-agent]
 aliases: [클로드 코드]
-sources: [anthropic-claude-code-auto-mode, anthropic-managed-agents, multica-karpathy-skills-claude-md, anthropic-dynamic-workflows, lum1104-understand-anything, charlychoi-claude-code-best-practices, tech-bridge-impeccable-design-steering, tech-bridge-graft-code-knowledge-graph, tech-bridge-vercel-eve-filesystem-agent, tech-bridge-rlhf-assistance-vs-automation, tech-bridge-lopopolo-agent-harness, tech-bridge-jensen-huang-cbs-interview, tech-bridge-sdd-full-course, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-anthropic-dreaming-memory, tech-bridge-sdd-enterprise-lessons, tech-bridge-conductor-orchestras-not-factories, tech-bridge-codex-app-server, tech-bridge-braintrust-agentic-vs-vector-search-eval, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-anthropic-30k-merges-verification, tech-bridge-mehul-mohan-herdr-app-vs-cmux, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-ai-labs-token-economizer, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-nick-saraev-karpathy-ai-habits, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-addy-osmani-which-claude-model, tech-bridge-fable-5-2-start-with-opus, tech-bridge-nadella-pragmatic-engineer-after-code-is-cheap, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-anthropic-founders-secret-making-of-anthropic, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade]
+sources: [anthropic-claude-code-auto-mode, anthropic-managed-agents, multica-karpathy-skills-claude-md, anthropic-dynamic-workflows, lum1104-understand-anything, charlychoi-claude-code-best-practices, tech-bridge-impeccable-design-steering, tech-bridge-graft-code-knowledge-graph, tech-bridge-vercel-eve-filesystem-agent, tech-bridge-rlhf-assistance-vs-automation, tech-bridge-lopopolo-agent-harness, tech-bridge-jensen-huang-cbs-interview, tech-bridge-sdd-full-course, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-anthropic-dreaming-memory, tech-bridge-sdd-enterprise-lessons, tech-bridge-conductor-orchestras-not-factories, tech-bridge-codex-app-server, tech-bridge-braintrust-agentic-vs-vector-search-eval, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-anthropic-30k-merges-verification, tech-bridge-mehul-mohan-herdr-app-vs-cmux, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-ai-labs-token-economizer, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-nick-saraev-karpathy-ai-habits, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-addy-osmani-which-claude-model, tech-bridge-fable-5-2-start-with-opus, tech-bridge-nadella-pragmatic-engineer-after-code-is-cheap, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-anthropic-founders-secret-making-of-anthropic, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to, tech-bridge-simon-willison-coding-solved-why-harder]
 links:
   - "https://code.claude.com/docs"
 created: 2026-05-25
-updated: 2026-11-27
+updated: 2026-12-01
 ---
 
 # Claude Code
@@ -310,3 +310,41 @@ Claude Code 팀에 1년 넘게 있다가 10월 말 떠난 [[thariq-shihipar|Thar
 - 되묻기: *"클라우드가 삭제 도구를 부르자 서버가 끼어듭니다. 저장소 이름을 정확히 쳐야 하고 안 치면 아무것도 지워지지 않습니다."*(07:03~07:08) → [[mcp-elicitation]]
 
 위 11-23 절의 *Bash면 충분하다는 틀렸다* 와 나란히 놓을 만하다 — 그쪽은 만들던 사람의 회고이고 이쪽은 쓰는 사람이 CLI에서 MCP로 다시 기우는 장면이다(*"it might be worth it to start transitioning from CLIs to MCPs, or at least think about it."*(08:15~08:18)). ⚠️ 두 소스가 서로를 언급하지는 않는다. 버전 번호는 내레이션 발화이고 릴리스 노트로 확인하지 않았다.
+
+## 2026-12-01 — Bun의 AOT 컴파일러로 빌드한 Claude Code: 시작 2.2배 · 메모리 4.4배 ([[tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]])
+
+한국어 해설(내레이션 전달, 본인 원음 인용 0 — 발표 원음 일곱 곳(약 3분 47초 — 영상의 32%)이 무캡션, 원본 발표 `TvsF67C2F54` 미열람).
+
+- *"번은 클라우드 코드가 돌아가는 런타임입니다."*(00:34~00:35)[=Claude Code]
+- 결과: *"이 코드로 클라우드 코드는 시작이 2.2배 빨라지고 메모리는 4.4배 줄었습니다."*(00:16~00:19)[=Claude Code] — *"클로드 코드 시작 시간은 430ms에서 194ms로 줄었습니다."*(02:23~02:27) *"메모리는 158MB에서 36MB로 목표였던 30MB에 거의 다 왔습니다."*(02:29~02:34)
+- 왜 필요했나: *"클라우드에서 클라우드 코드 세션이 수없이 돌면 세션마다 같은 코드를 또 번역합니다. 그 낭비를 없애려는 겁니다."*(01:17~01:22)
+- **Rust로 다시 쓰지 않은 까닭**: *"클라우드 코드의 테스트는 다릅니다. 소스 코드를 직접 불러와서 러스트로 옮기면 테스트부터 다시 써야 합니다."*(01:44~01:48)[=Claude Code] — Claude Code의 테스트가 소스를 직접 불러오는 꼴이라, 언어를 바꾸면 테스트부터 다시 써야 한다는 설명이다. ⚠️ 뒷부분(01:51~02:18)은 무캡션.
+- 테스트 규모: *"클로드 코드 테스트 56만 개, 자바스크립트 표준 테스트 53,000여 개. 여기에 웹킷, 번, 노드 테스트까지."*(03:49~03:54)[=WebKit · Bun · Node] — 검증에 쓴 것 가운데 Claude Code 자신의 테스트가 가장 많다.
+- **만든 도구이자 만들어진 대상**: *"이 컴파일러는 클로드 코드가 만들었고 그 컴파일러로 빌드한 클로드 코드가 다시 컴파일러를 만들었습니다."*(10:17~10:21)
+- 진행 보고를 시켰다: *"그래서 그는 클라우드 코드에 한 시간마다 슬랙에 진행 상황을 올리라고 시켰습니다."*(07:20~07:23)[=Claude Code · Slack]
+- 서브에이전트 쓰는 방식의 변화: *"일하는 방식도 바뀌었습니다. 예전엔 조사, 계획, 작성, 리뷰마다 새 에이전트를 띄웠습니다. 지금은 아이디어 하나에 서브 에이전트 하나가 며칠씩 붙습니다."*(08:41~08:48)
+
+→ [[bun]] · [[jarred-sumner]]
+
+## 2026-12-01 — 서버가 보낸 스킬을 받는 쪽: 표기 · 훅 · 버전 허용 물음 ([[tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]])
+
+[[rob-shocks|Rob Shocks]]의 영상을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 발췌 자리 여섯 곳 약 2분 4초 — 영상의 24%가 무캡션. 원본 영상 · Anthropic 글 · 문서는 미열람).
+
+- 첫 장면: *"클라우드 코드에 슬래시 에크미 옵스를 치자 환불 처리와 배포 스킬이 나옵니다."*(00:02~00:06)[=Claude Code에 `/acme-ops` 를] *"이 컴퓨터 어디에도 깔지 않은 스킬입니다."*(00:08~00:09)
+- 표기: *"클라우드 코드 변경 기록에도 적혀 있습니다."*(01:50~01:51)[=Claude Code 변경 기록] *"서버에서 온 스킬은 서버 이름 콜론 스킬 이름으로 슬래시 메뉴에 뜹니다."*(01:51~01:55) — 위 11-27 절의 *슬래시 깃허브* 장면과 같은 동작이다.
+- 훅과 승인: *"클라우드 코드에는 스킬의 셸 명령을 불러오는 순간 거부할 su 있는 후기가 생겼고 관리자는 서버를 한 번에 승인할 수 있습니다."*(07:09~07:14)[=Claude Code · 거부할 수 있는 훅]
+- 버전: *"클라우드 코드 문서를 보면 자동 모드가 아닐 때는 서버 스킬을 처음 쓸 때 이 버전을 허용할지 묻고 서버가 스킬을 바꾸면 다시 묻습니다."*(07:15~07:22)[=Claude Code 문서]
+
+⚠️ 설명란은 *Claude Code v2.1.332 릴리스* 를 링크하고, 위 11-27 절의 내레이션은 *2.1.331 버전 이상* 이라고 했다. 두 번호의 관계(어느 판에 무엇이 들어갔는지)는 어느 쪽 캡션에도 없고 위키는 릴리스 노트를 열지 않았다. 자동 모드에서의 동작은 발화되지 않았다. → [[mcp-skill-distribution]] · [[prompt-injection]]
+
+## 2026-12-01 — Simon Willison의 삐 소리 찾기: 기기 다섯 대로 40cm 안 ([[tech-bridge-simon-willison-coding-solved-why-harder]])
+
+한국어 해설(내레이션 전달, 대담 원음의 글자는 캡션에 0 — 원음 자리 세 곳은 한국어 번역 투 캡션으로만 남았고 나머지 발췌 자리 열세 곳 약 5분 25초 — 영상의 45%가 무캡션).
+
+- *"두 번째 장면은 집 안에 삐 소리입니다. 풀지 않은 상자로 가득한 방에서 뭔가가 막 띠엄띠엄 삐 소리를 냈습니다."*(05:10~05:16)[=띄엄띄엄]
+- *"상자를 다 뜯는 대신 그는 클로드 코드에게 소리 위치를 찾는 시스템을 만들게 했습니다."*(05:17~05:21)[=Claude Code] *"아이패드 두 대, 휴대폰, 노트북 두 대가 서로 소리를 주고받으며 자리를 잡고 귀를 기울입니다."*(05:21~05:27)
+- *"결과는 40cm 안. 그 자리 상자 더미에서 배터리가 다 된 낡은 일산화 탄소 경보기가 나왔습니다."*(05:28~05:33)
+- 〔원음 자리 · 한국어 캡션〕 *"웹 소켓과 웹 오디오는 어 그게 가능했습니다."*(06:02~06:04)[=WebSockets · Web Audio] *"하지만 그게 가능했다는 걸 알았기 때문에 저는 비교적 짧은 시간 안에 에이전트에게 시스템을 구축해 달라고 요청할 수 있었습니다."*(06:11~06:17)
+- 내레이션의 정리: *"AI가 코드를 쓰는 시대에도 무엇이 가능한지 아는 건 여전히 사람의 실력이라는 겁니다."*(06:18~06:21)
+
+코드베이스 작업이 아니라 **한 번 쓰고 버릴 측정 시스템** 을 만들게 한 사례다. 요점은 도구가 아니라 시킨 사람 쪽에 있다 — 브라우저의 WebSockets와 Web Audio로 된다는 것을 알았기에 시킬 수 있었다. ⚠️ 설명란은 본인 글 *Locating the source of a mysterious beep with Claude* 를 링크한다. 위키는 열지 않았고, 걸린 시간 · 측위 방식은 캡션에 없다.

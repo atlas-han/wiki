@@ -6,9 +6,9 @@ tags: [agent-native-interface, mcp, tool-design, dashboards, agents-as-users, co
 aliases: [에이전트용 인터페이스, interface designed for agents, 에이전트를 위한 인터페이스, new species of user]
 related: [model-context-protocol, agent-tool-design-practices, deferred-tool-context, toolbox-pattern, knowledge-work-agent-gap, llm-as-search-user, model-rendered-interface, agentic-sites, retrieval-side-context-compression, push-vs-pull-context-retrieval, file-system-agent, eval-platform-maturity-stages]
 first-seen: tech-bridge-composio-dashboard-is-dead
-sources: [tech-bridge-composio-dashboard-is-dead, tech-bridge-cooking-with-codex, tech-bridge-braintrust-eval-platform-systems-problem]
+sources: [tech-bridge-composio-dashboard-is-dead, tech-bridge-cooking-with-codex, tech-bridge-braintrust-eval-platform-systems-problem, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]
 created: 2026-10-10
-updated: 2026-10-12
+updated: 2026-12-01
 ---
 
 # 에이전트 네이티브 인터페이스 (Agent-Native Interface)
@@ -71,3 +71,13 @@ updated: 2026-10-12
 
 - [[tech-bridge-composio-dashboard-is-dead]] — first-seen · [[sarah-simionescu]] · [[composio]]
 - [[model-context-protocol]] · [[deferred-tool-context]] · [[toolbox-pattern]] · [[agent-tool-design-practices]] · [[knowledge-work-agent-gap]] · [[llm-as-search-user]] · [[model-rendered-interface]] · [[agentic-sites]]
+
+## 2026-12-01 — *사이드바에 챗봇을 또 붙이지 말라* ([[tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]])
+
+[[rob-shocks|Rob Shocks]]의 영상을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 발췌 자리 여섯 곳 약 2분 4초 — 영상의 24%가 무캡션. 원본 영상 · Anthropic 글 · 문서는 미열람).
+
+- 물음: *"앱마다 AI 챗봇을 붙이는 지금 이 기능이 왜 판을 바꾼다는 걸까요?"*(00:24~00:26)
+- 소프트웨어 회사에 주는 조언: *"먼저 소프트웨어 회사. 사이드바에 챗봇을 또 붙이느라 몇 달을 쓰지 말라는 게 롭의 조언입니다."*(06:00~06:04)
+- 설명란이 Rob의 말로 적은 문장: *"앱마다 AI 챗봇을 붙이지 말고, 사용자의 AI가 쓸 MCP 서버와 스킬을 만들라"* ⚠️ **뒤 절반은 캡션에 없다** — 조언의 본문(06:07~06:29)이 무캡션이다.
+
+이 페이지의 주장(에이전트를 1차 사용자로 놓는다)을 **제품 전략의 말** 로 옮긴 자리다. 위 Composio 편은 *프로토콜은 채널일 뿐* 이고 그 위의 설계 층(도구 노출량 · 사용 순서)이 필요하다고 했는데, 서버가 스킬을 함께 보내게 되면 *사용 순서* 를 서버 제공자가 직접 실을 수 있다 — *"회사가 원하는 순서를 그대로 실어 보낸 겁니다."*(02:01~02:02) ⚠️ 이 연결은 위키의 읽기이고 두 소스는 서로를 언급하지 않는다. 자기 앱의 챗봇을 버리고 사용자의 AI에 얹히는 쪽이 회사에 이득인지(고객 접점 · 과금)는 캡션에 없다.

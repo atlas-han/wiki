@@ -217,8 +217,11 @@ sources:
   - tech-bridge-nick-saraev-claude-artifacts-install-as-app
   - tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead
   - tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens
+  - tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code
+  - tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to
+  - tech-bridge-simon-willison-coding-solved-why-harder
 created: 2026-06-03
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # Tech Bridge
@@ -2089,3 +2092,36 @@ updated: 2026-11-30
 - 설명란의 원본 대담(`Qe9d9dWyED0`) · AI Engineer CODE 키노트(`xRJMiaUoD_8`) · X 글 세 건은 미열람. 45배(Anthropic 상장 서류)는 서류 → 진행자 → 내레이션의 세 겹 전달이다.
 
 **멤버 전용**: 신규 없음. ✅ `Axljw6ngT6A` **공개 전환**(위). `Yhck-x6VuLs`(목록 범위 밖, 단건 조회 `subscriber_only` 줄) 지속. **대기 목록은 다시 하나.** 목록 20편 요청 → **20줄**(stderr ERROR 없음, 전부 `public`). 11-30 아침 게시분은 이 회차(09:10 KST) 시점에 목록에 없었다.
+
+## 2026-11-30 업로드 — Jarred Sumner(46일 · 1,474만 줄의 Bun AOT 컴파일러 · 모델이 속일 수 없는 테스트, AI Engineer Code Summit 발표 해설) · Skills over MCP(MCP 서버가 도구와 스킬을 함께 보낸다 · 커넥터 · 스킬 · 플러그인 세 층, Rob Shocks 영상 해설) · Simon Willison(AI 마니아 · 딥 블루 · 개발자에서 팀장으로, Lenny's Podcast 대담 해설) (2026-12-01 ingest)
+
+[[tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code|사람이 다 읽을 수 없는 AI 코드, 무엇으로 믿을까 | Jarred Sumner]](`TPmRTuUJcUQ`, 11:54, 공식 챕터 10) — 한국어 해설, Bun을 만든 Jarred Sumner(Anthropic)의 AI Engineer Code Summit 발표를 따라간다 ([[model-proof-tests]](신규) · [[jarred-sumner]] · [[bun]] · [[claude-code]] · [[anthropic]] · [[ai-engineer]] · [[rust]] · [[legacy-code-modernization]] · [[test-harness-vs-test-authoring]] · [[structure-sensitive-tests]] · [[behavior-validated-trust]] · [[ai-slop]] · [[subagent-vs-thread-handoff]])
+
+- 게시: `upload_date` 20261130, `timestamp` 기준 **11-30 09:53 KST** — 11-30 회차(09:10 KST) 직후라 12-01 회차에서 받았다.
+- 구성: `ko` = `ko-orig`(`variant=gemini`, 한국어 내레이션), `en-orig`는 영어 더빙의 ASR(인용하지 않음). ⚠️ info.json `formats`가 비어 오디오 트랙 구성은 확인하지 못했다(자막 내용으로 판정).
+- ⚠️ **발표 원음은 한 마디도 캡션에 없다** — 본인 인용 0건, 인용 199건은 전부 내레이션(기계 대조 불일치 0). 무캡션 일곱 곳(01:51~02:18 · 03:13~03:33 · 04:14~04:51 · 05:52~06:14 · 07:33~08:16 · 09:10~09:50 · 10:56~11:33, 약 3분 47초 — 영상의 32%). 빈 자리: 세 가지 실행 방식이 무엇인지 · 두 번째 컴파일러 · 세 번째가 슬롭이었던 까닭의 앞부분 · 화자가 46일 동안 친 말들.
+- ⚠️ 캡션 안에서 맞지 않는 숫자를 둘 다 적었다: 시작 메모리 160MB(목표 서술) / 158MB(결과) / *원래 330*(첫 번째 컴파일러) · 빌드 55초 / 79초. 판독하지 못한 자리: JetStream 3 문장의 *예순 두개 … 쉰 두개* · 점수표의 *네 시간*(설명란은 *매시간*) · 설계 문서의 *7,600개* 단위.
+- ⚠️ 2차 전달 — 원본 발표(`TvsF67C2F54`) · 슬라이드 미열람. 프롬프트 · 슬라이드 문구 · Claude의 답은 내레이션이 한국어로 옮긴 것이다.
+- 위키와의 접점: Bun Zig → Rust 포팅의 기존 기록(11일 · 99.8% 통과)에 *건너뛴 테스트도 지운 테스트도 없었다* 가 더해졌다(통과율은 이 편에 없다. 시점 *올 여름* 은 위키의 첫 기록 2026-05-30과 어긋나 보인다 — 미대조).
+
+[[tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to|MCP 서버가 도구와 사용법을 함께 보내는 시대 | Rob Shocks]](`Ggu8f0ot6FE`, 8:27, 공식 챕터 10) — 한국어 해설, Rob Shocks의 영상과 Anthropic 글 · 문서를 바탕으로 Skills over MCP를 따라간다 ([[connector-skill-plugin-layers]](신규) · [[rob-shocks]] · [[mcp-skill-distribution]] · [[agent-skills]] · [[model-context-protocol]] · [[mcp-elicitation]] · [[deferred-tool-context]] · [[prompt-injection]] · [[anthropic]] · [[claude-code]] · [[agent-native-interface]] · [[standards-as-market-makers]] · [[cross-harness-skill-compilation]])
+
+- 게시: `upload_date` 20261130, `timestamp` 기준 **11-30 18:00 KST**. 12-01 회차에서 처음 보였다.
+- 구성: `ko` = `ko-orig`(`variant=gemini`)는 한국어 내레이션, `en-orig`는 영어 더빙의 ASR(더빙 문장은 인용하지 않음 — 첫 줄부터 내레이션의 번역 · 제작자를 3인칭 *Rob* 으로 부름). ⚠️ 이 회차에도 영상 포맷 목록을 받지 못해(info.json `formats` 비어 있음) 오디오 트랙 구성 · 메타 `language`를 확인하지 못했다 — 트랙 성격은 자막 내용으로 판정.
+- ⭐ **Rob Shocks의 원음은 한 마디도 잡히지 않았다** — 본인 인용 0. 발췌 자리는 두 트랙 모두 무캡션: ko-orig 여섯 곳 **약 2분 4초, 영상의 24%**(01:19~01:50 · 02:38~03:00 · 04:19~04:40 · 05:41~05:52 · 06:07~06:29 · 07:30~07:47). 인용 190건은 전부 ko-orig 내레이션, 기계 대조 불일치 0.
+- ⚠️ **캡션에 없는 것**: 데모의 본편(01:19~01:50) · 도구와 스킬이 따로였다는 문제 제기 뒤(02:38~03:00) · 툴 서치 뒤, 세 층 앞(04:19~04:40) · 형식 전쟁의 맺음 뒤(05:41~05:52) · **소프트웨어 회사에 주는 조언의 본문(06:07~06:29)** — 설명란의 *사용자의 AI가 쓸 MCP 서버와 스킬을 만들라* 는 캡션에 없다 · **Rob이 걱정하게 된 *겪은 일*(07:30~07:47).** 빈 구간의 내용은 적지 않았다.
+- ⭐ 같은 발표(Anthropic 2026-11-24)의 **둘째 해설** 이다([[tech-bridge-chase-ai-mcp-2-0-biggest-upgrade]]에 이어). 그 편에 없던 것: 도구와 스킬의 한 줄 구분 · *MCP는 죽었다* 에 대한 인정과 답 셋 · 세 층과 형식 전쟁 · 사내 MCP 서버의 스킬 · 변경 기록이 남지 않는 지시라는 걱정 · 버전 허용 물음과 훅 · Google Workspace의 MCP 요구. 서로 다른 것: Carta 스킬을 그 편은 *곧 내놓습니다*, 이 편은 현재형으로 옮긴다 · Claude Code 버전은 그 편 내레이션 *2.1.331 이상*, 이 편 설명란 링크 *v2.1.332*.
+- ⭐ Rob Shocks의 셋째 소스(11-02 GrokBot 매니저 · 11-17 Orca 리뷰에 이어). 더빙의 이름 표기가 또 다르다(*Rob Shockley* — 11-17 편은 *Rob Shouksmith*).
+- 판독하지 못한 것: *릴리스 스테이션으로 위험한 작업 전에 확인을 받고*(07:01 — *엘리시테이션* 으로 보이나 더빙도 *Release stations*) · *MCP는 이번 달로 두 달입니다*(07:49 — *두 돌* 로 읽힐 만하나 더빙 *two months*) · *그 파일이 날지 않기를*(02:34 — 더빙 *wouldn't disappear*) · 끊긴 문장 *실행 전 분명한 확인이*(01:59).
+- 설명란의 원본 영상(`eQparZNB1g4`) · Anthropic 글 · Claude Code v2.1.332 릴리스 · 문서 · SEP-2640 · *Code execution with MCP* · Google Workspace 안내는 미열람. 수치(15만 → 2,000 토큰 · 85% · 만 개 · 한 달 7억 번)와 날짜는 내레이션 발화 그대로다.
+
+[[tech-bridge-simon-willison-coding-solved-why-harder|코드는 AI가 다 쓰는데, 개발자는 왜 더 힘들어졌나 | Simon Willison]](`jqlpwDyO9B4`, 12:02, 공식 챕터 9) — 한국어 해설, Django를 함께 만든 Simon Willison의 Lenny's Podcast 대담을 따라간다 ([[ai-mania]](신규) · [[deep-blue-feeling]](신규) · [[simon-willison]] · [[fable-5-2]] · [[ai-jobs-impact]] · [[agent-manager-analogy]] · [[agent-attention-management]] · [[cognitive-debt]] · [[ai-vulnerability-discovery]] · [[goal-level-delegation]] · [[claude-code]])
+
+- 게시: `upload_date` 20261130, `timestamp` 기준 **12-01 07:00 KST**(이 회차 두 시간 전).
+- 구성: `ko` = `ko-orig`(한국어 내레이션), `en-orig`는 영어 더빙 ASR(인용하지 않음). ⚠️ 오디오 트랙 구성 미확인(info.json `formats` 비어 있음).
+- ⭐ **원음 자리 세 곳이 ko-orig에 한국어로 남은 첫 사례**(01:57~02:15 · 02:47~02:59 · 06:02~06:17, `>>` 뒤 1인칭 번역 투). ASR이 영어를 한국어로 적은 것인지 한국어 음성이 덧입혀진 것인지 확인하지 못했다 — 본인의 영어 문장이 아니므로 *원음 자리 · 한국어 캡션* 으로 표시해 인용했다. en-orig의 같은 자리는 이 한국어에서 만들어진 더빙으로 보인다(빠진 숫자까지 같음).
+- ⚠️ 영어 원음의 글자는 0. 나머지 발췌 자리 열세 곳(약 5분 25초 — 영상의 45%)은 두 트랙 모두 무캡션이고, 화자가 직접 까닭을 푸는 자리(50배 · 게임 · 딥 블루 · 팀장 비유 · 새로 모자라진 것)가 거기에 몰려 있다.
+- ⚠️ 챕터 제목 *하룻밤에 1,000판* 의 숫자는 캡션에 없다. 판독 미정 여섯 곳(*잠을 잘 잡니다* · *그 같고 분* · *돕습니다* · *대신 전문가* · *다 필요해진* · *오래 한 시간을*)은 raw에 적었다.
+- 2차 전달: 원본 대담(`izuAcwXLDso`) · 삐 소리 글 · X 글 *AI mania* 미열람.
+
+**멤버 전용**: 신규 없음. `Yhck-x6VuLs`(목록 범위 밖, 단건 조회 `subscriber_only` 줄) 지속. **대기 목록은 하나.** 목록 20편 요청 → **20줄**(stderr ERROR 없음 — yt-dlp의 n 챌린지 경고만, 전부 `public`). 11-30 업로드가 세 편이다 — 09:53 KST · 18:00 KST · 12-01 07:00 KST(`upload_date`는 UTC 기준 20261130). 어제 회차(09:10 KST)에는 셋 다 목록에 없었다.

@@ -4,11 +4,11 @@ type: entity
 category: org
 tags: [ai-lab, frontier-lab, claude]
 aliases: [앤트로픽]
-sources: [anthropic-project-glasswing-update-2026-05, anthropic-claude-code-auto-mode, anthropic-harness-design-long-running-apps, anthropic-managed-agents, anthropic-dynamic-workflows, tech-bridge-altman-frontier-rl-pause, tech-bridge-altman-astra-hardware, tech-bridge-cursor-legacy-refactoring, tech-bridge-company-brain-security, tech-bridge-agent-to-agent-as-search, tech-bridge-mousepower-measuring-agents, tech-bridge-dario-amodei-cbs-interview, tech-bridge-tokens-should-have-jobs, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-anthropic-dreaming-memory, tech-bridge-death-of-code-review, tech-bridge-white-house-superintelligence-panel, tech-bridge-stigg-ai-companies-building-banks, tech-bridge-horthy-state-of-software-factory, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-claude-duet-proactive-assistant, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-anthropic-30k-merges-verification, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-claude-fable-5-2-announcement, tech-bridge-alex-karp-wealth-tax-surveillance, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-bill-gates-cbs-more-dangerous-than-nukes, tech-bridge-anthropic-founders-secret-making-of-anthropic, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-nick-saraev-claude-artifacts-install-as-app, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]
+sources: [anthropic-project-glasswing-update-2026-05, anthropic-claude-code-auto-mode, anthropic-harness-design-long-running-apps, anthropic-managed-agents, anthropic-dynamic-workflows, tech-bridge-altman-frontier-rl-pause, tech-bridge-altman-astra-hardware, tech-bridge-cursor-legacy-refactoring, tech-bridge-company-brain-security, tech-bridge-agent-to-agent-as-search, tech-bridge-mousepower-measuring-agents, tech-bridge-dario-amodei-cbs-interview, tech-bridge-tokens-should-have-jobs, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-anthropic-dreaming-memory, tech-bridge-death-of-code-review, tech-bridge-white-house-superintelligence-panel, tech-bridge-stigg-ai-companies-building-banks, tech-bridge-horthy-state-of-software-factory, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-claude-duet-proactive-assistant, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-anthropic-30k-merges-verification, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-claude-fable-5-2-announcement, tech-bridge-alex-karp-wealth-tax-surveillance, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-bill-gates-cbs-more-dangerous-than-nukes, tech-bridge-anthropic-founders-secret-making-of-anthropic, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-nick-saraev-claude-artifacts-install-as-app, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]
 links:
   - "https://www.anthropic.com"
 created: 2026-05-25
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # Anthropic
@@ -324,3 +324,26 @@ ko는 20:48 *Anthropic's code reviewer* 를 **"인류는 확신할 수 있다"**
 - 떠난 사람: *"말한 사람은 얼마 전까지 엔트로픽에서 클로드 코드를 만들던 타리크 시파르."*(00:14~00:16)[=Anthropic · Claude Code · Thariq Shihipar]
 
 ⚠️ **45배는 세 겹의 전달이다** — 서류 → 진행자의 말 → 내레이션. 위키는 서류를 열지 않았고, 무엇을(줄 수 · 커밋 · 병합된 변경) 어느 기간에 견준 값인지는 캡션에 없다. 11-20 절의 *위험 요인 세 문장* 에 이어 상장 서류가 내용으로 불린 두 번째 자리다. → [[perceived-vs-actual-productivity]]
+
+## 2026-12-01 — Bun 팀의 AOT 컴파일러 — 읽지 않은 1,474만 줄을 믿은 근거 ([[tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]])
+
+한국어 해설(내레이션 전달, 본인 원음 인용 0 — 발표 원음 일곱 곳(약 3분 47초 — 영상의 32%)이 무캡션, 원본 발표 `TvsF67C2F54` 미열람).
+
+- 소속: *"주인공은 제러드 서머. 자바스크립트 런타임 번을 만든 사람이고 지금은 엔트로픽에서 일합니다."*(00:29~00:32)[=Jarred Sumner · Bun · Anthropic] (2026-10-03 [[tech-bridge-death-of-code-review]]의 *Bun은 now part of Anthropic* 과 맞는다.)
+- *"1474만 줄. 사람이 다 읽을 수 없는 양의 코드를 AI 에이전트가 썼습니다."*(00:00~00:04)
+- 믿은 근거(내레이션의 맺음): *"에이전트보다 먼저 있던 테스트, 세 가지 실행의 같은 결과, 그리고 매 시간 재는 숫자였습니다."*(11:36~11:40) *"그래도 슬롭과 느린 빌드는 테스트가 아니라 그가 직접 보고 잡았습니다."*(11:42~11:44)
+
+사흘 전 [[tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code]](메시지 API를 Rust로, 그림자 트래픽으로 검증)에 이어 **Anthropic 안에서 나온 *읽지 않고 믿는 법* 의 두 번째 사례** 다. 둘 다 옛 구현의 결과를 정답으로 두고 맞춰 본다 → [[model-proof-tests]] · [[shadow-traffic-verification]]. ⚠️ 두 편을 묶은 것은 위키의 읽기이고, 두 화자가 서로를 가리켰다는 근거는 캡션에 없다.
+
+## 2026-12-01 — Skills over MCP 공개 베타와 자기 형식의 플러그인 ([[tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]])
+
+[[rob-shocks|Rob Shocks]]의 영상을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 발췌 자리 여섯 곳 약 2분 4초 — 영상의 24%가 무캡션. 원본 영상 · Anthropic 글 · 문서는 미열람).
+
+- 발표: *"엔트로픽이 11월 24일 내놓은 기능. 서버가 도구와 함께 사용법까지 보내는 스킬 오버 MCP입니다."*(00:12~00:16)[=Anthropic · Skills over MCP] *"클라우드와 클라우드 코드에서 공개 베타입니다."*(00:50~00:52)[=Claude와 Claude Code] — 위 11-27 절(Chase AI 편)과 같은 발표의 둘째 해설이다.
+- MCP의 지위: *"2년 전 엔트로픽이 공개했고 지금은 여러 회사가 함께 관리하는 공개 표준입니다."*(00:36~00:39)[=Anthropic]
+- 원문(내레이션 전달): *"엔트로픽 원문에도 같은 내용이 있습니다. 스킬은 서버와 함께 업데이트되고 클로드는 필요할 때만 스킬을 불러옵니다."*(03:00~03:05)[=Anthropic · Claude]
+- 코드 모드: *"엔트로픽이 작년에 낸 연구에서 15만 토큰이 2,000 토큰으로 줄었습니다."*(03:48~03:51)[=Anthropic] (설명란 *Code execution with MCP (2025.11.04)*, 미열람)
+- **플러그인 형식**: *"올해 8월에는 오픈 AI, 커서, 마이크로소프트, AWS, 버셀이 에이전트 플러그인 1.0을 냈고 구글도 합류했습니다."*(05:15~05:22)[=OpenAI · Cursor · Microsoft · AWS · Vercel] *"그런데 클라우드는 롭이 아는 한 여기 없고 자기 형식인 클라우드 플러그인을 씁니다."*(05:28~05:32)[=Claude는 · Claude 플러그인] ⚠️ *롭이 아는 한* 이라는 단서가 붙은 전언이다.
+- 앱스토어: *"그래서 클라우드의 앱 스토어라는 말까지 나옵니다."*(04:57~04:58)[=Claude의 앱 스토어] *"수익 배분도, 등록 조건도, 인증 절차도 공개된 게 없습니다."*(05:01~05:05)
+
+MCP는 공개 표준으로 내놓고 플러그인은 자기 형식을 쓴다는 대비가 이 편에 있다. 해설은 Skills over MCP가 그 사이를 잇는다고 읽는다 — 형식을 맞추지 않고 서버로 보낸다. → [[connector-skill-plugin-layers]] ⚠️ 발표 글과 문서를 위키는 열지 않았다.

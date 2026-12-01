@@ -3,11 +3,11 @@ title: Agent Skills
 type: concept
 category: pattern
 tags: [skills, harness, governance, mcp, workflow]
-related: [harness-engineering, spec-driven-development, frontier-engineering, agent-org-adoption, model-context-protocol, self-harness, prompt-injection, generator-evaluator-pattern, claude-code, agent-knowledge-sourcing, retrieval-augmented-generation, agent-memory, adjective-verb-steering, impeccable, no-one-shot-design, google-skills, harness-as-platform, mcp-skill-distribution, run-trace-skill-distillation, product-polish-patterns, three-level-agent-review]
+related: [harness-engineering, spec-driven-development, frontier-engineering, agent-org-adoption, model-context-protocol, self-harness, prompt-injection, generator-evaluator-pattern, claude-code, agent-knowledge-sourcing, retrieval-augmented-generation, agent-memory, adjective-verb-steering, impeccable, no-one-shot-design, google-skills, harness-as-platform, mcp-skill-distribution, run-trace-skill-distillation, product-polish-patterns, three-level-agent-review, connector-skill-plugin-layers]
 first-seen: tech-bridge-ai-native-skills
-sources: [tech-bridge-ai-native-skills, tech-bridge-flutter-ai-workflow, tech-bridge-six-agent-skills, tech-bridge-agent-knowledge-four-ways, tech-bridge-cursor-legacy-refactoring, tech-bridge-company-brain-security, tech-bridge-agent-to-agent-as-search, tech-bridge-impeccable-design-steering, tech-bridge-lauren-tan-trusting-agents, tech-bridge-graft-code-knowledge-graph, tech-bridge-vercel-eve-filesystem-agent, tech-bridge-bm25-agentic-search, tech-bridge-lopopolo-agent-harness, tech-bridge-sdd-full-course, tech-bridge-skill-engineering-dark-arts, tech-bridge-anthropic-dreaming-memory, tech-bridge-sdd-enterprise-lessons, tech-bridge-pocock-pr-bottleneck, tech-bridge-uber-debug-assist, tech-bridge-composio-dashboard-is-dead, tech-bridge-tessl-harness-engineering-factory, tech-bridge-runlayer-self-improving-skills-mcp, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-railway-polished-internal-tools, tech-bridge-three-level-agent-review, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-matt-pocock-home-repo-pattern, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade]
+sources: [tech-bridge-ai-native-skills, tech-bridge-flutter-ai-workflow, tech-bridge-six-agent-skills, tech-bridge-agent-knowledge-four-ways, tech-bridge-cursor-legacy-refactoring, tech-bridge-company-brain-security, tech-bridge-agent-to-agent-as-search, tech-bridge-impeccable-design-steering, tech-bridge-lauren-tan-trusting-agents, tech-bridge-graft-code-knowledge-graph, tech-bridge-vercel-eve-filesystem-agent, tech-bridge-bm25-agentic-search, tech-bridge-lopopolo-agent-harness, tech-bridge-sdd-full-course, tech-bridge-skill-engineering-dark-arts, tech-bridge-anthropic-dreaming-memory, tech-bridge-sdd-enterprise-lessons, tech-bridge-pocock-pr-bottleneck, tech-bridge-uber-debug-assist, tech-bridge-composio-dashboard-is-dead, tech-bridge-tessl-harness-engineering-factory, tech-bridge-runlayer-self-improving-skills-mcp, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-railway-polished-internal-tools, tech-bridge-three-level-agent-review, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-matt-pocock-home-repo-pattern, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]
 created: 2026-08-31
-updated: 2026-11-27
+updated: 2026-12-01
 ---
 
 # Agent Skills
@@ -392,3 +392,16 @@ Flutter 팀 진행자: 공식 스킬의 *"유지 관리해야 할 양이 거의 
 
 - 발표 글의 사례(내레이션 전달): *"쇼피파이가 온라인 상점 설계를 처음부터 끝까지 돕고 허브스팟은 고객 온보딩을 맡습니다."*(03:11~03:17)
 - 위 09-08 분업(스킬 = 절차, MCP = 능력)은 그대로이고 **배포 경로만 합쳐졌다.** 설치 · 갱신이 사용자 손을 떠난다(*"서버가 업데이트되면 스킬도 같이 바뀌어서 사용자가 따로 설치할 것도 없습니다."*(03:07~03:10)). ⚠️ 뒤집어 보면 사용자가 읽어 보지 않은 지시문이 서버 갱신과 함께 바뀐다는 뜻이기도 하다 — 소스는 이 면을 다루지 않는다(위키의 메모, [[prompt-injection]]).
+
+## 2026-12-01 — 도구는 무엇을, 스킬은 어떻게: 런북을 AI가 읽는 형태로 ([[tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]])
+
+[[rob-shocks|Rob Shocks]]의 영상을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 발췌 자리 여섯 곳 약 2분 4초 — 영상의 24%가 무캡션. 원본 영상 · Anthropic 글 · 문서는 미열람).
+
+- 한 줄 정의: *"도구는 AI에게 무엇을 할 수 있는지 알려주고 스킬은 그걸 어떻게 잘하는지 알려줍니다."*(02:06~02:11)
+- 왜 필요한가: *"요즘 AI는 방법을 스스로 알아내기도 합니다. 다만 그러느라 토큰 그러니까 사용량이 많이 듭니다."*(02:13~02:17) — 스킬이 없어도 되긴 하지만 비싸다는 논거다.
+- 무엇을 적는가: *"회사 쪽에는 원하는 방식이 따로 있습니다. 업무 매뉴얼, 런북, 플레이북."*(02:19~02:22) *"스킬은 그걸 AI가 읽는 형태로 적은 겁니다."*(02:22~02:24)
+- 회사 쪽의 이득: *"회사는 AI가 문제를 미리 정해둔 길대로 풀게 할 수 있습니다. 이른 바 해피 패스입니다."*(03:25~03:30)
+
+위 09-02 절의 실무자 정의 · 11-05 절의 입문자 정의에 이어 **비용 논거** 가 붙은 정의다 — 모델이 방법을 스스로 찾을 수 있다는 것을 인정하고, 그 탐색에 드는 토큰과 회사가 원하는 길(해피 패스)을 이유로 든다. 10-10 절의 *skills is just a band-aid* 와는 반대 방향의 비용 계산이다(그쪽은 스킬이 맥락을 먹는다고 했고, 이쪽은 스킬이 탐색을 줄인다고 한다). ⚠️ 측정은 없다.
+
+배포 쪽 변화(서버가 스킬을 싣고 온다 · `서버 이름:스킬 이름` 표기 · 버전 허용 물음)는 [[mcp-skill-distribution]]에, 커넥터 · 스킬 · 플러그인의 구분은 [[connector-skill-plugin-layers]]에 적었다.

@@ -6,9 +6,9 @@ tags: [management, delegation, trust, role, engineering-manager]
 aliases: [관리 유비, 헤드 셰프, 뒷좌석 운전자]
 related: [agent-trust-curve, persistent-agent-teams, agent-org-adoption, named-human-accountability, goal-level-delegation, taste-vs-judgment, codebase-gardening, agent-attention-management, manager-bot-coding-agent-split]
 first-seen: tech-bridge-grokbot-agent-teams
-sources: [tech-bridge-grokbot-agent-teams, tech-bridge-lauren-tan-trusting-agents, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-agentcraft-strategy-game, tech-bridge-cooking-with-codex, tech-bridge-dental-clinic-ax-transformation, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-steve-yegge-software-factories-trash-mountain]
+sources: [tech-bridge-grokbot-agent-teams, tech-bridge-lauren-tan-trusting-agents, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-agentcraft-strategy-game, tech-bridge-cooking-with-codex, tech-bridge-dental-clinic-ax-transformation, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-simon-willison-coding-solved-why-harder]
 created: 2026-09-13
-updated: 2026-11-27
+updated: 2026-12-01
 ---
 
 # 매니저·헤드셰프 유비
@@ -104,3 +104,13 @@ updated: 2026-11-27
 - 호통의 효과가 거꾸로라는 걸 알고 *"에이전트 하나와 모델 복지를 함께 조사했습니다."*(08:34~08:36)
 
 ⚠️ 화자는 모델에게 감정이 있는지는 아무도 모른다고 하고 결과만 말한다 — 유비를 사실 주장으로 올려 읽지 않는다. 일화이고, 면담이 필요했던 사정(07:23~07:56)은 무캡션이다. → [[trash-mountain]] · [[persistent-agent-teams]]
+
+## 2026-12-01 — Simon Willison: 코드를 치던 사람이 팀을 이끄는 사람이 됐다 ([[tech-bridge-simon-willison-coding-solved-why-harder]])
+
+한국어 해설(내레이션 전달, 대담 원음의 글자는 캡션에 0 — 원음 자리 세 곳은 한국어 번역 투 캡션으로만 남았고 나머지 발췌 자리 열세 곳 약 5분 25초 — 영상의 45%가 무캡션).
+
+- *"코드를 치던 사람이 이제 팀을 이끄는 사람이 된 겁니다. 일을 나누고 맡기고 결과를 확인하는 사람이야."*(09:17~09:21)
+- 기다리는 동안 하는 일: *"어려운 문제일수록 에이전트는 오래 한 시간을 맡겨두면 그동안 뭘 할까요? 다른 에이전트를 돌립니다."*(08:06~08:11) *"그 일요일 그는 프로젝트 여섯 개를 동시에 돌리고 있었습니다."*(08:13~08:15)
+- **끼어들기의 값**: *"예전엔 일하는 개발자에게 말을 걸면 머릿속 맥락이 무너졌죠."*(08:22~08:24) *"이제 맥락은 에이전트가 들고 있으니 언제 끼어들어도 괜찮다고 합니다."*(08:26~08:28)
+
+매니저 비유에 이 편이 더하는 것은 끼어들기에 대한 관찰이다 — 개발자의 몰입을 깨면 안 된다는 오랜 규칙이, 맥락을 에이전트가 들고 있으면 느슨해진다는 것. ⚠️ 비유의 본문(08:31~09:17)은 무캡션이고, 같은 대목이 여섯 프로젝트를 오가는 일을 *"지적으로 엄청나게 버거운 일입니다."*(08:20) 라고도 한다.

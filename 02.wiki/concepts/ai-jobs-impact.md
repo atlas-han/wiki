@@ -3,11 +3,11 @@ title: AI와 일자리 — 네 입장 (AI Jobs Impact)
 type: concept
 category: theory
 tags: [jobs, labor, automation, tasks-vs-jobs, policy, bill-gates, andrew-ng, openai, nvidia, tesla, robotics]
-related: [agi-definition, cognitive-offloading, regulatory-capture, frontier-engineering, agent-org-adoption, goal-level-delegation, humanoid-robot-scaling, data-center-local-backlash, high-agency]
+related: [agi-definition, cognitive-offloading, regulatory-capture, frontier-engineering, agent-org-adoption, goal-level-delegation, humanoid-robot-scaling, data-center-local-backlash, high-agency, deep-blue-feeling]
 first-seen: tech-bridge-altman-agi-superintelligence
-sources: [tech-bridge-altman-agi-superintelligence, tech-bridge-jensen-huang-g20-agi, tech-bridge-bill-gates-ai-warning, tech-bridge-andrew-ng-ai-opportunity, tech-bridge-elon-musk-g20-ai-future, tech-bridge-altman-g20-economic-boom, tech-bridge-brockman-agi-era-defender-window, tech-bridge-jensen-huang-cbs-interview, tech-bridge-altman-devday-dots, tech-bridge-white-house-superintelligence-panel, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-laurie-voss-product-engineer, tech-bridge-musk-abundance-work-control, tech-bridge-tlc-ai-job-anxiety, tech-bridge-garry-tan-agents-two-years, tech-bridge-peter-steinberger-2027-developer, tech-bridge-alex-karp-wealth-tax-surveillance, tech-bridge-bill-gates-cbs-more-dangerous-than-nukes, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]
+sources: [tech-bridge-altman-agi-superintelligence, tech-bridge-jensen-huang-g20-agi, tech-bridge-bill-gates-ai-warning, tech-bridge-andrew-ng-ai-opportunity, tech-bridge-elon-musk-g20-ai-future, tech-bridge-altman-g20-economic-boom, tech-bridge-brockman-agi-era-defender-window, tech-bridge-jensen-huang-cbs-interview, tech-bridge-altman-devday-dots, tech-bridge-white-house-superintelligence-panel, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-laurie-voss-product-engineer, tech-bridge-musk-abundance-work-control, tech-bridge-tlc-ai-job-anxiety, tech-bridge-garry-tan-agents-two-years, tech-bridge-peter-steinberger-2027-developer, tech-bridge-alex-karp-wealth-tax-surveillance, tech-bridge-bill-gates-cbs-more-dangerous-than-nukes, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-simon-willison-coding-solved-why-harder]
 created: 2026-09-06
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # AI와 일자리 — 다섯 입장 (AI Jobs Impact)
@@ -234,3 +234,16 @@ G20의 *"직업은 남고 작업이 자동화"*, CBS·백악관 패널의 *블�
 - 비유: *"로봇이 일하는 식당이라면 사장은 메뉴와 마진을 고민하는 화이트 칼라가 된다는 비유까지 들었습니다."*(11:24~11:28)
 
 눈에 띄는 것은 방향이다 — 자동화되는 쪽으로 *어려운 기술 작업* 을, 남는 쪽으로 화이트칼라의 판단을 든다. 지식 노동이 먼저 흔들린다는 이 페이지의 여러 소스와 결이 다르다. ⚠️ 근거는 비유 하나이고 수치는 없다. 답의 앞부분(10:41~11:16)은 무캡션이라 이 말이 어떤 물음(AI의 자기 연구 개선)에 어떻게 이어지는지는 다 보이지 않는다.
+
+## 2026-12-01 — Simon Willison: 12달 만의 전환 · 가장 위험해진 일은 스펙을 코드로 옮기는 일 ([[tech-bridge-simon-willison-coding-solved-why-harder]])
+
+한국어 해설(내레이션 전달, 대담 원음의 글자는 캡션에 0 — 원음 자리 세 곳은 한국어 번역 투 캡션으로만 남았고 나머지 발췌 자리 열세 곳 약 5분 25초 — 영상의 45%가 무캡션).
+
+- **전환 기간이라는 축**: *"전화 교환원, 말을 돌보던 사람들. 직업이 통째로 사라진 예는 있지만 그런 전환은 10년쯤 걸렸습니다."*(09:29~09:33) *"아무도 대비하지 못한 12달 만에 하던 일이 뒤집힌 경우는 드물다는 거죠."*(09:36~09:39)
+- **가장 위험해진 일**: *"스펙을 받아 코드로 옮기는 일. 정해진 목표가 있는 AI가 가장 잘하는 루프입니다."*(09:56~09:59)
+- 사라지는 것과 남는 것: *"사라지는 건 단 하나 앉아서 코드를 치는 일이죠."*(01:47~01:49) *"사이먼의 답은 반대입니다. 무엇을 만들 수 있는지, 무엇이 만들 가치가 있는지, 무엇을 포기할 지, 빠르고 안전한 지 이건 다 여전히 엔지니어의 몫입니다."*(01:38~01:46)
+- 새로 모자라진 것: *"반대로 지금 새로 모자라진 것도 있습니다."*(10:01~10:02) ⚠️ 무엇인지는 무캡션(10:03~10:28) — 남은 문장은 *"만들기가 아니라 알리고 파는 일입니다."*(10:28~10:30)
+- 보안: *"보안은 반대로 엔지니어가 다 필요해진 것입니다."*(10:31~10:33) ⚠️ *다 필요해진* 은 *더 필요해진* 으로 읽힐 만하다(판독 미정).
+- 전망: *"그럼 사이먼은 앞으로 괜찮을 거라고 볼까요? 그렇다고 답합니다."*(10:59~11:01) ⚠️ 까닭(11:04~11:25)은 무캡션.
+
+위의 입장들이 일자리의 수와 시점을 다툰다면, 이 편은 **한 직업 안에서 어느 일이 빠져나가는가** 를 말한다 — 목표가 정해진 번역 일(스펙 → 코드)이 먼저다. 남은 사람의 경험은 [[deep-blue-feeling]]에 따로 적었다. ⚠️ 역사 사례의 출처는 캡션에 없다.

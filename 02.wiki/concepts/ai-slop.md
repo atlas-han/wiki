@@ -6,9 +6,9 @@ tags: [ai-slop, design, quality, homogenization, generation, taste]
 aliases: [slop, 슬롭, AI slop]
 related: [taste-vs-judgment, slop-probes, intentional-out-of-distribution, structured-brand-context, no-one-shot-design, signal-layer, generator-evaluator-pattern, cognitive-offloading, adjective-verb-steering, agent-state-machine, human-provenance-value, slopcodebench, compressed-review-surface, high-agency, no-ai-slop-manifesto, generator-discriminator-gap]
 first-seen: tech-bridge-taste-labs-measuring-slop
-sources: [tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-lauren-tan-trusting-agents, tech-bridge-ambitious-software-agent-era, tech-bridge-one-designer-plus-ai, tech-bridge-brockman-agi-era-defender-window, tech-bridge-skill-engineering-dark-arts, tech-bridge-conductor-orchestras-not-factories, tech-bridge-death-of-code-review, tech-bridge-goodbye-slop-state-machines, tech-bridge-hassabis-fry-creativity-future, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-g2i-generation-cheap-evaluation-expensive, tech-bridge-peter-steinberger-2027-developer, tech-bridge-theo-coding-is-gardening, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]
+sources: [tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-lauren-tan-trusting-agents, tech-bridge-ambitious-software-agent-era, tech-bridge-one-designer-plus-ai, tech-bridge-brockman-agi-era-defender-window, tech-bridge-skill-engineering-dark-arts, tech-bridge-conductor-orchestras-not-factories, tech-bridge-death-of-code-review, tech-bridge-goodbye-slop-state-machines, tech-bridge-hassabis-fry-creativity-future, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-g2i-generation-cheap-evaluation-expensive, tech-bridge-peter-steinberger-2027-developer, tech-bridge-theo-coding-is-gardening, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]
 created: 2026-09-12
-updated: 2026-11-29
+updated: 2026-12-01
 ---
 
 # AI 슬롭
@@ -257,3 +257,15 @@ Paul의 정의는 Thais의 *낮은 의도* 를 한 문장으로 압축한다.
 - *보라색*: *"어디선가 한 번쯤 보셨을 보라색 캡들입니다."*(06:52~06:53)[=보라색 앱들] *"언어가 있으면 차별화도 할 수 있습니다. 다들 비슷한 보라색 화면에서 벗어나려면 무엇이 다른지 말로 설명할 수 있어야 한다는 겁니다."*(07:08~07:15)
 
 [[no-ai-slop-manifesto]]가 내보내는 쪽의 규칙을 세운 것과 달리 여기서는 장치가 아니라 태도가 답이다. 비슷한 화면이 나오는 까닭도 모델의 기본값보다 **무엇이 다른지 말하지 못하는 사람** 쪽에 둔다 → [[generator-discriminator-gap]]. ⚠️ 받는 쪽이 치르는 비용은 이 편에서 다뤄지지 않는다. *그게 슬롭일 수도 있습니다* 뒤(02:24~02:47)와 보라색 화면에 대한 말(06:56~07:08)은 무캡션.
+
+## 2026-12-01 — 테스트를 다 통과한 슬롭 — 세 번째 컴파일러와 설계 문서 ([[tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]])
+
+한국어 해설(내레이션 전달, 본인 원음 인용 0 — 발표 원음 일곱 곳(약 3분 47초 — 영상의 32%)이 무캡션, 원본 발표 `TvsF67C2F54` 미열람).
+
+- 세 번째 컴파일러: *"세 번째 컴파일러는 하룻밤에 썼습니다. 설계 문서를 쓰고 검토한 다음 에이전트 140개가 파일을 하나씩 맡았습니다."*(05:33~05:38) *"이 세 번째는 타입 검사기를 썼고 시작은 2.2배, 메모리는 3.4배 좋아졌습니다. 숫자는 좋았습니다."*(05:45~05:49) ⚠️ 왜 슬롭이었는지의 앞부분(05:52~06:14)은 무캡션. 돌아온 내레이션: *"프로그램 속 속성 이름을 다 뽑아 아카이브라는 단어를 검색하고 있었던 겁니다. 그 자리에서 12만 7천여 줄이 지워졌습니다."*(06:14~06:20)
+- 설계 문서도: *"설계 문서도 문제였습니다. 계획대로라면 마크다운 파일에 7,600개"*(06:22~06:25) *"그는 1,500개도 미친 슬롭이라고 답했습니다."*(06:25~06:28) ⚠️ 무엇의 개수인지 캡션에 없다(더빙은 *bloat* 로 옮긴다).
+- 네 번째를 두고: *"다시 썼는데 오히려 더 커졌다고? 코드는 90만 줄이었습니다. 그래서 한 번 더 썼습니다."*(06:51~06:55)
+- **테스트는 잡지 못했다**: *"이 실패들 중 슬롭과 느린 빌드는 테스트가 잡지 못했습니다."*(07:10~07:14) *"그래도 슬롭과 느린 빌드는 테스트가 아니라 그가 직접 보고 잡았습니다."*(11:42~11:44)
+- 교훈(내레이션이 옮긴 여섯 줄 가운데): *"테스트는 나쁜 설계를 잡지 못한다. 고쳐쓰기보다 다시 써라."*(10:48~10:52)
+
+**숫자가 좋고 테스트가 초록인 슬롭** 의 사례다 — 시작 2.2배 · 메모리 3.4배가 나온 컴파일러를 화자가 보고 버렸다. 처방은 고치기가 아니라 **다시 쓰기** 였고(46일에 다섯 번), 더한 줄 1,474만에 지운 줄 1,016만이 그 흔적이다. 슬롭이라는 판정은 사람이 내렸다 → [[model-proof-tests]].

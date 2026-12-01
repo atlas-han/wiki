@@ -6,9 +6,9 @@ tags: [anthropic, frontier-model, coding, multi-agent, capability-limitation, my
 aliases: [Fable 5.2, 페이블 5.2, Claude Fable 5.2, Mythos 5.2, 미토스 5.2, Claude Mythos 5.2]
 links:
   - https://www.anthropic.com/claude-fable-and-mythos-5-2
-sources: [tech-bridge-claude-fable-5-2-announcement, tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-addy-osmani-which-claude-model, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-fable-5-2-start-with-opus, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-steve-yegge-software-factories-trash-mountain]
+sources: [tech-bridge-claude-fable-5-2-announcement, tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-addy-osmani-which-claude-model, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-fable-5-2-start-with-opus, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-simon-willison-coding-solved-why-harder]
 created: 2026-11-11
-updated: 2026-11-27
+updated: 2026-12-01
 ---
 
 # Claude Fable 5.2
@@ -147,3 +147,12 @@ GPT-6.2 [[openai-astra|Astra]] 반응 모음 해설(⚠️ 2차 전달)에서 Fa
 - 그가 본 결과: *"믿어주면 토큰이 줄고 결정이 과감해지고 일을 자기 것으로 여깁니다."*(10:28~10:33) → [[trash-mountain]]
 
 ⚠️ 한 사람의 공장에서 나온 일화이고 대조 실험 · 수치는 캡션에 없다. 슬라이드 원문은 보지 못했다. 그의 공장이 어떤 모델들로 도는지도 캡션에는 Claude Max 구독이라는 것뿐이다.
+
+## 2026-12-01 — Simon Willison의 *AI 마니아* 의 계기로 지목 ([[tech-bridge-simon-willison-coding-solved-why-harder]])
+
+한국어 해설(내레이션 전달, 대담 원음의 글자는 캡션에 0 — 원음 자리 세 곳은 한국어 번역 투 캡션으로만 남았고 나머지 발췌 자리 열세 곳 약 5분 25초 — 영상의 45%가 무캡션).
+
+- *"계기는 엔트로픽의 새 모델 클로드 페이블 5.2였습니다."*(03:04~03:05)[=Anthropic · Claude Fable 5.2] *"몇 년 동안 미뤄둔 어려운 문제들을 던졌더니 하나씩 풀리기 시작한 겁니다."*(03:07~03:10)
+- 결과: *"몇 주 짜리라고 생각한 일이 반나절에 끝납니다. 짜릿하죠. 그런데 그래서 멈출 수가 없습니다."*(03:37~03:42)
+
+사용자 한 사람의 경험담이고 내레이션의 전달이다. 어떤 문제들이었는지 · 어떤 하네스에서 돌렸는지는 캡션에 없다(바로 뒤 03:13~03:38 무캡션). 같은 편의 삐 소리 사례는 모델 이름 없이 Claude Code라고만 한다. → [[ai-mania]]

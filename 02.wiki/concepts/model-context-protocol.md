@@ -6,9 +6,9 @@ tags: [protocol, agent-tooling, interoperability, anthropic, open-standard]
 aliases: [MCP]
 related: [agent-harness-design, brain-hands-decoupling, agent-knowledge-sourcing, agent-skills, secure-tool-evolution, mcp-toolbox-for-databases, ai-data-exposure, mcp-skill-distribution, mcp-elicitation]
 first-seen: anthropic-harness-design-long-running-apps
-sources: [anthropic-harness-design-long-running-apps, anthropic-managed-agents, tech-bridge-multimodal-commerce-agent, tech-bridge-agent-knowledge-four-ways, tech-bridge-cursor-legacy-refactoring, tech-bridge-build-time-vs-runtime-tools, tech-bridge-acp-universal-remote, tech-bridge-graft-code-knowledge-graph, tech-bridge-brockman-agi-era-defender-window, tech-bridge-agents-as-catalyst, tech-bridge-sdd-full-course, tech-bridge-ai-data-exposure-hidden-risk, tech-bridge-uber-debug-assist, tech-bridge-composio-dashboard-is-dead, tech-bridge-runlayer-self-improving-skills-mcp, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-annie-wang-harness-four-designs, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade]
+sources: [anthropic-harness-design-long-running-apps, anthropic-managed-agents, tech-bridge-multimodal-commerce-agent, tech-bridge-agent-knowledge-four-ways, tech-bridge-cursor-legacy-refactoring, tech-bridge-build-time-vs-runtime-tools, tech-bridge-acp-universal-remote, tech-bridge-graft-code-knowledge-graph, tech-bridge-brockman-agi-era-defender-window, tech-bridge-agents-as-catalyst, tech-bridge-sdd-full-course, tech-bridge-ai-data-exposure-hidden-risk, tech-bridge-uber-debug-assist, tech-bridge-composio-dashboard-is-dead, tech-bridge-runlayer-self-improving-skills-mcp, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-annie-wang-harness-four-designs, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]
 created: 2026-05-25
-updated: 2026-11-27
+updated: 2026-12-01
 ---
 
 # Model Context Protocol (MCP)
@@ -256,3 +256,16 @@ MCP는 [[brain-hands-decoupling]]의 *hands* 쪽 구체적 구현체. `execute(n
 - **CLI 논쟁의 세 번째 자료.** 위 09-27 절(*MCP → CLI + 스킬*)과 10-13 절(사망론 기각)에 이어, CLI 쪽에 있던 사람이 물러서는 장면이다: *"why would I even use MCPs when CLIs exist? It may be time to kind of rethink that because these MCP servers are getting way more robust and just from sort of the context wins alone, it might be worth it to start transitioning from CLIs to MCPs, or at least think about it."*(08:05~08:18) 해설은 배경을 이렇게 적는다 — *"올해 개발자들 사이에선 MCP 대신 CLI를 쓰자는 말이 돌았습니다."*(07:42~07:44)
 
 ⚠️ 구멍 넷 가운데 둘째(기다림)의 설명과 Tasks의 *번호표* 비유는 무캡션이다. 내레이션이 옮긴 발표 글 · 확장 문서 · 규격 문서의 문구는 원문과 대조하지 않았다. Chase의 근거(서버가 튼튼해졌다 · 컨텍스트 절약)에는 측정이 붙지 않는다.
+
+## 2026-12-01 — *MCP는 죽었다* 에 대한 인정과 답 셋, 그리고 REST 대신 MCP를 요구하는 플랫폼 ([[tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]])
+
+[[rob-shocks|Rob Shocks]]의 영상을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 발췌 자리 여섯 곳 약 2분 4초 — 영상의 24%가 무캡션. 원본 영상 · Anthropic 글 · 문서는 미열람).
+
+- 정의와 지위: *"MCP는 AI가 바깥 서비스를 쓰게 해주는 연결 규격입니다."*(00:32~00:34) *"2년 전 엔트로픽이 공개했고 지금은 여러 회사가 함께 관리하는 공개 표준입니다."*(00:36~00:39)[=Anthropic]
+- **반론**: *"여기서 반론이 나옵니다. MCP는 죽었다."*(03:31~03:33) *"도구 설명이 AI의 맥락을 너무 많이 잡아먹는다는 말입니다."*(03:34~03:36) **인정**: *"롭도 그 불만은 맞았다고 인정합니다. 모든 도구 설명을 맥락에 쏟아부으면 지저분하고 AI가 헷갈리기도 했으니까요."*(03:38~03:44)
+- **바뀐 것 셋**(내레이션 열거): 코드 모드 — *"엔트로픽이 작년에 낸 연구에서 15만 토큰이 2,000 토큰으로 줄었습니다."*(03:48~03:51)[=Anthropic] · 점진적 공개 — *"MCP 규격 제안서 2,640번이 이 방식을 정했습니다."*(04:03~04:05) · 툴 서치 — *85% 넘게* (→ [[deferred-tool-context]])
+- 공개 규격: *"이 기능들은 MCP 공개 규격에 들어갑니다. 지원하는 서버라면 클라우드가 아닌 다른 AI에서도 똑같이 돌아갑니다."*(01:05~01:10)[=Claude가 아닌]
+- 규모: *"SDK 다운로드는 한 달에 7억 번이 넘습니다. 유행으로 끝날 것 같지는 않습니다."*(07:51~07:55) ⚠️ 출처는 캡션에 없다. 앞 문장 *"MCP는 이번 달로 두 달입니다."*(07:49) 의 *두 달* 은 판독하지 못했다(*두 돌* 로 읽힐 만하나 더빙은 *two months*).
+- **플랫폼이 요구한다**: *"롭이 튼 얘가 구글 워크스페이스입니다."*(07:56~07:57)[=롭이 든 예가] *"내년 2월 1일부터 AI 에이전트는 레스트 API 대신 MCP를 쓰라고 요구합니다."*(07:59~08:02)[=REST API] *"레스트를 직접 부르는 에이전트는 막히는 건 아니지만 사용 한도가 기본 등급에 묶입니다."*(08:04~08:07)
+
+위 11-27 절이 *CLI 쪽에 있던 사람이 돌아서는 장면* 이었다면 이 절은 **불만이 옳았다고 인정한 뒤의 답** 이고, 새 자료는 마지막 줄이다 — 채택이 사용자의 선택이 아니라 플랫폼의 사용 한도로 밀린다. → [[standards-as-market-makers]] ⚠️ Google Workspace의 정책은 내레이션 발화 그대로이고(*내년 2월 1일* = 2027-02-01로 읽힌다) 설명란의 안내 문서를 위키는 열지 않았다.

@@ -6,9 +6,9 @@ tags: [mcp, elicitation, human-approval, destructive-actions, guardrails, server
 aliases: [Elicitation, MCP Elicitation, 엘리시테이션, 되묻기, 지우기 전에 묻는다]
 related: [model-context-protocol, hard-vs-soft-enforcement, mcp-skill-distribution, risk-proportional-human-review, human-as-async-api, mcp-toolbox-for-databases]
 first-seen: tech-bridge-chase-ai-mcp-2-0-biggest-upgrade
-sources: [tech-bridge-chase-ai-mcp-2-0-biggest-upgrade]
+sources: [tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-01
 ---
 
 # MCP 되묻기 (Elicitation)
@@ -49,3 +49,12 @@ updated: 2026-11-27
 ## References
 
 - [[tech-bridge-chase-ai-mcp-2-0-biggest-upgrade]]
+
+## 2026-12-01 — 원격 스킬의 안전장치 목록 안에서 ([[tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]])
+
+[[rob-shocks|Rob Shocks]]의 영상을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 발췌 자리 여섯 곳 약 2분 4초 — 영상의 24%가 무캡션. 원본 영상 · Anthropic 글 · 문서는 미열람).
+
+- 한 줄 소개: *"오래 걸리는 일을 맡기는 태스크, 작업 도중 사용자에게 확인을 받는 엘리시테이션, 그리고 곧 나올 파일 업로드."*(00:55~01:01)[=Tasks · Elicitation · File Uploads] — 이 편에서 되묻기는 *작업 도중 사용자에게 확인을 받는* 기능이다.
+- 장치로서: *"장치는 있습니다. 릴리스 스테이션으로 위험한 작업 전에 확인을 받고 깃허브는 저장소를 지우기 전에 이름을 직접 입력하게 합니다."*(07:01~07:07) ⚠️ ***릴리스 스테이션* 은 판독하지 못했다.** 앞의 *엘리시테이션*(00:57~00:59)과 같은 낱말로 보이고 뒤따르는 GitHub 사례가 위 *사례* 절과 같지만, 영어 더빙도 *Release stations* 라고 읽어 대조할 근거가 없다.
+
+이 편에서 되묻기가 놓인 자리가 다르다. 위 본문에서는 *모델이 위험한 도구를 부를 때* 의 장치였고, 여기서는 **서버가 보낸 스킬(지시)을 믿어도 되는가** 라는 걱정에 대한 장치 넷(되묻기 · 훅 · 관리자 승인 · 버전 허용 물음) 가운데 하나로 불린다. ⚠️ 되묻기를 붙일지는 서버 제공자가 정한다는 위 *유보* 가 여기서 더 무겁다 — 지시를 보내는 쪽과 되물을지 정하는 쪽이 같은 서버다(위키의 메모, 소스는 다루지 않는다). → [[mcp-skill-distribution]]

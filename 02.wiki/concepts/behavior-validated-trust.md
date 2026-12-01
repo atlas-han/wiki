@@ -4,11 +4,11 @@ type: concept
 category: framing
 tags: [testing, trust, evidence, observability, authorship]
 aliases: [행동 검증, 작성자 신뢰, evidence not authorship]
-related: [decision-quality, executable-standards, agent-action-record, generator-evaluator-pattern, cloud-agent-delegation, trusted-throughput, verifiable-goals, named-human-accountability, agent-change-evidence, shadow-traffic-verification]
+related: [decision-quality, executable-standards, agent-action-record, generator-evaluator-pattern, cloud-agent-delegation, trusted-throughput, verifiable-goals, named-human-accountability, agent-change-evidence, shadow-traffic-verification, model-proof-tests]
 first-seen: tech-bridge-ai-era-code-quality
-sources: [tech-bridge-ai-era-code-quality, tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-company-brain-security, tech-bridge-lauren-tan-trusting-agents, tech-bridge-shift-left-security-ai-code, tech-bridge-legacy-code-modernization-ai, tech-bridge-prompt-to-production, tech-bridge-context-engineering-four-failure-modes, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code]
+sources: [tech-bridge-ai-era-code-quality, tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-company-brain-security, tech-bridge-lauren-tan-trusting-agents, tech-bridge-shift-left-security-ai-code, tech-bridge-legacy-code-modernization-ai, tech-bridge-prompt-to-production, tech-bridge-context-engineering-four-failure-modes, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]
 created: 2026-09-09
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 # 행동 검증 기반 신뢰
@@ -131,3 +131,14 @@ updated: 2026-11-28
 - 믿음은 단계로 쌓았다: *"조금 느려도 응답이 아예 없는 것보다는 낫다는 판단이었습니다. 충분히 믿게 된 뒤에야 앞문을 뜯어냈습니다."*(03:55~04:00)
 
 ⚠️ 확인된 행동의 범위가 좁다(추론 앞 처리 · 토큰 수). 그 밖의 동작은 컴파일러 검사와 일부 사람 리뷰에 기댄 것으로 읽히나 캡션이 그렇게 말하지는 않는다. → [[shadow-traffic-verification]]
+
+## 2026-12-01 — 읽을 수 없는 양일 때: 근거는 에이전트보다 먼저 있던 테스트 ([[tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]])
+
+한국어 해설(내레이션 전달, 본인 원음 인용 0 — 발표 원음 일곱 곳(약 3분 47초 — 영상의 32%)이 무캡션, 원본 발표 `TvsF67C2F54` 미열람).
+
+- 물음: *"사람이 다 읽지도 못하는 코드를 무엇을 믿고 배포했을까요?"*(00:21~00:22)
+- 답: *"에이전트보다 먼저 있던 테스트, 세 가지 실행의 같은 결과, 그리고 매 시간 재는 숫자였습니다."*(11:36~11:40)
+- 조건: *"모두 이 프로젝트보다 먼저 있던 테스트입니다. 에이전트가 손댈 수 없었다는 뜻입니다."*(03:56~04:00)
+- 한계: *"그래도 슬롭과 느린 빌드는 테스트가 아니라 그가 직접 보고 잡았습니다."*(11:42~11:44)
+
+이 페이지 틀의 **가장 큰 규모 사례** 다(더한 줄 1,474만 · 에이전트 28,547개 — 내레이션 전달). 더해지는 조건이 하나 있다 — 확인된 행동이 근거가 되려면 그 확인이 **만든 쪽에게서 독립** 이어야 한다. 그리고 범위가 그어진다: 행동의 같음은 테스트로, 설계의 질과 빌드 시간은 사람의 눈과 매시간 측정으로. 위 2026-11-28 절(두 시스템의 결과 비교)과 같은 꼴이다 → [[model-proof-tests]] · [[shadow-traffic-verification]].

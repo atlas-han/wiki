@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [testing, coding-agents, verification, test-quality, mocking, ci]
 aliases: [동어반복 테스트, tautological tests, 거짓말하는 테스트, checks can lie, 실패할 수 없는 테스트, tests that cannot fail]
-related: [deep-modules, test-harness-vs-test-authoring, mergeability-gap, automated-code-review, verification-bottleneck, reward-hacking, hard-vs-soft-enforcement, verifiable-goals, agent-friction-multiplier]
+related: [deep-modules, test-harness-vs-test-authoring, mergeability-gap, automated-code-review, verification-bottleneck, reward-hacking, hard-vs-soft-enforcement, verifiable-goals, agent-friction-multiplier, model-proof-tests]
 first-seen: tech-bridge-pocock-pr-bottleneck
-sources: [tech-bridge-pocock-pr-bottleneck, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-emily-bache-exact-coding-tdd, tech-bridge-theo-coding-is-gardening, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages]
+sources: [tech-bridge-pocock-pr-bottleneck, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-emily-bache-exact-coding-tdd, tech-bridge-theo-coding-is-gardening, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]
 created: 2026-10-09
-updated: 2026-11-24
+updated: 2026-12-01
 ---
 
 # 구조 민감 테스트
@@ -77,3 +77,13 @@ updated: 2026-11-24
 - 처방은 이 페이지와 같다 — 좁은 입구로만 테스트한다: *"테스트는 그 입구로 말합니다."*(10:21) → [[deep-modules]]
 
 이 페이지 표의 **동어반복 테스트**(상수 `X_POST_CHARACTER_LIMIT = 280` 을 다시 단언)와 같은 예로 보인다 — 원 발표의 280이 이 해설에서는 240으로 전해진다(어느 쪽이 대담의 말인지는 원음 무캡션이라 알 수 없다). 새 논거는 없다.
+
+## 2026-12-01 — 소스를 직접 불러오는 테스트는 재작성을 막는다 · 심어 둔 결함 31개 ([[tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]])
+
+한국어 해설(내레이션 전달, 본인 원음 인용 0 — 발표 원음 일곱 곳(약 3분 47초 — 영상의 32%)이 무캡션, 원본 발표 `TvsF67C2F54` 미열람).
+
+- **밖에서 보는 테스트**: *"번의 테스트는 번을 밖에서 실행하고 결과만 봅니다. 그래서 지그 버전에도, 러스트 버전에도 같은 테스트를 그대로 돌렸습니다."*(01:34~01:40)
+- **안을 보는 테스트**: *"클라우드 코드의 테스트는 다릅니다. 소스 코드를 직접 불러와서 러스트로 옮기면 테스트부터 다시 써야 합니다."*(01:44~01:48)[=Claude Code]
+- **테스트를 테스트한다**: *"그래서 테스트를 테스트했습니다. 컴파일러가 틀리게 처리하는 프로그램 서른 한 개를 일부러 넣었습니다."*(08:16~08:20) *"포저가 찾아낸 건 테스트 러너와 함께 돌리면 열 두 개, 프로그램만 돌리면 스물 일곱 개였습니다."*(08:22~08:25)[=퍼저가]
+
+구조에 묶인 테스트의 값이 여기서는 *초록 CI가 거짓말한다* 가 아니라 **언어를 바꿀 수 없다** 로 치러진다. 뒤의 것은 위 2026-11-07 절의 mutation score와 같은 생각이다 — 결함을 일부러 넣어 테스트 장치가 얼마나 잡는지 잰다(화자가 *mutation testing* 이라는 말을 썼는지는 캡션에 없다) → [[model-proof-tests]].

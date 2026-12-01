@@ -5,9 +5,9 @@ category: technique
 tags: [agent-safety, attack, llm-security]
 related: [agentic-misbehavior, transcript-classifier, agent-harness-design, agent-skills, sweeper-agent, company-brain, lethal-trifecta, confused-deputy-attack, system-1-model, token-economizer]
 first-seen: anthropic-claude-code-auto-mode
-sources: [anthropic-claude-code-auto-mode, anthropic-managed-agents, tech-bridge-flutter-ai-workflow, tech-bridge-agent-to-agent-as-search, tech-bridge-build-time-vs-runtime-tools, tech-bridge-death-of-code-review, tech-bridge-jev-calibrated-decisions, tech-bridge-runlayer-self-improving-skills-mcp, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-annie-wang-harness-four-designs, tech-bridge-ai-labs-token-economizer]
+sources: [anthropic-claude-code-auto-mode, anthropic-managed-agents, tech-bridge-flutter-ai-workflow, tech-bridge-agent-to-agent-as-search, tech-bridge-build-time-vs-runtime-tools, tech-bridge-death-of-code-review, tech-bridge-jev-calibrated-decisions, tech-bridge-runlayer-self-improving-skills-mcp, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-annie-wang-harness-four-designs, tech-bridge-ai-labs-token-economizer, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]
 created: 2026-05-25
-updated: 2026-11-04
+updated: 2026-12-01
 ---
 
 # Prompt Injection
@@ -125,3 +125,18 @@ updated: 2026-11-04
 - **이 벡터의 특징**은 입력 한 번이 아니라 **요약 단계를 거쳐 사실로 승격**되어 세션마다 다시 들어간다는 점이다(위키의 읽기). [[agent-memory]]의 *자기 메모가 오염원이 된다* 와 같은 모양이다.
 - **통제는 기본값 하나다** — 기본 꺼짐, *"That's why Microsoft leaves the choice to you."*(06:05~06:07) 발표자는 *"But for your own projects, you should turn it on"*(06:07~06:09)이라고 선을 긋는다.
 - ⚠️ 자기 프로젝트의 명령도 외부 내용을 출력할 수 있는데 이 경우는 말하지 않는다. 사실에 대한 사람 승인 단계도, 몇 세션의 확인이 인젝션을 걸러 주는지도 발화되지 않았다. 발표자가 고친 수정판은 지난 세션 기록을 한꺼번에 읽는데, 이것이 표면을 넓히는지도 다루지 않는다. → [[run-trace-skill-distillation]] · [[lethal-trifecta]]
+
+## 2026-12-01 — 신뢰한 서버가 지시를 보낸다: 변경 기록이 없는 통로 ([[tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]])
+
+[[rob-shocks|Rob Shocks]]의 영상을 따라가는 한국어 해설(내레이션 전달, 본인 원음 인용 0 — 발췌 자리 여섯 곳 약 2분 4초 — 영상의 24%가 무캡션. 원본 영상 · Anthropic 글 · 문서는 미열람).
+
+Skills over MCP는 [[model-context-protocol|MCP]] 서버가 도구와 함께 스킬(사용법)을 보내게 한다. 해설은 그 뒷면을 이렇게 적는다.
+
+- *"원격 서버가 이제 내 AI가 따를 지시를 보냅니다."*(06:52~06:54)
+- *"회사 쪽에서 지시를 받아도 내 저장소에는 확인할 변경 기록이 남지 않습니다."*(06:54~06:58)
+- *"셋째는 관리자. 롭은 여기서만큼은 건강한 의심이 필요하다고 말합니다."*(06:47~06:50)
+- *"편한 만큼 누가 언제 그 지시를 바꾸는지도 봐야 합니다."*(08:18~08:19)
+
+위 벡터들은 *읽은 내용* 이 지시로 둔갑하는 경우였다. 이것은 **지시로 받기로 한 통로** 가 원격에서 바뀌는 경우다 — 주입이라기보다 공급 쪽의 문제이고, 소스는 *prompt injection* 이라는 말을 쓰지 않는다(이 페이지에 붙인 것은 위키의 판단이다). 해설이 든 장치: 위험한 작업 전의 확인([[mcp-elicitation]], ASR 판독 추정) · *"클라우드 코드에는 스킬의 셸 명령을 불러오는 순간 거부할 su 있는 후기가 생겼고 관리자는 서버를 한 번에 승인할 수 있습니다."*(07:09~07:14)[=Claude Code · 거부할 수 있는 훅] · *"클라우드 코드 문서를 보면 자동 모드가 아닐 때는 서버 스킬을 처음 쓸 때 이 버전을 허용할지 묻고 서버가 스킬을 바꾸면 다시 묻습니다."*(07:15~07:22)[=Claude Code 문서]
+
+⚠️ 자동 모드에서 버전 허용 물음이 어떻게 되는지는 발화되지 않았다. ⚠️ *"앞으로는 더 많은 검사가 필요할 거라고요. 그가 겪은 일 때문입니다."*(07:25~07:26) — 그 일(07:30~07:47)은 무캡션이라 사례가 없다. → [[mcp-skill-distribution]]

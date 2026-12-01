@@ -5,9 +5,9 @@ category: pattern
 tags: [delegation, abstraction, slack-agent, claude-code, trust]
 related: [harness-pruning, dynamic-workflows, persistent-agent-teams, token-roles, intent-alignment, openai-astra, flaky-tests, software-factory]
 first-seen: tech-bridge-claude-code-team-workflow
-sources: [tech-bridge-claude-code-team-workflow, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-one-designer-plus-ai, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-knowledge-agents-not-coding-agents, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-codex-agents-that-dont-quit, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-walden-yan-cognition-no-laptop-development]
+sources: [tech-bridge-claude-code-team-workflow, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-one-designer-plus-ai, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-knowledge-agents-not-coding-agents, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-codex-agents-that-dont-quit, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-walden-yan-cognition-no-laptop-development, tech-bridge-simon-willison-coding-solved-why-harder]
 created: 2026-09-05
-updated: 2026-11-22
+updated: 2026-12-01
 ---
 
 # Goal-Level Delegation
@@ -149,3 +149,14 @@ Karpathy 해설(⚠️ 2차 전달). 목표 수준 위임의 가장 짧은 형�
 - 제품화: [[devin-bots|Devin Bots]] 출시 글의 구분 — *"일감은 바꿀 내용을 말하고 책임은 결과를 말한다고 적었습니다."*(09:21~09:23)
 
 이 페이지의 정의(목표를 통째로 맡기고 보고 시점을 에이전트가 정한다)에 **기간이 없는 목표** 가 더해진다 — 끝나는 과제가 아니라 계속 지켜야 하는 수치 · 상태다. 사흘 전 [[grokbot|Grok Bot]] 팀의 *작업 → 목표 → 일자리* ([[tech-bridge-grok-bot-team-lightcone-ai-coworkers]])와 같은 사다리다. ⚠️ *감시를 없앤 자리를 산출물 검증이 메운다* 는 이 페이지의 조건에 대해 발표가 내놓은 것은 스크린샷 테스트 2,800여 개와 녹화 영상이고, Vera Rubin 사례에서는 *"잘 먹힌 방법은 사람 엔지니어가 마지막에 확인했습니다."*(06:48~06:50) 숫자 하나를 미는 에이전트가 재지 않는 것을 버리는 문제([[reward-hacking]] — 어제의 *시작 시간 100% 단축*)는 발표에 나오지 않는다.
+
+## 2026-12-01 — Simon Willison: 목표를 정해 주고 도구를 쥐여 주면 닿을 때까지 돈다 ([[tech-bridge-simon-willison-coding-solved-why-harder]])
+
+한국어 해설(내레이션 전달, 대담 원음의 글자는 캡션에 0 — 원음 자리 세 곳은 한국어 번역 투 캡션으로만 남았고 나머지 발췌 자리 열세 곳 약 5분 25초 — 영상의 45%가 무캡션).
+
+- 루프: *"개발자의 하루는 루프입니다. 만들 것을 정하고 만들고 테스트하고 고칩니다."*(01:19~01:23) *"이 루프를 이제 AI가 몇 시간이고 지치지 않고 돌립니다."*(01:23~01:25)
+- **목표 + 도구**: *"그래서 목표를 정해주고 도구만 쥐어주면 AI는 거기 닿을 때까지 돕습니다."*(01:27~01:31) ⚠️ *돕습니다* 는 *돕니다* 로 읽힐 만하다(판독 미정).
+- 재미를 목표로: *"사이먼이 넣은 프롬프트는 이 한 줄이 전부였습니다. 이거 재미없어. 재밌게 만들어."*(05:00~05:04) *"목표는 재미, 도구는 플레이 테스트. 아까 그 루프가 그대로 돈 겁니다."*(05:05~05:07) ⚠️ 그 사이 무엇이 벌어졌는지(04:01~05:00)는 무캡션.
+- 경계: *"스펙을 받아 코드로 옮기는 일. 정해진 목표가 있는 AI가 가장 잘하는 루프입니다."*(09:56~09:59) *"하지만 무엇을 바꾸고 싶은지, 왜 바꾸고 싶은지는 스스로 정하지 않습니다."*(11:27~11:30)
+
+목표가 *재미* 처럼 검증하기 어려운 것이어도 도구(플레이 테스트)가 있으면 루프가 돈다는 사례이고, 동시에 **목표가 이미 정해진 일이 가장 먼저 넘어간다** 는 경고다 — 위임의 반대편에 남는 것은 목표를 정하는 일이다.

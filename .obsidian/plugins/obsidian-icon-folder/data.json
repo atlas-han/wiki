@@ -1398,5 +1398,15 @@
   "01.raw/articles/2026-11-29_AI 시대의 병목은 토큰이 아니라 야망이다 Thariq Shihipar.md": "LiNewspaper",
   "02.wiki/sources/tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens.md": "LiVideo",
   "02.wiki/entities/latent-space.md": "LiBuilding",
-  "02.wiki/concepts/factory-and-renaissance.md": "LiLayers"
+  "02.wiki/concepts/factory-and-renaissance.md": "LiLayers",
+  "01.raw/articles/2026-11-30_사람이 다 읽을 수 없는 AI 코드, 무엇으로 믿을까 Jarred Sumner.md": "LiNewspaper",
+  "01.raw/articles/2026-11-30_MCP 서버가 도구와 사용법을 함께 보내는 시대 Rob Shocks.md": "LiNewspaper",
+  "01.raw/articles/2026-11-30_코드는 AI가 다 쓰는데, 개발자는 왜 더 힘들어졌나 Simon Willison.md": "LiNewspaper",
+  "02.wiki/sources/tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code.md": "LiVideo",
+  "02.wiki/sources/tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to.md": "LiVideo",
+  "02.wiki/sources/tech-bridge-simon-willison-coding-solved-why-harder.md": "LiVideo",
+  "02.wiki/concepts/model-proof-tests.md": "LiShieldCheck",
+  "02.wiki/concepts/connector-skill-plugin-layers.md": "LiLayers",
+  "02.wiki/concepts/ai-mania.md": "LiFlame",
+  "02.wiki/concepts/deep-blue-feeling.md": "LiCloudRain"
 }

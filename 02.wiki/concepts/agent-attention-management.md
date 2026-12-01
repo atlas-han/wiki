@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [human-attention, multi-agent, orchestration-ui, supervision, burnout, visibility, game-design, accessibility]
 aliases: [주의 관리, 사람 주의가 병목, we are the bottleneck, raise the ceiling lower the floor, 천장 높이기 바닥 낮추기, 게임식 에이전트 감독]
-related: [verification-bottleneck, agent-manager-analogy, orchestras-not-factories, steering-altitude, agent-visual-qa, multiplayer-agent-context, software-factory, loop-is-the-product, capability-discovery-burden, minimizing-reader-load, persistent-agent-teams, goal-level-delegation, manager-bot-coding-agent-split, workshop-before-factory]
+related: [verification-bottleneck, agent-manager-analogy, orchestras-not-factories, steering-altitude, agent-visual-qa, multiplayer-agent-context, software-factory, loop-is-the-product, capability-discovery-burden, minimizing-reader-load, persistent-agent-teams, goal-level-delegation, manager-bot-coding-agent-split, workshop-before-factory, ai-mania]
 first-seen: tech-bridge-agentcraft-strategy-game
-sources: [tech-bridge-agentcraft-strategy-game, tech-bridge-lee-robinson-always-on-agents, tech-bridge-claude-duet-proactive-assistant, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-mehul-mohan-herdr-app-vs-cmux, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-garry-tan-agents-two-years, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-steve-yegge-software-factories-trash-mountain]
+sources: [tech-bridge-agentcraft-strategy-game, tech-bridge-lee-robinson-always-on-agents, tech-bridge-claude-duet-proactive-assistant, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-mehul-mohan-herdr-app-vs-cmux, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-garry-tan-agents-two-years, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-simon-willison-coding-solved-why-harder]
 created: 2026-10-09
-updated: 2026-11-27
+updated: 2026-12-01
 ---
 
 # 에이전트 주의 관리 (Agent Attention Management)
@@ -122,3 +122,13 @@ updated: 2026-11-27
 - 결론: *"그러니 사람은 여전히 많이 필요하다."*(11:31)(마지막 슬라이드, 내레이션이 옮김)
 
 위 11-26 절(Ronacher — 프롬프트는 평평하고 에이전트 시간만 뛴다)과 같은 주에 같은 행사에서 나왔다. 그쪽은 한 사람의 시계열이고 이쪽은 공장 **바깥** 사람들(고객 · 거래처)의 반응이다 — 병목이 운영자를 지나 수요 쪽까지 간 사례로 적어 둔다. ⚠️ 일화이고 60년의 환산 근거는 없다.
+
+## 2026-12-01 — Simon Willison: 여섯 프로젝트를 동시에 — 버겁지만 끼어들어도 괜찮다 ([[tech-bridge-simon-willison-coding-solved-why-harder]])
+
+한국어 해설(내레이션 전달, 대담 원음의 글자는 캡션에 0 — 원음 자리 세 곳은 한국어 번역 투 캡션으로만 남았고 나머지 발췌 자리 열세 곳 약 5분 25초 — 영상의 45%가 무캡션).
+
+- *"그 일요일 그는 프로젝트 여섯 개를 동시에 돌리고 있었습니다."*(08:13~08:15) *"하나가 끝나면 그쪽으로 넘어가고 또 다음으로."*(08:17~08:19) *"지적으로 엄청나게 버거운 일입니다."*(08:20)
+- 반대쪽 관찰: *"이제 맥락은 에이전트가 들고 있으니 언제 끼어들어도 괜찮다고 합니다."*(08:26~08:28)
+- 멈추지 못함: *"그가 엑스에 쓴 정의는 이렇습니다. 필요하지도 않은 걸 만들다가 휩쓸리고 에이전트가 아무 일도 안 하고 있으면 불안해지는 상태."*(02:38~02:44) → [[ai-mania]]
+
+사람의 주의가 병목이라는 이 페이지의 전제에 **주의를 스스로 과하게 쓰게 되는 끌림** 이 더해진다 — 에이전트가 쉬고 있으면 불안하다는 것. 이 소스는 인터페이스나 처방을 말하지 않는다.

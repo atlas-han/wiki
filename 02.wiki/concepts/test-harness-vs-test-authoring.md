@@ -4,11 +4,11 @@ type: concept
 category: framing
 tags: [testing, fuzzing, verification, coding-agents, quality]
 aliases: [퍼징 하네스, 올바른 테스트를 고르는 일]
-related: [verification-bottleneck, agent-verification-skill, verification-cost-asymmetry, generator-evaluator-pattern, decision-quality, structure-sensitive-tests]
+related: [verification-bottleneck, agent-verification-skill, verification-cost-asymmetry, generator-evaluator-pattern, decision-quality, structure-sensitive-tests, model-proof-tests]
 first-seen: tech-bridge-ambitious-software-agent-era
-sources: [tech-bridge-ambitious-software-agent-era, tech-bridge-death-of-code-review, tech-bridge-pocock-pr-bottleneck, tech-bridge-kent-beck-craft-augmented-development]
+sources: [tech-bridge-ambitious-software-agent-era, tech-bridge-death-of-code-review, tech-bridge-pocock-pr-bottleneck, tech-bridge-kent-beck-craft-augmented-development, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]
 created: 2026-09-14
-updated: 2026-10-09
+updated: 2026-12-01
 ---
 
 # 테스트 작성과 테스트 하네스 구축의 분리
@@ -68,3 +68,14 @@ updated: 2026-10-09
 ## 왜 올바른 테스트를 못 고르는가 — 구조에 붙는다 (2026-10-09 · [[tech-bridge-pocock-pr-bottleneck]])
 
 이 페이지의 ❌ 칸(*"생성자를 주면 생성자를 테스트"*)에 [[matt-pocock|Matt Pocock]]이 사례와 진단을 붙인다 — 동어반복 테스트(*"Opus 5 got addicted to these"* 05:27~05:29), 소스 파일을 읽어 순서를 검사하는 테스트, mock 때문에 실패할 수 없는 테스트. 진단: *"The AI isn't trying to write bad tests here. It's just taking our instructions and writing tests that are too tied into the structure instead of actually executing code."*(08:00~08:12) → [[structure-sensitive-tests]]. 처방은 리뷰가 아니라 설계 — [[deep-modules]]로 테스트를 인터페이스에 묶는다.
+
+## 2026-12-01 — 무엇을 테스트할지는 프로젝트 전에 정해져 있었다 ([[tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]])
+
+한국어 해설(내레이션 전달, 본인 원음 인용 0 — 발표 원음 일곱 곳(약 3분 47초 — 영상의 32%)이 무캡션, 원본 발표 `TvsF67C2F54` 미열람).
+
+- *"번 컴파일러는 테스트가 이미 있고 비교할 정답인 JIT도 있고 어떤 프로그램이든 퍼징할 수 있습니다."*(03:41~03:45)
+- *"모두 이 프로젝트보다 먼저 있던 테스트입니다. 에이전트가 손댈 수 없었다는 뜻입니다."*(03:56~04:00)
+- 장치 쪽: *"그래서 PR이 올라올 때마다 프로그램 18,454개를 이렇게 세 번씩 돌려 결과를 맞춰 봅니다."*(04:51~04:55) *"직접 만들었습니다. 프로그램 생성기 352개가 닷셋 동안 프로그램 4,900만 개를 만들어 돌렸습니다."*(04:57~05:01)[=닷새]
+- **장치를 재다**: *"그래서 테스트를 테스트했습니다. 컴파일러가 틀리게 처리하는 프로그램 서른 한 개를 일부러 넣었습니다."*(08:16~08:20) *"포저가 찾아낸 건 테스트 러너와 함께 돌리면 열 두 개, 프로그램만 돌리면 스물 일곱 개였습니다."*(08:22~08:25)[=퍼저가]
+
+이 페이지의 구분으로 읽으면, *무엇을 테스트할지* 는 프로젝트보다 먼저 있던 스위트와 기존 구현(JIT)이 이미 정해 두었고 에이전트가 한 일은 **장치** 쪽이다(퍼저 · 프로그램 생성기 · PR마다 세 번 실행). 위 2026-10-03 절의 Carlini C 컴파일러와 같은 종류의 과제(컴파일러)이고 같은 조건(정답이 따로 있다)이다. 새로운 것은 **장치가 얼마나 잡는지를 심어 둔 결함으로 잰다** 는 단계 — 같은 퍼저가 돌리는 방식에 따라 31개 중 12개와 27개로 갈렸다. ⚠️ 차이의 까닭은 캡션에 없다 → [[model-proof-tests]].

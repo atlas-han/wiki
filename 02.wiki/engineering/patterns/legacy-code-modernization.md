@@ -6,9 +6,9 @@ tags: [legacy, modernization, migration, architecture, cicd, technical-debt, age
 aliases: [레거시 현대화, 현대화의 세 축]
 related: [technical-debt, legacy-skills-gap, syntactically-correct-behaviorally-wrong, risk-proportional-human-review, greenfield-vs-brownfield-agent-risk, refactoring, ai-native-sdlc, shadow-traffic-verification]
 first-seen: tech-bridge-legacy-code-modernization-ai
-sources: [tech-bridge-legacy-code-modernization-ai, tech-bridge-sdd-enterprise-lessons, tech-bridge-sourcegraph-codebase-visibility, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code]
+sources: [tech-bridge-legacy-code-modernization-ai, tech-bridge-sdd-enterprise-lessons, tech-bridge-sourcegraph-codebase-visibility, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]
 created: 2026-09-18
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 # 레거시 코드 현대화
@@ -116,3 +116,13 @@ updated: 2026-11-28
 - 도중에 갈아엎기도 했다: *"프로젝트 중간에 처음부터 다시 하자는 결정은 이전엔 하기 힘든 일이었습니다. 구현이 빨라지니 감당할 만한 선택이 된 겁니다."*(06:16~06:22)
 
 ⚠️ Contradiction(범위 차이): 구현을 한 번에 옮긴 것은 이 페이지의 점진 원칙과 부딪히지만, **전환의 위험** 은 그림자 비교 · 폴백 앞문으로 점진적으로 걷어 냈다. 그리고 대상이 *아무도 이해하지 못하는* 오래된 시스템이 아니라 3년쯤 된 Python 모놀리스다. 미해소로 둔다. → [[shadow-traffic-verification]]
+
+## 2026-12-01 — 재작성의 가부를 가르는 것: 테스트가 밖에서 보느냐 ([[tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]])
+
+한국어 해설(내레이션 전달, 본인 원음 인용 0 — 발표 원음 일곱 곳(약 3분 47초 — 영상의 32%)이 무캡션, 원본 발표 `TvsF67C2F54` 미열람).
+
+- 옮길 수 있었던 쪽: *"번의 테스트는 번을 밖에서 실행하고 결과만 봅니다. 그래서 지그 버전에도, 러스트 버전에도 같은 테스트를 그대로 돌렸습니다."*(01:34~01:40) *"건너뛴 테스트도, 지운 테스트도 없었습니다."*(01:40~01:41)
+- 옮길 수 없었던 쪽: *"클라우드 코드의 테스트는 다릅니다. 소스 코드를 직접 불러와서 러스트로 옮기면 테스트부터 다시 써야 합니다."*(01:44~01:48)[=Claude Code]
+- 세 과제의 비교: *"세 가지를 비교했습니다. 러스트로 옮긴 번은 테스트가 이미 있었고 러스트로 옮긴 클로드 코드는 테스트부터 새로 써야 했습니다."*(03:33~03:39) *"번 컴파일러는 테스트가 이미 있고 비교할 정답인 JIT도 있고 어떤 프로그램이든 퍼징할 수 있습니다."*(03:41~03:45)
+
+**마이그레이션 전에 볼 것은 코드가 아니라 테스트의 꼴** 이라는 기준이 된다 — 테스트가 공개 동작만 보면 구현 언어를 바꿔도 같은 자로 잴 수 있고, 테스트가 소스를 직접 불러오면 자부터 다시 만들어야 한다. 그리고 다시 쓰는 일 자체에 대해서는: *"테스트가 있다고 처음부터 잘 된 건 아닙니다. 46일 동안 컴파일러는 다섯 번 바뀌었습니다."*(05:10~05:13) 교훈의 한 줄: *"테스트는 나쁜 설계를 잡지 못한다. 고쳐쓰기보다 다시 써라."*(10:48~10:52) → [[model-proof-tests]].
