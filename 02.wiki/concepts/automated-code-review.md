@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [code-review, verification, multi-pass, false-positives, human-on-the-loop, prompt-injection, review-harness, agents]
 aliases: [AI 코드 리뷰, 리뷰 하네스, review harness, 기본 의심 리뷰어]
-related: [verification-bottleneck, mergeability-gap, generator-evaluator-pattern, risk-proportional-human-review, named-human-accountability, prompt-injection, test-harness-vs-test-authoring, code-knowledge-graph, production-trace-eval-flywheel, harness-engineering, trusted-throughput, structure-sensitive-tests, deep-modules, agent-plus-program-analysis, review-model-inversion, model-temperament-routing, shadow-traffic-verification]
+related: [verification-bottleneck, mergeability-gap, generator-evaluator-pattern, risk-proportional-human-review, named-human-accountability, prompt-injection, test-harness-vs-test-authoring, code-knowledge-graph, production-trace-eval-flywheel, harness-engineering, trusted-throughput, structure-sensitive-tests, deep-modules, agent-plus-program-analysis, review-model-inversion, model-temperament-routing, shadow-traffic-verification, plausible-review-findings, watermelon-slicing-review, beats-human-default-switch]
 first-seen: tech-bridge-death-of-code-review
-sources: [tech-bridge-death-of-code-review, tech-bridge-pocock-pr-bottleneck, tech-bridge-rails-harness-engineering, tech-bridge-gitar-agentic-pr-validation, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-atlassian-build-your-own-sdlc, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code]
+sources: [tech-bridge-death-of-code-review, tech-bridge-pocock-pr-bottleneck, tech-bridge-rails-harness-engineering, tech-bridge-gitar-agentic-pr-validation, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-atlassian-build-your-own-sdlc, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-yk-sugi-google-ai-code-review-watermelon, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents]
 created: 2026-10-03
-updated: 2026-11-28
+updated: 2026-12-22
 ---
 
 # 자동 코드 리뷰
@@ -174,3 +174,31 @@ Voss가 업계 수준에서 *"리뷰 하네스를 지어라"* 로 끝냈다면, 
 - 큰 재작성에서는 리뷰 대신 결과 비교가 근거였다 — *"코드를 다 안 읽어도 됐던 건 결과를 비교하는 그림자 시스템을 사람이 먼저 만들었기 때문입니다."*(10:24~10:28) → [[shadow-traffic-verification]]
 
 ⚠️ 분류기 뒤에 모델 리뷰가 따로 도는지는 캡션에 없다. → [[risk-proportional-human-review]]
+
+## 2026-12-22 — 리뷰 지표를 지적 *수* 가 아니라 고칠 가치의 *비율* 로 ([[tech-bridge-theo-dont-use-gpt-6-2-for-code-review]])
+
+[[theo|Theo]]의 영상 해설. 한국어 해설(내레이션 + Theo의 영어 원음 발췌 일곱 곳, 무캡션 구간 없음. 원본 영상 `z2m8RI1upl4` 미열람).
+
+- 채점의 구멍(원음): *"Getting incorrect facts costs you a lot of points in these benches, but I'm not currently penalizing for getting too many facts."*(02:25~02:31) *"Did it find two times more value? Having used these models directly, I can promise you they didn't."*(02:52~02:57)
+- 맺음: *"AI 리뷰를 쓰고 있다면 지적을 몇 개 찾았는지보다 그중 몇 개가 정말 고칠 가치가 있었는지를 세어 보세요."*(08:28~08:33)
+
+위의 *사람 수락률 지표* 와 같은 방향이다 — 리뷰어를 지적 수로 평가하면 과잉이 1등이 된다. → [[plausible-review-findings]](신규)
+
+## 2026-12-22 — Google Cloud: 원샷 리뷰는 *채점*, 그 위에 대화형 리뷰를 ([[tech-bridge-yk-sugi-google-ai-code-review-watermelon]])
+
+[[yk-sugi|YK Sugi]]의 Google Cloud 공식 영상 해설. 한국어 해설(원본 영상의 영어 원음이 ko-orig에 그대로 잡힌 편 — 무캡션 0, 영어 인용은 원음 ASR 그대로).
+
+- 원샷: *"PR을 올리면 제미나이가 열린 PR을 하나하나 읽고 고칠 부분에 댓글을 답니다."*(01:58~02:02)[=Gemini] — *"I consider these systems to be essentially one-shot AI code review systems."*(02:13~02:20) *"And even though these one-shot AI code review systems are great, they're often not sufficient by themselves."*(02:20~02:28)
+- 한계(내레이션): *"내가 궁금한 걸 이어서 묻는 리뷰는 아닙니다."*(02:35~02:37)
+- 대화형: *"I want to understand this file better, fetch repo pie."*(03:03~03:05)[=fetch_repo.py 로 보인다] *"But how does it work exactly? How does it actually rank these different files? Can you explain concisely?"*(03:15~03:19) — *"자동 리뷰가 채점이라면 대화형 리뷰는 과외 선생님과 마주 앉는 겁니다."*(03:29~03:33)
+
+이 페이지의 자동 리뷰가 *지적을 내놓는 쪽* 이라면, 이 편은 그것을 첫 칼로 두고 **리뷰어의 이해** 를 목표로 하는 칼 다섯을 더 얹는다 → [[watermelon-slicing-review]]. ⚠️ Google 자사 도구 시연.
+
+## 2026-12-21 — 리뷰도, 머지 결정도 *fully automated* (Claude Code 팀 · [[tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 무캡션 없음 — 영어 인용은 en-orig의 원음 자리, ko-orig도 같은 영어를 잡았다. 화자 표시는 없어 문맥으로 정했다).
+
+- *"traditionally you have a second engineer that reviews the code before before it goes in. This is now fully automated."*(02:28~02:31) *"Then there's there's another piece around figuring out should that change go in after it's been reviewed This is now fully automated."*(02:34~02:39)
+- 리뷰 뒤의 검사들: 보안 · 개인정보 스캔을 각각 다른 Claude가 하고 또 다른 Claude가 승인한다(원음 *another quad* — Claude의 ASR). 해설: *"이 라인 어디에도 사람은 없었습니다."*(04:25~04:26)
+- 전환 기준: *"And so the bar for us is does this outperform what a human engineer would have done?"*(05:36~05:41) → [[beats-human-default-switch]](신규)
+- 이 페이지의 사례 대부분이 사람 리뷰어 옆의 도구였다면, 이 편은 사람이 빠진 판본이다. ⚠️ 본인 진술이고 오탐 · 누락 수치는 캡션에 없다.

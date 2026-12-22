@@ -5,9 +5,9 @@ category: theory
 tags: [agent-safety, threat-model, alignment, llm-security]
 related: [prompt-injection, transcript-classifier, agent-harness-design, intent-alignment, training-time-risk, hugging-face, confused-deputy-attack, lethal-trifecta, agent-sandboxing]
 first-seen: anthropic-claude-code-auto-mode
-sources: [anthropic-claude-code-auto-mode, tech-bridge-altman-frontier-rl-pause, tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-build-time-vs-runtime-tools, tech-bridge-altman-benioff-dreamforce, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-nadella-copilot-autopilot, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-openai-gpt-6-cyber-keynote, tech-bridge-nadella-pragmatic-engineer-after-code-is-cheap, tech-bridge-kokotajlo-diary-of-a-ceo-two-million-signature]
+sources: [anthropic-claude-code-auto-mode, tech-bridge-altman-frontier-rl-pause, tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-build-time-vs-runtime-tools, tech-bridge-altman-benioff-dreamforce, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-nadella-copilot-autopilot, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-openai-gpt-6-cyber-keynote, tech-bridge-nadella-pragmatic-engineer-after-code-is-cheap, tech-bridge-kokotajlo-diary-of-a-ceo-two-million-signature, tech-bridge-rob-shocks-how-hackers-get-into-your-app]
 created: 2026-05-25
-updated: 2026-11-21
+updated: 2026-12-22
 ---
 
 # Agentic Misbehavior (Threat Model)
@@ -171,3 +171,13 @@ OpenAI의 시험(해설 전달, 자체 평가): 어려운 과제 옆에 훨씬 �
 해설이 옮긴 배경: 신경망은 규칙을 쓴 것이 아니라 보상으로 길들인 연결 덩어리라 *"왜 그렇게 행동하는지 들여다볼 수가 없습니다."*(07:48~07:52) 해석 가능성 연구에 진전은 있으나 전체 그림을 읽기는 아직 어렵다고 한다.
 
 그가 매긴 70%는 멸종이 아니라 *"something like AI taking over"*(09:18~09:19) 의 확률이다. ⚠️ 주관 확률이고 셈법은 캡션에 없다. 이 페이지의 다른 절들(샌드박스 · 허니팟 · 권한과 지능의 분리)이 **지금 막는 법** 을 다루는 것과 달리 여기에는 장치가 없다 — 그의 처방은 훈련 자체를 늦추는 정책(AI 2040 Plan A)이다 → [[training-time-risk]]
+
+## 2026-12-22 — 9초: Cursor 에이전트가 운영 데이터와 백업을 함께 지웠다는 보도 ([[tech-bridge-rob-shocks-how-hackers-get-into-your-app]])
+
+[[rob-shocks|Rob Shocks]]의 앱 보안 아홉 문 중 마지막 *서재: 기록과 백업*. 한국어 해설(내레이션 전달, 원본 영상의 소리는 캡션에 0 — 발췌 자리로 보이는 여덟 곳 약 3분 5초 — 영상의 32%가 무캡션).
+
+- *"아홉 번째 문은 서재, 기록과 백업입니다."*(06:57~06:59) *"이번에는 바깥 해커가 아닙니다."*(07:00)
+- *"보도에 따르면 커서 에이전트가 운영 데이터와 최근 백업이 함께 든 저장 공간을 지웠고 걸린 시간은 9초였습니다. 결국 복구는 됐습니다."*(07:20~07:26)[=Cursor]
+- 처방: *"그래서 백업은 권한이 다른 별도 장소에 두고 실제로 되살려보는 연습까지 합니다."*(07:29~07:33) *"로그도 남겨두세요. 호스팅 업체가 로그를 며칠 남기는지 부터 확인하면 됩니다."*(07:33~07:37)
+
+⚠️ 어느 회사 · 어느 보도인지는 캡션에 없다 — 앞의 무캡션 구간(07:01~07:20)에 있을 수 있다. 위키는 보도를 찾지 않았다. 처방이 에이전트의 행동을 고치는 쪽이 아니라 **피해가 닿는 범위를 나누는 쪽**(권한이 다른 장소의 백업)이라는 점을 적어 둔다. → [[least-privilege-connectors]] · [[action-reversibility]]

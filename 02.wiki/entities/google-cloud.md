@@ -6,9 +6,9 @@ tags: [google, cloud, database, mcp, platform, security]
 aliases: [GCP, Google Cloud 데이터베이스]
 links:
   - https://cloud.google.com/
-sources: [tech-bridge-build-time-vs-runtime-tools, tech-bridge-lopopolo-agent-harness, tech-bridge-human-is-async-api]
+sources: [tech-bridge-build-time-vs-runtime-tools, tech-bridge-lopopolo-agent-harness, tech-bridge-human-is-async-api, tech-bridge-yk-sugi-google-ai-code-review-watermelon]
 created: 2026-09-11
-updated: 2026-10-10
+updated: 2026-12-22
 ---
 
 # Google Cloud
@@ -52,3 +52,13 @@ Google의 클라우드 플랫폼 조직. 이 위키에는 [[tech-bridge-build-ti
 ## ADK + Temporal — 외부 벤더의 통합 데모 (2026-10-10 · [[tech-bridge-human-is-async-api]])
 
 [[temporal|Temporal]] 직원의 데모에서 customer·fleet 에이전트가 **ADK** 위에서 돈다 — *"ADK is a um solution that Google is providing to help you orchestrate agents or multiple agents"*(01:03~01:11). 통합 방식: 모델을 *"temporal model class"* 로, 도구를 *"activity tool"* 로 감싸고 worker에 *"the Google ADK plugin"*(10:12~10:44); ADK 프레임워크 자체는 durable workflow 안에서 돈다(06:28~06:30). → [[durable-execution]] · [[human-as-async-api]]. ⚠️ Google이 아니라 **통합 벤더 쪽 진술**. `en`·ko 자막은 ADK를 **"80K"** 로(01:01~01:03), 06:29의 *ADK framework* 를 **"LangChain"** 으로 옮겼다.
+
+## 2026-12-22 — 공식 영상: AI가 만든 코드를 리뷰하는 여섯 단계 ([[tech-bridge-yk-sugi-google-ai-code-review-watermelon]])
+
+Google Cloud Tech 채널의 *How to review AI-generated code (6-Step Guide)*(`otF2zoef_b4`, 위키 미열람)의 한국어 해설, 화자 [[yk-sugi|YK Sugi]]. 한국어 해설(원본 영상의 영어 원음이 ko-orig에 그대로 잡힌 편 — 무캡션 0, 영어 인용은 원음 ASR 그대로).
+
+- *"구글 클라우드가 공식 영상에서 직접 내놓은 답은 수박 썰기입니다."*(00:09~00:12) → [[watermelon-slicing-review]]
+- 여섯 칼: 원샷 자동 리뷰(Gemini) · 대화형 리뷰([[antigravity|Antigravity]]) · TESTING.md · 구조 그림 · 영상 · 자동 화면 검사([[gemini-4|Gemini 4]] Hydrogen · Carbon) · PR 오디오.
+- 단서: *"구글 내부 앱 기준이고 결과는 달라질 수 있다는 단서가 붙어 있습니다."*(06:19~06:22)
+
+위의 데이터베이스 · MCP 쪽 소스에 **개발자 워크플로(코드 리뷰) 안내** 가 더해진다. 시연은 전부 Google 도구다.

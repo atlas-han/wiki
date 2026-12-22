@@ -5,9 +5,9 @@ category: technique
 tags: [model-routing, router, cost, reliability, fallback, prompt-caching, open-models, model-selection]
 related: [model-mixing-economics, software-factory, overspending-underusing-loop, token-roles, system-1-model, harness-engineering, true-cost-to-perfect-answer]
 first-seen: tech-bridge-factory-software-factory
-sources: [tech-bridge-factory-software-factory, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-gitar-agentic-pr-validation, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-atlassian-build-your-own-sdlc]
+sources: [tech-bridge-factory-software-factory, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-gitar-agentic-pr-validation, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-atlassian-build-your-own-sdlc, tech-bridge-mitchell-hashimoto-ghostty-creator-new-terminal-rex, tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app, tech-bridge-uber-cto-ai-adoption-mandate-failed]
 created: 2026-10-02
-updated: 2026-10-17
+updated: 2026-12-22
 ---
 
 # 자동 모델 라우팅 (Automatic Model Routing)
@@ -91,3 +91,25 @@ updated: 2026-10-17
 ## 아직 없음 — 사람이 하네스·스킬 단위로 고른다 (2026-10-17 · [[tech-bridge-atlassian-build-your-own-sdlc]])
 
 [[atlassian|Atlassian]] Jira coding agent: *"We currently don't have anything out uh that would do be doing like doing smart routing. That is something that we're working on with uh in in autodev"*(31:49~31:58). 지금은 *"a model selection at the top level of the harness"* 이고, 스킬·서브에이전트별로 모델을 지정한다(32:52~33:05). 계획은 성공 지표를 보여 주고 *"make sure that that's a policy that you want to enforce or not"*(32:03~32:07)이다. 자동 라우터보다 **정책 쪽**에 가깝고, [[tech-bridge-tailscale-aperture-ai-without-lock-in|Tailscale 편]]과 같은 방향이다.
+
+## 2026-12-22 — 반대편: *내가 라우터입니다* (Mitchell Hashimoto, [[tech-bridge-mitchell-hashimoto-ghostty-creator-new-terminal-rex]])
+
+한국어 해설(내레이션 전달, 인터뷰 원음의 글자는 캡션에 0 — 발췌 자리 열 곳 약 4분 45초 — 영상의 47%가 무캡션).
+
+- *"어떤 모델에 맡길지도 그가 직접 정합니다."*(04:26~04:28) *"본인 말로는 내가 라우터입니다."*(04:29)
+- 나눔: *"깊게 생각하고 계획하는 일은 페이블이나 아스트라, 손이 많이 가는 구현과 쉬운 질문은 오퍼스나 솔."*(04:32~04:36)[=Fable · Astra · Opus · Sol] *"밤새 돌리는 조사에는 페이블을 훨씬 많이 씁니다."*(04:39~04:41)
+- 기준은 모델 단가가 아니라 **일의 성격**(계획 · 밤샘 조사 / 구현 · 쉬운 질문)이고, 두 회사의 위아래 등급을 짝으로 쓴다. 앞 절의 *아직 없음 — 사람이 하네스·스킬 단위로 고른다* 와 같은 쪽이지만, 여기서는 그것이 공백이 아니라 **본인이 고른 방식** 으로 나온다.
+
+⚠️ 모델 버전은 캡션에 없다. 한 사람의 선택을 내레이션이 옮긴 것이다.
+
+## 2026-12-16 — 버튼 색은 파인튜닝한 오픈 모델로, 애매하면 최고 모델로 (Lovable · [[tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app]])
+
+한국어 해설(내레이션 + 인터뷰 영어 원음 발췌 열 곳, 무캡션 없음 — 영어 인용은 en-orig의 원음 자리, ko-orig도 같은 영어를 잡았다).
+
+- *"we we have our own routing model where we'll uh look at the request that that you're sending us"*(06:42~06:45) *"if it's something simple like change the color of this button, there's no need for anyone."*(06:47~06:51) *"And so then we can go to a smaller model and we fine-tune Open source models, for example for, for this use case."*(06:55~06:59)
+- 까닭은 비용보다 먼저 속도: *"Um, and that is better for the user because it's faster."*(07:01~07:03)
+- 폴백: *"작은 모델로 충분한지 애매하면 그때는 제일 좋은 모델로 넘깁니다."*(07:04~07:06) ⚠️ 이 문장은 내레이션이고 원음 발췌에는 없다. 라우팅 모델의 크기 · 정확도는 캡션에 없다.
+
+## 2026-12-22 — Uber: 새 모델마다 코드 리뷰 시험을 치게 한다 ([[tech-bridge-uber-cto-ai-adoption-mandate-failed]])
+
+[[uber|Uber]] CTO 인터뷰의 해설(내레이션, 한국어 해설(내레이션 + 인터뷰 영어 원음 발췌 여덟 곳 약 3분 — 영상의 32%가 영어로 캡션에 잡힘, 무캡션 구간 없음. 원본 인터뷰 `H7RaHot-U7s` 미열람)): *"우버는 새 모델들이 나올 때마다 코드 검토 실력을 비교할 수 있도록 시험 문제를 마련했습니다."*(04:49~04:53) *"같은 문제를 주면 어떤 모델에 무슨 일을 맡길지 판단할 수 있죠."*(04:53~04:57) *"이렇게 일에 맞춰 모델을 고르는 걸 모델 라우팅이라고 합니다."*(04:57~05:01) 캐시와 읽을 양 조절을 더해 *"사용량은 계속 늘었는데 지출은 어느 정도 안정됐다고 해요."*(05:09~05:12) ⚠️ 이 대목은 원음이 아니라 내레이션이고, 시험의 구성 · 절약 액수는 캡션에 없다. 자동 라우터가 아니라 **모델 출시마다 사람이 다시 고르는** 판본으로 읽힌다.

@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [protocol, agent-tooling, interoperability, anthropic, open-standard]
 aliases: [MCP]
-related: [agent-harness-design, brain-hands-decoupling, agent-knowledge-sourcing, agent-skills, secure-tool-evolution, mcp-toolbox-for-databases, ai-data-exposure, mcp-skill-distribution, mcp-elicitation]
+related: [agent-harness-design, brain-hands-decoupling, agent-knowledge-sourcing, agent-skills, secure-tool-evolution, mcp-toolbox-for-databases, ai-data-exposure, mcp-skill-distribution, mcp-elicitation, silent-tool-choice, warehouse-as-agent-context]
 first-seen: anthropic-harness-design-long-running-apps
-sources: [anthropic-harness-design-long-running-apps, anthropic-managed-agents, tech-bridge-multimodal-commerce-agent, tech-bridge-agent-knowledge-four-ways, tech-bridge-cursor-legacy-refactoring, tech-bridge-build-time-vs-runtime-tools, tech-bridge-acp-universal-remote, tech-bridge-graft-code-knowledge-graph, tech-bridge-brockman-agi-era-defender-window, tech-bridge-agents-as-catalyst, tech-bridge-sdd-full-course, tech-bridge-ai-data-exposure-hidden-risk, tech-bridge-uber-debug-assist, tech-bridge-composio-dashboard-is-dead, tech-bridge-runlayer-self-improving-skills-mcp, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-annie-wang-harness-four-designs, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]
+sources: [anthropic-harness-design-long-running-apps, anthropic-managed-agents, tech-bridge-multimodal-commerce-agent, tech-bridge-agent-knowledge-four-ways, tech-bridge-cursor-legacy-refactoring, tech-bridge-build-time-vs-runtime-tools, tech-bridge-acp-universal-remote, tech-bridge-graft-code-knowledge-graph, tech-bridge-brockman-agi-era-defender-window, tech-bridge-agents-as-catalyst, tech-bridge-sdd-full-course, tech-bridge-ai-data-exposure-hidden-risk, tech-bridge-uber-debug-assist, tech-bridge-composio-dashboard-is-dead, tech-bridge-runlayer-self-improving-skills-mcp, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-annie-wang-harness-four-designs, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to, tech-bridge-utkarsh-shrivastava-netflix-tool-conflicts, tech-bridge-george-fraser-dont-connect-everything-warehouse-context]
 created: 2026-05-25
-updated: 2026-12-01
+updated: 2026-12-22
 ---
 
 # Model Context Protocol (MCP)
@@ -269,3 +269,24 @@ MCP는 [[brain-hands-decoupling]]의 *hands* 쪽 구체적 구현체. `execute(n
 - **플랫폼이 요구한다**: *"롭이 튼 얘가 구글 워크스페이스입니다."*(07:56~07:57)[=롭이 든 예가] *"내년 2월 1일부터 AI 에이전트는 레스트 API 대신 MCP를 쓰라고 요구합니다."*(07:59~08:02)[=REST API] *"레스트를 직접 부르는 에이전트는 막히는 건 아니지만 사용 한도가 기본 등급에 묶입니다."*(08:04~08:07)
 
 위 11-27 절이 *CLI 쪽에 있던 사람이 돌아서는 장면* 이었다면 이 절은 **불만이 옳았다고 인정한 뒤의 답** 이고, 새 자료는 마지막 줄이다 — 채택이 사용자의 선택이 아니라 플랫폼의 사용 한도로 밀린다. → [[standards-as-market-makers]] ⚠️ Google Workspace의 정책은 내레이션 발화 그대로이고(*내년 2월 1일* = 2027-02-01로 읽힌다) 설명란의 안내 문서를 위키는 열지 않았다.
+
+## 2026-12-22 — Netflix: 기존 API 위에 MCP 한 층, 그리고 *스위치만 켜면* 생기는 모호함 ([[tech-bridge-utkarsh-shrivastava-netflix-tool-conflicts]])
+
+한국어 해설(내레이션 전달, 발표 원음은 끝 문장 하나만 캡션에 있다 — 발췌 자리 다섯 곳 약 2분 31초 — 영상의 25%가 무캡션, 원본 발표 `CPFzXqnxIfk` 미열람).
+
+- *"지금은 데이터베이스 위에 MCP가 올라갑니다."*(01:13~01:15) *"그 위에서 에이전트 하나가 여러 부서의 데이터를 한꺼번에 읽습니다."*(01:20~01:21)
+- *"넷플릭스는 팀마다 MCP를 새로 만들게 하지도 않았습니다."*(01:24~01:25) *"기존 API 위 계층에 MCP를 하나 얹어 기본 커넥터로 한꺼번에 열었습니다."*(01:25~01:29)
+- 값: *"MCP 덕에 정보를 여는 값은 싸졌지만 누구 답이 기준인지는 정한 적이 없습니다."*(03:07~03:11)
+- 처방 하나: *"새 MCP 서버가 나가기 전에 기존 목록과 겹치는지 보는 검사를 CI에 넣습니다."*(09:37~09:41)
+
+연결이 싸진 것 자체가 새 문제를 만든다는 보고다 — 겹치는 커넥터가 둘 다 맞는 답을 가지면 에이전트는 하나를 말없이 고른다. → [[silent-tool-choice]]
+
+## 2026-12-22 — 원천 시스템마다 MCP를 꽂는 *안티패턴* : 탓할 것은 규약이 아니라 뒤에 붙은 도구 ([[tech-bridge-george-fraser-dont-connect-everything-warehouse-context]])
+
+[[fivetran|Fivetran]] CEO [[george-fraser|George Fraser]]의 발표를 따라가는 한국어 해설(내레이션 전달, 발표 원음 인용 0 — 발췌 자리 여섯 곳 약 2분 52초 — 영상의 25%가 무캡션. 원본 발표 `sMkeP2FQWbc` · Fivetran 문서는 미열람).
+
+- **안티패턴**: *"MCP는 AI의 외부 도구를 꽂는 연결 규격인데 AI 비서에 세일즈포스 MCP, 지라 MCP, 슬랙 MCP를 하나씩 꽂는 거죠."*(02:14~02:21) *"그는 이게 직관에 어긋나지만 잘 안 된다고 말합니다."*(02:26~02:28)
+- 까닭(캡션에 남은 둘): *"세일즈포스는 SOQL이라는 자기만의 SQL 방언을 쓰고 지라의 JQL은 방언 축에도 못 낀다고 그는 농담합니다."*(03:15~03:20) *"그리고 시스템이 다 따로라 서로 조인할 수가 없습니다."*(03:24~03:26) ⚠️ 첫 번째 까닭(02:33~03:11)은 무캡션.
+- **규약은 무죄**: *"그는 MCP 자체를 탓한 게 아니라고 짚습니다. MCP는 도구를 잇는 규약일 뿐이고 문제는 그 뒤에 붙은 도구들이었다는 겁니다."*(04:25~04:31) Fivetran 자신은 *"셋 다 같은 MCP 서버를 거쳐 같은 빅쿼리 웨어하우스에 붙습니다."*(04:16~04:18)[=BigQuery]
+
+[[mcp-toolbox-for-databases]]가 서버를 *가드레일의 자리* 로 본 것에 이어, 이 절은 서버 **뒤에 무엇을 둘지** 를 묻는다 — 답은 정리된 웨어하우스와 그 안의 지도다. → [[warehouse-as-agent-context]] ⚠️ 당사자(커넥터 회사)의 처방이다.

@@ -6,9 +6,9 @@ tags: [observability, opentelemetry, logging, youtube, content, devtools]
 aliases: [BetterStack, 베터 스택]
 links:
   - https://betterstack.com
-sources: [tech-bridge-better-stack-claude-code-agent-summary-cost]
+sources: [tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-better-stack-claude-sabotage-drama-timeout]
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-22
 ---
 
 # Better Stack
@@ -30,3 +30,11 @@ updated: 2026-11-03
 ## References
 
 - [[tech-bridge-better-stack-claude-code-agent-summary-cost]]
+
+## 2026-12-22 — 두 번째 원본: *The Claude sabotage drama is getting weird* ([[tech-bridge-better-stack-claude-sabotage-drama-timeout]])
+
+Tech Bridge 해설의 바탕 영상으로 설명란에 *Better Stack, "The Claude sabotage drama is getting weird"* (`ZzGKnMD-rTs`, 위키 미열람)가 적혀 있다. 이번에는 설명란이 Better Stack을 원본 채널로 **명시** 한다.
+
+- 진행자의 역할: 소문이 쉽게 믿긴 둘째 이유를 꼽고(무캡션 03:47~04:16), 머신러닝과 상관없는 과제로 **직접 웹 API 10번 시험** 을 했다(본문 07:10~07:43 무캡션 — 조건 · 숫자 미상). 내레이션: *"열 번 짜리 확인이라 연구라고 부르긴 어렵습니다."*(07:43~07:45)
+- 원음(두 트랙에 같은 영어로 잡힌 유일한 자리): *"Overall, I would say that the viral version of this story is more based on vibes about Anthropic and frustrations at their safeguards, and what's actually being tested here just proved that Claude works longer."*(08:42~08:51)
+- ⚠️ 진행자 이름은 이번에도 캡션 · 설명란에 없다(내레이션은 *원본 영상의 진행자*). → [[sandbagging]]

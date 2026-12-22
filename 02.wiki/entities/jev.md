@@ -6,9 +6,9 @@ tags: [typesafe, system-1-model, classifier, typed-output, structured-decisions,
 aliases: [Jev, 제브, Jev-as-a-judge]
 links:
   - https://typesafe.ai/
-sources: [tech-bridge-jev-agent-harness, tech-bridge-jev-calibrated-decisions, tech-bridge-altman-devday-dots, tech-bridge-pocock-pr-bottleneck, tech-bridge-goodbye-slop-state-machines, tech-bridge-just-in-time-ontology]
+sources: [tech-bridge-jev-agent-harness, tech-bridge-jev-calibrated-decisions, tech-bridge-altman-devday-dots, tech-bridge-pocock-pr-bottleneck, tech-bridge-goodbye-slop-state-machines, tech-bridge-just-in-time-ontology, tech-bridge-michelle-chen-cloudflare-neolab-system-1]
 created: 2026-09-26
-updated: 2026-10-18
+updated: 2026-12-22
 ---
 
 # Jev (TypeSafe AI)
@@ -125,3 +125,13 @@ updated: 2026-10-18
 - [[typesafe-ai]] · [[langchain]] · [[diogo-almeida]] · [[sam-altman]] · [[dan-shipper]] · [[matt-pocock]] · [[david-khourshid]]
 - 관련: [[system-1-model]] · [[model-mixing-economics]] · [[transcript-classifier]] · [[generator-evaluator-pattern]] · [[post-training-northstars]]
 - 외부: <https://typesafe.ai/>
+
+## 2026-12-22 — 다른 회사가 Jev를 *동풍* 으로 부르다 ([[tech-bridge-michelle-chen-cloudflare-neolab-system-1]])
+
+[[cloudflare|Cloudflare]] [[michelle-chen|Michelle Chen]]의 발표 해설에서 Jev가 **Cloudflare가 자기 모델을 만든 계기** 로 나온다. 한국어 해설(내레이션 전달, 발표 원음의 글자는 캡션에 0 — 발췌 자리 다섯 곳 약 1분 51초 — 영상의 20%가 무캡션). ⚠️ ASR은 *재비 · 잽*, 더빙은 *Xabi* 로 적고 설명란에는 이름이 없다 — TypeSafe · System 1 · 9월 공개가 겹쳐 Jev로 판독했다(위키의 판독).
+
+- *"그 바람은 2026년 9월에 불었습니다."*(02:24~02:26) *"타입세이프라는 회사가 재비라는 모델을 내놓으며 시스템 1 모델이라는 개념을 들고 나왔죠."*(02:27~02:31)
+- *"문제는 재비 공개되지 않은 모델이라는 점이었습니다. 클라우드 플레어가 자기 네트워크에 올려 돌릴 수 없었죠."*(03:59~04:03)
+- *"9월 15일에 잽이 나오고 4일 뒤에 첫 실험, 그리고 정말 할지 일주일 후 고민합니다."*(04:07~04:12) → 2주 남짓 뒤 [[clef|Clef]] 출시.
+
+⚠️ *9월 15일* 은 내레이션이 옮긴 Jev의 공개일이다. 위키의 Jev 첫 소스(2026-09-26 ingest)와 날짜를 대조하지 않았다. Jev가 **닫힌 모델** 이라는 점이 공개 가중치 대안이 생긴 직접 까닭으로 나온다.

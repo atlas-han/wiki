@@ -6,9 +6,9 @@ tags: [google, coding-agent, harness, ide, orchestration, subagents]
 aliases: [Antigravity, 안티그래비티, Antigravity Boost, "/boost", Antigravity CLI]
 links:
   - https://g.dev/cloud/antigravity-homepage
-sources: [tech-bridge-lopopolo-agent-harness, tech-bridge-flutter-ai-workflow, tech-bridge-build-time-vs-runtime-tools, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-theo-gemini-4-neon-capability-vs-coherency]
+sources: [tech-bridge-lopopolo-agent-harness, tech-bridge-flutter-ai-workflow, tech-bridge-build-time-vs-runtime-tools, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-ishaan-dey-judgement-is-the-last-job, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-yk-sugi-google-ai-code-review-watermelon, tech-bridge-owain-lewis-deleted-all-claude-code-skills]
 created: 2026-09-23
-updated: 2026-11-24
+updated: 2026-12-22
 ---
 
 # Google Antigravity
@@ -67,3 +67,41 @@ updated: 2026-11-24
 - 연결부 버그: Neon이 멈춘 것처럼 보였는데 *"대시보드는 이미 두 개 만들었는데 안티 그래비티 연결부에서 채팅이 안 보이고 있었다고요."*(04:36~04:41) 수정 PR은 *"36개 패키지 검사와 테스트 153개를 통과한 수정을 올렸습니다."*(05:18~05:20) ⚠️ 버그가 Antigravity 쪽인지 T3 Code의 연결 코드 쪽인지는 캡션으로 가릴 수 없다(PR은 T3 Code 저장소 일을 하던 중에 나왔다).
 - 스킬: 스킬 이름을 대충 부르자 실행하지 않고 멈췄다 — Theo는 모델 탓인지 Antigravity 탓인지 모르겠다고 했다.
 - 속도: *"구글 쪽에서 확인되는 건 안티그래비티에서 카본의 첫 응답이 1.5배 빨라졌다는 언급 정도입니다."*(02:27~02:30)
+
+## 2026-12-22 — 만드는 팀의 발표: 대기열을 걷어내고, 플러그인을 열고, 에이전트 매니저에서 뺐다 (Ishaan Dey, [[tech-bridge-ishaan-dey-judgement-is-the-last-job]])
+
+한국어 해설 + 발표 원음 영어 발췌 여덟 곳(두 트랙 일치, 무캡션 구간 없음). 원본 발표 `JNcLmpm7Gds` 미열람.
+
+- 위치: *"딥마인드가 최신 모델을 만들면 안티그래비티는 그 모델로 제품을 만듭니다."*(01:39~01:44) *"이 제품을 구글 직원 10만 명 넘게 매일 씁니다."*(01:44~01:45) ⚠️ 수치는 내레이션.
+- **대기열 제거**: *"그래서 줄 세우기를 걷어내고 사용자가 원하는 걸 바로 건넵니다."*(03:06~03:08) *"지금 할지 일꾼 에이전트들에게 나눠 맡길지는 에이전트가 정합니다."*(03:10~03:12) → [[capability-time-window]]
+- **확장**: *"그래서 안티그래비티는 사용자가 기능을 더 붙일 수 있게 열어뒀습니다."*(04:14~04:16) 원음: *"The agent swarm example I mentioned earlier actually started as a plugin through our extensibility system."*(04:38~04:42)
+- **에이전트 매니저에서 뺀 것**: *"에이전트가 지금 하는 일 가운데 뜻이 있는 것 하나만 보여줍니다."*(06:36~06:40) *"쓸모없을지도 모르는 글자 벽과 도구 호출 목록은 걷어냈습니다."*(06:40~06:43)
+
+바깥 사용자 쪽에서 본 앞선 절들과 달리 **만드는 팀의 설계 결정** 을 처음 전한다. 결정 셋 모두 *빼기* 쪽이다.
+
+## 2026-12-22 — 공용 규칙 파일(AGENTS.md)을 읽지 않아 멈춤 규칙이 닿지 않았다 ([[tech-bridge-theo-dont-use-gpt-6-2-for-code-review]])
+
+[[theo|Theo]]의 영상 해설. 한국어 해설(내레이션 + Theo의 영어 원음 발췌 일곱 곳, 무캡션 구간 없음. 원본 영상 `z2m8RI1upl4` 미열람).
+
+- 원래 일: *"원래는 안티 그래비티라는 도구에서 대화가 가끔 멈추는 문제를 고치는 아주 단순한 수정이었습니다."*(04:41~04:47)
+- 규칙: *"그런데 테오는 이 규칙을 에이전츠 MD 파일에 이미 적어둔 것 같다고 합니다. 문제는 안티그래비티가 공용 규칙 파일을 읽지 않아서 그 규칙이 제미나이에게 닿지 않았다는 거죠."*(07:43~07:52)
+
+⚠️ 해설의 서술이고 Antigravity의 규칙 파일 지원 여부를 위키는 확인하지 않았다(*적어둔 것 같다* 는 Theo 자신도 단정하지 않는다). → [[review-loop-termination]] · [[plausible-review-findings]]
+
+## 2026-12-22 — 대화형 PR 리뷰의 도구로 ([[tech-bridge-yk-sugi-google-ai-code-review-watermelon]])
+
+[[yk-sugi|YK Sugi]]의 Google Cloud 공식 영상 해설, 칼 2. 한국어 해설(원본 영상의 영어 원음이 ko-orig에 그대로 잡힌 편 — 무캡션 0, 영어 인용은 원음 ASR 그대로).
+
+- *"안티그래비티 같은 코딩 에이전트에게 PR 주소를 주고 이렇게 말합니다."*(02:45~02:48) *"지금 이 PR을 리뷰하는 중이에요. 파일마다 딱 한 문장으로 요약해 줄래요? 그러면 24개 파일이 한 줄씩 정리되어 돌아옵니다."*(02:49~02:55)
+- 이어 묻기: *"And then you can go as many rounds as you want to have a deeper understanding of the changes that you made or someone else has made."*(03:21~03:28)
+
+코드를 *쓰는* 에이전트가 아니라 남의 PR을 **이해하는 도구** 로 쓰는 사례다. → [[watermelon-slicing-review]]
+
+## 2026-12-22 — 옮겨 오며 스킬을 전부 지운 사용자 ([[tech-bridge-owain-lewis-deleted-all-claude-code-skills]])
+
+한국어 해설(내레이션 + 원음 발췌 네 곳 약 55초가 두 트랙에 영어로 잡힘, 무캡션 구간 없음).
+
+- 원음: *"I moved on to gravity recently and I decided just to remove all of my skills completely and start from fresh."*(00:03~00:07)[=Antigravity — 원음 ASR은 *gravity* 로만 잡았다]
+- *"이 사람은 안티 그래비티로 갈아타면서 예전 스킬을 그대로 옮겨가지 않았습니다."*(03:53~03:59)
+
+[[owain-lewis|Owain Lewis]](신규)의 경우다 → [[bare-model-baseline]](신규). ⚠️ 영상 제목은 *클로드 코드 스킬* 이라 두 도구의 관계는 캡션으로 정할 수 없다.

@@ -4,11 +4,11 @@ type: concept
 category: framing
 tags: [code-review, verification, throughput, bottleneck, agents]
 aliases: [병목은 검증으로 옮겨갔다, 코드 리뷰 병목]
-related: [mergeability-gap, automated-code-review, verification-cost-asymmetry, agent-verification-skill, behavior-validated-trust, trusted-throughput, agent-trust-curve, hard-vs-soft-enforcement, generator-evaluator-pattern, structure-sensitive-tests, agent-attention-management, agent-change-evidence, agent-plus-program-analysis, review-wip-limit, cross-model-prior-intersection, three-level-agent-review, greenfield-vs-brownfield-agent-risk, no-ai-slop-manifesto]
+related: [mergeability-gap, automated-code-review, verification-cost-asymmetry, agent-verification-skill, behavior-validated-trust, trusted-throughput, agent-trust-curve, hard-vs-soft-enforcement, generator-evaluator-pattern, structure-sensitive-tests, agent-attention-management, agent-change-evidence, agent-plus-program-analysis, review-wip-limit, cross-model-prior-intersection, three-level-agent-review, greenfield-vs-brownfield-agent-risk, no-ai-slop-manifesto, longest-wait-first]
 first-seen: tech-bridge-mousepower-measuring-agents
-sources: [tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-ambitious-software-agent-era, tech-bridge-pstack-third-party-review, tech-bridge-graft-code-knowledge-graph, tech-bridge-shift-left-security-ai-code, tech-bridge-death-of-code-review, tech-bridge-dx-ai-impact-trends, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-pocock-pr-bottleneck, tech-bridge-rails-harness-engineering, tech-bridge-sourcegraph-codebase-visibility, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-agentcraft-strategy-game, tech-bridge-prompt-to-production, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-gitar-agentic-pr-validation, tech-bridge-horthy-state-of-software-factory, tech-bridge-g2i-generation-cheap-evaluation-expensive, tech-bridge-atlassian-build-your-own-sdlc, tech-bridge-just-in-time-ontology, tech-bridge-three-level-agent-review, tech-bridge-top-1-percent-ai-habits, tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-laurie-voss-product-engineer, tech-bridge-anthropic-30k-merges-verification, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-nadella-pragmatic-engineer-after-code-is-cheap, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-dex-horthy-twelve-rules-no-slop-factory]
+sources: [tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-ambitious-software-agent-era, tech-bridge-pstack-third-party-review, tech-bridge-graft-code-knowledge-graph, tech-bridge-shift-left-security-ai-code, tech-bridge-death-of-code-review, tech-bridge-dx-ai-impact-trends, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-pocock-pr-bottleneck, tech-bridge-rails-harness-engineering, tech-bridge-sourcegraph-codebase-visibility, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-agentcraft-strategy-game, tech-bridge-prompt-to-production, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-gitar-agentic-pr-validation, tech-bridge-horthy-state-of-software-factory, tech-bridge-g2i-generation-cheap-evaluation-expensive, tech-bridge-atlassian-build-your-own-sdlc, tech-bridge-just-in-time-ontology, tech-bridge-three-level-agent-review, tech-bridge-top-1-percent-ai-habits, tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-laurie-voss-product-engineer, tech-bridge-anthropic-30k-merges-verification, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-nadella-pragmatic-engineer-after-code-is-cheap, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness, tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app, tech-bridge-anthropic-path-to-ai-native-sdlc-where-to-start, tech-bridge-uber-cto-ai-adoption-mandate-failed]
 created: 2026-09-13
-updated: 2026-11-26
+updated: 2026-12-22
 ---
 
 # 검증 병목
@@ -316,3 +316,36 @@ Voss가 인용한 철회(*"Please please read the code"*)의 당사자 [[dex-hor
 - 재는 것을 바꾸자는 제안: *"중요한 건 코드 줄수나 머지한 PR 수, 동시에 돌리는 에이전트 수가 아니라 무엇을 내보냈고 누가 쓰고 그게 어떻게 돕는가입니다."*(11:20~11:26)
 
 11-21 절(*검증은 과대평가됐다*)과 나란히 놓으면: 그쪽은 검증 산출물의 양을 신뢰의 근거로 삼는 것의 한계를, 이쪽은 검증을 밖에서 사 올 수 없다는 것을 말한다 — 둘 다 사람이 코드를 이해하고 있어야 한다는 데서 만난다(위키의 읽기). → [[review-wip-limit]]
+
+## 2026-12-07 — 확인하지 않는 에이전트와 *검증 지옥* (Yacine Mahdid · [[tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness]])
+
+한국어 해설(내레이션 전달, 원음은 끝머리 발췌 한 곳만 캡션에 있다 — 무캡션 일곱 곳 약 2분 4초 — 영상의 19%).
+
+- 아직 무너지는 네 곳의 넷째: *"넷째, 제 일을 확인하지 않습니다."*(05:59) 스프레드시트 과제에서 *"가장 흔한 실수는 꼼꼼히 보지 않았거나 엉뚱한 칸을 고친 거였습니다."*(06:04~06:08)
+- 반대 극단: *"그런데 반대로 확인만 끝없이 하다가 정작 마지막 답은 엉뚱하게 되기도 합니다. 그는 이걸 검증 지옥이라고 불러요."*(06:10~06:16)
+- 현장의 처방: *"모델이 늘 틀리는 곳은 코드가 검사하고 사람이 결과 위에 바로 피드백을 남깁니다."*(09:09~09:15) — 확인을 모델에게 맡기지 않고 코드와 사람에게 나눈다.
+
+## 2026-12-16 — 검증할 수 있는 만큼만 병렬로 늘린다 (Fabian Hedin · [[tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app]])
+
+한국어 해설(내레이션 + 인터뷰 영어 원음 발췌 열 곳, 무캡션 없음 — 영어 인용은 en-orig의 원음 자리, ko-orig도 같은 영어를 잡았다).
+
+- *"So, um I think as long as you're able to verify what you're doing, you can start scaling it out, right?"*(03:46~03:50) *"If you have bad signal of what agents are doing, it's very hard to do anything in parallel or do anything on a long horizon."*(03:52~03:59)
+- 쉬운 층: *"when you're building software, it's quite easy to verify the build errors and the type errors and these things, right?"*(03:59~04:07) 어려운 층: *"Uh the business is, are you actually providing value for your users? And verifying that I would say is quite a hard problem actually."*(04:40~04:46)
+- 해설의 대가: *"그런데 후보를 더 많이 만들수록 마지막에 고르는 사람 앞에는 일이 더 쌓입니다."*(03:34~03:38) — 병렬 후보가 늘면 검증의 병목이 고르는 사람에게 옮겨 온다.
+
+## 2026-12-22 — 코딩 칸은 0, 검토 칸은 일주일 — 그리고 병목은 옮겨 간다 ([[tech-bridge-anthropic-path-to-ai-native-sdlc-where-to-start]])
+
+Anthropic의 AI-native SDLC 도입 가이드 해설. 한국어 해설(Anthropic 글을 옮긴 내레이션 — 원음 발췌 없음, 무캡션 구간 없음).
+
+- *"동료가 코드를 읽고 승인해줘야 하는데 그 동료 앞엔 벌써 검토할 코드가 잔뜩 쌓여 있습니다."*(00:08~00:13)
+- *"코딩에 적힌 숫자는 0입니다."*(00:42) *"테스트에서 하루를 기다리더니 검토를 받는 데서 일주일을 보냅니다."*(00:50~00:54) ⚠️ Anthropic이 설명용으로 그린 예시다.
+- *"이럴 때 요리사를 더 데려와도 접시만 더 쌓입니다."*(01:15~01:17)
+- 옮겨 감: *"그렇게 애써서 검토 시간을 줄였는데 이번엔 테스트가 밀리기 시작하면 어떨까요? 엔트로픽은 이런 일이 자주 생긴다고 합니다."*(08:12~08:21)[=Anthropic]
+
+이 페이지의 *검증이 병목* 을 **재는 법** 으로 받는 소스다 — 검토 대기와 출시 대기를 따로 재고, 자동 검사의 줄 선 시간까지 센다. → [[longest-wait-first]](신규)
+
+## 2026-12-22 — 병목이 리뷰 다음 칸으로: 사람 규모로 10년 지은 CI · 배포 (Uber · [[tech-bridge-uber-cto-ai-adoption-mandate-failed]])
+
+진행자 [[boris-cherny|Boris Cherny]]가 꺼낸 숫자로 *"일주일에 코드 변경한 65,000건."*(05:22)[=변경안] *"그 중 90%를 AI가 검토한다고 하는데요."*(05:25~05:28) 그런데 [[uber|Uber]] CTO의 원음(한국어 해설(내레이션 + 인터뷰 영어 원음 발췌 여덟 곳 약 3분 — 영상의 32%가 영어로 캡션에 잡힘, 무캡션 구간 없음. 원본 인터뷰 `H7RaHot-U7s` 미열람)): *"We have spent last 10 years building the infrastructure how the CI systems, how we deploy all these things based on our human volume of devs"*(05:39~05:50) *"it's not going to scale for the volume of agentic diffs that's going to follow."*(05:54~05:58) 해설의 비유: *"택배 상자를 아무리 빨리 포장해도 출고 전에 무게를 재는 저울이 하나면 그 상자가 줄줄이 쌓이겠죠."*(05:59~06:04) *"여기서 문제가 생길 때마다 사람을 불러서 해결한다면 AI가 수정안을 빠르게 보낼수록 사람 손이 더 많이 필요해지겠죠."*(06:15~06:22)
+
+리뷰를 AI가 맡아도 **통합 · 배포 검사의 실패 처리** 가 사람 몫으로 남아 병목이 그쪽으로 옮겨 간다는 경영진의 진단이다. ⚠️ 어떤 해법을 쓰는지는 캡션에 없다.

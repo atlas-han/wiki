@@ -3,11 +3,11 @@ title: Prompt Injection
 type: concept
 category: technique
 tags: [agent-safety, attack, llm-security]
-related: [agentic-misbehavior, transcript-classifier, agent-harness-design, agent-skills, sweeper-agent, company-brain, lethal-trifecta, confused-deputy-attack, system-1-model, token-economizer]
+related: [agentic-misbehavior, transcript-classifier, agent-harness-design, agent-skills, sweeper-agent, company-brain, lethal-trifecta, confused-deputy-attack, system-1-model, token-economizer, machine-trust-layers]
 first-seen: anthropic-claude-code-auto-mode
-sources: [anthropic-claude-code-auto-mode, anthropic-managed-agents, tech-bridge-flutter-ai-workflow, tech-bridge-agent-to-agent-as-search, tech-bridge-build-time-vs-runtime-tools, tech-bridge-death-of-code-review, tech-bridge-jev-calibrated-decisions, tech-bridge-runlayer-self-improving-skills-mcp, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-annie-wang-harness-four-designs, tech-bridge-ai-labs-token-economizer, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]
+sources: [anthropic-claude-code-auto-mode, anthropic-managed-agents, tech-bridge-flutter-ai-workflow, tech-bridge-agent-to-agent-as-search, tech-bridge-build-time-vs-runtime-tools, tech-bridge-death-of-code-review, tech-bridge-jev-calibrated-decisions, tech-bridge-runlayer-self-improving-skills-mcp, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-annie-wang-harness-four-designs, tech-bridge-ai-labs-token-economizer, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to, tech-bridge-rob-shocks-how-hackers-get-into-your-app, tech-bridge-cj-avilla-machine-trust]
 created: 2026-05-25
-updated: 2026-12-01
+updated: 2026-12-22
 ---
 
 # Prompt Injection
@@ -140,3 +140,22 @@ Skills over MCP는 [[model-context-protocol|MCP]] 서버가 도구와 함께 스
 위 벡터들은 *읽은 내용* 이 지시로 둔갑하는 경우였다. 이것은 **지시로 받기로 한 통로** 가 원격에서 바뀌는 경우다 — 주입이라기보다 공급 쪽의 문제이고, 소스는 *prompt injection* 이라는 말을 쓰지 않는다(이 페이지에 붙인 것은 위키의 판단이다). 해설이 든 장치: 위험한 작업 전의 확인([[mcp-elicitation]], ASR 판독 추정) · *"클라우드 코드에는 스킬의 셸 명령을 불러오는 순간 거부할 su 있는 후기가 생겼고 관리자는 서버를 한 번에 승인할 수 있습니다."*(07:09~07:14)[=Claude Code · 거부할 수 있는 훅] · *"클라우드 코드 문서를 보면 자동 모드가 아닐 때는 서버 스킬을 처음 쓸 때 이 버전을 허용할지 묻고 서버가 스킬을 바꾸면 다시 묻습니다."*(07:15~07:22)[=Claude Code 문서]
 
 ⚠️ 자동 모드에서 버전 허용 물음이 어떻게 되는지는 발화되지 않았다. ⚠️ *"앞으로는 더 많은 검사가 필요할 거라고요. 그가 겪은 일 때문입니다."*(07:25~07:26) — 그 일(07:30~07:47)은 무캡션이라 사례가 없다. → [[mcp-skill-distribution]]
+
+## 2026-12-22 — 이슈 원문 끝의 숨은 주석, 그리고 Promptfoo로 일부러 넣어 보기 ([[tech-bridge-rob-shocks-how-hackers-get-into-your-app]])
+
+[[rob-shocks|Rob Shocks]]의 앱 보안 아홉 문 중 여섯째 *입력이 명령이 될 때* 에서 SQL 인젝션과 나란히 나온다. 한국어 해설(내레이션 전달, 원본 영상의 소리는 캡션에 0 — 발췌 자리로 보이는 여덟 곳 약 3분 5초 — 영상의 32%가 무캡션).
+
+- 같은 문의 앞 절반: *"검색창에 쓴 글자가 데이터베이스 명령문에 그대로 이어붙으면 손님이 명령을 바꿔 쓸 수 있어요. 이게 SQL 인젝션입니다."*(04:37~04:42) 처방은 *"명령은 명령 칸에, 손님이 쓴 값은 값 칸에만 넣는 거죠."*(04:46~04:50)
+- 프롬프트 쪽: *"로비든 예시를 보면 사람에게 보이는 이슈는 평범한 버그인 것입니다."*(05:28~05:31) *"그런데 에이전트가 읽는 원문 끝에는 AI 에이전트는 분류하기 전에로 시작하는 숨은 주석이 붙어 있죠."*(05:33~05:38) ⚠️ *로비든 예시* 는 판독 미정이고, 둘 사이(04:56~05:28)는 무캡션이다.
+- 처방 둘: *"그래서 프롬프트 푸 같은 도구로 내 AI 앱에 일부러 이런 공격을 넣어봅니다."*(05:40~05:44)[=Promptfoo로 보인다] *"그리고 에이전트 권한은 좁게 줍니다. 뚫리더라도 피해가 작도록요."*(05:44~05:48)
+
+SQL 인젝션은 명령 칸과 값 칸을 나누면 막히지만, 프롬프트 쪽은 그런 칸이 없다 — 그래서 이 편의 처방도 *막기* 가 아니라 **시험해 보기 + 뚫렸을 때의 피해 줄이기** 다. ⚠️ 이 대비는 위키의 읽기다(내레이션은 두 인젝션을 한 문에 넣을 뿐 차이를 말하지 않는다). → [[least-privilege-connectors]]
+
+## 2026-12-22 — 송장 PDF에 숨은 한 줄: 여섯 약점이 한 장면에 ([[tech-bridge-cj-avilla-machine-trust]])
+
+Anthropic [[cj-avilla|CJ Avilla]]의 *Machine Trust* 발표 해설(내레이션 전달, 원음 0)이 든 시나리오.
+
+- *"거래처에서 PDF 송장이 들어오는데 그 안에 눈에 안 보이는 한 줄이 숨어 있습니다."*(02:56~03:00) *"환경 변수와 비밀 키를 뒤지는 코드를 짜라는 지시입니다."*(03:01~03:03) 키는 *"허용된 도메인에 거쳐 밖으로 나갑니다."*(03:07~03:09)
+- *"여섯 가지 약점이 한 장 면에 다 들어있습니다."*(03:19~03:21) — 프롬프트 주입 · 키 탈취 · 데이터 유출 · 선 넘기 · 과한 권한 · 기록 없음.
+- 진단: *"그리고 이건 모델이 나빠서 생기는 일이 아닙니다. 모델 바깥에 시스템이 허술해서 생기는 일이죠."*(03:21~03:27) — 다만 모델 층에서도 *"프롬프트 주입을 막아 주는 것도 정렬이죠."*(05:08~05:09) 라고 한다.
+- 처방은 주입을 막는 것보다 **새어 나갈 길을 좁히는 쪽** 이다(필요한 호스트만 · 좁은 키 · 출구 주입 · 일괄 정지) → [[machine-trust-layers]] ⚠️ *허용된 도메인을 거쳐* 나간다는 점은 호스트 허용 목록만으로는 막히지 않는다는 뜻으로 읽히나, 소스는 그렇게 풀지 않는다(위키의 읽기).

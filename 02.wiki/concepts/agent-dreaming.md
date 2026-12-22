@@ -6,9 +6,9 @@ tags: [agent-memory, dreaming, out-of-band, batch, continual-learning, transcrip
 aliases: [dreaming, 드리밍, 꿈꾸기, 회고, dreamer, 드리머, out-of-band memory curation, 아웃오브밴드 메모리, memory dreaming]
 related: [agent-memory, nightly-memory-consolidation, token-roles, strategy-primitives, managed-agents, production-memory-guardrails, self-harness, skill-self-improvement, continual-learning, context-engineering, generator-evaluator-pattern, trace-to-memory-loop]
 first-seen: tech-bridge-claude-platform-agent-era
-sources: [tech-bridge-anthropic-dreaming-memory, tech-bridge-claude-platform-agent-era, tech-bridge-tokens-should-have-jobs, tech-bridge-langchain-learning-agent-memory, tech-bridge-claude-managed-agents-workshop-2]
+sources: [tech-bridge-anthropic-dreaming-memory, tech-bridge-claude-platform-agent-era, tech-bridge-tokens-should-have-jobs, tech-bridge-langchain-learning-agent-memory, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness]
 created: 2026-10-01
-updated: 2026-10-19
+updated: 2026-12-22
 ---
 
 # Dreaming — 아웃오브밴드 메모리 정리
@@ -95,3 +95,11 @@ updated: 2026-10-19
 - [[tech-bridge-anthropic-dreaming-memory]] (구조의 1차 출처) · [[lamis-mukta]]
 - [[tech-bridge-claude-platform-agent-era]] (first-seen, 이름) · [[tech-bridge-tokens-should-have-jobs]]
 - 관련: [[agent-memory]] · [[nightly-memory-consolidation]] · [[token-roles]] · [[strategy-primitives]] · [[managed-agents]] · [[production-memory-guardrails]] · [[self-harness]] · [[skill-self-improvement]] · [[continual-learning]]
+
+## 2026-12-07 — *꿈을 꾸듯이*: 데이터베이스 작업 0.655 → 0.838 (Yacine Mahdid · [[tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness]])
+
+한국어 해설(내레이션 전달, 원음은 끝머리 발췌 한 곳만 캡션에 있다 — 무캡션 일곱 곳 약 2분 4초 — 영상의 19%).
+
+- 바깥 고리가 스스로 돌 조짐으로 꼽힌다: *"엔트로픽은 작업과 작업 사이에 클로드 가 자기 기록을 다시 읽고 메모를 고치겠습니다."*(09:41~09:45)[=Anthropic · 고치게 했습니다] *"꿈을 꾸듯이요."*(09:47) *"그러자 데이터베이스 작업 점수가 0.655에서 0.838로 올랐습니다."*(09:48~09:52)
+- 경계: *"모델의 무게까지 스스로 고치는 건 아직 위험합니다."*(09:52~09:56) *"하네스의 실수는 한 줄 고치면 끝나지만 무게에 새겨진 실수는 계속 남습니다."*(09:56~10:01)
+- ⚠️ 수치의 출처(어느 글 · 어느 과제)는 캡션에 없다. 이 페이지의 앞선 기록과 같은 실험인지 대조하지 않았다.

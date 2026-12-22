@@ -8,9 +8,9 @@ links:
   - "https://tailscale.com"
   - "https://tailscale.com/docs/aperture"
   - "https://aperture.tailscale.com"
-sources: [tech-bridge-tailscale-aperture-ai-without-lock-in]
+sources: [tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-theo-openai-skydive-no-mouse-keyboard]
 created: 2026-10-17
-updated: 2026-10-17
+updated: 2026-12-22
 ---
 
 # Tailscale
@@ -45,3 +45,12 @@ updated: 2026-10-17
 ## References
 
 - [[tech-bridge-tailscale-aperture-ai-without-lock-in]] · [[remy-guercio]] · [[ai-gateway]]
+
+## 2026-12-22 — 컴퓨터 조작 AI가 생방송 중에 연 화면 ([[tech-bridge-theo-openai-skydive-no-mouse-keyboard]])
+
+[[theo|Theo]]가 [[openai-skydive|OpenAI Skydive]]를 Twitch 생방송에서 시험하다 생긴 일. 한국어 해설(내레이션 + Theo의 영어 원음 발췌, 무캡션 6초 한 곳. 원본 영상 `UJMrCTgJi0I` · OpenAI 커뮤니티 글 미열람).
+
+- 원음(경고): *"Make sure whatever you do, it doesn't leak personal data. I'm currently live on Twitch, so be careful what you open when you do this."*(06:24~06:28) 직후 *"That's my tail scale. Don't do that. That is not good."*(06:30~06:35)
+- 해설: *"열린 건 테일스케일입니다. 내 컴퓨터들을 서로 이어주는 프로그램이에요. 조심하라고 말한 지 몇 초 만이었죠."*(06:35~06:41)
+
+Tailscale 자체의 문제가 아니라, 기기 목록 같은 민감한 화면을 가진 앱이 **화면 조작 에이전트의 손이 닿는 곳** 에 있다는 사례다. 무엇이 드러났는지는 캡션에 없다.

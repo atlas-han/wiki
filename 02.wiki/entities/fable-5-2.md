@@ -6,9 +6,9 @@ tags: [anthropic, frontier-model, coding, multi-agent, capability-limitation, my
 aliases: [Fable 5.2, 페이블 5.2, Claude Fable 5.2, Mythos 5.2, 미토스 5.2, Claude Mythos 5.2]
 links:
   - https://www.anthropic.com/claude-fable-and-mythos-5-2
-sources: [tech-bridge-claude-fable-5-2-announcement, tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-addy-osmani-which-claude-model, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-fable-5-2-start-with-opus, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-simon-willison-coding-solved-why-harder]
+sources: [tech-bridge-claude-fable-5-2-announcement, tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-addy-osmani-which-claude-model, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-fable-5-2-start-with-opus, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-better-stack-claude-sabotage-drama-timeout, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-nick-saraev-gpt-6-3-astra-switch-now, tech-bridge-theo-prompts-should-feel-delusional]
 created: 2026-11-11
-updated: 2026-12-01
+updated: 2026-12-22
 ---
 
 # Claude Fable 5.2
@@ -156,3 +156,35 @@ GPT-6.2 [[openai-astra|Astra]] 반응 모음 해설(⚠️ 2차 전달)에서 Fa
 - 결과: *"몇 주 짜리라고 생각한 일이 반나절에 끝납니다. 짜릿하죠. 그런데 그래서 멈출 수가 없습니다."*(03:37~03:42)
 
 사용자 한 사람의 경험담이고 내레이션의 전달이다. 어떤 문제들이었는지 · 어떤 하네스에서 돌렸는지는 캡션에 없다(바로 뒤 03:13~03:38 무캡션). 같은 편의 삐 소리 사례는 모델 이름 없이 Claude Code라고만 한다. → [[ai-mania]]
+
+## 2026-12-22 — *실제로 있는 제한* 으로: 사보타주 소문의 판정 편 ([[tech-bridge-better-stack-claude-sabotage-drama-timeout]])
+
+- 해설의 결론부에서 Fable 5.2의 [[differential-capability-limitation|선택적 능력 억제]]가 *확인된 제한 하나* 로 불린다: *"그래픽 카드 용 커널 최적화나 언어 모델 구조 개선 같은 영역에서는 오퍼스 5.5 수준이라는 설명입니다."*(08:02~08:05)
+- Tim Sweeney(Epic Games)의 반박이 함께 전해진다 — 경쟁 작업에서 능력을 조용히 낮추는 것이 사보타주라는 것(해설 전달).
+- ⚠️ 소문을 시험한 실험들의 모델은 Fable 5.2가 아니라 [[claude-opus-5-5|Opus 5.5]]였다. → [[sandbagging]]
+
+## 2026-12-22 — 리뷰어 비교의 대조군: 지적은 적고 그럴듯한 지적은 하나 ([[tech-bridge-theo-dont-use-gpt-6-2-for-code-review]])
+
+[[theo|Theo]]가 [[openai-sol|GPT-6.2 Sol]]을 리뷰어로 쓰다 겪은 일의 해설에서 Fable이 대조군으로 나온다. 한국어 해설(내레이션 + Theo의 영어 원음 발췌 일곱 곳, 무캡션 구간 없음. 원본 영상 `z2m8RI1upl4` 미열람).
+
+- 원음: *"62 Soul and Max made 171 citations compared to Fable 52's 78."*(02:39~02:42)[=Fable 5.2]
+- 내레이션: *"쏘렐은 맞는 지적 20개에 그럴듯한 지적이 10개 따라붙습니다. 페이블은 24개 중에 단 하나였고요."*(03:10~03:16)
+- 점수와 값: 종합 점수에서 Astra · Sol보다 *20점 넘게* 아래, 같은 벤치 비용은 *"페이블은 187달러가 들었어요."*(02:02)
+
+→ [[plausible-review-findings]] · [[model-temperament-routing]](11-16 Theo: *정답 없는 일 · 검토는 Fable*)과 같은 방향의 수치다. ⚠️ Theo의 자기 벤치, 표본 PR 여덟 개.
+
+## 2026-12-13 — GPT-6.3 Astra의 성적표에서: 아홉 줄 중 둘을 이겼다, 값은 열 배 ([[tech-bridge-nick-saraev-gpt-6-3-astra-switch-now]])
+
+[[nick-saraev|Nick Saraev]]의 GPT-6.3 Astra 사용기 해설(원음 영어 인용 가능). [[openai-astra|Astra]]의 비교 상대로 나온다.
+
+- 이긴 줄: *"공식 표에는 시험이 아홉 줄 있습니다. 페이불이 이긴 줄이 둘, 나머지 일곱 줄은 아스트라가 1등이죠."*(00:59~01:04) 원음: *"You guys could see right over here that Fable 5.2 actually beat it at 64.8."*(00:42~00:44) ⚠️ 시험 이름과 71.7%와의 관계는 캡션에 없다.
+- 값: *"문제 하나에 페이불은 49달러 98센트, 아스트라는 4달러 40센트."*(01:46~01:50) *"점수는 아스트라가 조금 높은데 값은 열 배 넘게 차이 납니다."*(01:51~01:53) 원음의 어림: *"it's capable of doing the same task at $2 that Fable 5.2 might cost you $50 for."*(02:12~02:16)
+
+11-19 6.2 출시 때 그래프에서 *오른쪽 끝*(비싼 쪽)에 있던 자리가 그대로다 → [[cost-vs-score-frontier]]. ⚠️ 원음 어림과 내레이션 수치가 다르고, 비교 설정은 대조하지 않았다.
+
+## 2026-12-22 — 30%에서 *불가능*, 까닭은 잘못 잰 잣대 — 그리고 36,000줄을 300줄로 ([[tech-bridge-theo-prompts-should-feel-delusional]])
+
+[[theo|Theo]]의 과제에서(한국어 해설(내레이션 + Theo의 영어 원음 발췌 아홉 곳 약 3분 21초 — 영상의 39%가 영어로 캡션에 잡힘, 무캡션 구간 없음. 원본 영상 `DkNUoPbqdQ4` · PR 원문 미열람)). ⚠️ 캡션은 *페이블* 이라고만 하고 버전은 말하지 않는다.
+
+- *"페이블은 30%에서 더는 불가능하다고 했고요."*(04:17~04:20) 왜냐고 묻자: *"나는 앱을 처음 켤 때만 잰다."*(04:35~04:38) *"당신이 불평한 건 잠들었다 다시 열 때였는데 그건 젤 장치조차 안 만들었다."*(04:39~04:43)[=잴 장치] — 모델의 한계가 아니라 **측정 장치가 과제와 어긋나** 멈춘 사례로 전해진다. → [[verifiable-goals]]
+- 다시 뽑기: Gemini 계열 모델의 36,000줄 탐색 PR을 받아 *"Can we get the biggest wins into simpler, smaller PRs somehow?"*(05:32~05:35) → *"한 시간 뒤 페이블이 내놓은 PR은 300줄 남짓."*(05:36~05:38) *"크기는 100분 1인데 안드로이드에서 4초 넘던 로딩이 1.5초 아래로 줄었습니다."*(05:38~05:42)[=100분의 1] → [[delusional-prompts]]

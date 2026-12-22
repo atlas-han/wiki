@@ -6,9 +6,9 @@ tags: [ibm, explainer, context-engineering, context-failure-modes]
 aliases: [Martin Keen]
 links:
   - "https://www.youtube.com/@IBMTechnology"
-sources: [tech-bridge-context-engineering-four-failure-modes]
+sources: [tech-bridge-context-engineering-four-failure-modes, tech-bridge-ibm-martin-keen-proving-ai-data-provenance]
 created: 2026-10-20
-updated: 2026-10-20
+updated: 2026-12-22
 ---
 
 # Martin Keen
@@ -31,3 +31,13 @@ updated: 2026-10-20
 
 - [[tech-bridge-context-engineering-four-failure-modes]] — first-seen
 - [[ibm]] · [[context-failure-modes]] · [[context-rot]] · [[context-engineering]]
+
+## 2026-12-22 — 두 번째 편, 이번엔 이름이 내레이션에: 데이터 출처 증명 ([[tech-bridge-ibm-martin-keen-proving-ai-data-provenance]])
+
+한국어 해설(내레이션 전달, Martin Keen의 원음은 캡션에 0 — 발췌 자리 다섯 곳 약 2분 33초, 영상의 32%가 무캡션). 원본은 IBM Technology *Can You Prove What Data Your AI Is Using?*(`j04HOCQgRrA`, 위키 미열람).
+
+- ⭐ 위의 *이름과 소속은 설명란 본문에만 있다* 는 이 편에서 바뀐다 — 내레이션이 직접 부른다: *"IBM의 마틴 키는 그 길을 넷으로 나눕니다."*(00:42~00:44)[=Martin Keen] ASR 표기는 *마틴 키 · 마틴 킴 · 마틴키* 로 흔들리고, 설명란은 *마틴 킨(Martin Keen)* 이다. 직함은 여전히 미상이다.
+- 물음: *"마틴 키는 이렇게 묻습니다. AI가 출처를 하나 짚어줘도 수많은 가중치와 학습 데이터를 거친 모델에서 그 출처가 정말 답을 만든 건지 어떻게 아느냐는 거죠."*(00:26~00:36)
+- 갈래마다 다른 추적 단위 — 프롬프트 · RAG는 청크까지, 파인 튜닝은 데이터셋까지: *"어떤 데이터셋을 썼는지까지는 말할 수 있지만 마틴 킴 말대로 거기까지가 최선입니다."*(03:05~03:10)
+- 다섯 가지: *"마틴 키는 다섯 가지로 답합니다. 가시성, 계보, 거주지, 증거, 그리고 신뢰입니다."*(04:12~04:16) → [[chunk-level-data-provenance]](신규)
+- 앞 편([[context-failure-modes]] — 창이 망가지는 방식)에 이어 다시 **컨텍스트 창에 무엇이 들어갔는가** 를 축으로 삼는다. ⚠️ 이 연결은 위키의 읽기다.

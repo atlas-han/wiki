@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [human-in-the-loop, review, risk, automation, force-multiplier, migration, agents]
 aliases: [승수로서의 AI, 가장 위험한 결정 곁의 사람, force multiplier]
-related: [agent-trust-curve, named-human-accountability, verification-bottleneck, legacy-code-modernization, syntactically-correct-behaviorally-wrong, task-entropy-matrix, decision-quality, goal-level-delegation, model-calibration, system-1-model, action-reversibility, human-as-async-api, three-level-agent-review, human-loop-roles-relocation, shadow-traffic-verification]
+related: [agent-trust-curve, named-human-accountability, verification-bottleneck, legacy-code-modernization, syntactically-correct-behaviorally-wrong, task-entropy-matrix, decision-quality, goal-level-delegation, model-calibration, system-1-model, action-reversibility, human-as-async-api, three-level-agent-review, human-loop-roles-relocation, shadow-traffic-verification, longest-wait-first]
 first-seen: tech-bridge-legacy-code-modernization-ai
-sources: [tech-bridge-legacy-code-modernization-ai, tech-bridge-sdd-enterprise-lessons, tech-bridge-conductor-orchestras-not-factories, tech-bridge-warp-factory-engineering, tech-bridge-death-of-code-review, tech-bridge-jev-calibrated-decisions, tech-bridge-pocock-pr-bottleneck, tech-bridge-human-is-async-api, tech-bridge-gitar-agentic-pr-validation, tech-bridge-dental-clinic-ax-transformation, tech-bridge-three-level-agent-review, tech-bridge-pocock-skills-implement-spec-pr-retro, tech-bridge-laurie-voss-product-engineer, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-pocock-21k-lines-questions-before-code, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code]
+sources: [tech-bridge-legacy-code-modernization-ai, tech-bridge-sdd-enterprise-lessons, tech-bridge-conductor-orchestras-not-factories, tech-bridge-warp-factory-engineering, tech-bridge-death-of-code-review, tech-bridge-jev-calibrated-decisions, tech-bridge-pocock-pr-bottleneck, tech-bridge-human-is-async-api, tech-bridge-gitar-agentic-pr-validation, tech-bridge-dental-clinic-ax-transformation, tech-bridge-three-level-agent-review, tech-bridge-pocock-skills-implement-spec-pr-retro, tech-bridge-laurie-voss-product-engineer, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-pocock-21k-lines-questions-before-code, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-utkarsh-shrivastava-netflix-tool-conflicts, tech-bridge-kent-c-dodds-closing-the-agentic-loop, tech-bridge-anthropic-path-to-ai-native-sdlc-where-to-start]
 created: 2026-09-18
-updated: 2026-11-28
+updated: 2026-12-22
 ---
 
 # 위험 비례 사람 검토
@@ -173,3 +173,36 @@ IBM Technology 영상([[grace-ableidinger|Grace Ableidinger]])의 한국어 해�
 - 같은 꼴이 온콜에도 있다 — 알림을 Claude가 먼저 받아 잡음을 거르고, *"물론 진짜 장애에서 사람을 아예 안 깨우는 단계는 아직 아닙니다. 지금은 잡음을 거르는 첫 관문까지입니다."*(08:02~08:06)
 
 분류기가 정하는 것이 *볼지 말지* 만이 아니라 **몇 명이 어느 팀이** 까지라는 점이 이 페이지의 앞선 소스들보다 구체적이다. ⚠️ 분류 기준 · 오판율 · 사람 없이 병합되는 비율은 캡션에 없다. 도입부의 *PR의 80%는 꼼꼼히 읽지 않았습니다* 가 이 분류기의 결과인지도 캡션은 잇지 않는다(그 대목은 무캡션). → [[automated-code-review]]
+
+## 2026-12-22 — 걸린 것이 클수록 깐깐하게: 읽기 · 되돌릴 수 있는 쓰기 · 되돌릴 수 없는 일 (Netflix, [[tech-bridge-utkarsh-shrivastava-netflix-tool-conflicts]])
+
+한국어 해설(내레이션 전달, 발표 원음은 끝 문장 하나만 캡션에 있다 — 발췌 자리 다섯 곳 약 2분 31초 — 영상의 25%가 무캡션, 원본 발표 `CPFzXqnxIfk` 미열람).
+
+- *"얼마나 깐깐하게 볼지는 걸린 것의 크기가 정합니다."*(07:25~07:27)
+- 읽기: *"읽기만 하는 질문이면 답하고 뜬마다 이름표를 붙이면 됩니다. 숫자가 틀려도 바로 잡을 수 있으니까요."*(07:27~07:32)[=답마다]
+- 되돌릴 수 있는 쓰기: *"대시보드를 고치는 일처럼 되돌릴 수 있는 쓰기라면 주인을 한 명으로 분명히 하고 기록을 남깁니다."*(07:34~07:37)
+- 되돌릴 수 없는 일: *"되돌릴 수 없는 일이라면 멈추고 사람에게 묻습니다."*(07:39~07:41)
+
+사람의 검토를 넣는 문턱을 **가역성** 으로 세 칸 나눈 사례다(→ [[action-reversibility]]). 맥락은 코드 리뷰가 아니라 사내 데이터 에이전트의 도구 충돌이다 — [[silent-tool-choice]].
+
+## 2026-12-22 — 위험도별 머지: 낮음 · 중간은 CI 통과로, 인증 · 결제 · 데이터 이전은 사람을 기다린다 (Kent C. Dodds · [[tech-bridge-kent-c-dodds-closing-the-agentic-loop]])
+
+한국어 해설(내레이션 전달, 발표 원음의 글자는 캡션에 0 — 발췌 자리 아홉 곳 약 4분 5초 — 영상의 32%가 무캡션).
+
+- *"낮은과 중간은 CI가 통과하면 바로 뭐지 합니다."*(07:48~07:50)[=머지] *"인증, 비밀 키, 결제, 데이터 이전 것처럼 되돌리기 어려운 변경은 위험도 높으므로 글을 기다립니다."*(07:51~07:57)[=그를]
+- 운영 신호의 분류: *"버그면 바로 PR을 엽니다. 제품을 어떻게 할지 정해야 하는 문제면 손대지 않고 그가 고를 선택지를 남겨둡니다."*(11:00~11:06)
+
+위험의 기준이 [[action-reversibility|되돌리기 어려움]]이다. 사람의 검토는 코드가 아니라 **한 방향 문과 제품 결정** 에만 들어간다.
+
+## 2026-12-22 — 세 무리의 등급표: 실험 · 잦은 작은 수정 · 결제와 본인 확인 ([[tech-bridge-anthropic-path-to-ai-native-sdlc-where-to-start]])
+
+Anthropic의 AI-native SDLC 도입 가이드 해설. 한국어 해설(Anthropic 글을 옮긴 내레이션 — 원음 발췌 없음, 무캡션 구간 없음). 이 페이지의 원칙이 **등급을 나누는 절차** 와 함께 나온다.
+
+- 문제: *"둘 다 똑같은 절차를 밟게 해 놓으면 시제품을 들여다보는 동안 결제 코드는 계속 차례를 기다려야 합니다."*(04:08~04:15)
+- 나누는 법: *"엔트로픽은 경험 많은 개발자와 규정 담당자가 최근에 바꾼 코드를 함께 보라고 권합니다. 예전 사고 기록도 꺼내 봅니다."*(04:15~04:21)[=Anthropic] *"잘못되면 어디까지 영향을 줄지, 꼭 지켜야 하는 규정은 뭔지 따져서 세 무리로 나눕니다. 이유도 같이 적습니다."*(04:23~04:30)
+- 실험(버릴 코드 · 시제품): *"사람이 완성된 결과물을 보고 의도대로 나왔는지 확인합니다."*(04:34~04:36)
+- 잦은 작은 수정(테스트 갖춤): *"사람이 테스트 결과를 읽고 검토해서 지적한 내용을 확인합니다."*(04:41~04:45)
+- 결제 · 본인 확인: *"뭘 만들겠다고 적어 놓은 문서부터 실제 출시까지 단계마다 사람이 살펴봅니다."*(04:48~04:53)
+- 그 위에 AI 승인: *"사람이 미리 정한 위험 등급과 규칙을 바탕으로 누가 승인할지, 어떤 경우에 클로드가 승인해도 될지 가립니다."*(06:26~06:31)
+
+검토 시간을 늘리지 않고 **배분** 을 바꾸는 처방이다 — *"잘못됐을 때 피해가 큰 일에 더 오래 집중할 수 있겠죠."*(04:57~05:00) 등급마다 사람이 보는 대상이 다르다(결과물 · 테스트 결과 · 문서부터 출시까지 전 단계)는 점이 이 페이지에 더해진다.

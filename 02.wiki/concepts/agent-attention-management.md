@@ -6,9 +6,9 @@ tags: [human-attention, multi-agent, orchestration-ui, supervision, burnout, vis
 aliases: [주의 관리, 사람 주의가 병목, we are the bottleneck, raise the ceiling lower the floor, 천장 높이기 바닥 낮추기, 게임식 에이전트 감독]
 related: [verification-bottleneck, agent-manager-analogy, orchestras-not-factories, steering-altitude, agent-visual-qa, multiplayer-agent-context, software-factory, loop-is-the-product, capability-discovery-burden, minimizing-reader-load, persistent-agent-teams, goal-level-delegation, manager-bot-coding-agent-split, workshop-before-factory, ai-mania]
 first-seen: tech-bridge-agentcraft-strategy-game
-sources: [tech-bridge-agentcraft-strategy-game, tech-bridge-lee-robinson-always-on-agents, tech-bridge-claude-duet-proactive-assistant, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-mehul-mohan-herdr-app-vs-cmux, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-garry-tan-agents-two-years, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-simon-willison-coding-solved-why-harder]
+sources: [tech-bridge-agentcraft-strategy-game, tech-bridge-lee-robinson-always-on-agents, tech-bridge-claude-duet-proactive-assistant, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-mehul-mohan-herdr-app-vs-cmux, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-garry-tan-agents-two-years, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-scott-tolinski-more-productive-never-so-tired]
 created: 2026-10-09
-updated: 2026-12-01
+updated: 2026-12-22
 ---
 
 # 에이전트 주의 관리 (Agent Attention Management)
@@ -132,3 +132,13 @@ updated: 2026-12-01
 - 멈추지 못함: *"그가 엑스에 쓴 정의는 이렇습니다. 필요하지도 않은 걸 만들다가 휩쓸리고 에이전트가 아무 일도 안 하고 있으면 불안해지는 상태."*(02:38~02:44) → [[ai-mania]]
 
 사람의 주의가 병목이라는 이 페이지의 전제에 **주의를 스스로 과하게 쓰게 되는 끌림** 이 더해진다 — 에이전트가 쉬고 있으면 불안하다는 것. 이 소스는 인터페이스나 처방을 말하지 않는다.
+
+## 2026-12-22 — 에이전트가 많을수록 더 못 멈춘다: 설문 수치 (Scott Tolinski · [[tech-bridge-scott-tolinski-more-productive-never-so-tired]])
+
+한국어 해설(내레이션 전달, 발췌 자리 열 곳 약 2분 52초 — 영상의 32%가 무캡션). [[scott-tolinski|Scott Tolinski]]의 개발자 3,593명 설문 중 셋째 문항.
+
+- 분포: *"몇 개를 동시에 돌리냐고 물었더니 대부분은 한 두 개였습니다."*(03:49~03:51) *"그래도 다섯 개 이상 돌린다는 사람이 314명이었습니다."*(03:53~03:55)
+- **두 배**: *"네 개 이상 돌리는 사람은 80%가 그만둘 때를 자주 넘겼습니다."*(04:22~04:26) *"한 두 개만 돌리는 사람은 40%였죠. 딱 두 배입니다."*(04:28~04:30)
+- 처방: *"다른 일을 같이 하기보다 에이전트 하나가 일하는 걸 지켜보는 편이 훨씬 편하다는 답입니다."*(07:03~07:07) 그리고 Scott 자신의 원음(영어, Q&A): *"AI coding has made that worse because now if I have any idea that just pops up at any given point, I can go prompt and investigate that now I got two more threads open."*(08:19~08:27)<!--k-->
+
+이 페이지가 모아 온 처방은 대개 **인터페이스**(상태 표시 · 알림 고르기 · 질문 하나)다. 이 편은 사람 쪽에서 답한다 — 동시에 돌리는 수를 줄이고, 떨어져 있을 시간을 장치로 지킨다. ⚠️ 80% / 40%는 상관관계이고 인과 방향은 캡션에 없다. 그래프 부분(03:58~04:21)은 무캡션.

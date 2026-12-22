@@ -4,11 +4,11 @@ type: concept
 category: framing
 tags: [trust, parallelism, adoption, management, agents]
 aliases: [trust curve, 신뢰 사다리, 병렬성은 신뢰의 함수]
-related: [agent-manager-analogy, agent-verification-skill, behavior-validated-trust, persistent-agent-teams, cloud-agent-delegation, hard-vs-soft-enforcement, taste-vs-judgment, deep-modules]
+related: [agent-manager-analogy, agent-verification-skill, behavior-validated-trust, persistent-agent-teams, cloud-agent-delegation, hard-vs-soft-enforcement, taste-vs-judgment, deep-modules, machine-trust-layers]
 first-seen: tech-bridge-lauren-tan-trusting-agents
-sources: [tech-bridge-lauren-tan-trusting-agents, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-tessl-harness-engineering-factory, tech-bridge-gitar-agentic-pr-validation, tech-bridge-alexandr-wang-muse-launch, tech-bridge-factory-bug-report-to-production, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-steve-yegge-software-factories-trash-mountain]
+sources: [tech-bridge-lauren-tan-trusting-agents, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-tessl-harness-engineering-factory, tech-bridge-gitar-agentic-pr-validation, tech-bridge-alexandr-wang-muse-launch, tech-bridge-factory-bug-report-to-production, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-kent-c-dodds-closing-the-agentic-loop, tech-bridge-cj-avilla-machine-trust, tech-bridge-theo-gpt-6-3-astra-openai-is-back]
 created: 2026-09-13
-updated: 2026-11-27
+updated: 2026-12-22
 ---
 
 # 신뢰 곡선
@@ -149,3 +149,32 @@ Grok Bot 팀의 제품 매니저 [[roman-ugarte|Roman Ugarte]]가 Lightcone에�
 - 예: *"페이블 5.2는 코드 베이스의 주인이 너라고 하면 더 좋은 코드를 쓴다."*(10:20~10:22) → [[fable-5-2]]
 
 두 방향은 섞이지 않게 둔다. Lauren Tan의 곡선에서 신뢰는 병렬 수를 정하는 사람 쪽 변수이고, 여기서 신뢰는 세션마다 치르는 **토큰 비용** 이다. ⚠️ 겁먹은 공장이 어떻게 되는지에 대한 답(09:36~10:10)은 무캡션이고, 수치나 대조 실험은 없다 → [[trash-mountain]]
+
+## 2026-12-22 — 한 칸씩 번다: 매번 승인만 하게 되면 넘긴다 (Kent C. Dodds · [[tech-bridge-kent-c-dodds-closing-the-agentic-loop]])
+
+한국어 해설(내레이션 전달, 발표 원음의 글자는 캡션에 0 — 발췌 자리 아홉 곳 약 4분 5초 — 영상의 32%가 무캡션).
+
+- *"사람이 이 고리에서 빠지려면 에이전트가 먼저 신뢰를 얻어야 합니다."*(01:58~02:02) *"지금 내가 하는 일을 시켜보고 지켜보며 좋아, 진행해. 하고 승인합니다."*(02:03~02:06) *"그러다 매번 승인만 하게 되면 그 일은 넘기고 한 단계 위로 올라갑니다."*(02:07~02:11)
+- *"그 신뢰를 바치는 기둥이 셋입니다. 좋은 PR, 리뷰와 검증, 그리고 사고가 나도 피해가 번지지 않게 막는 것."*(02:12~02:17)[=받치는]
+
+Lauren Tan의 곡선이 병렬 수로 신뢰를 그렸다면, 여기서는 **일 한 종류씩** 넘기는 사다리이고 그 신뢰를 사람의 감이 아니라 PR 양식 · 스크립트 · 위험도 분류 · 기능 플래그 같은 장치가 받친다. ⚠️ 이 대비는 위키의 읽기다.
+
+## 2026-12-22 — 곡선 대신 장치: 사회가 낯선 사람을 믿게 된 방법 ([[tech-bridge-cj-avilla-machine-trust]])
+
+[[cj-avilla|CJ Avilla]](Anthropic)의 *Machine Trust* 발표 해설(내레이션 전달)은 신뢰를 *쌓이는 시간* 이 아니라 *받치는 장치* 로 본다.
+
+- 자전거 비유: *"뒤에서 안장에 잡아주다가 손을 놓는 순간부터가 신뢰입니다."*(02:31~02:33) *"그는 지금이 막 손을 놓기 직전 시스템을 설계할 수 있는 이른 시기라고 봅니다."*(02:36~02:40)
+- 사회의 선례(사회학자 Lynne Zucker, 1840~1920): *"사회는 신뢰를 만들어냈습니다. 학위와 보험 같은 제도로요."*(03:56~04:00)
+- 에이전트에 옮긴 것이 [[machine-trust-layers|신뢰 4층]]이다 — 관찰 · 대응에서 모은 증거로 경계를 넓히거나 좁힌다. 이 페이지의 곡선이 *어떻게 신뢰가 쌓이는가* 라면 그 편은 *무엇이 신뢰를 받치는가* 다(위키의 대비).
+
+## 2026-12-22 — *오래 쓰다 보면 감이 생긴다*: 모델마다 매긴 믿음의 기준선 ([[tech-bridge-theo-gpt-6-3-astra-openai-is-back]])
+
+[[theo|Theo]]의 GPT-6.3 Astra 평가 해설. 한국어 해설(내레이션 전달 + Theo 원음 발췌 — 두 트랙 모두 원음을 영어로 잡았고 무캡션 구간이 없다, 공개 전 얼리 액세스 기간의 평가). 이 페이지의 신뢰 곡선이 **모델별 기준선** 으로 나온다.
+
+- *"그런데도 태오는 아스트라가 더 좋은 모델이라고 말합니다. 믿을 수 있어서입니다."*(07:13~07:17)
+- *"태오는 새 모델을 오래 쓰다 보면 그 모델의 말과 행동을 믿어도 되는지 감이 생긴다고 말합니다."*(07:17~07:24)
+- 모델별: *"이전 육점이 아스트라와 솔은 끝내 믿지 못했고 오퍼스는 그 기준을 넘었고 페이블은 반쯤, 네오는 꼼꼼해서 믿을 만했다고 합니다."*(07:24~07:34)[=이전 6.2 Astra와 Sol · Neon]
+- 믿음의 쓰임(원음): *"This is the one that if it says the code is ready to merge, I trust it and I merge."*(07:35~07:40) 조건: *"as long as you've had at least one other model take a quick look for some of those bigger, hairier changes."*(07:49~07:54)
+- 결과: *"실제로 지난 며칠 동안 아스트라가 괜찮다고 해서 그대로 머지한 코드가 셀 수 없이 많다고 합니다."*(07:55~07:59)
+
+믿음의 근거가 벤치마크가 아니라 **사용 기간** 이다(*오래 쓰다 보면*). 같은 편에서 벤치마크 전승을 보여 주면서도 *믿는 이유* 는 따로 든다. ⚠️ 얼리 액세스 기간(*지난 며칠*)의 경험이고, 기준선이 무엇으로 정해지는지는 말하지 않는다.

@@ -6,9 +6,9 @@ tags: [prompt-engineering, prompt-debt, prompt-audit, model-upgrade, cost, claud
 aliases: [prompt debt, 프롬프트 부채, 프롬프트 빚, prompt audit, prompt-audit, /claude-api prompt-audit, 옛날 프롬프트, legacy prompt instructions]
 related: [harness-pruning, prompt-caching, skill-evals, climbable-eval, model-mixing-economics, tools-and-context-over-harness, agent-harness-design, reasoning-effort-levels, human-loop-roles-relocation]
 first-seen: tech-bridge-lance-martin-old-prompts-make-claude-worse
-sources: [tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-fable-5-2-start-with-opus]
+sources: [tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-fable-5-2-start-with-opus, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses]
 created: 2026-11-09
-updated: 2026-11-18
+updated: 2026-12-22
 ---
 
 # 프롬프트 부채 (Prompt Debt)
@@ -80,3 +80,25 @@ Fable 5.2 종합 해설(⚠️ 공식 프롬프트 문서의 해설 전달). 빚
 - **넓게 쓴 승인 규칙은 과잉 보류를 낳는다** — *대화 밖 사람에게 메시지 보내기* 를 승인 대상으로 적자 *"그러자 모델은 동료와 다른 팀에 보내는 일상적인 요청까지 절반쯤은 보류했습니다."*(06:39~06:43)
 
 위 표의 *모순된 규칙* (환불을 붙잡고 확인만 요청)과 같은 모양의 실패다 — 규칙이 틀려서가 아니라 **모델이 규칙을 글자 그대로 넓게 지켜서** 일이 멈춘다. 빚의 범위가 시스템 프롬프트 · CLAUDE.md에서 **에이전트가 스스로 쌓은 메모** 로 넓어진 것이 이 편의 새 조각이다.
+
+## 2026-12-22 — Anthropic 공식 글 *Unhobbling agent harnesses*: 문장에서 하네스 구조로 ([[tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses]])
+
+한국어 해설(내레이션 전달 + [[nate-herk|Nate Herk]] 영상의 영어 원음 발췌 여덟 곳, 무캡션 구간 없음). 원문은 Anthropic 블로그 2026-12-08 글(설명란 표기, 위키 미열람).
+
+- 줄기: *"그런데 앤트로픽 블로그의 새 글은 이 덧댐 상당수가 이제 오히려 클로드를 묶는다고 말합니다."*(00:57~01:01)
+- **버릴 습관 여섯과 수치**(고객 상담 벤치마크, 내레이션이 옮긴 대로):
+
+| 습관 | 실험 | 결과 |
+|---|---|---|
+| 두 번 확인해 | 환불 · 이관마다 주문을 한 번 더 조회 | 성능 그대로, 티켓당 비용 +23% |
+| 단계마다 검토 | 도구 호출마다 검토 모델 | 정확도 그대로, 1.82 → 3.4x센트(+89%) |
+| 푸는 방법 지정 | Claude Code 시스템 프롬프트 80% 넘게 삭제 | 코딩 평가 점수 눈에 띄는 하락 없음 |
+| 서브에이전트 강제 | 사실 확인을 전문가 에이전트에 강제 위임 | 쓸 수 있게만 둔 경우보다 비용 +55% |
+| 예산 숨기기 · 너무 작게 | 티켓 12개 근무에 6,000 토큰 카운트다운 | 마지막 다섯 티켓 해결률 41%(4만 토큰에서는 100%) |
+| 대문자 강조 | *특히 조심해서 처리해라* 한 줄 | 환불 이력 재조회, 비용 +11% |
+
+- **갚는 방법 — 점검 명령**: *"클로드 코드를 업데이트하고 닥터 프롬프트 오디트를 실행하면 됩니다."*(06:13~06:17) ⚠️ 명령 이름 판독 미정(더빙 *Dr. Prompt Audit*). 위 *갚는 방법* 의 `/claude-api prompt-audit` 과 같은 것인지 확인하지 못했다. Anthropic의 점검 실험: *"티켓당 비용은 평균 23% 줄었고 정확도는 조금 올랐습니다."*(07:20~07:23) — *"직접 심은 패턴이라 참고용으로 도라는 단서도 달았습니다."*(07:25~07:27)[=보라는]
+- 한 사용자의 점검 결과(Nate Herk 원음): *"But what it did find is that I force sub agents. So the 55% pattern from the article, three skills always split their work across sub agents. Instead of letting Claude decide."*(06:38~06:47)<!--k--> 내레이션: *"500자가 넘는 스킬 설명이 서른세 개. 클로드 엠디에 쌓인 한 줄짜리 교훈이 100개. 매 세션 전부 불러옵니다."*(06:51~06:57)[=CLAUDE.md]
+- **남길 것 셋**: *"첫째, 목표와 그 이유."*(09:35~09:37) *"둘째, 다 됐는지 판단할 완료 기준."*(09:38) *"셋째, 진짜 시간과 토큰 한도."*(09:41)
+
+위 표의 11-09 수치(*두 번 검증* 한 줄 → 티켓당 +48%)와 이 편의 *한 번 더 조회* +23%는 다르다 — 같은 실험의 다른 조건인지 다른 실험인지는 캡션으로 알 수 없어 둘 다 둔다. 이 편이 더한 것은 **빚이 문장에만 있지 않다** 는 점이다: 중간 검토 단계 · 서브에이전트 강제 · 숨긴 예산도 옛 모델용 구조다. ⚠️ 모두 벤더 자기 실험의 2차 전달이다.

@@ -6,9 +6,9 @@ tags: [cognitive-load, code-review, human-in-the-loop, verification, spec-driven
 aliases: [cognitive debt, 인지 부채, AI fatigue, AI 피로]
 related: [verification-bottleneck, cognitive-offloading, read-fluency-for-agent-output, spec-driven-development, generator-evaluator-pattern, trusted-throughput, context-rot, agentic-inquiry, review-wip-limit, human-readable-folder, workshop-before-factory, ai-mania]
 first-seen: tech-bridge-sdd-full-course
-sources: [tech-bridge-sdd-full-course, tech-bridge-kent-beck-craft-augmented-development, tech-bridge-sourcegraph-codebase-visibility, tech-bridge-vercel-rauch-agentic-workflow, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-simon-willison-coding-solved-why-harder]
+sources: [tech-bridge-sdd-full-course, tech-bridge-kent-beck-craft-augmented-development, tech-bridge-sourcegraph-codebase-visibility, tech-bridge-vercel-rauch-agentic-workflow, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-scott-tolinski-more-productive-never-so-tired]
 created: 2026-09-27
-updated: 2026-12-01
+updated: 2026-12-22
 ---
 
 # 인지 부채와 AI 피로
@@ -104,3 +104,13 @@ updated: 2026-12-01
 - 남은 일의 무게: *"쉬웠던 쉬운 일이 사라지고 남은 건 무거운 결정뿐입니다."*(07:38~07:40) *"쉬운 일은 AI가 가져갔습니다. 사람에게는 어려운 일만 남았고 그래서 더 힘듭니다."*(11:34~11:38) → [[deep-blue-feeling]]
 
 이 페이지의 *AI 피로* 는 대량 검증에서 온다. 이 편이 말하는 힘듦은 검증량이 아니라 **보상이 끄는 과몰입** 과 **쉬운 일이 빠진 하루** 에서 온다 — 처방(작은 단계 · 고수준 리뷰)이 닿지 않는 자리다. ⚠️ 이 구분은 위키의 읽기이고 소스는 인지 부채라는 말을 쓰지 않는다.
+
+## 2026-12-22 — 피로의 또 다른 원인: 멈출 시점을 잃는 것 (Scott Tolinski · [[tech-bridge-scott-tolinski-more-productive-never-so-tired]])
+
+한국어 해설(내레이션 전달, 발췌 자리 열 곳 약 2분 52초 — 영상의 32%가 무캡션). [[scott-tolinski|Scott Tolinski]]의 개발자 3,593명 설문.
+
+- 제목 문장(응답자들의 말): *"생산성은 올랐는데 이렇게 피곤한 적은 없었다."*(04:49~04:51)
+- 회사의 압박: *"AI로 할 수 있으니 더 만들어야 한다는 압박."*(02:54~02:56) *"자주 또는 매일 느낀다는 사람이 71%."*(02:56~02:58) *"이제는 매일 큰 배포를 기대한다."*(03:20~03:22)
+- 쉬는 것의 자리: *"손으로 코드를 짜는게 휴식처럼 느껴진다."*(03:27~03:30) *"회사 시간을 훔치는 것처럼. 진짜로 쉬는 건 거의 불법 같다."*(03:32~03:34)
+
+이 페이지의 *AI 피로* 는 대량 검증에서 온다. 12-01 절은 원인을 둘 더 적었다(멈출 수 없음 · 남은 일의 무게). 이 편은 **조직의 기대치** 를 더한다 — 일주일에 큰 일 한두 개에서 매일 큰 배포로. 처방도 리뷰 방식이 아니라 시간(쉬는 시간 · 취미)이다. ⚠️ 수치는 내레이션이 옮긴 대로이고 설문 결과 페이지와 대조하지 않았다.

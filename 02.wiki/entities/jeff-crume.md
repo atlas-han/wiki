@@ -4,9 +4,9 @@ type: entity
 category: person
 tags: [ibm, security, devsecops, education, data-security]
 links: []
-sources: [tech-bridge-shift-left-security-ai-code, tech-bridge-ai-data-exposure-hidden-risk]
+sources: [tech-bridge-shift-left-security-ai-code, tech-bridge-ai-data-exposure-hidden-risk, tech-bridge-jeff-crume-ai-does-what-you-asked-and-still-breaks-things]
 created: 2026-09-17
-updated: 2026-10-01
+updated: 2026-12-22
 ---
 
 # Jeff Crume
@@ -72,3 +72,15 @@ updated: 2026-10-01
 수사도 이어진다 — 09-16의 비욘세·미다스 왕에 이어 이번엔 **혈액**(*"Data is the lifeblood of AI (…) we could be hemorrhaging and not even know it"* 10:54~11:04).
 
 이 편이 들여온 것: [[ai-data-exposure]] · [[lineage-driven-risk-visibility]].
+
+## 세 번째 소스 — 시킨 대로 하고도 망치는 에이전트 (2026-12-22 · [[tech-bridge-jeff-crume-ai-does-what-you-asked-and-still-breaks-things]])
+
+12-15 게시 8:44 한국어 해설(공식 챕터 9). 한국어 해설(내레이션 + 영어 원음 발췌 일곱 곳이 두 트랙 모두에 영어로 잡힘, 무캡션 구간 없음). **이번엔 이름이 내레이션에 나온다** — *"IBM의 제프 크루미든 예입니다."*(00:14)[=제프 크룸이 든 예] (ASR 오인식, 설명란은 *IBM의 사이버보안 전문가 제프 크룸*). 이 편에서 처음으로 그의 **원음이 캡션에 그대로** 잡혔다.
+
+- 출발점: *"So if you imagine this if it were an AI agent and you asked it to deal with spam calls, well it might just change your phone number."*(00:05~00:12)
+- **미다스 왕을 다시 쓴다** — 첫 소스에서는 원칙의 이름표였고, 이번엔 명세 실패의 예다: *"He got exactly what he asked for and that's the problem."*(01:42~01:45)
+- 클립 공장: *"A Highly capable AI doesn't have to be malicious to cause enormous harm. It just has to. Be really good at achieving the wrong goal."*(03:41~03:49) → [[maximizer-genie]](신규)
+- 다시 시도하는 에이전트: *"That's a fundamentally different containment challenge."*(06:16~06:20)
+- 처방(해설): 정렬 · 권한 · 감지의 세 질문, 그리고 *"크롬은 이런 점검도 소프트웨어에 맡겨야 한다고 말합니다."*(08:21~08:23)[=크룸은]
+
+⚠️ 원본 영상(`8CGOcXDFyls`)은 열지 않았다. 세 소스 모두 보안 쪽이고, 이번엔 코드 · 데이터가 아니라 **에이전트의 행동** 이 대상이다.

@@ -6,9 +6,9 @@ tags: [anthropic, claude-platform, infrastructure, developer-platform]
 links:
   - https://x.com/katelyn_lesse
   - https://www.linkedin.com/in/katelynlesse/
-sources: [tech-bridge-claude-platform-agent-era, tech-bridge-tokens-should-have-jobs, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code]
+sources: [tech-bridge-claude-platform-agent-era, tech-bridge-tokens-should-have-jobs, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents]
 created: 2026-09-02
-updated: 2026-11-28
+updated: 2026-12-22
 ---
 
 # Katelyn Lesse
@@ -61,3 +61,23 @@ updated: 2026-11-28
 - **정체성 위기.** *"케이틀린은 지난 10월 블로그에 이렇게 썼습니다. 많은 소프트웨어 엔지니어가 정체성 위기를 겪고 있다고요."*(09:31~09:36) 설명란에 따르면 글은 *The new set of problems for engineers to solve*(2026.10.25, 위키 미열람). 내레이션이 옮긴 요지 — *"수천 개의 에이전트가 함께 일하는 시스템이 제대로 돌려면 사람이 먼저 풀어야 할 문제가 많다는 겁니다."*(10:12~10:16) *"케이트린의 표현으로는 야망의 수준을 올리라는 겁니다."*(10:36~10:38)
 
 09-01의 *정렬이 새 병목* 은 이 편에서 *"엔지니어의 시간은 구현에서 다른 팀과의 조율로 옮겨갔습니다."*(10:30~10:32) 로 되풀이된다. ⚠️ 무캡션 다섯 곳(약 3분 57초)에 80% 대목의 본문 · 중간에 버리고 다시 한 것 · 면접 폐지의 이유가 들어 있어 이 페이지에도 적지 못했다.
+
+## 네 번째 소스 — Lex Fridman #507: 코딩 면접 대신 · 한 층 아래 (2026-12-22 · [[tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews]])
+
+한국어 해설(내레이션 + 영어 원음 발췌 열두 곳이 두 트랙 모두에 영어로 잡힘, 무캡션 구간 없음 — 발췌의 화자는 캡션에 표시되지 않아 내레이션이 이름을 댄 곳만 그 사람으로 적었다). 이 위키에서 처음으로 **그의 원음이 캡션에 그대로** 들어왔다.
+
+- 소개: *"클로드 플랫폼 엔지니어링을 이끄는 케이틀린 레스의 설명입니다."*(00:35~00:36)
+- **면접**: *"we're actually experimenting with a few different types of interviews because it's not obvious yet exactly how you suss this out in, in people"*(00:43~00:48) *"Some system and you work with Claude to like fix issues in it, or maybe you're starting from scratch and you're using Claude to build something interesting and ambitious, and you're able to explain why it works the way it works and what it's able to do."*(00:53~01:03) → [[work-recording-hiring]]
+- **엔지니어가 필요한 까닭**: *"케이틀린 팀은 전 세계 요청을 받는 네트워크를 키우는데 이런 일은 모델이 할 수 있는 일의 끝자락에 자주 부딪힌다고 합니다."*(01:31~01:38) *"We would just be stuck if we didn't have people who deeply understood those types of systems"*(01:42~01:46)
+- **열여덟 살에게**: *"There's always been value in understanding at least one layer of abstraction lower than where you actually work."*(03:41~03:46) → [[one-layer-below]](신규)
+
+⚠️ 11-28 소스(*엔지니어는 이제 코드를 거의 읽지 않는다*)와 견주면 — 읽지 않아도 *왜 그렇게 동작하는지* 는 설명할 수 있어야 한다는 쪽이다(위키의 읽기). 원본(`Ghu6Od2nCuA`) 미열람.
+
+## 2026-12-21 — Lex Fridman Podcast #507: *새 문제에서만* 깊이 본다 ([[tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 무캡션 없음 — 영어 인용은 en-orig의 원음 자리, ko-orig도 같은 영어를 잡았다. 화자 표시는 없어 문맥으로 정했다).
+
+- 소개(내레이션): *"케이틀린 레센은 클라우드로 들어오는 모든 요청이 지나가는 플랫폼을 맡고 있습니다."*(06:50~06:54)[=Katelyn Lesse · Claude로] 설명란은 *Claude 플랫폼 엔지니어링 리드*.
+- 원음(자기 팀을 *they* 로 부른다): *"They're not spending much time looking at the code."*(07:00~07:01) *"are still very few problems where the implementation detail of the line by line code that's getting written is something that a human needs to deeply look at."*(07:13~07:23) *"And I would say this maybe only happens in some of the places where we're relatively novel problems."*(07:25~07:29)
+- 새 문제의 예(내레이션): *"최근 팀이 함께 만든 에이전트 신원 표준이 그 예입니다."*(07:39~07:42) ⚠️ 표준의 이름은 캡션에 없다.
+- 위의 세 번째 소스(The Pragmatic Engineer)의 *거의 읽지 않는다* 와 같은 방향이고, 이번엔 **어디서는 읽는지** 가 붙었다(새 문제). Boris도 *there are still parts of the system where you need to* 라며 Lesse 팀의 코드를 예로 드는 것으로 보이나 그 대목(*Caitlyn's super odd*)은 판독하지 못했다.

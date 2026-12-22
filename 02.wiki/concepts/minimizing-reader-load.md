@@ -4,11 +4,11 @@ type: concept
 category: framing
 tags: [code-review, abstraction, readability, pr-size, pstack]
 aliases: [읽기 부하, reader load]
-related: [laziness-protocol, shortest-path-architecture, decision-quality, code-is-the-product, verification-bottleneck, large-class]
+related: [laziness-protocol, shortest-path-architecture, decision-quality, code-is-the-product, verification-bottleneck, large-class, agent-prepared-evaluation]
 first-seen: tech-bridge-pstack-third-party-review
-sources: [tech-bridge-pstack-third-party-review, tech-bridge-dx-ai-impact-trends]
+sources: [tech-bridge-pstack-third-party-review, tech-bridge-dx-ai-impact-trends, tech-bridge-lucas-meijer-agent-prepares-your-evaluation]
 created: 2026-09-14
-updated: 2026-10-03
+updated: 2026-12-22
 ---
 
 # 독자 부담 최소화
@@ -57,3 +57,12 @@ updated: 2026-10-03
 - **왜 커지나** — ① 모델 출력이 *"law of averages"* 로 평범해 코드가 길다(07:24~07:28) ② ⭐ **느린 빌드**: 파이프라인이 45분~1시간이면 AI가 즉시 만든 함수 넷을 PR 넷이 아니라 *"cram all that code into a single PR"*(07:28~07:46). 독자 부담이 **CI 속도의 함수**이기도 하다는 관측.
 - **무엇을 잃나** — *"every extra line of code is a potential bug, a potential vulnerability. It's mortar[=more to] review."*(07:50~07:56), 점진적 전달 체감 **−10%**(08:12~08:14), 변경 확신 **−6%**(06:24~06:29). → [[dora-metrics]] · [[perceived-vs-actual-productivity]]
 - 이 페이지의 처방(최소 추상, 작은 변경)과 같은 방향이지만, 측정 단위는 여전히 **줄 수**다 — 추상 계층 수 같은 독자 부담의 직접 척도는 아니다.
+
+## 2026-12-22 — 늘고 준 줄 수를 따로 · 추천안만 늘어놓은 계획서와 *3B* (Lucas Meijer · [[tech-bridge-lucas-meijer-agent-prepares-your-evaluation]])
+
+한국어 해설(내레이션 전달 + 강연 원음 발췌, 무캡션 구간 없음).
+
+- 정리 부탁 뒤 숫자 두 개: *"그다음에 숫자 두 개를 봅니다. 코드를 몇 줄 더 했고 몇 줄 지웠는지예요."*(02:37~02:41) *"예상대로 나왔다고 안심할 순 없어도 어디부터 읽을지 감은 오죠."*(03:01~03:05)
+- 계획서의 읽기 부담: *"다른 답까지 공들여 읽고 나서 그런 건 거의 매번 AI가 처음 추천했던 답이더랍니다."*(04:53~04:57) → LPlan: *"뒤에 나올 계획에 영향을 주는 결정부터 앞에 놓고 번호를 매깁니다."*(05:07~05:12) *"여기서 답은 3B, 딱 두 글자입니다."*(05:20~05:23) *"그럼 뒤에 남은 세 개는요? 아직 읽지도 않은 걸로 칩니다."*(05:27~05:31)
+
+독자 부담의 단위가 PR 밖으로 나간다 — **계획서** 와 **선택지** 도 읽힌다. 읽을 순서를 결정의 의존 관계로 정하고, 앞이 바뀌면 뒤는 읽지 않는다. → [[agent-prepared-evaluation]]. ⚠️ 연결은 위키의 읽기다.

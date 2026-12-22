@@ -5,9 +5,9 @@ category: person
 tags: [creator, grokbot, claude-code, cursor, software-factory, orchestration]
 aliases: [Rob Shocks, 롭 쇼크스]
 links: []
-sources: [tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-rob-shocks-orca-review-vs-records, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]
+sources: [tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-rob-shocks-orca-review-vs-records, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to, tech-bridge-rob-shocks-how-hackers-get-into-your-app]
 created: 2026-11-03
-updated: 2026-12-01
+updated: 2026-12-22
 ---
 
 # Rob Shocks
@@ -69,3 +69,14 @@ Tech Bridge가 그의 영상(설명란 원본 링크 `eQparZNB1g4`, 위키 미�
 
 - ⚠️ **그의 원음은 이번에도 한 마디도 캡션에 없다**(발췌 자리 여섯 곳 약 2분 4초 — 영상의 24% 무캡션). 영어 더빙 ASR은 이름을 *Rob Shockley* 로 적는다(11-18 편의 더빙은 *Rob Shouksmith* 였다) — 근거로 쓰지 않는다.
 - ⚠️ **걱정의 근거가 비어 있다**: *"그래도 롭은 걱정된다고 합니다. 앞으로는 더 많은 검사가 필요할 거라고요. 그가 겪은 일 때문입니다."*(07:23~07:26) 그 일이 나오는 자리(07:30~07:47)가 무캡션이다. 설명란이 그의 말로 적은 *"사용자의 AI가 쓸 MCP 서버와 스킬을 만들라"* 도 캡션에는 없다(06:07~06:29 무캡션).
+
+## 2026-12-22 — 넷째 소스: 앱을 집 한 채에 빗댄 보안 아홉 문 ([[tech-bridge-rob-shocks-how-hackers-get-into-your-app]])
+
+한국어 해설(내레이션 전달, 원본 영상의 소리는 캡션에 0 — 발췌 자리로 보이는 여덟 곳 약 3분 5초 — 영상의 32%가 무캡션). 원본은 *How Hackers Will Get Into Your App (And Tools to Stop Them)*(`TpQQXLCioDg`, 위키 미열람) — 이름은 이번에도 설명란과 내레이션에만 있다.
+
+- 소개: *"영상을 만든 롭쇼크스는 앱을 집 한 채에 빗댑니다."*(00:31~00:34)[=Rob Shocks] *"문마다 실제로 있었던 사고 하나와 막는 도구 하나를 짝지어 보여 줍니다."*(00:42~00:46)
+- 결론: *"해커가 에이전트로 구멍을 찾는다면 나도 같은 에이전트로 먼저 찾으면 됩니다."*(07:43~07:48)
+- 점검 3단계(Gitleaks로 기록 전체 · 머지 전 편집기의 보안 리뷰 · Cloudflare 보안 감사 스킬)와 경계: *"단 이런 도구는 내 앱이나 정검 허가를 받은 대상에만 씁니다."*(08:44~08:47)[=점검]
+- 맺음: *"키는 지운 걸로 끝내지 말고 기록까지 뒤지고 검사는 화면이 아니라 서버에서 하고 점검은 에이전트에게 맡기되 이유는 내가 이해하는 겁니다."*(09:18~09:25)
+
+앞선 Skills over MCP 편에서 *걱정하는 쪽* 에 섰던 것과 같은 방향이다 — 이번엔 걱정을 문 아홉 개의 점검표로 만들었다. 새 개념 [[row-level-security]]가 이 편에서 나왔다. ⚠️ 본인의 영어 문장은 캡션에 한 글자도 없다.

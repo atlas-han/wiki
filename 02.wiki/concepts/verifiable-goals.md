@@ -3,11 +3,11 @@ title: Verifiable Goals
 type: concept
 category: pattern
 tags: [llm-coding, planning, verification, success-criteria]
-related: [llm-coding-guidelines, surgical-edits, sprint-contract, ralph-wiggum-method, generator-evaluator-pattern, outcome-engineering, claude-code, spec-driven-development, agent-org-adoption, frontier-engineering, signal-layer, trusted-throughput, agent-distributed-systems, slop-probes, ai-slop, steering-altitude, automated-ai-research, model-calibration, intent-alignment, pareto-surfing, primitives-before-features, reward-hacking]
+related: [llm-coding-guidelines, surgical-edits, sprint-contract, ralph-wiggum-method, generator-evaluator-pattern, outcome-engineering, claude-code, spec-driven-development, agent-org-adoption, frontier-engineering, signal-layer, trusted-throughput, agent-distributed-systems, slop-probes, ai-slop, steering-altitude, automated-ai-research, model-calibration, intent-alignment, pareto-surfing, primitives-before-features, reward-hacking, delusional-prompts, agent-drivable-app]
 first-seen: multica-karpathy-skills-claude-md
-sources: [multica-karpathy-skills-claude-md, charlychoi-claude-code-best-practices, tech-bridge-figma-coding-agents, tech-bridge-spec-driven-development, tech-bridge-frontier-engineering, tech-bridge-signal-layer, tech-bridge-trusted-throughput, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-introspection-loop-is-the-product, tech-bridge-factory-software-factory, tech-bridge-jev-calibrated-decisions, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-cooking-with-codex, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-just-in-time-ontology, tech-bridge-tlc-ai-job-anxiety, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication]
+sources: [multica-karpathy-skills-claude-md, charlychoi-claude-code-best-practices, tech-bridge-figma-coding-agents, tech-bridge-spec-driven-development, tech-bridge-frontier-engineering, tech-bridge-signal-layer, tech-bridge-trusted-throughput, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-introspection-loop-is-the-product, tech-bridge-factory-software-factory, tech-bridge-jev-calibrated-decisions, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-cooking-with-codex, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-just-in-time-ontology, tech-bridge-tlc-ai-job-anxiety, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]
 created: 2026-05-25
-updated: 2026-11-23
+updated: 2026-12-22
 ---
 
 # Verifiable Goals
@@ -202,3 +202,34 @@ LLM은 **자기 평가 편향**(self-evaluation bias)이 있어 *"되었다"* �
 - 맺음: *"테스트를 통과했다고 문제를 푼 건 아닙니다. 모델은 우리가 준 채점표를 배울 뿐이고 그래서 채점표를 사람처럼 만들어야 한다는 겁니다."*(10:50~10:56)
 
 위 2026-10-15 절(*검증기가 느리면 학습 신호가 아니다*)과 2026-10-14 절(*정성 품질을 숫자 목표로 바꾸지 말 것*) 사이에 놓인다 — 코드 품질과 고친 범위를 참조 답안과 맞대어 점수로 만든다는 자기 보고다. ⚠️ 그 채점을 무엇이 하는지는 캡션에 없다.
+
+## 2026-12-22 — *두 번 확인해* 대신 구체적 완료 기준 (Anthropic · Nate Herk · [[tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses]])
+
+한국어 해설(내레이션 전달 + Nate Herk 원음 발췌, 무캡션 구간 없음).
+
+- 모호한 기준의 비용(Nate Herk 원음): *"when you have a vague verification criteria like double check, be sure, make no mistakes, that's where you get this whole loop"*(02:56~03:03)<!--k-->
+- 구체적 기준: *"But if you have a very specific this means, you know, this is good, stop when you hit this, verify X, Y and Z exactly. I don't think that's going to be wasting a ton of tokens or time."*(03:08~03:17)<!--k-->
+- Anthropic이 남기라는 셋 중 하나: *"둘째, 다 됐는지 판단할 완료 기준."*(09:38)
+
+이 페이지의 *약한 vs 강한 criteria* 를 비용 쪽에서 본 것이다 — 약한 주문(*두 번 확인해*)은 정확도를 올리지 못하고 조회만 늘린다(Anthropic 실험, 티켓당 +23%). ⚠️ 수치는 내레이션이 옮긴 벤더 실험이다.
+
+## 2026-12-22 — *재는 법부터 찾는다*: 잣대가 어긋나면 모델은 멈춘다 ([[tech-bridge-theo-prompts-should-feel-delusional]])
+
+[[theo|Theo]]의 원음(한국어 해설(내레이션 + Theo의 영어 원음 발췌 아홉 곳 약 3분 21초 — 영상의 39%가 영어로 캡션에 잡힘, 무캡션 구간 없음. 원본 영상 `DkNUoPbqdQ4` · PR 원문 미열람)): *"And I often start these types of delusional explorations with finding a way to measure the thing, because the agent will gladly work indefinitely on crazy things as long as there's some end goal that it can validate against."*(04:51~05:02)
+
+- 장치: *"태오는 실제 대화 데이터를 그대로 복사해 와서 AI라 바꿀 때마다 직접 재볼 수 있게 해두었습니다."*(03:48~03:55)[=AI가]
+- 반례: Fable은 30%에서 *불가능* 을 말했는데 — *"나는 앱을 처음 켤 때만 잰다."*(04:35~04:38) 해설의 비유: *"키 크는 약을 시험하면서 몸무게만 잰 셈입니다."*(04:43~04:45)
+- 조건: *"it's really important that you have your project set up so that your agents have everything they need to verify the work."*(02:09~02:13)
+
+이 페이지의 *목표가 검증 가능해야 한다* 에 **검증 장치가 목표와 같은 것을 재야 한다** 는 실패 사례가 붙는다. → [[delusional-prompts]]
+
+## 2026-12-22 — /goal: 질 수 있게 되면 목표를 걸 수 있다 ([[tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]])
+
+[[addy-osmani|Addy Osmani]]의 X 글 해설. 한국어 해설(내레이션 전달 — 원본이 X 글이라 원음 발췌는 없다. 무캡션은 예고편 장면 한 곳뿐).
+
+- 전제: *"질 수 있게 되면 목표를 걸 수 있습니다. 골이라는 명령입니다."*(03:14~03:18)[=`/goal`]
+- 목표문: *"화살표만 눌러서는 아무도 못 이길 것. 자동 조정은 댓바 이길 것. 보드 조작과 테스트는 건드리지 말 것."*(03:18~03:26) ⚠️ *댓바* 는 판독하지 못했다(더빙 *every time*).
+- 검사: *"클로드가 한 차례 일을 마칠 때마다 두 번째 모델이 검사하고 목표에 못 미치면 돌려보냅니다."*(03:28~03:33) *"검사하는 모델은 대화 내용만 볼 수 있습니다. 그래서 증거를 대화에 찍어두게 해야 합니다."*(03:33~03:37)
+- **바뀌면 안 되는 것도 목표에**: *"아무도 못 이기는 레이스로 만들어 버리는 게 가장 쉬운 꼼수니까요. 채점표도 못 만지게 합니다."*(03:43~03:48) *"시험 보는 학생이 정답지를 고칠 수 있으면 그건 시험이 아니죠."*(03:48~03:52)
+
+검증 가능한 목표에 **불변 조건(건드리지 말 것)** 을 함께 적어야 목표가 꼼수로 채워지지 않는다는 사례다. 목표가 서려면 먼저 *질 수 있는* 판정(자동 조정 · 36판)이 있어야 한다 → [[agent-drivable-app]]

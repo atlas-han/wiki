@@ -4,11 +4,11 @@ type: concept
 category: architecture
 tags: [system-1-model, classifier, typed-output, structured-decisions, agent-harness, model-routing, guardrails, llm-as-judge, latency, cost]
 aliases: [System 1 model, 시스템 1 모델, typed decision model, 분류형 결정 모델]
-related: [jev, typesafe-ai, agent-harness-design, harness-engineering, model-mixing-economics, transcript-classifier, generator-evaluator-pattern, slop-probes, post-training-northstars, privacy-auto-mode, model-calibration, risk-proportional-human-review, prompt-injection, agent-state-machine, inference-speed-as-capability, cross-model-prior-intersection, pareto-surfing]
+related: [jev, typesafe-ai, agent-harness-design, harness-engineering, model-mixing-economics, transcript-classifier, generator-evaluator-pattern, slop-probes, post-training-northstars, privacy-auto-mode, model-calibration, risk-proportional-human-review, prompt-injection, agent-state-machine, inference-speed-as-capability, cross-model-prior-intersection, pareto-surfing, clef]
 first-seen: tech-bridge-jev-agent-harness
-sources: [tech-bridge-jev-agent-harness, tech-bridge-jev-calibrated-decisions, tech-bridge-altman-devday-dots, tech-bridge-goodbye-slop-state-machines, tech-bridge-just-in-time-ontology, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]
+sources: [tech-bridge-jev-agent-harness, tech-bridge-jev-calibrated-decisions, tech-bridge-altman-devday-dots, tech-bridge-goodbye-slop-state-machines, tech-bridge-just-in-time-ontology, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-michelle-chen-cloudflare-neolab-system-1]
 created: 2026-09-26
-updated: 2026-11-30
+updated: 2026-12-22
 ---
 
 # System 1 모델
@@ -115,3 +115,16 @@ updated: 2026-11-30
 - 실제로 쓴 곳: *"에이전트가 모드를 직접 고치고 결정 모델로 내 활동과 알림을 실시간 분류에 대응합니다. 앞에서 본 그 결정 모델이죠."*(07:49~07:55)[=분류해 대응합니다] *"행사장에서는 트위터를 봐도 되지만 친구들과 있을 땐 보지 말자. 이런 판단을 결정 모델에 맡기는 식입니다."*(09:09~09:13)
 
 이 페이지의 유보(*유일한 소스는 벤더 영상*)에 견주면, 벤더가 아닌 사람이 같은 구조를 **자기 앱에 썼다** 는 전달이 하나 더해졌다. 다만 그 앱을 그는 쓰지 않게 됐고(까닭은 무캡션) 성능 · 비용 수치는 없다. *필요할 때만 추론으로 넘긴다* 는 이 페이지의 라우팅 용법과 같다.
+
+## 2026-12-22 — 두 번째 공급자: Cloudflare가 직접 학습한 Clef · Clairic ([[tech-bridge-michelle-chen-cloudflare-neolab-system-1]])
+
+위의 *"System 1 모델"이라는 범주에 Jev 외의 사례가 있다는 근거는 없다* 에 대한 첫 반례다. [[cloudflare|Cloudflare]]의 [[michelle-chen|Michelle Chen]] 발표 해설. 한국어 해설(내레이션 전달, 발표 원음의 글자는 캡션에 0 — 발췌 자리 다섯 곳 약 1분 51초 — 영상의 20%가 무캡션).
+
+- 동풍: *"타입세이프라는 회사가 재비라는 모델을 내놓으며 시스템 1 모델이라는 개념을 들고 나왔죠."*(02:27~02:31)[=TypeSafe · Jev 로 판독] — 범주의 이름은 여전히 TypeSafe에서 빌렸다.
+- 정의(내레이션): *"시스템 1 모델은 입력을 딱 한 번 훑고 미리 정한 답마다 확률을 매깁니다."*(02:36~02:40) *"걸리는 시간은 밀리초 단위입니다."*(02:45)
+- 분업: *"결정하고 분류하고 뽑아내는 일은 작고 빠른 시스템 1 모델에, 글을 쓰고 추론하고 계획하는 일은 거대 LLM, 시스템 2에."*(03:20~03:28)
+- **두 모델**: 결정의 [[clef|Clef]] — *"그러면 급할 확률과 팀별 확률이 돌아옵니다. 가중치도 아파치 라이선스로 공개했습니다."*(04:57~05:00) · 추출의 [[clairic|Clairic]] — *"클리어릭은 보기를 미리 늘어놓을 수 없는 답을 받습니다."*(05:32~05:34)[=Clairic] *"답마다 확신도 점수가 붙고요."*(05:41)
+- **하네스 안의 자리 — 데모(빨간불 CI)**: 도구 고르기(*"먼저 클레버 플래시가 도구 40개 중 필요한 열 개만 고릅니다."*(07:02~07:04)) · 인자 뽑기 · 로그 요약(*"로그도 클리어링이 읽고 필요한 필드 여섯 개만 넘깁니다."*(07:10~07:12)) 뒤에 *"LLM은 마지막에 딱 한 번 판단만 합니다."*(07:14~07:16) 결과는 비용 72% · LLM 토큰 94% 감소라고 한다.
+- 버리자는 게 아니다: *"다만 LLM을 버리자는 얘기는 아닙니다. 시스템 원과 시스템 2가 같이 일합니다."*(08:08~08:11)
+
+이 편으로 범주가 바뀌는 곳이 셋이다 — ① 공급자가 둘이 됐다(TypeSafe · Cloudflare), ② **가중치가 공개된** 모델이 생겼다(Apache), ③ 인터페이스에 **타입 있는 추출**(숫자 · 날짜 · ID, 빈 값 허용)이 더해졌다. 위 *하네스 안의 세 자리*(라우팅 · 안전 게이트 · 채점)에 데모는 **도구 고르기 · 인자 뽑기 · 로그 압축** 을 더한다. ⚠️ 벤더 발표의 해설이다. *재비 · 잽* 을 Jev로 읽은 것과 *클레버 플래시* 를 Clef Flash로 읽은 것은 위키의 판독이다.

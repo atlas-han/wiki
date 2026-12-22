@@ -4,10 +4,10 @@ type: entity
 category: model
 tags: [openai, frontier-model, computer-use, model-family]
 aliases: [Astra, 아스트라]
-sources: [tech-bridge-altman-frontier-rl-pause, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-company-brain-security, tech-bridge-brockman-agi-era-defender-window, tech-bridge-altman-benioff-dreamforce, tech-bridge-jensen-huang-cbs-interview, tech-bridge-nadella-copilot-autopilot, tech-bridge-altman-devday-dots, tech-bridge-brockman-start-building-before-ready, tech-bridge-horthy-state-of-software-factory, tech-bridge-just-in-time-ontology, tech-bridge-gpt-6-1-terra-first-look, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-dex-horthy-twelve-rules-no-slop-factory]
+sources: [tech-bridge-altman-frontier-rl-pause, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-company-brain-security, tech-bridge-brockman-agi-era-defender-window, tech-bridge-altman-benioff-dreamforce, tech-bridge-jensen-huang-cbs-interview, tech-bridge-nadella-copilot-autopilot, tech-bridge-altman-devday-dots, tech-bridge-brockman-start-building-before-ready, tech-bridge-horthy-state-of-software-factory, tech-bridge-just-in-time-ontology, tech-bridge-gpt-6-1-terra-first-look, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-theo-gpt-6-3-astra-openai-is-back, tech-bridge-nick-saraev-gpt-6-3-astra-switch-now]
 links: []
 created: 2026-09-06
-updated: 2026-11-26
+updated: 2026-12-22
 ---
 
 # Astra (OpenAI)
@@ -198,3 +198,37 @@ updated: 2026-11-26
 - 10-15 절의 상대값(*GPT-5.5보다 1~1.5%p 높다*, GPT-5.5 = 14.8%)에 처음으로 **절대값** 이 붙었고 범위가 맞는다. 지표는 [[slopcodebench|SlopCodeBench]]의 엄격 기준(앞선 체크포인트의 테스트까지 전부 통과)이다.
 - ⚠️ *엑스 하이* 는 ASR 표기다. 10-15 절에서 판독을 보류한 *Sol X I*(`en` *Sol X High*)와 같은 꼬리로 보이지만 설정 이름을 정하지 않았다. *GPT-6 아스트라* 가 11-19 절의 GPT-6.2 Astra와 같은 판인지도 캡션에 없다.
 - 1등이 이 점수라는 것이 발표의 논거다 — 한 번에 끝나는 문제의 실력과 달리 *"코드베이스를 개선하는 실력은 그 사이 조금밖에 오르지 않았습니다."*(03:04~03:07)
+
+## 2026-12-22 — GPT-6.3 Astra 얼리 액세스: Theo의 벤치마크 다섯 개 전승 · *GPT-7이라고 불렀어야* ([[tech-bridge-theo-gpt-6-3-astra-openai-is-back]])
+
+[[theo|Theo]]의 얼리 액세스 평가를 옮긴 한국어 해설. 한국어 해설(내레이션 전달 + Theo 원음 발췌 — 두 트랙 모두 원음을 영어로 잡았고 무캡션 구간이 없다, 공개 전 얼리 액세스 기간의 평가). 계열의 다음 번호 **GPT-6.3 Astra** 가 이 위키에 처음 들어온다. ⚠️ 공개일 · 가격은 이 소스에 없다 — 비용은 *이전 6.2 요금으로 계산한 추정치* 다.
+
+- *"자기가 만든 벤치마크 다섯 개에서 이 모델은 처음으로 전부 1등을 했습니다."*(00:15~00:19) 원음: *"This should be GPT-7."*(00:11~00:14)
+- 3차원: *"테오는 모델이 예전보다 3차원 데이터를 훨씬 많이 배운 것 같다고 추측합니다."*(00:46~00:51) 디자인은 *"아이콘, 그래픽, SVG, 3차원 표현은 세 대가 바뀐 수준이라고 말합니다."*(03:39~03:44)[=세대가]
+- 시간 · 값: *"전부 끝내는데 아스트라는 한 시간 27분, 그다음으로 빠른 오퍼스는 두 시간 59분이었습니다."*(04:27~04:32) *"첫 시도 비용은 아스트라가 51달러 남짓으로 네온과 거의 같았고 페이블과 오퍼스는 그 두 배쯤 들었습니다. 토큰을 훨씬 적게 쓰기 때문입니다."*(04:34~04:42)
+- 남은 약점: 리뷰 지적이 과하다(*"찾아낸 문제 서른 다섯 개 가운데 열 한 개는 그럴듯하다로 분류됐습니다."*(02:14~02:18)) · 벨 문제 · 성능 작업의 끈기(*"아스트라는 10%도 못 지우고 멈췄고 네오는 35%까지 지웠습니다."*(06:58~07:03)[=Neon])
+- 앞 번호와: *"이전 육점이 아스트라와 솔은 끝내 믿지 못했고 오퍼스는 그 기준을 넘었고 페이블은 반쯤, 네오는 꼼꼼해서 믿을 만했다고 합니다."*(07:24~07:34)[=이전 6.2 Astra와 Sol]
+
+2026-11-19 절의 *역대 최악* 평가와 같은 리뷰어의 정반대 평가다. 원음 *"It does still have one of the problems the 6.2 models did"*(02:22~02:24) — 그럴듯한 지적은 6.2에서 이어진 문제로 본다. → [[plausible-review-findings]]
+
+## 2026-12-13 업로드 — GPT-6.3 Astra: 12월 11일 · 아홉 줄 중 일곱 · persistent mode ([[tech-bridge-nick-saraev-gpt-6-3-astra-switch-now]])
+
+[[nick-saraev|Nick Saraev]]의 첫 사용기를 따라간 한국어 해설(내레이션 + 원음 발췌 영어, 원음은 두 트랙 모두에 잡힘). ⚠️ 2차 전달 — 위키는 OpenAI 발표 글 *Introducing GPT-6.3 Astra* 를 열지 않았다. **6.2(11-17) 다음 판이 처음 들어온다.**
+
+| 항목 | 해설 · 원음이 전한 값 |
+|---|---|
+| 이름 · 출시 | **GPT-6.3 Astra**, *"주인공은 오픈AI가 12월 11일에는 새 모델 GPT 6.3 아스트라입니다."*(00:28~00:32)[=12월 11일에 내놓은] |
+| 성적표 | *"공식 표에는 시험이 아홉 줄 있습니다. 페이불이 이긴 줄이 둘, 나머지 일곱 줄은 아스트라가 1등이죠."*(00:59~01:04) 사무 일 시험 71.7% — 원음: [[fable-5-2|Fable 5.2]] 64.8이 이겼다, Gemini 4 Neon 61.5 · [[terminal-bench|Terminal-Bench]] 세계 1등 · 법률 업무 17.5%(Claude Opus 4.2%) |
+| 가격 | 중간 설정 문제 하나 Opus $2.45 · Gemini $1.90 · Astra $1.01(*47% 싸다* — OpenAI) · 코딩 시험 문제 하나 Fable $49.98 · Astra $4.40 → [[cost-vs-score-frontier]] |
+| 사용 한도 | *"여기에 오픈 AI는 챗 GPT 유료 사용자의 아스트라 사용 한도를 세 배로 늘렸습니다."*(02:18~02:22) |
+| ⭐ persistent mode | *"질문 하나를 몇 시간, 때로는 하루 넘게 혼자 붙잡고 일합니다."*(03:22~03:27) 풀리지 않던 수학 문제에 하루씩 → 정답률 67.3 → 78.5% |
+| ⭐ 벤더가 적은 단점 | *"다만 공식 글은 단점도 적었습니다. 일부 평가에서 경고를 너무 계속하거나 시키지 않은 일까지 할 가능성이 커졌다고요."*(03:50~03:57) |
+| 입력 | *"또 하나, 아스트라는 소리를 직접 듣습니다."*(05:22~05:24) — 받아쓰기를 거치지 않는다 |
+| 3D | 발표 영상 전체를 Astra로 — 원음: *"This whole video here is 100% 3D using Astra 6.3."*(02:49~02:53) |
+
+**이 페이지의 앞선 서술과.**
+
+- 09-20 [[greg-brockman|Brockman]]의 *24시간 일관 실행* 과 11-19 Theo의 *두 시간 뒤 멈춰 있었다* 사이에 **벤더가 이름 붙인 모드** 가 들어왔다 — *하루 넘게 혼자* 와 *시키지 않은 일까지* 가 한 문단에 함께 있다. 6.2의 약점(장애물을 말하지 않음, 11-19 절)에 이어 벤더가 **두 판 연속 자기 약점을 적었다**.
+- 11-19의 *감정 없는 자동 기계* 류 비판에 원음이 답한다: *"One of the major criticisms of GPT 6.2 Astra when it dropped was that it was basically like an unfeeling automaton."*(07:59~08:07) — 한 리뷰어의 평가다.
+- 3D가 강점이라는 서술(10-11 Brockman · 11-19 Mollick 등)이 *가장 큰 발전* 으로 되풀이된다.
+- ⚠️ 법률 시험 비교 상대가 내레이션에서 *클로드 오퍼스* 다 — 성적표의 다른 줄은 Fable 5.2와 비교한다. 6.2와 6.3의 가격(토큰당)은 캡션에 없다.

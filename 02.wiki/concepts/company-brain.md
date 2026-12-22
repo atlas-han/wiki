@@ -6,9 +6,9 @@ tags: [company-brain, wiki, shared-context, access-control, knowledge-base, codi
 aliases: [company brain, 사내 두뇌, 사내 AI 지식 베이스]
 related: [llm-wiki-pattern, agent-memory, agent-knowledge-sourcing, no-silent-write, named-human-accountability, credential-injection-outside-sandbox, multiplayer-agent-context, knowledge-work-agent-gap, sweeper-agent, codebase-gardening]
 first-seen: tech-bridge-company-brain-security
-sources: [tech-bridge-company-brain-security, tech-bridge-agent-to-agent-as-search, tech-bridge-vercel-eve-filesystem-agent, tech-bridge-lauren-tan-2000-prs, tech-bridge-conductor-orchestras-not-factories, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-unblocked-context-engine-structured-queries, tech-bridge-atlassian-build-your-own-sdlc, tech-bridge-garry-tan-agents-two-years]
+sources: [tech-bridge-company-brain-security, tech-bridge-agent-to-agent-as-search, tech-bridge-vercel-eve-filesystem-agent, tech-bridge-lauren-tan-2000-prs, tech-bridge-conductor-orchestras-not-factories, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-unblocked-context-engine-structured-queries, tech-bridge-atlassian-build-your-own-sdlc, tech-bridge-garry-tan-agents-two-years, tech-bridge-uber-cto-ai-adoption-mandate-failed]
 created: 2026-09-10
-updated: 2026-11-07
+updated: 2026-12-22
 ---
 
 # 회사 두뇌
@@ -151,3 +151,9 @@ updated: 2026-11-07
 ## 오래된 문서의 처리 — 최신 우선 + 사람의 검증 표시 (2026-10-17 · [[tech-bridge-atlassian-build-your-own-sdlc]])
 
 **오래된 문서의 처리 — 최신 우선 + 사람의 검증 표시.** 10~15년 쓴 조직의 낡은 문서를 지워야 하느냐는 질문에 [[atlassian|Atlassian]] 응답자는 *"we tend to favor like more recent results"*(35:41~35:43)라고 답했고, 오래됐어도 기준인 문서에는 Confluence **verified badge**를 단다(35:55~36:05)고 했다. 권위를 자동으로 매기는 것은 위험하다고 봤다(*"automatically end up being authoritative which is weird"* 21:26~21:32). [[shane-wolf|Shane Wolf]]는 문서가 *"out of date and inaccurate"* 해도 **결정의 이유**는 가치 있다고 본다(48:15~48:41).
+
+## 2026-12-22 — 실무 쪽 찬성: *graph is becoming our core entity* — Uber CTO ([[tech-bridge-uber-cto-ai-adoption-mandate-failed]])
+
+[[uber|Uber]] CTO [[praveen-neppalli-naga|Praveen Neppalli Naga]]의 원음(한국어 해설(내레이션 + 인터뷰 영어 원음 발췌 여덟 곳 약 3분 — 영상의 32%가 영어로 캡션에 잡힘, 무캡션 구간 없음. 원본 인터뷰 `H7RaHot-U7s` 미열람)): *"It has to go figure out where the data is and do a lot of work. But then we realized we'll build a contextual graph where it can give enough information and interestingly that helped a lot."*(02:00~02:10) *"It's able to do it really fast with less tokens and get the results faster for us."*(02:11~02:14) *"But then we're starting to realize that graph is becoming our core entity."*(02:14~02:18) 사내 비서도 그 위에 섰다: *"We built our own AI assistant that uses the context graph and all the infrastructure we built, which is really helping non-engineering community also."*(07:04~07:13)
+
+해설의 풀이: *"이렇게 어떤 정보가 어디서 나와서 어느 일에 쓰이는지 관계를 선으로 이어 놓은 게 방금 들으신 맥락 그래프입니다."*(02:39~02:47) ⚠️ 그래프의 실제 구성은 원음에 없다. 위 10-10 절의 [[lauren-tan|Lauren Tan]] 반론(*company brain이나 context graph는 필요 없다*)과 반대쪽 실무 사례다 — 근거는 토큰 · 시간 절약이라는 CTO의 말뿐이고 수치는 없다.

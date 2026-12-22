@@ -6,9 +6,9 @@ tags: [verification, migration, rewrite, shadow-traffic, rust, coding-agents, co
 aliases: [shadow traffic, 그림자 트래픽, 그림자 시스템, shadow comparison, 그림자 검증, dark launch]
 related: [behavior-validated-trust, legacy-code-modernization, layered-verification-every-loop, risk-proportional-human-review, verifiable-goals, verification-cost-asymmetry, automated-code-review]
 first-seen: tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code
-sources: [tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code]
+sources: [tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-anthropic-path-to-ai-native-sdlc-where-to-start]
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-22
 ---
 
 # 그림자 트래픽 검증 (Shadow Traffic Verification)
@@ -56,3 +56,14 @@ updated: 2026-11-28
 ## References
 
 - [[tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code]] · [[katelyn-lesse]] · [[rust]] · [[legacy-code-modernization]] · [[layered-verification-every-loop]]
+
+## 2026-12-22 — 섀도우 모드: 새 AI 검토자에게 처음에는 관찰만 ([[tech-bridge-anthropic-path-to-ai-native-sdlc-where-to-start]])
+
+Anthropic의 AI-native SDLC 도입 가이드 해설. 한국어 해설(Anthropic 글을 옮긴 내레이션 — 원음 발췌 없음, 무캡션 구간 없음). 결과를 견주는 같은 생각이 **AI 검토자를 들이는 절차** 로 나온다 — 이번엔 견주는 대상이 코드의 출력이 아니라 **검토 판단** 이다.
+
+- *"그런데 새로운 검토자가 일을 잘하는지 어떻게 알까요? 엔트로픽은 새 AI 검토자에게 처음에는 관찰만 시킵니다."*(06:34~06:39)[=Anthropic]
+- *"실제로 올라오는 코드를 사람과 똑같이 보게 하되 그 판단이 당장 일에 영향을 주지는 않게 합니다. 이게 섀도우 모드입니다."*(06:42~06:48)
+- *"믿고 맡길 만하다고 생각될 때까지 사람이 먼저 검토 의견을 승인합니다."*(06:52~06:54)
+- 바꿀 때마다: *"검토 규칙을 고치거나 모델을 바꿀 때마다 전에 풀어봤던 문제를 다시 풀게 해서 결과를 비교합니다."*(06:57~07:04)
+
+⚠️ *믿고 맡길 만하다* 의 기준(일치율 등)은 캡션에 없다.

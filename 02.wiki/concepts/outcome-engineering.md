@@ -3,11 +3,11 @@ title: Outcome Engineering
 type: concept
 category: pattern
 tags: [agent, workflow, llm-coding, productivity, codex]
-related: [verifiable-goals, sprint-contract, harness-engineering, agent-harness-design, context-engineering, spec-driven-development, agent-org-adoption]
+related: [verifiable-goals, sprint-contract, harness-engineering, agent-harness-design, context-engineering, spec-driven-development, agent-org-adoption, curiosity-maxing]
 first-seen: openai-nextdoor-codex
-sources: [openai-nextdoor-codex, tech-bridge-figma-coding-agents, tech-bridge-spec-driven-development, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-nick-saraev-shortest-claude-code-course]
+sources: [openai-nextdoor-codex, tech-bridge-figma-coding-agents, tech-bridge-spec-driven-development, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app, tech-bridge-vb-junior-hired-irrefutable-proof]
 created: 2026-06-27
-updated: 2026-11-05
+updated: 2026-12-22
 ---
 
 # Outcome Engineering
@@ -61,3 +61,22 @@ updated: 2026-11-05
 
 - [[openai-nextdoor-codex]] — 원 출처 (OpenAI 고객 사례, 2026-06-09)
 - 자매 개념: [[verifiable-goals]] · [[sprint-contract]] · [[harness-engineering]]
+
+## 2026-12-16 — *That's not a business*: 빌드 통과 뒤의 사용자 행동 (Fabian Hedin · [[tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app]])
+
+한국어 해설(내레이션 + 인터뷰 영어 원음 발췌 열 곳, 무캡션 없음 — 영어 인용은 en-orig의 원음 자리, ko-orig도 같은 영어를 잡았다).
+
+- *"it's not only about capturing the build errors in the code, right? That's not a business."*(04:32~04:37) *"You can look are are people paying me if if I have this version of the product and so on."*(04:49~04:54)
+- 제품의 답: *"러버블이 앱을 만들어 준 뒤에도 사람들이 어디를 누르는지 볼 수 있게 하고 여러 버전을 나눠 보여주는 기능까지 붙인 이유가 여기 있습니다."*(04:55~05:01)
+- 해설의 맺음: *"손님이 무슨 행동을 하면 이 앱이 더 낫다고 말할 수 있을까요?"*(09:09~09:12) — 산출물(앱)이 아니라 결과(주문)를 기준으로 후보를 고른다.
+
+## 2026-12-22 — "결과를 정하고 도구를 쥐여 주고 맡긴다" (OpenAI VB) ([[tech-bridge-vb-junior-hired-irrefutable-proof]])
+
+[[vaibhav-srivastav|VB]](OpenAI 개발자 경험 팀)의 대담 해설에서 같은 처방이 일하는 방식의 1년 변화로 나온다.
+
+- 전(원음): *"12 months back, I would spend so much time looking at each and every line of code that my agent would create."*(03:04~03:08)
+- 지금(내레이션): *"그래서 VB는 일을 시킬 때 방법을 하나하나 적지 않습니다. 끝났을 때 무엇이 있어야 하는지 결과를 먼저 정합니다."*(03:37~03:44) 예 — 새 모델의 개발자 문서는 목표가 튜토리얼 한 편, 도구는 *"깃허브, 리니어, 슬랙."*(03:56~03:57)[=GitHub · Linear · Slack]
+- 원음: *"I don't have a lot of custom instructions. I don't have like, you know, a lot of skills and so on. All I have is a set of plugins which are very important and I define an outcome"*(04:03~04:10)
+- 내레이션의 정리: *"결과를 정하고 도구를 쥐어주고 맡긴다. 이 세 가지예요."*(04:16~04:20)
+
+커스텀 지시와 스킬을 적게 두고 **플러그인(도구)과 결과 정의** 만 남긴다는 고백이 이 페이지의 *단계가 아니라 결과를* 에 하네스 쪽 근거를 더한다.

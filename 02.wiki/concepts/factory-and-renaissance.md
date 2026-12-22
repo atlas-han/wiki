@@ -6,9 +6,9 @@ tags: [software-factory, craft, human-in-the-loop, value-curve, defaults, taste,
 aliases: [factory and renaissance, industrial revolution and renaissance, 산업혁명과 르네상스, 공장과 르네상스]
 related: [software-factory, workshop-before-factory, human-readable-folder, generator-discriminator-gap, taste-vs-judgment, trash-mountain]
 first-seen: tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens
-sources: [tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]
+sources: [tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-22
 ---
 
 # 공장과 르네상스 (Factory and Renaissance)
@@ -46,3 +46,12 @@ AI가 소프트웨어에 가져온 변화를 **두 낱말로 함께** 부르는 
 ## References
 
 - [[tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]] · [[thariq-shihipar]] · [[software-factory]] · [[human-readable-folder]] · [[workshop-before-factory]]
+
+## 2026-12-22 — *산업 혁명보다 르네상스* — Altman의 낙관 ([[tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]])
+
+한국어 해설(내레이션 전달, 대담 원음의 글자는 캡션에 0 — 발췌 자리 열네 곳 약 4분 18초 — 영상의 41%가 무캡션).
+
+- *"이번 변화는 산업 혁명보다 르네상스에 가까울 거라고 했습니다."*(08:30~08:32) *"여러 분야에서 새로운 생각이 한꺼번에 터지던 시대 말이죠."*(08:34~08:36)
+- *"하루 1시간 반씩 출퇴근하던 일도 나중에는 그렇게 이상해 보일 거라고 했습니다."*(09:03~09:06)
+
+[[sam-altman|Sam Altman]]이 같은 비유를 시대 전체에 썼다 — 이 페이지의 *공장 층 / 르네상스 층* 구분과 달리 그는 **변화 전체가 르네상스 쪽** 이라고 본다. ⚠️ 비유를 푸는 본인의 말(08:45~09:03)은 무캡션.

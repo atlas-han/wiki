@@ -6,9 +6,9 @@ tags: [subagents, context-inheritance, prompt-caching, background-agents, claude
 aliases: [fork subagent, fork sub-agent, fork 서브에이전트, 포크 서브에이전트, forked subagent, fresh subagent, 대화 상속 서브에이전트]
 related: [subagent-vs-thread-handoff, subagent-folding, prompt-caching, hidden-harness-calls, context-engineering, orchestrator-searcher-split, generator-evaluator-pattern]
 first-seen: tech-bridge-better-stack-claude-code-agent-summary-cost
-sources: [tech-bridge-better-stack-claude-code-agent-summary-cost]
+sources: [tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-tejas-kumar-harness-before-bigger-model, tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app]
 created: 2026-11-03
-updated: 2026-11-03
+updated: 2026-12-22
 ---
 
 # Fork 서브에이전트 (Fork Subagent)
@@ -49,3 +49,20 @@ updated: 2026-11-03
 
 - [[tech-bridge-better-stack-claude-code-agent-summary-cost]] — first-seen
 - [[hidden-harness-calls]] · [[subagent-vs-thread-handoff]] · [[prompt-caching]] · [[claude-code]]
+
+## 2026-12-22 — 단계마다 빈 기억의 새 에이전트, 돌려받는 건 다섯 줄 메모 ([[tech-bridge-tejas-kumar-harness-before-bigger-model]])
+
+[[tejas-kumar|Tejas Kumar]]([[ibm|IBM]]) 워크숍 해설. 한국어 해설(내레이션 전달, 워크숍 원음의 글자는 캡션에 0 — 발췌 자리 여덟 곳 약 1분 45초, 영상의 21%가 무캡션).
+
+- *"단계의 하나는 새 에이전트입니다."*(05:38) *"빈 기억으로 시작해서 짧은 지시서만 받고 일을 마치면 다섯 줄 이내의 메모를 돌려줘요."*(05:41~05:45) *"대장 에이전트는 그 메모만 받아 다음 단계로 넘깁니다."*(05:45~05:48)
+- 까닭: *"긴 대화를 끌고 다니지 않으니 길을 잃을 일도 줄어들죠."*(05:50~05:52)
+
+이 페이지의 두 갈래 중 **과제만 받는 서브에이전트** 쪽이고, 돌려받는 양에 *다섯 줄* 이라는 상한을 둔다. 목적이 성공률(단계 나누기)이라는 점이 다르다 → [[chain-length-reliability]]
+
+## 2026-12-16 — 에이전트만이 아니라 컴퓨터도 포크한다 (Lovable · [[tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app]])
+
+한국어 해설(내레이션 + 인터뷰 영어 원음 발췌 열 곳, 무캡션 없음 — 영어 인용은 en-orig의 원음 자리, ko-orig도 같은 영어를 잡았다).
+
+- *"you have computers that agents can use, and we can, we can fork the agents, we can fork the computers, we can run things in parallel."*(02:57~03:05)
+- 까닭(해설의 비유): *"종이 한 장을 놓고 여럿이 동시에 그리면 옆 사람이 뭘 지웠는지 알 수 없잖아요."*(03:11~03:15) *"어느 시점까지 만들어 놓은 걸 통째로 복사하면 각자 자기 책상에서 마음껏 [음악] 고쳐볼 수 있습니다. 원래 작업은 그대로 남고요."*(03:18~03:24)
+- 이 페이지의 포크가 **맥락(대화)** 을 나눠 갖는 것이라면, 이 편의 포크는 **작업 공간(파일 · 실행 환경)** 까지 나눈다. 후보끼리 실제로 띄워 비교하려면 둘 다 필요하다. ⚠️ 이 대비는 위키의 읽기다.

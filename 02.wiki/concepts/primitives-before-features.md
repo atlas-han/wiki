@@ -6,9 +6,9 @@ tags: [product-design, product-cohesion, primitives, feature-bloat, enshittifica
 aliases: [primitives before features, primitive-first, 기본 단위 먼저, 기능 덜어내기, product cohesion, 제품 일관성, enshittification]
 related: [verifiable-goals, taste-vs-judgment, product-polish-patterns, slop-cannon, ai-slop, codex, codex-app-server, subagent-vs-thread-handoff, smarter-software-vs-cheaper-software]
 first-seen: tech-bridge-ben-davis-codex-product-cohesion
-sources: [tech-bridge-ben-davis-codex-product-cohesion]
+sources: [tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-kent-c-dodds-closing-the-agentic-loop]
 created: 2026-10-31
-updated: 2026-10-31
+updated: 2026-12-22
 ---
 
 # 기능보다 기본 단위 먼저 (Primitives Before Features)
@@ -56,3 +56,13 @@ updated: 2026-10-31
 - [[tech-bridge-ben-davis-codex-product-cohesion]] — first-seen
 - [[ben-davis]] · [[codex]] · [[openai]]
 - 관련: [[verifiable-goals]] · [[taste-vs-judgment]] · [[product-polish-patterns]] · [[codex-app-server]]
+
+## 2026-12-22 — 프리미티브 지도: 150만 줄에서 에이전트에게 주는 부품 목록 (Kent C. Dodds · [[tech-bridge-kent-c-dodds-closing-the-agentic-loop]])
+
+한국어 해설(내레이션 전달, 발표 원음의 글자는 캡션에 0 — 발췌 자리 아홉 곳 약 4분 5초 — 영상의 32%가 무캡션).
+
+- *"그가 가장 중요하다고 꼽은 건 의외로 문서 한 장, 프리미티브 지도입니다."*(03:02~03:04) *"프리미티브는 제품을 이루는 기본 부품이에요. 레고 블록 같은 거죠."*(03:06~03:10) *"로그인, 이메일, 예약 작업 같은 부품이 무엇이 있고 어디에 있는지 적어둔 목록입니다."*(03:11~03:14)
+- *"코드가 몇 만 줄이면 에이전트가 알아서 찾습니다. 하지만 150만 줄이면 찾는 데만 시간과 토큰이 듭니다."*(03:16~03:23) *"지도가 있으면 새 기능을 의논할 때 바로 보입니다. 늘릴 부품, 합칠 부품, 지워도 되는 부품이요."*(03:24~03:27)
+- PR 양식의 시스템 요약 칸: *"하지만 에이전트는 이걸 채우다가 있는 부품으로 더 단순하게 되겠다 싶으면 PR을 열기 전에 스스로 고칩니다."*(06:09~06:16)
+
+이 페이지의 *기능보다 기본 단위 먼저* 가 제품 일관성의 원칙이었다면, 이 편은 그 기본 단위를 **문서 한 장의 지도로 적어 에이전트의 탐색 비용을 줄이는** 운영 장치로 쓴다.

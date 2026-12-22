@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [harness-engineering, software-factory, feedback-loops, autonomy, automation, quality, meta-loop]
 aliases: [inner loop, outer loop, meta loop, 메타 루프, loop engineering]
-related: [harness-engineering, software-factory, factory-engineering, loop-is-the-product, skill-self-improvement, self-harness, structure-sensitive-tests, agent-visual-qa, scheduled-agent-automations, agent-trust-curve, in-context-learning, feedforward-feedback-steering]
+related: [harness-engineering, software-factory, factory-engineering, loop-is-the-product, skill-self-improvement, self-harness, structure-sensitive-tests, agent-visual-qa, scheduled-agent-automations, agent-trust-curve, in-context-learning, feedforward-feedback-steering, production-trace-eval-flywheel]
 first-seen: tech-bridge-tessl-harness-engineering-factory
-sources: [tech-bridge-tessl-harness-engineering-factory, tech-bridge-gitar-agentic-pr-validation, tech-bridge-lee-robinson-always-on-agents]
+sources: [tech-bridge-tessl-harness-engineering-factory, tech-bridge-gitar-agentic-pr-validation, tech-bridge-lee-robinson-always-on-agents, tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness]
 created: 2026-10-11
-updated: 2026-10-18
+updated: 2026-12-22
 ---
 
 # Inner · Outer · Meta 루프
@@ -53,3 +53,12 @@ updated: 2026-10-18
 
 - [[tech-bridge-tessl-harness-engineering-factory]] — first-seen (Dru Knox, Tessl)
 - [[harness-engineering]] · [[software-factory]] · [[factory-engineering]] · [[loop-is-the-product]] · [[self-harness]] · [[skill-self-improvement]] · [[in-context-learning]]
+
+## 2026-12-07 — 덕트 테이프: 사람이 손으로 돌리는 meta 루프 (Yacine Mahdid · [[tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness]])
+
+한국어 해설(내레이션 전달, 원음은 끝머리 발췌 한 곳만 캡션에 있다 — 무캡션 일곱 곳 약 2분 4초 — 영상의 19%).
+
+- *"그가 직접 맡은 프로젝트 세 개에는 공통점이 있었습니다."*(06:18~06:21) *"원래 고리 바깥에 사람이 손으로 돌리는 고리가 하나 더 붙어 있어요."*(06:23~06:25) *"기록과 피드백을 읽고 전문가가 하네스를 고치고 필요할 때만 작은 모델을 다시 훈련합니다."*(06:27~06:31) *"그는 이걸 덕트 테이프라고 불렀습니다."*(06:33~06:35)
+- 영상 편집 사례: *"편집이 끝나면 그는 결과를 보며 화면에 메모를 남기고 센트리에 쌓인 실행 기록을 보고 하네스를 고칩니다."*(08:42~08:46)[=Sentry] *"다음 편은 고친 하네스로 돌아가요."*(08:49)
+- 전망: *"지금은 이 바깥 고리를 사람이 손으로 돌립니다."*(09:33~09:35) *"그는 내년에는 이 고리가 스스로 돌기 시작할 거라고 봅니다."*(09:36~09:38)
+- 이 페이지의 meta 루프(로그 · PR · 이슈를 보고 새어 나간 실수를 inner · outer로 되먹임)와 자리가 같다. 다른 점은 고치는 대상이 **하네스** 이고, 그 일을 지금은 **현장 전문가가 손으로** 한다는 것. ⚠️ 이 대응은 위키의 읽기다.

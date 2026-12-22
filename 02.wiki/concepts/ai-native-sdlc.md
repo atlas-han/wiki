@@ -3,11 +3,11 @@ title: AI-Native SDLC
 type: concept
 category: pattern
 tags: [sdlc, artifact-chain, governance, evals, anthropic]
-related: [intent-md, spec-driven-development, verifiable-goals, generator-evaluator-pattern, context-engineering]
+related: [intent-md, spec-driven-development, verifiable-goals, generator-evaluator-pattern, context-engineering, longest-wait-first]
 first-seen: tech-bridge-ai-native-sdlc
-sources: [tech-bridge-ai-native-sdlc, tech-bridge-ai-era-code-quality, tech-bridge-cursor-legacy-refactoring]
+sources: [tech-bridge-ai-native-sdlc, tech-bridge-ai-era-code-quality, tech-bridge-cursor-legacy-refactoring, tech-bridge-anthropic-path-to-ai-native-sdlc-where-to-start]
 created: 2026-09-05
-updated: 2026-09-09
+updated: 2026-12-22
 ---
 
 # AI-Native SDLC
@@ -126,3 +126,16 @@ AI-native SDLC에서 **평가의 무게중심이 구현에서 결정으로** 옮
 - [[tech-bridge-ai-native-sdlc]] — first-seen
 - 원문서(미ingest): <https://claude.com/blog/the-ai-native-sdlc-playbook>
 - 관련: [[intent-md]] · [[spec-driven-development]] · [[verifiable-goals]] · [[generator-evaluator-pattern]] · [[context-engineering]] · [[persistent-agent-teams]]
+
+## 2026-12-22 — 같은 이름, 둘째 층: *어디서부터 시작할까* — Anthropic 도입 가이드 ([[tech-bridge-anthropic-path-to-ai-native-sdlc-where-to-start]])
+
+한국어 해설(Anthropic 글을 옮긴 내레이션 — 원음 발췌 없음, 무캡션 구간 없음). 바탕은 Anthropic의 글 *The path to an AI-native SDLC: where and how to start*(위키 미열람). 이 페이지의 첫 소스가 *무엇을 만들까*(INTENT.MD → 스펙 → 테스트)였다면, 이 글은 **도입 순서** 다.
+
+- 출발점: *"AI가 몇 분만에 코드를 다 짭니다. 그런데 고객이 그 기능을 써보려면 며칠을 더 기다려야 합니다."*(00:02~00:08)
+- 준비 조건: *"적어도 한 팀은 매주 실제 업무에 클로드 코드를 쓰고 있습니다."*(01:26~01:31) — 자료를 찾게 하고, 한 번에 빌드 · 테스트하게 하고, 샌드박스로 선을 긋고, 비용 · 오류를 기록하고, 책임자를 정한다.
+- 1단계 — 숫자 둘: *"일이 얼마나 빨리 끝났는지 하나, 그 과정에서 품질은 어땠는지 하나입니다."*(02:44~02:48)
+- 2단계 — 기다림 찾기: *"우리 팀에선 실제로 어디서 가장 오래 기다렸는지 찾아봅니다."*(05:02~05:06) → [[longest-wait-first]](신규)
+- 3단계 — 한 팀: *"한 팀이 자기 회사 코드로 기능 하나를 바꿔서 실제로 고객에게 내보냅니다."*(07:06~07:10) 4~6명 워크숍, 제품 담당자 동석, 입력 · 기대 결과 예시 열 가지 이상, 잘 되는 일은 자동화 · 지침은 스킬로 · 예외 없는 규칙은 명령마다 걸러지게.
+- 넓히기: *"다른 팀도 바로 쓸 수 있게 공용 설정으로 옮깁니다."*(08:09~08:12)
+
+⚠️ 위키는 두 Anthropic 자료(09-05의 INTENT.MD 영상 · 이 글)가 같은 문서 묶음인지 확인하지 않았다.

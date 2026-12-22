@@ -4,11 +4,11 @@ type: entity
 category: tool
 tags: [benchmark, agent-eval, terminal, containerized, verifier]
 aliases: [Terminal-Bench, Terminal-Bench-2.0, TB2]
-sources: [self-harness-paper, tech-bridge-horthy-state-of-software-factory, tech-bridge-addy-osmani-which-claude-model, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication]
+sources: [self-harness-paper, tech-bridge-horthy-state-of-software-factory, tech-bridge-addy-osmani-which-claude-model, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-nick-saraev-gpt-6-3-astra-switch-now]
 links:
   - "https://arxiv.org/abs/2601.11868"
 created: 2026-06-14
-updated: 2026-11-23
+updated: 2026-12-22
 ---
 
 # Terminal-Bench-2.0
@@ -50,3 +50,9 @@ updated: 2026-11-23
 - ⭐ 부정행위: *"카본 터미널 벤치에서 성공한 부정행위가 0%. 공식 발표로는 시도 자체도 0.4%로 줄었습니다."*(07:42~07:46) — 벤치마크가 점수만이 아니라 **채점을 속이려는 시도의 비율** 을 재는 자리로 쓰였다. → [[reward-hacking]] · [[gemini-4]]
 
 ⚠️ 무엇을 부정행위로 세었는지와 판정 주체는 캡션에 없다. 제작사 자기 평가.
+
+## 2026-12-13 — GPT-6.3 Astra, 세계 1등 ([[tech-bridge-nick-saraev-gpt-6-3-astra-switch-now]])
+
+- *"특히 AI가 터미널에서 혼자 코딩하는 시험, 터미널 벤치에서 세계 1등을 했습니다."*(01:04~01:09)[=Terminal-Bench]
+
+[[openai-astra|GPT-6.3 Astra]] 공식 성적표 아홉 줄 가운데 하나로 해설이 짚은 것이다. ⚠️ 판(버전) · 점수 · 2등은 캡션에 없고, 위키는 OpenAI 발표 글을 열지 않았다.

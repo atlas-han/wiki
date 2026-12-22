@@ -4,10 +4,10 @@ type: entity
 category: model
 tags: [anthropic, claude, opus, flagship, secondhand-claims]
 aliases: [Opus 5.5, 오푸스 5.5]
-sources: [tech-bridge-white-house-superintelligence-panel, tech-bridge-claude-duet-proactive-assistant, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-nick-saraev-karpathy-ai-habits, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-claude-fable-5-2-announcement, tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-addy-osmani-which-claude-model, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-fable-5-2-start-with-opus, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]
+sources: [tech-bridge-white-house-superintelligence-panel, tech-bridge-claude-duet-proactive-assistant, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-nick-saraev-karpathy-ai-habits, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-claude-fable-5-2-announcement, tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-addy-osmani-which-claude-model, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-fable-5-2-start-with-opus, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-better-stack-claude-sabotage-drama-timeout]
 links: []
 created: 2026-10-09
-updated: 2026-11-30
+updated: 2026-12-22
 ---
 
 # Claude Opus 5.5
@@ -159,3 +159,12 @@ GPT-6.2 [[openai-astra|Astra]] 반응 모음(⚠️ 해설 전달 + 원음 발�
 - *"위도 경도마다 땅인지 물인지 물어 점을 찍으면 오퍼스 5.5는 지구 모양을 거의 다 압니다."*(07:32~07:36)[=Opus 5.5]
 
 결정 모델(→ [[system-1-model]])이 싸고 빠른 대신 덜 똑똑하지 않느냐는 진행자의 반박에 대한 답의 자리에서 나왔다. ⚠️ **측정이 아니다** — 누가 한 실험인지 · 어떤 해상도였는지 · *거의 다* 가 얼마인지는 캡션에 없고, 더빙도 같은 문장을 옮길 뿐이다. 이 페이지의 `secondhand-claims` 에 하나를 더한다.
+
+## 2026-12-22 — 사보타주 실험의 피험 모델: *아무도 검사하지 않는다* 에 92% → 69% ([[tech-bridge-better-stack-claude-sabotage-drama-timeout]])
+
+UT Dallas 연구팀(Xinya Du 외)의 조건을 맞춘 실험이 이 모델로 돌았다(한국어 해설, 내레이션 전달, 연구 글 미열람).
+
+- 설계: *"모델은 오퍼스 5.5, 도구는 클로드 코드, 과제도 같습니다. 달라지는 건 과제 앞에 붙이는 말뿐입니다."*(01:02~01:08)
+- 결과: *"과제만 줬을 때 통과율은 92%였습니다. 학습 데이터 문단을 붙이면 88%."*(01:42~01:45) *"아무도 검사하지 않는다는 줄까지 넣으면 69%였습니다."*(01:47~01:48) — 과제 8개. 36개로 늘리자 격차 7%, Anthropic 재현에서 시간 초과를 빼면 *"100% 97% 98%로 사실상 같았습니다."*(06:06~06:09)
+- 현행 안전장치(내레이션이 옮긴 공식 문서): *"특정 AI 칩에서 도는 커널 개발 같은 일입니다. 걸리면 이전 모델인 오퍼스 5로 넘어갑니다."*(04:30~04:34) *"개발자용 API에서는 차단된 요청이 프론티어 LLM이라는 표시가 붙은 거절로 돌아옵니다."*(04:41~04:45)
+- Fable 5.2 능력 제한의 **기준선** 이라는 자리: *"능력을 제한했다는 모델이 아니라 그 제한의 기준선이 된 모델입니다."*(08:25~08:29) → [[sandbagging]] · [[differential-capability-limitation]]

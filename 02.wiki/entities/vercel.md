@@ -5,9 +5,9 @@ category: org
 tags: [platform, web-infra, agent-infra, ai-sdk, nextjs]
 links:
   - "https://vercel.com"
-sources: [tech-bridge-vercel-eve-filesystem-agent, tech-bridge-vercel-rauch-agentic-workflow, tech-bridge-fireworks-train-to-deploy-open-models]
+sources: [tech-bridge-vercel-eve-filesystem-agent, tech-bridge-vercel-rauch-agentic-workflow, tech-bridge-fireworks-train-to-deploy-open-models, tech-bridge-owain-lewis-deleted-all-claude-code-skills]
 created: 2026-09-19
-updated: 2026-10-18
+updated: 2026-12-22
 ---
 
 # Vercel
@@ -75,3 +75,13 @@ updated: 2026-10-18
 - [[tech-bridge-vercel-eve-filesystem-agent]] · [[andrew-qu]] · [[eve-framework]] · [[nextjs]]
 - [[tech-bridge-vercel-rauch-agentic-workflow]] · [[guillermo-rauch]] · [[fx]] · [[v0]]
 - 관련: [[file-system-agent]] · [[framework-defined-agent-infrastructure]] · [[query-to-skill-distillation]] · [[company-knowledge-moat]] · [[agent-skills]]
+
+## 2026-12-22 — AGENTS.md 목차 vs 스킬 실험: 56%는 스킬을 열지도 않았다 ([[tech-bridge-owain-lewis-deleted-all-claude-code-skills]])
+
+한국어 해설(내레이션 + 원음 발췌 네 곳 약 55초가 두 트랙에 영어로 잡힘, 무캡션 구간 없음). Vercel 글 *agents-md-outperforms-skills-in-our-agent-evals*(설명란 링크, 위키 미열람)를 내레이션이 옮겼다.
+
+- *"버셀은 자기들이 만든 웹 개발 도구에 새로 생긴 기능을 가지고 문제를 냈습니다."*(03:12~03:16) *"모델이 예전에 배운 것만으로는 풀기 어려운 문제들이에요."*(03:16~03:19)
+- *"그런데 스킬을 써 보라고 따로 일러주지 않았을 때 평가 사례의 56%에서 AI는 그 스킬을 한 번도 열지 않았어요."*(03:23~03:31)
+- *"AI가 처음부터 읽는 안내서에 짧은 목차를 넣었어요. 어떤 설명이 어디 있는지만 미리 알려 준 겁니다."*(03:33~03:39) *"버셀의 이 테스트에선 목차를 미리 보여 준 쪽이 더 잘 풀었습니다."*(03:48~03:51)
+
+⚠️ 어느 도구의 어떤 기능인지, 모델 · 점수 차는 캡션에 없다. → [[agent-skills]]

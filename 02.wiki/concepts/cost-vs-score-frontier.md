@@ -4,11 +4,11 @@ type: concept
 category: theory
 tags: [model-selection, benchmark, pareto-frontier, cost, evaluation, leverage, thinking-modes]
 aliases: [cost vs score, 비용 대비 점수, Pareto frontier of cost and score, 비용-점수 그래프, leverage]
-related: [true-cost-to-perfect-answer, model-mixing-economics, pareto-surfing, fixed-budget-alpha, inference-speed-as-capability, value-maxing, document-parsing-for-agents, taste-vs-judgment, demo-collaboration-gap]
+related: [true-cost-to-perfect-answer, model-mixing-economics, pareto-surfing, fixed-budget-alpha, inference-speed-as-capability, value-maxing, document-parsing-for-agents, taste-vs-judgment, demo-collaboration-gap, target-plus-floors]
 first-seen: tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5
-sources: [tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-addy-osmani-which-claude-model, tech-bridge-gpt-6-2-astra-launch-day-reactions]
+sources: [tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-addy-osmani-which-claude-model, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-nick-saraev-gpt-6-3-astra-switch-now, tech-bridge-anthropic-hill-climbing-five-traps]
 created: 2026-11-02
-updated: 2026-11-19
+updated: 2026-12-22
 ---
 
 # 비용 대비 점수 프런티어
@@ -79,3 +79,24 @@ GPT-6.2 [[openai-astra|Astra]] 발표 글의 그래프(해설 전달, 화면): *
 - **같은 벤더 안에서도** — Frontier Code에서 [[openai-sol|Sol]]은 Astra와 0.5점 차이인데 비용은 훨씬 낮다(비용 비는 ASR 판독 불가). Hacker News: *"아스트라가 솔보다 눈에 튀게 나은 작업을 아직 못 찾았다."*(07:58~08:00)[=띄게] 이 페이지의 *leverage* 읽기로는 Sol이 꼭짓점이다.
 - 해설의 유보: *"미리 써 본 몇 사람의 경험이고 벤치마크 숫자가 틀렸다는 뜻도 아닙니다."*(08:34~08:37)
 - ⚠️ 어느 벤치마크의 그래프인지 · 가로축이 토큰 단가인지 작업당 비용인지는 말하지 않는다. 해설이 전한 Astra의 가격($8 / $40)은 11-18에 적은 [[fable-5-2|Fable 5.2]]의 값과 같아서, 그렇다면 가로축의 차이는 **작업당 쓴 토큰** 에서 와야 한다(위키 추정).
+
+## 2026-12-13 — *같은 일을 훨씬 싸게*: 갈아탈 이유가 점수가 아니라 가격표 ([[tech-bridge-nick-saraev-gpt-6-3-astra-switch-now]])
+
+GPT-6.3 Astra 사용기 해설([[nick-saraev|Nick Saraev]], 원음 영어 인용 가능). 이 페이지의 축이 **추천의 근거 자체** 로 쓰인 사례다 — 사무 시험에서는 [[fable-5-2|Fable 5.2]]가 이겼다고 원음이 직접 말하는데도 결론은 *지금 갈아타라* 다.
+
+- *"그럼 갈아타라는 진짜 이유는 뭘까요? 가격표입니다."*(01:24~01:26)
+- *"사람들이 평소 많이 쓰는 중간 설정에서 문제 하나를 푸는데 오퍼스는 2달러 45센트, 제미나이는 1달러 90센트가 듭니다. 아스트라는 1달러 1센트입니다."*(01:29~01:39)
+- *"점수는 아스트라가 조금 높은데 값은 열 배 넘게 차이 납니다."*(01:51~01:53)
+- 원음(그래프 읽기): *"it scores approximately 50% on tasks for just 65 or 70 cents or so."*(02:00~02:03) *"it's capable of doing the same task at $2 that Fable 5.2 might cost you $50 for."*(02:12~02:16)
+- 결론: *"그래서 돈이 되는 일에 AI를 쓴다면 지금 큰 덩어리를 맡겨 보라는 겁니다."*(02:24~02:29)
+
+11-19 절의 *꼭대기에 있는데 최악* 이 그래프가 재지 않는 것(같이 일하기)을 말했다면, 이 편은 그래프만으로 결정을 내린다. ⚠️ *같은 점수를 내는 데 드는 값* 을 원음은 그래프에서 어림했고( / ), 내레이션은 코딩 시험 문제 하나의 값(.40 / .98)을 댄다 — 둘이 다르다. 한 리뷰어의 권고이고 사용 한도 세 배(유료 사용자)라는 조건도 함께 붙는다.
+
+## 2026-12-22 — 프런티어 위를 내려가는 절차: 바닥선 위에서 노력 → 모델 순으로 ([[tech-bridge-anthropic-hill-climbing-five-traps]])
+
+한국어 해설 + Anthropic 공식 영상의 영어 원음 발췌 아홉 곳(두 트랙 일치, 무캡션 없음 — 문장 끝 잘림 넷). 원본 영상 `rjI-Xieb9v8` · 블로그 글 미열람.
+
+- 원음: *"Our test score is 85 and a four-point drop could be noise."*(07:22~07:25) *"Then we switch to a cheaper model. The score stays above 81, so we keep both. But lowering the effort again takes us below the floor, so we undo that change."*(07:35~07:44)
+- 블로그 사례(내레이션): *"처음엔 오퍼스 4.8로 정확도 74.4%, 문의 한 건에 4.6센트가 들었습니다."*(07:50~07:57) *"프롬프트를 정리하고 오퍼스 5.5를 낮은 노력으로 돌리자 87.8%에 1.9센트."*(07:58~08:04) *"한 단계 아래 소네트로 내려도 정확도는 비슷했고 비용은 1센트."*(08:04~08:09)
+
+모델 · 노력 수준 선택을 사람이 그래프에서 고르지 않고 **루프가 바닥선을 지키며 비용 축으로 내려가게** 한 사례다 → [[target-plus-floors]]. ⚠️ 위 2026-11-09 절의 같은 사례와 모델 이름이 갈린다(그쪽 *Opus 5.0(ASR)* · *Sonnet 5*).

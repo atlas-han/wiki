@@ -5,9 +5,9 @@ category: technique
 tags: [education, llm, learning]
 related: [regulatory-capture, retrieval-practice, ai-assisted-learning, ai-flipped-classroom, ai-engineering-skills-map, ai-learning-polarization]
 first-seen: tech-bridge-andrew-ng-ai-opportunity
-sources: [tech-bridge-andrew-ng-ai-opportunity, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-learn-anything-with-ai, tech-bridge-hassabis-fry-creativity-future, tech-bridge-andrew-ng-ai-engineering-skills-map, tech-bridge-lex-fridman-mathematicians-advice-ai-era, tech-bridge-lombrozo-learning-by-thinking-ai-tutor, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]
+sources: [tech-bridge-andrew-ng-ai-opportunity, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-learn-anything-with-ai, tech-bridge-hassabis-fry-creativity-future, tech-bridge-andrew-ng-ai-engineering-skills-map, tech-bridge-lex-fridman-mathematicians-advice-ai-era, tech-bridge-lombrozo-learning-by-thinking-ai-tutor, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-scott-tolinski-more-productive-never-so-tired]
 created: 2026-08-31
-updated: 2026-11-29
+updated: 2026-12-22
 ---
 
 # Cognitive Offloading
@@ -73,3 +73,13 @@ IBM Technology 영상([[grace-ableidinger|Grace Ableidinger]])의 한국어 해�
 - 배우는 법에 대한 조언: *"그는 코딩을 배우고 싶다는 사람에게 늘 같은 조언을 했다고 합니다. 교과서를 읽지 말고 문제를 풀어라. 날씨 앱이든 메모의 앱이든 만들어 보라."*(10:08~10:16)[=메모 앱] *"달라진 건 이제 그 문제의 크기가 훨씬 커졌다는 점입니다."*(10:17~10:19)
 
 위키의 읽기: 넘긴 것은 구현이고 남긴 것은 *왜 이게 좋게 느껴지는가* 를 따지는 일이다 — 넘기는 대상을 고른 경우다. 앞선 소스들이 잰 것(시험 점수 · retention)과 재는 것이 다르므로 반박으로 읽지 않는다. ⚠️ 자기 보고 하나, 토큰이 사실상 무제한인 사람의 처지. → [[generator-discriminator-gap]] · [[learning-by-thinking]]
+
+## 2026-12-22 — 설문 63%가 *실력이 줄었다*, 그래도 꼭 나쁘지는 않다 (Scott Tolinski · [[tech-bridge-scott-tolinski-more-productive-never-so-tired]])
+
+한국어 해설(내레이션 전달, 발췌 자리 열 곳 약 2분 52초 — 영상의 32%가 무캡션). [[scott-tolinski|Scott Tolinski]]의 개발자 3,593명 설문 다섯째 문항.
+
+- *"코딩 실력이 줄었다는 사람이 63%."*(05:15) *"늘었다는 사람은 120명뿐이었습니다."*(05:18)
+- 뇌 속의 길: *"자주 다니는 길은 넓어지고 안 다니는 길은 점점 희미해집니다."*(05:24~05:26) *"AI에게 맡긴 기술은 덜 다니는 길이 되는 셈이죠."*(05:28~05:30)
+- 반론: *"그런데 그는 이게 꼭 나쁜 일만은 아니라고 말합니다."*(05:32~05:33) *"대신 새로운 방식으로 일하면서 새 길이 생긴다는 게 그의 생각입니다."*(06:18~06:20)
+
+이 페이지의 앞선 절들이 *어디까지 오프로드해도 되는가* 를 물었다면, 이 편은 **자기 보고 수치**(63%)와 함께 *잃는 것을 받아들이는* 쪽에 선다. ⚠️ 화자가 그 까닭을 설명하는 자리(05:36~06:16)는 무캡션이라 *새 길* 이 무엇인지는 알 수 없다. 63%는 측정이 아니라 응답자의 자기 평가다.

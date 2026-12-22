@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [code-review, verification, diagrams, declarative-code, architecture, human-in-the-loop, ai-slop]
 aliases: [compressed review surface, reviewable surface, 리뷰 표면, 검토 접점]
-related: [verification-bottleneck, deep-modules, agent-state-machine, risk-proportional-human-review, cognitive-debt, read-fluency-for-agent-output, architecture-as-remaining-art, ai-slop, hard-vs-soft-enforcement, workshop-before-factory]
+related: [verification-bottleneck, deep-modules, agent-state-machine, risk-proportional-human-review, cognitive-debt, read-fluency-for-agent-output, architecture-as-remaining-art, ai-slop, hard-vs-soft-enforcement, workshop-before-factory, watermelon-slicing-review]
 first-seen: tech-bridge-g2i-generation-cheap-evaluation-expensive
-sources: [tech-bridge-g2i-generation-cheap-evaluation-expensive, tech-bridge-armin-ronacher-workshop-before-software-factory]
+sources: [tech-bridge-g2i-generation-cheap-evaluation-expensive, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-yk-sugi-google-ai-code-review-watermelon]
 created: 2026-10-16
-updated: 2026-11-26
+updated: 2026-12-22
 ---
 
 # 압축된 리뷰 표면 (Compressed Review Surface)
@@ -55,3 +55,13 @@ updated: 2026-11-26
 - 목적: *"공방의 셋째 조건, 이해하는 만큼만 달리기를 지키는 장치입니다."*(07:32~07:34) → [[workshop-before-factory]](신규) · [[cognitive-debt]]
 
 ⚠️ 방법의 설명(06:56~07:25)은 무캡션이다 — 요약을 에이전트가 쓰는지, 어떤 형식인지, *70%* 를 어떻게 아는지, 요약이 틀렸을 때를 어떻게 잡는지는 모른다. 위 본문의 처방과 달리 요약은 코드에서 떨어진 산출물이라 코드와 어긋날 수 있다는 점은 위키의 메모다(소스에 없다).
+
+## 2026-12-22 — 리뷰 시점에 만드는 압축 면: 구조 그림 사이트 · TESTING.md · 파일당 한 줄 ([[tech-bridge-yk-sugi-google-ai-code-review-watermelon]])
+
+[[yk-sugi|YK Sugi]]의 Google Cloud 공식 영상 해설. 한국어 해설(원본 영상의 영어 원음이 ko-orig에 그대로 잡힌 편 — 무캡션 0, 영어 인용은 원음 ASR 그대로). 이 페이지의 *구조로 압축된 검토 면* 을 설계가 아니라 **리뷰할 때 에이전트에게 만들게 하는 산출물** 로 얻는 사례다.
+
+- 구조: *"래포 워크스루라는 스킬을 깔고 이 PR 전체를 구조 그림 웹사이트와 영상으로 바꿔달라고 부탁합니다."*(04:50~04:56)[=repo walkthrough, 추정] *"만들어진 사이트에서는 PR이 층층이 나뉘어 보이고 맨 위층에는 사람이 읽는 설명서와 에이전트가 읽는 설명서가 있습니다."*(05:07~05:13)
+- 테스트: *"the idea is it's a summary of how everything has been tested and how to test everything yourself."*(04:08~04:14)(TESTING.md)
+- 목차: *"파일마다 딱 한 문장으로 요약해 줄래요? 그러면 24개 파일이 한 줄씩 정리되어 돌아옵니다."*(02:51~02:55)
+
+→ [[watermelon-slicing-review]]. ⚠️ 이 압축 면들은 PR 자체가 만든 것이라 **PR이 틀렸을 때 압축 면도 같이 틀릴 수 있다** — 소스는 이 문제를 다루지 않는다(위키의 읽기).

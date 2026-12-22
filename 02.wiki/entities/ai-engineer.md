@@ -3,9 +3,9 @@ title: AI Engineer
 type: entity
 category: org
 tags: [conference, community, events, design]
-sources: [tech-bridge-one-designer-plus-ai, tech-bridge-tokens-should-have-jobs, tech-bridge-rlhf-assistance-vs-automation, tech-bridge-oracle-agent-memory-harness, tech-bridge-llamaindex-document-context-layer, tech-bridge-conductor-orchestras-not-factories, tech-bridge-death-of-code-review, tech-bridge-pocock-pr-bottleneck, tech-bridge-sourcegraph-codebase-visibility, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-composio-dashboard-is-dead, tech-bridge-human-is-async-api, tech-bridge-tessl-harness-engineering-factory, tech-bridge-cooking-with-codex, tech-bridge-langchain-learning-agent-memory, tech-bridge-stigg-ai-companies-building-banks, tech-bridge-braintrust-eval-platform-systems-problem, tech-bridge-runlayer-self-improving-skills-mcp, tech-bridge-codex-app-server, tech-bridge-gitar-agentic-pr-validation, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-unblocked-context-engine-structured-queries, tech-bridge-g2i-generation-cheap-evaluation-expensive, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-factory-bug-report-to-production, tech-bridge-braintrust-agentic-vs-vector-search-eval, tech-bridge-atlassian-build-your-own-sdlc, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-fireworks-train-to-deploy-open-models, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]
+sources: [tech-bridge-one-designer-plus-ai, tech-bridge-tokens-should-have-jobs, tech-bridge-rlhf-assistance-vs-automation, tech-bridge-oracle-agent-memory-harness, tech-bridge-llamaindex-document-context-layer, tech-bridge-conductor-orchestras-not-factories, tech-bridge-death-of-code-review, tech-bridge-pocock-pr-bottleneck, tech-bridge-sourcegraph-codebase-visibility, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-composio-dashboard-is-dead, tech-bridge-human-is-async-api, tech-bridge-tessl-harness-engineering-factory, tech-bridge-cooking-with-codex, tech-bridge-langchain-learning-agent-memory, tech-bridge-stigg-ai-companies-building-banks, tech-bridge-braintrust-eval-platform-systems-problem, tech-bridge-runlayer-self-improving-skills-mcp, tech-bridge-codex-app-server, tech-bridge-gitar-agentic-pr-validation, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-unblocked-context-engine-structured-queries, tech-bridge-g2i-generation-cheap-evaluation-expensive, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-factory-bug-report-to-production, tech-bridge-braintrust-agentic-vs-vector-search-eval, tech-bridge-atlassian-build-your-own-sdlc, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-fireworks-train-to-deploy-open-models, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-utkarsh-shrivastava-netflix-tool-conflicts, tech-bridge-frank-coyle-ontologies-as-guardrails, tech-bridge-george-fraser-dont-connect-everything-warehouse-context, tech-bridge-michelle-chen-cloudflare-neolab-system-1, tech-bridge-scott-tolinski-more-productive-never-so-tired, tech-bridge-kent-c-dodds-closing-the-agentic-loop, tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness, tech-bridge-cj-avilla-machine-trust, tech-bridge-ishaan-dey-judgement-is-the-last-job, tech-bridge-philipp-schmid-deleted-90-percent-harness, tech-bridge-lucas-meijer-agent-prepares-your-evaluation]
 created: 2026-09-15
-updated: 2026-12-01
+updated: 2026-12-22
 ---
 
 # AI Engineer
@@ -278,3 +278,76 @@ updated: 2026-12-01
 - 줄기: *"사람이 다 읽지도 못하는 코드를 무엇을 믿고 배포했을까요?"*(00:21~00:22) — 답은 [[model-proof-tests]].
 
 같은 행사의 해설이 이어지고 있다(위 Dex Horthy · Armin Ronacher · Steve Yegge · Jason Liu 절 등). 앞선 편들이 공장이 만드는 슬롭을 **걱정** 했다면 이 편은 에이전트 28,547개로 실제로 만든 쪽의 보고이고, 슬롭은 여기서도 나왔다 — 세 번째 컴파일러가 그랬고 테스트는 그것을 잡지 못했다.
+
+## 2026-12-22 — Code Summit: Utkarsh Shrivastava(Netflix)의 *Scaling Enterprise AI: Platform Challenges Beyond MCP* ([[tech-bridge-utkarsh-shrivastava-netflix-tool-conflicts]])
+
+한국어 해설(내레이션 전달, 발표 원음은 끝 문장 하나만 캡션에 있다 — 발췌 자리 다섯 곳 약 2분 31초 — 영상의 25%가 무캡션, 원본 발표 `CPFzXqnxIfk` 미열람).
+
+- 발표 제목은 설명란 표기다. 캡션의 소개: *"발표자는 우트카르슈 시리바스타바. 넷플릭스에서 사내 AI 엔지니어링을 이끕니다."*(00:24~00:28)[=Utkarsh Shrivastava]
+- 줄기: *"도구를 붙일수록 답이 엇갈렸고 AI는 그 중 하나를 말없이 골랐던 겁니다."*(00:15~00:17) → [[silent-tool-choice]]
+- 끝 문장(원음): *"So to end, don't crown a winner, but build the court."*(10:09~10:13)
+
+같은 행사의 해설이 이어진다(위 Jarred Sumner 절 등). 앞선 편들이 코드 공장과 슬롭을 다뤘다면 이 편은 **사내 데이터 에이전트 플랫폼** 쪽 발표다.
+
+## 2026-12-22 — Frank Coyle, *Ontologies as Guardrails for Agents* ([[tech-bridge-frank-coyle-ontologies-as-guardrails]])
+
+UC 버클리의 [[frank-coyle|Frank Coyle]] 발표 해설. 에이전트의 도구 호출 앞뒤에 논리 검사를 세우고 그 기준을 합의한 용어(택소노미 → 온톨로지 → 지식 그래프 → 규칙)로 쌓자는 내용이다 → [[ontology-guardrails]]. *"에이전트가 제안하고 온톨로지가 허락합니다."*(00:51~00:53) ⚠️ *AI Engineer Code Summit* 은 설명란 표기이고 발화에는 행사 이름이 없다. 발표 원음은 캡션에 없다.
+
+## 2026-12-22 — George Fraser(Fivetran): 데이터 팀의 새 일 ([[tech-bridge-george-fraser-dont-connect-everything-warehouse-context]])
+
+설명란은 이 편을 *AI Engineer Code Summit 발표* 라 적고 원본 *The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran (AI Engineer)* `sMkeP2FQWbc` 를 링크한다. ⚠️ 발화에는 행사 이름이 없다. 한국어 해설(내레이션 전달, 발표 원음 인용 0 — 발췌 자리 여섯 곳 약 2분 52초 — 영상의 25%가 무캡션. 원본 발표 `sMkeP2FQWbc` · Fivetran 문서는 미열람).
+
+- 줄기: *"그가 첫 슬라이드에 쓰는 문장은 이렇습니다. 비즈니스 인텔리전스는 죽었다."*(00:35~00:38) — 원천 시스템마다 MCP를 꽂지 말고 웨어하우스와 그 안의 지도에 붙이라는 처방([[warehouse-as-agent-context]]).
+
+## 2026-12-22 — Cloudflare Michelle Chen: *Why Cloudflare Became a Neolab* ([[tech-bridge-michelle-chen-cloudflare-neolab-system-1]])
+
+설명란이 *AI Engineer Code Summit* 발표라고 적는 또 한 편(원본 `cYcYfM9Mvwo`, 위키 미열람). 한국어 해설(내레이션 전달, 발표 원음의 글자는 캡션에 0 — 발췌 자리 다섯 곳 약 1분 51초 — 영상의 20%가 무캡션). 행사 이름은 캡션에 없다.
+
+- *"발표 제목은 클라우드 플레어는 왜 네오랩이 됐나. 네오랩은 모델을 직접 학습하는 새 AI 연구소를 부르는 말입니다."*(00:34~00:40)
+- 줄기: *"그 질문은 LLM한테 묻기엔 과합니다."*(09:00~09:02) — 결정 · 추출은 작은 [[system-1-model|System 1 모델]]([[clef|Clef]] · [[clairic|Clairic]])에, 생각은 LLM에.
+- 데모 수치는 현장에서: *"현장 와이파이 탓에 숫자는 흔들렸지만 열 번씩 돌린 중간 값이 슬라이드에 있습니다."*(07:52~07:56)
+
+같은 행사의 해설 가운데 **모델을 만드는 쪽(인프라 회사)** 의 발표다.
+
+## 2026-12-22 — Code Summit: Scott Tolinski(Syntax)의 개발자 3,593명 설문 발표 ([[tech-bridge-scott-tolinski-more-productive-never-so-tired]])
+
+- 행사명은 설명란에만 있다(*Syntax의 스콧 톨린스키(Scott Tolinski)가 AI Engineer Code Summit에서 발표한 개발자 3,593명 설문 결과*). 원본 발표 제목 *I'm more productive, but I've never felt so tired.* (`6zJIyE-Wy_8`, 위키 미열람).
+- 이 편은 Q&A가 캡션에 남았다: *"질의응답에서 한 청중이 물었습니다."*(07:48) *"다섯 가지를 동시에 하면 정말 빠른 건가요? 아니면 쓰레기를 다섯 배로 만드는 건가요?"*(07:51~07:55) — 답의 한 조각은 영어 원음 그대로다(08:05~08:27).
+- 같은 행사의 해설이 12-01까지 이어진 공장 · 슬롭 · 신뢰 주제와 달리, 이 발표는 **만드는 사람의 몸과 마음** 을 다룬다. → [[scott-tolinski]] · [[ai-mania]]
+
+## 2026-12-22 — Code Summit: Kent C. Dodds *Closing the Agentic Loop* ([[tech-bridge-kent-c-dodds-closing-the-agentic-loop]])
+
+한국어 해설(내레이션 전달, 발표 원음의 글자는 캡션에 0 — 발췌 자리 아홉 곳 약 4분 5초 — 영상의 32%가 무캡션). [[kent-c-dodds|Kent C. Dodds]](신규)가 혼자 만드는 150만 줄짜리 Kody에서 에이전트가 PR부터 배포까지 혼자 하게 만든 장치를 발표했다(원본 `Zo4hSRXD1Ww`, 위키 미열람).
+
+- *"그런데 그는 이게 빨라서가 아니라 안전해서 가능하다고 말합니다."*(00:19~00:21)
+- 기둥 셋: *"좋은 PR, 검증, 작은 폭발 반경 세 기둥으로 믿을 수 있게 만들었고 불평 기록으로 고리를 닫았기 때문입니다."*(12:21~12:28) → [[agent-friction-log]](신규)
+
+## 2026-12-07 — Code Summit: Yacine Mahdid의 *Agent Shapes: From Long-Horizon to Open-Ended* ([[tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness]])
+
+한국어 해설(내레이션 전달, 원음은 끝머리 발췌 한 곳만 캡션에 있다 — 무캡션 일곱 곳 약 2분 4초 — 영상의 19%).
+
+- 발표자: [[yacine-mahdid|Yacine Mahdid]](신규) — *"공장에 AI를 들이는 일을 하는 야심 마디드는 이 고리가 긴 일에서 세 군데가 무너진다고 말합니다."*(00:46~00:51)[=Yacine Mahdid]
+- 줄기: 긴 일에서 무너지는 곳을 하네스로 막는 *여덟 가지 모양*, 그리고 현장에서 버티게 한 *사람이 손으로 돌리는 바깥 고리*(덕트 테이프). → [[harness-engineering]] · [[inner-outer-meta-loops]]
+- ⚠️ Code Summit이라는 행사명은 설명란 · tags의 표기다. 위키는 원본 발표(`QMtY2ZVLyUY`)를 열지 않았다.
+
+## 2026-12-22 — Code Summit 발표 해설: CJ Avilla *Machine Trust* ([[tech-bridge-cj-avilla-machine-trust]])
+
+Tech Bridge가 Code Summit 발표를 또 한 편 해설했다 — Anthropic [[cj-avilla|CJ Avilla]]의 *Machine Trust*(설명란, 원본 `_uyN-ie7L9g` 미열람). 주제는 사람이 다 리뷰할 수 없는 에이전트 작업을 얼마나 믿을지 설계하는 네 층이다 → [[machine-trust-layers]]. *"엔트로픽 엔지니어가 무대에서 털어놨습니다. 이제 PR을 하나하나 다 리뷰하는 건 불가능하다고고요."*(00:00~00:04)
+
+## 2026-12-22 — Code Summit: Ishaan Dey(Google DeepMind)의 *Judgement Is the Last Job* ([[tech-bridge-ishaan-dey-judgement-is-the-last-job]])
+
+한국어 해설 + 발표 원음 영어 발췌 여덟 곳(두 트랙 일치, 무캡션 구간 없음). 원본 발표 `JNcLmpm7Gds` 미열람.
+
+- 발표 제목은 설명란 표기다. 캡션의 소개: *"안티그래비티를 만드는 이샨 데이는 먼저 도구가 바뀐 이야기부터 꺼냅니다."*(00:30~00:34)[=Ishaan Dey]
+- 원음 끝: *"This new age of software engineering is actually worth celebrating."*(08:35~08:37)
+
+같은 행사의 해설 가운데 **발표 원음이 무캡션 없이 영어로 잡힌** 드문 편이다. 앞선 편들이 소프트웨어 공장을 다뤘다면 이 편은 그 꼭대기에 남는 것(판단)을 말한다.
+
+## 2026-12-22 — Philipp Schmid, *I deleted 90% of my harness (And It Got Better)* ([[tech-bridge-philipp-schmid-deleted-90-percent-harness]])
+
+[[google-deepmind|Google DeepMind]]의 [[philipp-schmid|Philipp Schmid]] 발표 해설. 도구 상자 대신 bash와 파일 시스템을 주고, 정확도가 아니라 문제 하나를 푸는 데 드는 토큰을 재라는 내용이다 → [[computer-over-toolbox]] · [[harness-pruning]]. ⚠️ *AI Engineer Code Summit* 은 설명란 표기이고 발화에는 행사 이름이 없다. 발표 원음은 캡션에 없다.
+
+## 2026-12-22 — Code Summit: Lucas Meijer, 검토의 손품을 에이전트에게 ([[tech-bridge-lucas-meijer-agent-prepares-your-evaluation]])
+
+- 행사명은 설명란에만 있다(*원본 강연 · Lucas Meijer, AI Engineer Code Summit*). 강연 전문 링크의 경로에 제목 일부가 보인다 — *forget-agi-youre-surrounded-by-low-hanging*(위키 미열람).
+- 이 편은 강연 원음 발췌 넷이 영어로 캡션에 남았다. 줄기: *"I make it do the leg work of my evaluation."*(00:42~00:45)<!--k--> → [[lucas-meijer]] · [[agent-prepared-evaluation]]

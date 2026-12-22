@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [testing, verification, coding-agents, differential-testing, fuzzing, pre-existing-tests, reward-hacking, trust, compiler, jarred-sumner]
 aliases: [model-proof tests, tests the model cannot cheat, 모델이 속일 수 없는 테스트, 에이전트가 손댈 수 없는 테스트, 먼저 있던 테스트, test the tests]
-related: [behavior-validated-trust, test-harness-vs-test-authoring, structure-sensitive-tests, reward-hacking, shadow-traffic-verification, verifiable-goals, layered-verification-every-loop, verification-bottleneck, legacy-code-modernization]
+related: [behavior-validated-trust, test-harness-vs-test-authoring, structure-sensitive-tests, reward-hacking, shadow-traffic-verification, verifiable-goals, layered-verification-every-loop, verification-bottleneck, legacy-code-modernization, agent-runnable-tests]
 first-seen: tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code
-sources: [tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]
+sources: [tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-addy-osmani-testing-for-coding-agents]
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-22
 ---
 
 # 모델이 속일 수 없는 테스트 (Model-Proof Tests)
@@ -72,3 +72,15 @@ updated: 2026-12-01
 ## References
 
 - [[tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]]
+
+## 2026-12-20 — 결제 흐름으로 옮긴 판본: *답안지에도 똑같은 실수* ([[tech-bridge-addy-osmani-testing-for-coding-agents]])
+
+[[claude-code|Claude Code]] 팀 [[addy-osmani|Addy Osmani]]의 X 글 *Testing for coding agents* 의 한국어 해설(내레이션 전달, 글 미열람). 12-01 Bun 컴파일러(정답이 따로 있는 과제)와 달리 **정답이 사람 머릿속에만 있는** 일반 웹앱의 경우다.
+
+- 상관된 오류: *"100달러어치를 샀을 때 할인이 들어가는지 확인합니다. 방금 자기가 짠 코드대로니까 통과하죠."*(00:45~00:51) *"답안지에도 똑같은 실수를 한 겁니다."*(00:54)
+- 답을 사람이: *"이번은 사장님이 답을 써 줍니다. 100달러어치를 사면 100달러를 받으세요. 101달러어치를 사면 90달러 90센트를 받으세요."*(00:57~01:03)
+- 손대지 않는 테스트: *"이때 AI와 약속을 하나 합니다. 이 테스트는 손대지 마세요."*(03:37~03:40) *"이 약속만 지키면 AI가 장바구니 코드를 통째로 바꿔도 됩니다."*(03:43~03:48)
+- 속임수까지: *"그런데 AI가 이 손님한테만 정해진 금액을 보여주게 만들면요? 결제 완료 화면만 봐서는 속을 수도 있습니다."*(03:51~03:56) — 그래서 주문 내역까지 연다.
+- 테스트를 테스트: *"통과한 뒤엔 일부러 기능을 망가뜨려 봅니다."*(07:56~07:58)
+
+12-01의 세 원칙(먼저 있던 테스트 · 밖에서 결과만 · 심어 둔 결함)이 거의 그대로 나온다. 다른 점은 **정답의 출처** — Bun은 기존 구현(JIT)이 정답이었고, 여기서는 사장님(사람)이 쓴 기대값과 규칙이 정답이다. → [[agent-runnable-tests]] · [[property-based-testing]]

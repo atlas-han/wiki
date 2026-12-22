@@ -3219,3 +3219,206 @@ IBM 편은 **수치·사례·자사 제품이 하나도 없는** 10분 프레이
 ### 운영 메모
 
 3편을 영상마다 fork 서브에이전트 하나씩 병렬로 돌리고(`.scratch/tb1201/<id>/`, 약 6.5분 · 6.5분 · 5분), 병합은 본 세션이 `merge_all.py` → `shared.py`로 했다. 인용은 전부 `(@)` 자리표시 → `q.py fill`, 세 편 `check` 합계 543건(199 + 190 + 154) 불일치 0. 세 편 모두 `ko` = `ko-orig`(한국어 내레이션)이고 `en-orig`는 영어 더빙의 ASR이다(인용하지 않음). ⚠️ **세 편 모두 화자의 영어 원음은 한 마디도 캡션에 없다** — 본인의 영어 인용 0건. 무캡션은 Sumner 편 일곱 곳(약 3분 47초, 32%) · Skills over MCP 편 여섯 곳(약 2분 4초, 24%) · Willison 편 열세 곳(약 5분 25초, 45%). 빈 구간의 내용은 적지 않았다. ⭐ **새 유형의 캡션** — Willison 편은 발췌 자리 세 곳(01:57~02:15 · 02:47~02:59 · 06:02~06:17)이 ko-orig에 `>>` 뒤 **1인칭 번역 투 한국어** 로 잡혔다. ASR이 영어 음성을 한국어로 적은 것인지 한국어 음성이 덧입혀진 것인지 확인하지 못했다. 본인의 영어 문장이 아니므로 `〔원음 자리 · 한국어 캡션〕` 으로 표시해 인용했고, en-orig의 같은 자리는 이 한국어에서 만든 더빙으로 보여 교차 확인에 쓰지 않았다. ⚠️ **오디오 트랙 구성 미확인** — info.json의 `formats`가 비어 있어(`--ignore-no-formats-error`) 더빙 여부는 캡션 내용으로만 판정했다. ⚠️ 신규 concept 이름 [[model-proof-tests]]는 위키가 붙인 것이다(내레이션의 말은 *모델이 속일 수 없는 방식으로* 뿐). Skills over MCP 편의 *기록이 남지 않는 원격 지시* 걱정을 [[prompt-injection]]에 붙인 것도 위키의 판단이다 — 소스는 그 낱말을 쓰지 않는다. *Lenny's Podcast* 는 이름이 설명란 · tags에만 있어 entity를 만들지 않았다(11-30의 [[latent-space]]는 같은 조건에서 만들었다 — 기준이 어긋나 있다). 원본 발표 · 영상 · 대담과 설명란 링크는 세 편 모두 열지 않았다.
+
+## [2026-12-22] ingest | Tech Bridge — 12-01~12-21 업로드 42편 (12-02~12-21 회차 실패로 밀린 3주치)
+
+⚠️ **12-02~12-21 launchd 회차 스무 번이 전부 게이트 D로 실패했다**(`Failed to authenticate: this login reached its time limit and cannot be renewed`, 2초 만에 exit 1 — 12-01 보고에서 예고한 만료). 12-22 회차는 인증을 통과해 밀린 분량을 한 번에 받았다. 목록 `--playlist-end 70`(`--skip-download --ignore-no-formats-error` 포함) → **70줄**(stderr ERROR 없음). 12-01 ingest 이후 vault에 없는 롱폼 44편 중 공개 42편(`upload_date` 20261201~20261221)을 ingest. **신규 멤버 전용 `U56ebMCwhLc`**(*코딩 모르는 스트리머가 …*, 9:51) · **`tkSzJD2L68c`**(*OpenAI가 공개한 GPT-6.3 Astra로 … 브라우저 게임*, 10:32) — 둘 다 목록 줄 `subscriber_only`, `upload_date` 20261220 → 건너뜀. `Yhck-x6VuLs`(단건 조회 `subscriber_only` 줄) 지속. **대기 목록은 셋.** 자막은 `--sleep-subtitles 6`으로 한 편씩 순차 수신 — 429 없음.
+
+**신규 source 42 · concept 32 · entity 26**, 기존 페이지 보강 151개(+ tech-bridge), index **1112 → 1212**(실측 일치).
+
+- `-AXjJZx98-I`(9:19, 챕터 10) → [[tech-bridge-better-stack-claude-sabotage-drama-timeout]]: Better Stack 영상(`ZzGKnMD-rTs`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-01 19:00 KST 게시.
+  - 신규: [[sandbagging]]
+  - 보강: [[differential-capability-limitation]](서비스 중 변경 없음 · Tim Sweeney의 반박) · [[fable-5-2]](*실제로 있는 제한*) · [[claude-opus-5-5]](실험의 피험 모델 · 현행 안전장치) · [[better-stack]](두 번째 원본, 설명란 명시) · [[anthropic]](보이지 않는 안전장치의 전례와 철회)
+  - ⚠️ 무캡션 두 곳 약 1분 2초(11%). 영어 원음은 08:42~08:58 한 곳. 인용 102건 기계 대조 불일치 0. *페일 5*(6월 문서) 판독 미정.
+- `nAtM9CkmA-g`(10:16, 챕터 11) → [[tech-bridge-utkarsh-shrivastava-netflix-tool-conflicts]]: [[utkarsh-shrivastava|Utkarsh Shrivastava]](Netflix)의 AI Engineer Code Summit 발표(`CPFzXqnxIfk`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-02 08:01 KST 게시(`upload_date` 20261201).
+  - 신규: [[silent-tool-choice]] · [[utkarsh-shrivastava]]
+  - 보강: [[model-context-protocol]](기존 API 위 한 층 · 기본 커넥터 · 겹침 검사를 CI에) · [[least-privilege-connectors]](RBAC = 모호함을 줄이는 임시 방편) · [[risk-proportional-human-review]](읽기 · 되돌릴 수 있는 쓰기 · 되돌릴 수 없는 일) · [[ai-engineer]](Code Summit 발표) · [[usage-based-tool-pruning]](걷어내는 일은 아직)
+  - ⚠️ 발표 원음은 끝 문장 하나. 무캡션 다섯 곳 약 2분 31초(25%). 인용 150건 기계 대조 불일치 0. 설명란의 *평균 / 최고치* 구분은 캡션의 발표 자리로는 확인되지 않는다(02:06~02:35 무캡션). Netflix는 entity를 만들지 않았다(조직은 배경, 화자 entity만).
+- `btDonEm2e7Y`(9:43, 챕터 12) → [[tech-bridge-frank-coyle-ontologies-as-guardrails]]: [[frank-coyle|Frank Coyle]]의 AI Engineer 발표 *Ontologies as Guardrails for Agents*(`438fSpJ-FjE`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-02 18:00 KST 게시.
+  - 신규: [[frank-coyle]] · [[ontology-guardrails]]
+  - 보강: [[hook-enforced-workflow]](훅 = 가드레일 자리, 기준은 온톨로지) · [[just-in-time-ontology]](기존 어휘를 빌려 시작 — 출발점 대비) · [[boris-cherny]](슬라이드 인용 *내 일은 루프를 짜는 것*) · [[ai-engineer]](발표)
+  - ⚠️ 발표 원음 글자 0, 무캡션 일곱 곳 약 2분 52초(29%) — 핫도그 질문과 청중의 답이 무캡션. 인용 91건 기계 대조 불일치 0. *클로드 코드 몽키* 판독 미정.
+- `3SD5XFUoA0o`(11:39, 챕터 10) → [[tech-bridge-george-fraser-dont-connect-everything-warehouse-context]]: [[george-fraser|George Fraser]]([[fivetran|Fivetran]] CEO)의 AI Engineer Code Summit 발표(`sMkeP2FQWbc`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-03 07:00 KST 게시(`upload_date` 20261202).
+  - 신규: [[george-fraser]] · [[fivetran]] · [[warehouse-as-agent-context]]
+  - 보강: [[model-context-protocol]](원천마다 MCP = 안티패턴, 규약은 무죄) · [[context-engineering]](맥락을 데이터 팀이 맡는다) · [[mcp-toolbox-for-databases]](서버 뒤의 DB 안 지도) · [[stripe]](사내 데이터 에이전트 *카이*, 전언) · [[ai-engineer]]
+  - ⚠️ 발표 원음 0, 무캡션 여섯 곳 약 2분 52초(25%). 인용 140건 기계 대조 불일치 0. ko-orig의 `variant` 이름이 `gemini` → `unified` 로 바뀌었다.
+- `mV5A1KlUKng`(9:06, 챕터 8) → [[tech-bridge-michelle-chen-cloudflare-neolab-system-1]]: [[michelle-chen|Michelle Chen]]([[cloudflare|Cloudflare]] Workers AI)의 AI Engineer Code Summit 발표(`cYcYfM9Mvwo`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-03 18:00 KST 게시.
+  - 신규: [[michelle-chen]] · [[clef]] · [[clairic]]
+  - 보강: [[system-1-model]](두 번째 공급자 · 공개 가중치 · 추출 갈래 · 데모의 세 자리) · [[jev]](Cloudflare가 부른 *동풍*, 닫힌 모델이라는 점) · [[cloudflare]](모델을 학습하는 회사로 — 2023년 가설 · 선회 · 직접 학습) · [[deferred-tool-context]](도구 고르기를 작은 모델로) · [[ai-engineer]]
+  - ⚠️ 발표 원음 글자 0, 무캡션 다섯 곳 약 1분 51초(20%). *재비 · 잽* → Jev는 위키 판독. *LLaMA* 두 곳 판독 미정. 인용 124건 기계 대조 불일치 0.
+- `iG-iUyVbnx4`(8:04, 챕터 10) → [[tech-bridge-ibm-martin-keen-proving-ai-data-provenance]]: [[martin-keen|Martin Keen]]의 IBM Technology 영상(`j04HOCQgRrA`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-04 07:00 KST 게시(`upload_date` 20261203).
+  - 신규: [[chunk-level-data-provenance]]
+  - 보강: [[martin-keen]](이름이 처음 내레이션에) · [[ibm]] · [[retrieval-augmented-generation]](청크까지 짚을 수 있는 갈래) · [[lineage-driven-risk-visibility]](청크 단위 계보 · 버전)
+  - ⚠️ 원음 글자 0, 무캡션 다섯 곳 약 2분 33초(32%) — *신뢰의 두 방향* 의 내용 미상. 판독 미정 둘(*고객 이는* · 버전 2·3 / *1판*). 인용 80건 기계 대조 불일치 0.
+- `_pEjpdmNLRU`(8:54, 챕터 8) → [[tech-bridge-scott-tolinski-more-productive-never-so-tired]]: [[scott-tolinski|Scott Tolinski]]의 AI Engineer Code Summit 발표(`6zJIyE-Wy_8`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-04 18:00 KST 게시.
+  - 신규: [[scott-tolinski]]
+  - 보강: [[ai-mania]](같은 증상의 설문판 — 흔함 52% · 처방) · [[agent-attention-management]](에이전트 넷 이상 80% / 한두 개 40%) · [[cognitive-offloading]](실력이 줄었다 63% · 뇌 속의 길) · [[cognitive-debt]](회사의 압박 71% · 쉬는 것이 불법 같다) · [[ai-engineer]](Code Summit · Q&A)
+  - ⚠️ 원음은 Q&A 답 한 조각(08:05~08:27)만 영어로 남음. 무캡션 열 곳 약 2분 52초(32%). 인용 120건 기계 대조 불일치 0.
+  - ⚠️ *Syntax* 는 발화에 있으나 한 번 지나가는 이름이라 entity를 만들지 않았다(scott-tolinski 페이지에 적음). 설문의 표본 방식은 캡션에 없다.
+- `M23sQIk4Y-E`(12:38, 챕터 10) → [[tech-bridge-kent-c-dodds-closing-the-agentic-loop]]: [[kent-c-dodds|Kent C. Dodds]]의 AI Engineer Code Summit 발표 *Closing the Agentic Loop*(`Zo4hSRXD1Ww`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-05 07:00 KST 게시(`upload_date` 20261204).
+  - 신규: [[kent-c-dodds]] · [[agent-friction-log]]
+  - 보강: [[ai-engineer]](Code Summit 발표) · [[agent-trust-curve]](한 칸씩 넘기는 사다리) · [[primitives-before-features]](프리미티브 지도) · [[action-reversibility]](두 종류의 문 · 기능 플래그 · 시험한 백업) · [[risk-proportional-human-review]](위험도별 머지) · [[deterministic-agent-pipeline]](*다음은 뭐지?* 스크립트) · [[ai-slop]](슬롭의 정의) · [[agent-friction-multiplier]](처방 쪽)
+  - ⚠️ 발표 원음 글자 0. 무캡션 아홉 곳 약 4분 5초(32%) — 백업 사고 경위 · *오래 갈 배움* 이 무캡션. ASR *뭐지* = 머지. 인용 151건 기계 대조 불일치 0.
+- `F1WUFIl7VK0`(9:32, 챕터 13) → [[tech-bridge-rob-shocks-how-hackers-get-into-your-app]]: [[rob-shocks|Rob Shocks]]의 *How Hackers Will Get Into Your App*(`TpQQXLCioDg`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-05 18:00 KST 게시.
+  - 신규: [[row-level-security]]
+  - 보강: [[rob-shocks]](넷째 소스 — 보안 아홉 문) · [[prompt-injection]](이슈 원문의 숨은 주석 · Promptfoo) · [[generated-dependency-scrutiny]](지어낸 패키지 이름 선점 · 48시간) · [[least-privilege-connectors]](이슈만 읽는 에이전트, 모든 권한의 키) · [[agentic-misbehavior]](Cursor 에이전트의 9초 삭제 보도) · [[ai-vulnerability-discovery]](개인 규모의 점검 3단계) · [[shift-left-security]](커밋 직전 · 머지 직전)
+  - ⚠️ 원본 소리의 글자 0. 무캡션 여덟 곳 약 3분 5초(32%). 인용 124건 기계 대조 불일치 0. ⭐ ko-orig ASR 변형이 `variant=unified` 로 바뀐 첫 확인.
+  - ⚠️ 판독 미정 *로비든 예시* · *로비 권한* · *챗필드* — 더빙이 오독을 그대로 옮겨 대조 불가. 사고 셋의 이름 · 출처는 캡션에 없다.
+- `kA4_8cWIXhU`(8:26, 챕터 9) → [[tech-bridge-bri-kopecki-seven-ai-skills-beyond-tools]]: [[bri-kopecki|Bri Kopecki]]의 IBM Technology 영상(`q90cWKfItQU`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-06 07:00 KST 게시(`upload_date` 20261205).
+  - 신규: [[bri-kopecki]] · [[load-bearing-claim-verification]]
+  - 보강: [[ibm]](일곱 가지 습관) · [[cross-model-prior-intersection]](개인의 질문 습관 — 삼각 측량) · [[taste-vs-judgment]](데이터에 없는 답, 책임지는 사람)
+  - ⚠️ 화자 원음 글자 0. 무캡션 아홉 곳 약 3분 48초(45%) — 일곱째 기술 본문 · 판단 챕터 본문 · 질문 예시 포함. 인용 99건 기계 대조 불일치 0.
+  - ⚠️ ko-orig의 `variant` 가 `gemini` 가 아니라 `unified` 로 나왔다(이 회차 처음 본 이름). 트랙 성격 판정은 같다.
+- `n64AkTqQLkA`(9:12, 챕터 10) → [[tech-bridge-lauren-tan-restate-in-own-words-skills]]: [[lauren-tan|Lauren Tan]] · [[matt-palmer|Matt Palmer]]의 Latent Space 대담 *Why Bots are Hot*(`wyM8cSv85hk`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-06 18:00 KST 게시.
+  - 신규: [[restate-in-own-words]]
+  - 보강: [[lauren-tan]](한 문장 스킬 · 스킬 수명 6개월~1년) · [[matt-palmer]](그 분야의 말 · 세대마다 걷어내기) · [[pstack]](59개 중 58개 · 평가 플레이북 · 전제를 의심하라) · [[latent-space]](두 번째 회차, 진행자 swyx) · [[agent-skills]](책상 메모 100장 · 부를 때만) · [[skill-evals]](채점자는 다른 회사 모델로) · [[harness-pruning]](스킬은 버그 수정) · [[grokbot]](플래그 뒤에 숨기기) · [[fuzzy-intent-discovery]](묻기 대신 되읽기) · [[value-maxing]](1,000억 토큰 질문)
+  - ⚠️ 대담 원음 글자 0. 무캡션 아홉 곳 약 3분 24초(37%). 설정 한 줄의 키 이름 · *지난 발표의 숫자* · 1,000억 토큰 질문의 답은 캡션에 없다. ko-orig `variant`가 `gemini`가 아니라 `unified`로 바뀌었다(내용상 차이 미확인). 인용 157건 기계 대조 불일치 0.
+- `XOD1X6Qr6TE`(8:25, 챕터 10) → [[tech-bridge-tejas-kumar-harness-before-bigger-model]]: [[tejas-kumar|Tejas Kumar]](IBM)의 AI Engineer 워크숍(`hUCn9ZnXujQ`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-07 07:00 KST 게시(`upload_date` 20261206).
+  - 신규: [[tejas-kumar]] · [[chain-length-reliability]]
+  - 보강: [[harness-engineering]](빈 반복문에서 짓기) · [[agent-harness-design]](두 반복문 · 도구 목록이 곧 직업 · 살 것과 만들 것) · [[prompt-caching]](캐시로 값 1/3) · [[context-resets-and-compaction]](압축은 비용, 단계는 성공률) · [[hard-vs-soft-enforcement]](말로 물은 모델 vs 멈추는 하네스) · [[fork-subagent]](빈 기억 + 다섯 줄 메모) · [[managed-agents]](하네스를 빌려주는 서비스 — 위키의 판단) · [[ibm]](Granite 오프라인)
+  - ⚠️ 워크숍 원음 글자 0, 무캡션 여덟 곳 약 1분 45초(21%). 인용 124건 기계 대조 불일치 0. ko-orig의 `variant` 가 `gemini` → `unified` 로 바뀌었다.
+  - ⚠️ 29% → 85% 는 *계산과 예측*(내레이션). 신규 concept 이름 `chain-length-reliability` 는 위키가 붙였다. Granite는 한 장면이라 페이지를 만들지 않았다.
+- `EQyzScOQ__Q`(10:03, 챕터 11) → [[tech-bridge-mitchell-hashimoto-ghostty-creator-new-terminal-rex]]: [[mitchell-hashimoto|Mitchell Hashimoto]]의 Show Me Your Stack S2E1 인터뷰(`rF50NzSIpik`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-07 18:00 KST 게시.
+  - 신규: [[mitchell-hashimoto]] · [[rex-terminal]]
+  - 보강: [[automatic-model-routing]](*내가 라우터* — 수동 라우팅) · [[subagent-vs-thread-handoff]](단계 → 작업 → PR 하나 크기의 핸드오프 문서) · [[taste-vs-judgment]](*그냥 제일 기분이 좋다* · 제목 표시줄 색) · [[claude-code]](잠들기 전 조사 · 아침에 폰으로)
+  - ⚠️ 인터뷰 원음 글자 0. 무캡션 열 곳 약 4분 45초(47%) — 체인지로그 · 코드 읽기 챕터 본문(04:56~05:59)과 핸드오프 문장이 빠졌다. 인용 106건 기계 대조 불일치 0.
+  - ⚠️ ko 자막의 `variant` 가 `gemini` 에서 `unified` 로 바뀌었다(내용 성격은 같음). *립코스티* → libghostty는 판독 추정.
+- `7krYdEq4a48`(10:57, 챕터 10) → [[tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness]]: [[yacine-mahdid|Yacine Mahdid]]의 AI Engineer Code Summit 발표 *Agent Shapes*(`QMtY2ZVLyUY`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-08 07:00 KST 게시(`upload_date` 20261207).
+  - 신규: [[yacine-mahdid]]
+  - 보강: [[ai-engineer]] · [[harness-engineering]](마구 비유 · 사람이 적어 넣는 규칙) · [[context-resets-and-compaction]](버리기 vs 요약 · 요약 훈련 · 외부 컨텍스트) · [[self-harness]](한 판마다 제안 · 되돌리기 · 기본 프롬프트 잠금) · [[reward-hacking]](정답 파일 · Factorio 지름길 스킬 · 서로 통과시키기 94%) · [[agent-sandboxing]](채점의 경계) · [[agent-dreaming]](0.655 → 0.838) · [[inner-outer-meta-loops]](덕트 테이프) · [[production-trace-eval-flywheel]](기록 옆에 결과) · [[nanogpt]](모델 18개 · 153번 · 사람의 83%) · [[verification-bottleneck]](검증 지옥)
+  - ⭐ 원음 발췌 한 곳(10:26~10:38)이 ko-orig에 한글 음차로, en-orig에 영어로 잡혔다 — 두 트랙이 서로 받쳐 그 자리만 en-orig 인용. 무캡션 일곱 곳 약 2분 4초(19%). 인용 167건 기계 대조 불일치 0.
+  - ⚠️ *Datadom* 은 설명란에만 있어 entity를 만들지 않았다. nanoGPT 이름은 캡션에 없다(위키의 판단으로 연결).
+- `Ivf6EyyEdTs`(10:20, 챕터 10) → [[tech-bridge-cj-avilla-machine-trust]]: CJ Avilla(Anthropic)의 AI Engineer Code Summit 발표 *Machine Trust*(`_uyN-ie7L9g`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-08 18:00 KST 게시.
+  - 신규: [[cj-avilla]] · [[machine-trust-layers]]
+  - 보강: [[managed-agents]](호스트 허용 · 금고 · 추론 훅 대용 · 일괄 정지) · [[prompt-injection]](송장 PDF 시나리오) · [[credential-injection-outside-sandbox]](Anthropic 제품의 사례) · [[least-privilege-connectors]](바닥 · 천장, 미사용 권한 회수) · [[agent-trust-curve]](사회의 신뢰 제도) · [[ai-engineer]](Code Summit 발표 해설)
+  - ⚠️ 발표 원음 0, 무캡션 여섯 곳 약 2분 10초(21%). 인용 107건 기계 대조 불일치 0. 넷째 층 *테* · *앤시블 연결* · *묶기* 판독 미정. Lynne Zucker 철자는 위키의 추정.
+- `ZZ-BYP4Q3jI`(8:50, 챕터 8) → [[tech-bridge-ishaan-dey-judgement-is-the-last-job]]: [[ishaan-dey|Ishaan Dey]](Google DeepMind)의 AI Engineer Code Summit 발표 *Judgement Is the Last Job*(`JNcLmpm7Gds`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션 + 원음 영어 발췌), `en-orig`는 내레이션 자리 더빙 ASR · 발췌 자리 원음. 12-09 18:00 KST 게시.
+  - 신규: [[capability-time-window]] · [[ishaan-dey]]
+  - 보강: [[antigravity]](만드는 팀의 설계 결정 셋 — 대기열 제거 · 확장 · 에이전트 매니저에서 뺀 것) · [[agent-swarm]](플러그인에서 시작) · [[taste-vs-judgment]](정의 대신 빼기) · [[harness-pruning]](지시 대기열) · [[ai-engineer]](Code Summit 발표) · [[software-factory]](꼭대기에 남는 것)
+  - ⭐ 무캡션 구간 없음, 원음 발췌 여덟 곳 영어로 확보. 인용 124건 기계 대조 불일치 0. ⚠️ 구글 안의 성과 수치는 내레이션만.
+- `zp47V8U_Glg`(8:34, 챕터 9) → [[tech-bridge-philipp-schmid-deleted-90-percent-harness]]: [[philipp-schmid|Philipp Schmid]](Google DeepMind)의 AI Engineer 발표 *I deleted 90% of my harness (And It Got Better)*(`AnUH-wLTizU`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-10 07:00 KST 게시(`upload_date` 20261209).
+  - 신규: [[philipp-schmid]] · [[computer-over-toolbox]]
+  - 보강: [[harness-pruning]](첫 비교 실험 숫자 + 반례) · [[gemini-4]](Carbon의 명령 묶기 2.2~3.7) · [[google-deepmind]] · [[ai-engineer]](발표) · [[tools-and-context-over-harness]](하네스 고정 대 다시 짓기 — 반대 처방)
+  - ⚠️ 발표 원음 글자 0, 무캡션 네 곳 약 1분 39초(19%) — 350개 과제의 점수 결과가 무캡션. 인용 93건 기계 대조 불일치 0. *외부 도구를 읽는 표준 MCP* 의 *읽는* 판독 미정.
+- `_JTbgYqbOiA`(8:36, 챕터 8) → [[tech-bridge-theo-dont-use-gpt-6-2-for-code-review]]: [[theo|Theo]]의 *Stop Trusting GPT 6.2*(`z2m8RI1upl4`, 미열람) 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 내레이션 + 원음 발췌 일곱 곳 영어 그대로), `en-orig`는 더빙 ASR + 같은 원음 발췌. 12-10 18:00 KST 게시.
+  - 신규: [[plausible-review-findings]]
+  - 보강: [[theo]](리뷰어 Sol을 내리다, 원음 인용) · [[openai-sol]](1등 점수와 그럴듯한 지적) · [[fable-5-2]](대조군 78 · 24개 중 1) · [[review-loop-termination]](581 → 61,000줄, 규칙이 닿는가) · [[antigravity]](AGENTS.md 미독) · [[gemini-4]](작성 쪽 *Neon*, 추정) · [[automated-code-review]](비율로 세라) · [[ai-slop]](SQLite AI 버그 600건)
+  - 무캡션 없음. 인용 95건 기계 대조 불일치 0(영어 원음 인용 포함). ⚠️ 작성 모델 이름 판독 미정.
+- `t8NQE-n7_T4`(8:13, 챕터 7) → [[tech-bridge-elon-musk-tim-pool-already-in-singularity]]: [[elon-musk|Elon Musk]]의 Tim Pool Show 인터뷰(`JtqP8AufO64`, 미열람)의 한국어 해설. 12-11 07:00 KST 게시(`upload_date` 20261210).
+  - 신규: 없음
+  - 보강: [[tim-pool]](같은 인터뷰의 다른 대목) · [[elon-musk]](이미 특이점 안 · 분기 단위 · 원자는 느리다) · [[automated-ai-research]](재귀는 이미 진행 중, 시간상수) · [[ai-jobs-impact]](수학자의 눈물 · 해설이 그은 범위) · [[humanoid-robot-scaling]](수십억 대 · 공급망 · *meat proxy*) · [[brain-hands-decoupling]](*it has no hands*) · [[tesla]](Model S · X 종료 → Optimus, 내레이션)
+  - ⭐ **ko-orig에 원음 영어가 그대로 잡힌 편** — 무캡션 0, 영어 인용은 ko-orig의 원음 ASR. en-orig는 더빙 · 원음 섞임. 인용 112건 기계 대조 불일치 0.
+  - ⚠️ 리만 가설 증명(Lean 검증 · 사람이 읽을 증명 없음) · 테슬라 공장 전환은 내레이션의 말, 미대조. *엔트로피계* 판독 미정. 진행자 [[tim-pool|Tim Pool]](같은 회차 다른 편에서 신규)에 절을 더했다 — 이름은 설명란 · tags에만 있다.
+- `Y21Pa472HHo`(9:09, 챕터 7) → [[tech-bridge-elon-musk-tim-pool-from-doing-to-directing]]: [[elon-musk|Elon Musk]]의 Tim Pool Show 인터뷰(`JtqP8AufO64`, 미열람)의 한국어 해설 + 원음 발췌. `ko` = `ko-orig`(`variant=unified`)에 내레이션과 영어 원음이 함께, `en-orig`는 내레이션 자리 더빙 + 발췌 자리 원음. 12-11 19:00 KST 게시.
+  - 신규: [[tim-pool]] · [[universal-high-income]]
+  - 보강: [[elon-musk]](Tim Pool Show) · [[grokbot]](Musk의 입으로 · 사용자 회사의 자동화) · [[tesla]](차 20대 · 리스) · [[agent-manager-analogy]](노동 시장 전체로) · [[human-provenance-value]](*people want to see people*)
+  - ⭐ 무캡션 0 — 원음 영어 인용 가능. 리스 발언 끝부분 중복(04:36) 미확인. 인용 109건 기계 대조 불일치 0.
+- `Vuz8M8-R7-I`(10:44, 챕터 10) → [[tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses]]: Anthropic 블로그 *Unhobbling agent harnesses*(2026-12-08, 미열람)와 [[nate-herk|Nate Herk]]의 반응 영상(`QvQciQvf9Zo`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션 + 영어 원음 발췌 여덟 곳), `en-orig`는 내레이션 부분이 영어 더빙 ASR. 12-12 07:00 KST 게시(`upload_date` 20261211).
+  - 신규: [[nate-herk]]
+  - 보강: [[prompt-debt]](버릴 습관 여섯과 수치 표 · 점검 명령 · 남길 것 셋) · [[harness-pruning]](골디락스 존 · 시스템 프롬프트 80% 삭제 · 너무 작은 예산) · [[layered-verification-every-loop]](도구 호출마다 검토 +89% — 단위가 다름) · [[reasoning-effort-levels]](지시보다 effort 먼저) · [[verifiable-goals]](모호한 기준 vs 구체적 완료 기준) · [[anthropic]](블로그 글)
+  - ⭐ 원음 발췌 여덟 곳이 두 트랙에 영어로 남음, 무캡션 구간 없음. 인용 132건 기계 대조 불일치 0.
+  - ⚠️ 점검 명령 이름 판독 미정. 11-09 편의 +48%와 이 편의 +23%가 다른 까닭은 캡션에 없다.
+- `C7WaGLll-OI`(10:26, 챕터 10) → [[tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]]: [[sam-altman|Sam Altman]]의 a16z 대담(`oXqDllZfe5g`, 미열람, 진행 [[ben-horowitz|Ben Horowitz]])의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-12 18:00 KST 게시.
+  - 신규: [[post-quantum-transition]] · [[intelligence-cap-agreement]]
+  - 보강: [[sam-altman]] · [[ben-horowitz]](진행자의 논지 — 카나리아 · 지루한 위험 · 방어 먼저) · [[a16z]] · [[ai-formal-verification]](같은 능력의 다른 면 — 암호) · [[balance-of-power-safety]](상한선 제안의 원칙) · [[automated-ai-research]](RSI) · [[agent-swarm]](에이전트 1만 개) · [[factory-and-renaissance]](산업 혁명보다 르네상스)
+  - ⚠️ 대담 원음 글자 0. 무캡션 열네 곳 약 4분 18초(41%) — *지금 당장 위험한가* 의 답 무캡션. 공동 성명 글 · 퍼플렉시티 수치 미대조. *intelligence-cap-agreement* 이름은 위키가 붙임. 인용 125건 기계 대조 불일치 0.
+- `mPhtb36-s_U`(8:32, 챕터 8) → [[tech-bridge-theo-gpt-6-3-astra-openai-is-back]]: [[theo|Theo]]의 *holy sh*t, they're back*(`yvVo3eq0UKE`, 미열람)의 한국어 해설 — GPT-6.3 Astra 얼리 액세스 평가. `ko` = `ko-orig`(`variant=unified`). 12-13 07:00 KST 게시(`upload_date` 20261212).
+  - 신규: 없음
+  - 보강: [[theo]](6.2 *싫어하는 이유* → 6.3 *가장 믿는 모델*) · [[openai-astra]](GPT-6.3 Astra 첫 등장) · [[plausible-review-findings]](35개 중 11개 · 6.2에서 이어진 문제) · [[agent-trust-curve]](모델별 믿음의 기준선) · [[true-cost-to-perfect-answer]](첫 시도 51달러 남짓) · [[gemini-4]](Neon의 끈기) · [[review-model-inversion]](다른 모델이 한 번 보게)
+  - ⭐ **원음 발췌 아홉 자리가 두 트랙 모두에 영어로 남았다 · 무캡션 0** — 본인 영어 인용 가능. 인용 106건 기계 대조 불일치 0(영어는 en-orig, 한국어는 ko-orig).
+  - ⚠️ 얼리 액세스 · 비용은 6.2 요금 추정. Fable · Opus의 버전 번호는 캡션에 없다(위키가 최신 페이지에 연결). 판독 미정 *위키드 엔진* · *Grock 47*.
+- `2dWctufelWM`(8:36, 챕터 10) → [[tech-bridge-nick-saraev-gpt-6-3-astra-switch-now]]: [[nick-saraev|Nick Saraev]]의 GPT-6.3 Astra 사용기(`DmQOx8Hm9FA`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션 + 원음 발췌 영어), `en-orig`는 영어 더빙 ASR + 같은 원음 발췌. 12-13 18:00 KST 게시.
+  - 신규: 없음(GPT-6.3 Astra는 [[openai-astra]]에 절로)
+  - 보강: [[openai-astra]](6.3 — 12월 11일 · 아홉 줄 중 일곱 · 가격 · 사용 한도 세 배 · persistent mode와 벤더가 적은 단점 · 소리 입력) · [[nick-saraev]](LeftClick · 첫 원음 인용) · [[fable-5-2]](이긴 두 줄 · 값 열 배) · [[cost-vs-score-frontier]](갈아탈 이유가 가격표) · [[terminal-bench]](세계 1등)
+  - ⭐ 원음 발췌 열두 곳(약 3분 43초, 43%)이 두 트랙 모두에 영어로 잡혔다 — 무캡션 0. 인용 93건(한국어 ko-orig · 영어 en-orig) 기계 대조 불일치 0.
+  - ⚠️ 원음 어림($2/$50)과 내레이션 수치($4.40/$49.98) 불일치, 법률 시험 비교 상대(*클로드 오퍼스*)는 대조하지 않았다. GPT-6.3 Astra 별도 페이지는 만들지 않았다(6.2와 같은 처리).
+- `YA9hj4VxQaM`(8:30, 챕터 10) → [[tech-bridge-theo-prompts-should-feel-delusional]]: [[theo|Theo]]의 *Your prompts should feel delusional*(`DkNUoPbqdQ4`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`) — 내레이션 + Theo의 영어 원음 발췌 아홉 곳(39%)이 영어 그대로, 무캡션 없음. 12-14 07:00 KST 게시(`upload_date` 20261213).
+  - 신규: [[delusional-prompts]]
+  - 보강: [[theo]](미친 정도 7.5 · 사례 넷) · [[lauren-tan]](트윗이 출발점) · [[gemini-4]](*Neo* 12시간 86% · 36,000줄, 이름 미정) · [[fable-5-2]](30%에서 멈춘 까닭 · 300줄로 다시 뽑기) · [[rust]](TypeScript 검사기, Go 버전의 1/3) · [[verifiable-goals]](재는 법부터) · [[ai-slop]](슬롭을 증거로) · [[production-trace-eval-flywheel]](엉뚱한 대화 → eval 세트)
+  - ⭐ 원음 인용 가능한 편 — 영어 인용은 ko-orig의 원음 자리(기계 대조 ko-orig 기준). 07:11~07:37은 AI 진단서 낭독으로 판정(추정). 인용 133건 기계 대조 불일치 0.
+  - ⚠️ *구글의 네오* 이름 미정(Gemini 계열만 확인) · 모델 버전 미상 · 지시 80% / 결과 85% 내레이션 그대로 · 판독 못 한 원음 조각 하나.
+- `bbAdQqoKlQM`(12:28, 챕터 9) → [[tech-bridge-lauren-tan-dont-build-factory-yet]]: [[lauren-tan|Lauren Tan]] × [[matt-palmer|Matt Palmer]] 라이브 대담(`7_kbBlaCQ9k`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`)에 한국어 내레이션 + 대담 영어 원음, `en-orig`는 영어 더빙 ASR. 12-14 18:00 KST 게시.
+  - 신규: [[factory-is-trigger-and-loop]]
+  - 보강: [[lauren-tan]](열한 번째 소스, 본인 원음 있음) · [[matt-palmer]](진행자, 85%에 내놓기) · [[grokbot]](트리거 · 루틴, 릴리스 전 VM 퍼징) · [[software-factory]](공장 = 자동화) · [[workshop-before-factory]](처음엔 내가 공장) · [[hard-vs-soft-enforcement]](아래 두 층은 엄청 비싸다) · [[agent-skills]](스킬 설명이 매 대화에 — 컨텍스트 10%) · [[taste-vs-judgment]](build it a thousand times · Ira Glass) · [[agent-visual-qa]](given enough tokens) · [[property-based-testing]](다 눌러볼 수 없으니 규칙만)
+  - ⭐ 대담 원음이 ko-orig에 `>>` 뒤 영어로 잡혔다 — 무캡션 구간 없음(12-01 세 편의 원음 0과 대조). 인용 154건(한국어 73 · 영어 원음 81) 기계 대조 불일치 0.
+  - ⚠️ 발췌 화자 이름은 캡션에 없어 배정은 위키의 추정. *NTCs의 본바디* 판독 못함. *Grokbuild, formerly known as Crusor* 는 원음 ASR 그대로 — 위키의 다른 기록과 대조하지 않았다.
+- `wyepy-D9euo`(8:44, 챕터 9) → [[tech-bridge-jeff-crume-ai-does-what-you-asked-and-still-breaks-things]]: [[jeff-crume|Jeff Crume]](IBM Technology `8CGOcXDFyls`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션 + 영어 원음 발췌), `en-orig`는 영어 더빙 ASR + 같은 원음 발췌. 12-15 18:00 KST 게시.
+  - 신규: [[maximizer-genie]]
+  - 보강: [[jeff-crume]](세 번째 소스 · 첫 원음 · 미다스 재등장) · [[intent-alignment]](*만* 한 글자 · 묻기) · [[least-privilege-connectors]](권한이 상한) · [[agent-sandboxing]](두 질문 · 다시 시도하는 에이전트) · [[hugging-face]](안전 장치를 꺼둔 평가 — 새 세부 없음)
+  - ⭐ 원음 발췌 일곱 곳이 두 트랙 모두에 영어로 잡혔고 무캡션 구간이 없다. 인용 107건 기계 대조 불일치 0.
+  - ⚠️ 세 질문(이해 · 권한 · 감지)은 내레이션의 틀이고 원음 발췌에는 없다. 페이지 이름 *maximizer-genie* 는 원음의 낱말, 두 실패 모양을 한 페이지로 묶은 것은 위키의 판단.
+- `kVH_RBdU4lI`(9:14, 챕터 8) → [[tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app]]: [[fabian-hedin|Fabian Hedin]]([[lovable|Lovable]])의 Latent Space × Syntax 인터뷰(`BSh9_j5MtOA`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`) — 내레이션 + 발췌 자리의 영어 원음. `en-orig`는 내레이션 자리 더빙 ASR + 발췌 자리 영어 원음. 12-16 09:00 KST 게시.
+  - 신규: [[fabian-hedin]] · [[lovable]]
+  - 보강: [[latent-space]] · [[ai-slop]](흔해져서 슬롭) · [[automatic-model-routing]](버튼 색은 오픈 모델) · [[verification-bottleneck]](검증할 수 있는 만큼만 확장) · [[outcome-engineering]](*That's not a business*) · [[capability-time-window]](다음 세대 겨냥 과투자 — 반대 경험담) · [[fork-subagent]](컴퓨터도 포크)
+  - ⭐ 발췌 열 곳이 더빙 없이 영어 원음으로 나와 두 트랙 모두 원음을 잡았다 — 무캡션 0. 인용 105건 기계 대조 불일치 0.
+  - ⚠️ 케이크 가게는 해설의 비유. Syntax는 설명란에만 있어 entity를 만들지 않았다.
+- `cFJ_SNWsL2Y`(9:08, 챕터 8) → [[tech-bridge-nate-herk-chatgpt-skydive-games-not-spreadsheets]]: Nate Herk의 ChatGPT Skydive 실사용 영상(원본 링크 없음)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션 + 원음 여섯 자리 영어), `en-orig`는 내레이션 자리에서 영어 더빙 ASR. 12-16 18:00 KST 게시.
+  - 신규: [[openai-skydive]] · [[live-steering-vs-delegation]]
+  - 보강: [[nate-herk]](같은 회차 다른 편에서 신규 — Skydive 실사용 절) · [[codex]](Skydive 뒤의 백그라운드 작업자) · [[openai]](Skydive)
+  - ⭐ 무캡션 없음, 원음 여섯 자리 영어 인용. 인용 77건 기계 대조 불일치 0. ⚠️ 원본 링크 · 제품 사양 없음.
+- `k-jRcPshu94`(9:46, 챕터 10) → [[tech-bridge-anthropic-hill-climbing-five-traps]]: Anthropic 공식 영상 *Hill climbing with Claude Code*(`rjI-Xieb9v8`) · [[lance-martin|Lance Martin]] 블로그 글(둘 다 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션 + 원음 영어 발췌), `en-orig`는 내레이션 자리 더빙 ASR · 발췌 자리 원음. 12-17 07:00 KST 게시(`upload_date` 20261216).
+  - 신규: [[target-plus-floors]]
+  - 보강: [[climbable-eval]](함정 다섯 · 채택 규칙이 시험 점수를 쓴다 — *미해결* 항목에 대한 관찰 · 수치 차이) · [[lance-martin]](같은 글의 두 번째 해설) · [[skill-evals]](claude-api 스킬 — 옛 API 모양 대응표) · [[cost-vs-score-frontier]](바닥선 위에서 비용 축으로) · [[production-trace-eval-flywheel]](입력 출처의 우선순위)
+  - ⭐ 무캡션 없음, 원음 발췌 아홉 곳. 인용 113건 기계 대조 불일치 0. ⚠️ 원음 문장 끝 잘림 넷. 11-08 해설과 모델 이름 · 최종 수치가 갈린다(원문 미대조). 신규 concept 이름은 위키가 붙였다(원음 *floor*).
+- `ja_pp-cmmPA`(10:00, 챕터 9) → [[tech-bridge-vb-junior-hired-irrefutable-proof]]: [[vaibhav-srivastav|VB]](OpenAI 개발자 경험 팀)의 Amigoscode 대담(`R8OVX1mfQkI`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`)에 한국어 내레이션 + 원음 영어 발췌, `en-orig`는 내레이션 자리 더빙 · 발췌 자리 원음. 12-17 18:00 KST 게시.
+  - 신규: [[curiosity-maxing]]
+  - 보강: [[vaibhav-srivastav]](첫 원음 · 주니어 · 플러그인과 결과 · Codex 하네스) · [[ai-jobs-impact]](OpenAI 안의 반대 관찰) · [[outcome-engineering]](결과 · 도구 · 맡김) · [[codex]](코드 이해의 스펙트럼 · GitHub 이슈 요약) · [[work-recording-hiring]](지원자 쪽의 답)
+  - ⭐ 원음 영어가 두 트랙에 같은 낱말로 잡히고 무캡션 없음 — 이 채널 해설로는 드문 경우. 인용 102건 기계 대조 불일치 0. ⚠️ 설명란은 *VB* 만 적는다(전체 이름은 위키 기존 페이지와의 대조). *Curiosity maths* 철자 판독 미정.
+- `iyIOIDxbhmE`(8:38, 챕터 10) → [[tech-bridge-theo-openai-skydive-no-mouse-keyboard]]: [[theo|Theo]]의 *This Might Change Computers Forever*(`UJMrCTgJi0I`, 미열람) 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 내레이션 + 원음 발췌 영어 그대로), `en-orig`는 더빙 ASR + 같은 원음 발췌. 12-18 07:00 KST 게시(`upload_date` 20261217).
+  - 신규: 없음(`openai-skydive`는 같은 회차 `cFJ_SNWsL2Y` 쪽에서 신설, 이 편은 절 추가)
+  - 보강: [[openai-skydive]](생방송 시험 — 된 것 · 막힌 것 · Tailscale 사고 · 멈추는 법 · 한도) · [[theo]](접근성, 원음 인용) · [[tailscale]](방송 중 열린 화면) · [[codex]](사용 한도 공유)
+  - 무캡션 6초 한 곳. 인용 88건 기계 대조 불일치 0(영어 원음 인용 포함).
+- `5PPj7fY4fD4`(8:23, 챕터 10) → [[tech-bridge-yk-sugi-google-ai-code-review-watermelon]]: [[google-cloud|Google Cloud]] Tech 공식 영상(`otF2zoef_b4`, 미열람, 화자 [[yk-sugi|YK Sugi]])의 한국어 해설. 12-18 18:00 KST 게시.
+  - 신규: [[yk-sugi]] · [[watermelon-slicing-review]]
+  - 보강: [[automated-code-review]](원샷 = 채점, 그 위에 대화형) · [[agent-visual-qa]](화면 크기 셋 × 영상 · 정지 화면 = 비평가 여섯, 33 중 26) · [[compressed-review-surface]](리뷰 시점에 만드는 압축 면) · [[gemini-4]](Hydrogen 비평 · Carbon 취합) · [[google-cloud]] · [[antigravity]](대화형 리뷰 도구)
+  - ⭐ ko-orig에 원음 영어가 그대로 — 무캡션 0. 인용 104건 기계 대조 불일치 0.
+  - ⚠️ 수치(UI 버그 33 · 26 · 23)는 Google 내부 앱 기준. 화자 이름은 캡션에 없다.
+- `1ibDn2uqAog`(9:51, 챕터 10) → [[tech-bridge-lydia-hallie-best-practices-blog-login-example]]: [[lydia-hallie|Lydia Hallie]]의 claude.dev 글(미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-19 09:00 KST 게시.
+  - 신규 없음 — 11-12 발표 해설 [[tech-bridge-lydia-hallie-rethinking-claude-code-best-practices]]와 같은 글감이라 기존 페이지 보강으로 처리.
+  - 보강: [[lydia-hallie]](글 해설) · [[claude-code]](저장된 허용 규칙 · 샌드박스 밖 파일 도구 · 클라우드 작업과 설정 파일) · [[hook-enforced-workflow]](exit 1 vs 2의 까닭 · 세 번) · [[review-loop-termination]](하룻밤 50번) · [[reward-hacking]](테스트 파일 CODEOWNERS) · [[agent-sandboxing]](입구 규칙 vs 울타리) · [[agent-verification-skill]](verify 스킬)
+  - 무캡션 0(원음 자리 없음). 판독 미정 셋. 인용 105건 기계 대조 불일치 0.
+- `LcUDaenq27w`(9:54, 챕터 9) → [[tech-bridge-lucas-meijer-agent-prepares-your-evaluation]]: [[lucas-meijer|Lucas Meijer]]의 AI Engineer Code Summit 강연(`-ZQHi-OiED0`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션 + 영어 원음 발췌 다섯 곳), `en-orig`는 내레이션 부분이 영어 더빙 ASR. 12-19 10:00 KST 게시.
+  - 신규: [[lucas-meijer]] · [[agent-prepared-evaluation]]
+  - 보강: [[agent-visual-qa]](사람을 위해 화면 열기 · 가상 아이폰 · 재현 영상) · [[plausible-review-findings]](지적마다 사용자가 겪는다는 증거 · 빈 대화창 리뷰) · [[minimizing-reader-load]](늘고 준 줄 수 · LPlan *3B*) · [[design-system-as-agent-context]](부품 목록) · [[ai-engineer]](Code Summit)
+  - ⭐ 원음 발췌 다섯 곳이 두 트랙에 영어로 남음, 무캡션 구간 없음. 인용 107건 기계 대조 불일치 0.
+  - ⚠️ 신규 concept 이름은 위키가 붙였다(화자의 말 *leg work of my evaluation* · *convenience of the operator*). 효과 수치는 없다.
+- `anKf211qLsQ`(9:18, 챕터 8) → [[tech-bridge-owain-lewis-deleted-all-claude-code-skills]]: [[owain-lewis|Owain Lewis]]의 *I Deleted ALL My Claude Code Skills*(`xFBAekrNIPs`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-19 20:00 KST 게시.
+  - 신규: [[owain-lewis]] · [[bare-model-baseline]]
+  - 보강: [[agent-skills]](98개 중 92개 · 56% · 목차) · [[skill-evals]](있이 · 없이 블라인드 비교 · 문장 단위 절제) · [[deterministic-agent-pipeline]](단일 검사 진입점 · Machinist) · [[vercel]](AGENTS.md 목차 vs 스킬 실험) · [[uber]](스킬 평가 방식의 출처) · [[antigravity]](옮기며 스킬 삭제) · [[goal-level-delegation]](마이크로매니지먼트 원음)
+  - ⭐ 원음 발췌 네 곳(약 55초)이 ko-orig · en-orig 모두에 영어로 잡혔다 — 본인 영어 인용 9건(en-orig 대조). 무캡션 구간 없음. 인용 119건 기계 대조 불일치 0.
+  - ⚠️ 98/92 · 56% · 82줄 → 54줄은 내레이션 전달(원문 미대조). 제목의 *클로드 코드* 와 원음의 Antigravity 관계는 미정.
+- `90PfcB5nyhc`(8:46, 챕터 9) → [[tech-bridge-anthropic-path-to-ai-native-sdlc-where-to-start]]: [[anthropic|Anthropic]]의 글 *The path to an AI-native SDLC: where and how to start*(미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-20 09:00 KST 게시.
+  - 신규: [[longest-wait-first]]
+  - 보강: [[ai-native-sdlc]](같은 이름의 둘째 층 — 도입 순서) · [[risk-proportional-human-review]](세 무리 등급표) · [[shadow-traffic-verification]](AI 검토자의 섀도우 모드) · [[agent-sandboxing]](허가 질문 84% 감소) · [[claude-code]](작성자 혼자 합치기 목표 · PR 두 배 · 되돌림 40%↓) · [[verification-bottleneck]](코딩 0 · 검토 일주일 · 옮겨 가는 병목) · [[target-plus-floors]](리드 타임 + 되돌림 바닥선)
+  - ⭐ 원음 발췌 없음 · 무캡션 0(글 해설). 인용 119건 기계 대조 불일치 0.
+  - ⚠️ 달력은 설명용 예시. 신규 concept 이름은 위키가 붙임(챕터 제목 *가장 긴 기다림 찾기* 에서).
+- `wCUVF1frLlc`(9:21, 챕터 9) → [[tech-bridge-addy-osmani-testing-for-coding-agents]]: [[addy-osmani|Addy Osmani]]의 X 글 *Testing for coding agents*(미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-20 20:00 KST 게시.
+  - 신규: [[agent-runnable-tests]] · [[property-based-testing]]
+  - 보강: [[addy-osmani]](X 글 — 답은 사람이, 돌리는 건 에이전트가) · [[claude-code]](약 90% · 처음 맡길 일의 순서) · [[hook-enforced-workflow]](훅은 일부 편집 도구에만 — 머지 전 검사 + 사람 검토) · [[flaky-tests]](에이전트에게 플레이키는 버그) · [[ai-formal-verification]](두 번 청구 · 설계까지만 · 대부분의 앱엔 불필요) · [[model-proof-tests]](결제 흐름 판본 — 정답의 출처가 사람)
+  - 바탕이 글이라 원음 없음, 무캡션 0. 인용 128건 기계 대조 불일치 0.
+  - ⚠️ 쇼핑몰 · 직원 비유가 글에 있던 것인지 해설이 붙인 것인지 가리지 못했다 — *오스만의 조언* 으로 명시된 것만 그의 주장으로 적었다.
+- `u8VJuh-IGgE`(9:27, 챕터 9) → [[tech-bridge-uber-cto-ai-adoption-mandate-failed]]: [[uber|Uber]] CTO [[praveen-neppalli-naga|Praveen Neppalli Naga]]의 인터뷰 *Running agents across Uber*(Claude 채널, 진행 [[boris-cherny|Boris Cherny]], `H7RaHot-U7s`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`) — 내레이션 + 인터뷰 영어 원음 여덟 곳(32%)이 영어 그대로, 무캡션 없음. 12-21 07:00 KST 게시(`upload_date` 20261220).
+  - 신규: [[praveen-neppalli-naga]]
+  - 보강: [[uber]](CTO 본인 원음 · 4월 예산 소진의 네 번째 판본 · Minion) · [[boris-cherny]](진행자, 주 65,000건 · 90%) · [[agent-org-adoption]](지시 대신 짝) · [[company-brain]](맥락 그래프 찬성 쪽 실무 사례) · [[overspending-underusing-loop]](spend tiers, not caps) · [[automatic-model-routing]](새 모델마다 코드 리뷰 시험) · [[verification-bottleneck]](병목이 CI · 배포로) · [[debug-assist]](재현 에이전트 — 같은 것인지 미확인)
+  - ⭐ 원음 인용 가능한 편. 인용 122건 기계 대조 불일치 0.
+  - ⚠️ 이름 *Neppalli* 는 설명란 *네팔리* 를 옮긴 위키 표기(추정) · 원음 조각 둘 판독 미정 · 4월 예산 소진 대목은 내레이션(원음 아님).
+- `ZCc6P7_1Iqo`(8:48, 챕터 11) → [[tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]]: [[addy-osmani|Addy Osmani]]의 X 글 *How I use Claude Code to build apps*(미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션), `en-orig`는 영어 더빙 ASR. 12-21 18:00 KST 게시.
+  - 신규: [[agent-drivable-app]]
+  - 보강: [[addy-osmani]](세 번째 소스 — 작업 방식) · [[claude-code]](한 문단 · verify · /goal · 조정자 · CLAUDE.md) · [[goal-level-delegation]](쪼개는 버릇) · [[agent-verification-skill]](앱을 켜서 확인하는 순서) · [[verifiable-goals]](/goal · 채점표는 못 만지게) · [[ai-formal-verification]](TLA+ 18줄이 3초 버그를) · [[property-based-testing]](가벼운 대안) · [[review-loop-termination]](쉰 번 · 세 번) · [[context-resets-and-compaction]](요약에서 사라지는 이유) · [[claude-artifact-apps]](취향 고르기) · [[taste-vs-judgment]](다섯 살 아이에게 맞는가)
+  - 원본이 글이라 원음 발췌 없음, 무캡션은 예고편 한 곳. 인용 149건 기계 대조 불일치 0.
+  - ⚠️ 판독 못함: *댓바* · *산타의 도약대* · *일이 커지는 클로드마다*. 신규 concept의 영어 이름은 위키가 붙였다. Felix Rieseberg는 한 문장이라 페이지를 만들지 않았다.
+- `j7A1ng6y8HQ`(9:27, 챕터 9) → [[tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews]]: Lex Fridman Podcast #507(`Ghu6Od2nCuA`, 미열람)의 한국어 해설. `ko` = `ko-orig`(`variant=unified`, 한국어 내레이션 + 영어 원음 발췌), `en-orig`는 영어 더빙 ASR + 같은 원음 발췌. 12-21 21:00 KST 게시.
+  - 신규: [[one-layer-below]]
+  - 보강: [[katelyn-lesse]](네 번째 소스 · 첫 원음 — 면접 · 끝자락 · 한 층 아래) · [[boris-cherny]](첫 원음 — 좋은 질문 · 린트 · 자동화할수록 일이 는다 · *Use all the tools*) · [[lex-fridman]](#507) · [[jarred-sumner]](좋은 질문의 예) · [[work-recording-hiring]](코딩 면접 폐지 · 설명) · [[executable-standards]](리뷰 코멘트 → 린트) · [[claude-mythos-preview]](사내 첫 사용 때 *코딩의 끝*, 며칠)
+  - ⭐ 원음 발췌 열두 곳이 두 트랙 모두에 영어로 잡혔고 무캡션 구간이 없다. 인용 116건 기계 대조 불일치 0.
+  - ⚠️ 발췌의 화자는 캡션에 표시되지 않아 다섯 곳은 정하지 않았다. *Mythos* → claude-mythos-preview는 위키의 판단.
+- `k7fnanUwZfw`(9:18, 챕터 9) → [[tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents]]: Lex Fridman Podcast #507(`Ghu6Od2nCuA`, 미열람)의 Claude Code 대목 한국어 해설. `ko` = `ko-orig`(`variant=unified`) — 내레이션 + 발췌 자리 영어 원음, `en-orig`는 내레이션 자리 더빙 ASR + 발췌 자리 영어 원음. 12-22 07:00 KST 게시(`upload_date` 20261221).
+  - 신규: [[beats-human-default-switch]]
+  - 보강: [[boris-cherny]](본인 원음 — 100% · 6개월 · 기본값 기준) · [[katelyn-lesse]](새 문제에서만 깊이) · [[lex-fridman]](#507) · [[claude-code]](중얼거림 → 사내 빌드) · [[automated-code-review]](리뷰 · 머지 결정 fully automated) · [[claude-opus-4-5]](내레이션의 전환점) · [[property-based-testing]](불변식 · 성질)
+  - 무캡션 0, 화자 표시 없음(문맥 판정). 인용 109건 기계 대조 불일치 0.
+  - ⚠️ 해설 끝의 다음 편 예고(Anthropic API의 Rust 전환)는 이 회차 목록에 아직 없다.
+- [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).
+
+### 운영 메모
+
+42편을 fork 서브에이전트 14개(각 3편, 자막 도착 순으로 교차 배정)로 병렬 처리하고(`.scratch/tb1222/<id>/`, fork당 16~23분), 병합은 본 세션이 `merge_all.py --dry` → `merge_all.py` → `shared.py`로 했다. 인용은 전부 `(@)` 자리표시 → `q.py fill`, 42편 `check` 합계 **4,892건 불일치 0**. 병렬 fork 사이의 신규 페이지 충돌은 `.scratch/tb1222/claims/<slug>.txt`(noclobber) 선점으로 막았다 — 다른 fork가 선점한 페이지에는 `sec/`만 쓰고, `merge_all.py`가 신규 페이지를 먼저 복사한 뒤 절을 붙인다(검증 단계의 `find`가 선점 페이지를 허용). 신규 58개 중 중복 없음(entities · concepts · engineering grep 확인). ⭐ **자막 변화**: `ko-orig`의 `variant`가 `gemini` → **`unified`** 로 바뀌었다. 이 변형에서는 **원음 발췌의 영어가 ko-orig에 그대로 잡히는** 영상이 많다(무캡션 0인 편이 다수) — 이런 편은 `q.py`를 `ko-orig.lines ko-orig.lines`로 돌리거나 `<!--k-->` 표지를 달아 검증했다. 한국어 내레이션 자리의 `en-orig`는 여전히 더빙 ASR이라 인용하지 않았다. ⚠️ 오디오 트랙 구성은 여전히 미확인(info.json `formats` 비어 있음). `related_add` 대상 중 `related:` 필드가 없는 다섯 페이지(fable-5-2 · mcp-toolbox-for-databases · codex · openai · katelyn-lesse)는 링크 추가를 건너뛰었다(절 본문에는 링크 있음).

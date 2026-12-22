@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [software-factory, workshop, human-attention, craft, understanding, pacing, taste, agents, armin-ronacher]
 aliases: [workshop before factory, Build the Workshop Before the Software Factory, 공장보다 공방, 공방 먼저, 공방의 조건 셋]
-related: [software-factory, orchestras-not-factories, agent-attention-management, cognitive-debt, compressed-review-surface, taste-vs-judgment, named-human-accountability, verification-bottleneck]
+related: [software-factory, orchestras-not-factories, agent-attention-management, cognitive-debt, compressed-review-surface, taste-vs-judgment, named-human-accountability, verification-bottleneck, factory-is-trigger-and-loop]
 first-seen: tech-bridge-armin-ronacher-workshop-before-software-factory
-sources: [tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-steve-yegge-software-factories-trash-mountain]
+sources: [tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-lauren-tan-dont-build-factory-yet]
 created: 2026-11-26
-updated: 2026-11-27
+updated: 2026-12-22
 ---
 
 # 공장보다 공방 먼저 (Workshop Before Factory)
@@ -69,3 +69,13 @@ updated: 2026-11-27
 - 결론: *"그러니 사람은 여전히 많이 필요하다."*(11:31)
 
 다른 점: Ronacher의 처방은 *이해하는 만큼만* 속도를 내는 것이고, Yegge는 속도를 줄이기보다 **두 달마다 허물고 다시 짓는다.** 누가 옳은지 소스로 가릴 수 없다 — 한쪽은 한 사람의 세션 기록이고 한쪽은 한 사람의 공장이다. → [[trash-mountain]](신규)
+
+## 2026-12-22 — 같은 방향의 다른 화자: *처음엔 내가 공장이다* ([[tech-bridge-lauren-tan-dont-build-factory-yet]])
+
+[[lauren-tan|Lauren Tan]] × [[matt-palmer|Matt Palmer]] 대담 해설. 한국어 해설 — 대담 영어 원음 발췌가 ko-orig에 잡혀 있다(무캡션 구간 없음, 발췌 화자 배정은 위키의 추정).
+
+- *"폴 그레이엄의 말도 꺼냅니다. 처음엔 규모가 안 커지는 일을 하라."*(09:01~09:05)[=Paul Graham] *"처음엔 내가 공장입니다."*(09:10) *"손은 많이 가도 이것도 공장이에요."*(09:14~09:17)
+- 자동화의 때: *"you're starting to get a bit of product market fit, a bit of traction, then start figuring out the automation part"*(09:21~09:27)
+- 결론: *"루프일 뿐이다. 루프가 나쁘면 자동화하지 않는다. 그리고 공장보다 제품이 먼저다."*(12:13~12:18)
+
+Armin Ronacher의 *공방* 이 손으로 다듬는 장소였다면, 이 편은 **사람이 곧 공장** 이라는 말로 같은 순서를 댄다 — 고객 의견을 듣고 에이전트에게 고치라고 시키는 수동 루프도 공장이다. → [[factory-is-trigger-and-loop]]

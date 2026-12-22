@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [review-loop, termination, generator-evaluator, automated-code-review, agent-loops, token-cost, claude-code, anthropic, ai-labs]
 aliases: [review loop termination, 리뷰 루프 종료, 끝나지 않는 루프, 무한 리뷰 루프, 세 라운드 규칙, three-round rule, delta-only review]
-related: [generator-evaluator-pattern, automated-code-review, three-level-agent-review, verification-cost-asymmetry, true-cost-to-perfect-answer, agent-loop-size, risk-proportional-human-review, manager-bot-coding-agent-split]
+related: [generator-evaluator-pattern, automated-code-review, three-level-agent-review, verification-cost-asymmetry, true-cost-to-perfect-answer, agent-loop-size, risk-proportional-human-review, manager-bot-coding-agent-split, plausible-review-findings]
 first-seen: tech-bridge-ai-labs-claude-code-verification-review-loop
-sources: [tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-ryan-carson-managing-20-agents]
+sources: [tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-lydia-hallie-best-practices-blog-login-example, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]
 created: 2026-11-02
-updated: 2026-11-17
+updated: 2026-12-22
 ---
 
 # 리뷰 루프 종료 조건
@@ -82,3 +82,32 @@ updated: 2026-11-17
 ## 세 번째 출처의 *최대 세 번* — 그리고 올려 보내는 사다리 (2026-11-17 · [[tech-bridge-ryan-carson-managing-20-agents]])
 
 [[ryan-carson|Ryan Carson]]의 조직도(한국어 해설)에서도 상한은 셋이다: *"빌더는 리뷰를 받고 고치기를 최대 세 번까지 반복합니다."*(03:26~03:28) 넘으면 멈추는 것이 아니라 **위로 올린다** — 세 번을 돌고도 중요한 버그가 남으면 매니저 에이전트에게, 매니저도 못 풀면 사람에게. 리뷰 뒤에는 빌더가 띄우는 QA 자식 에이전트가 따로 있다. 겹겹이 띄우는 비용에 대한 답은 *싸다* 이고 조건은 머지 큐를 막지 않는 것. ⚠️ 왜 셋인지, 상한에 걸리는 비율이 얼마인지는 말하지 않는다.
+
+## 2026-12-22 — 가장 큰 폭주 사례: 581줄 → 61,000줄, 커밋 84개, 이틀 ([[tech-bridge-theo-dont-use-gpt-6-2-for-code-review]])
+
+[[theo|Theo]]가 [[openai-sol|GPT-6.2 Sol]]을 리뷰어로 쓰다 겪은 일의 해설. 한국어 해설(내레이션 + Theo의 영어 원음 발췌 일곱 곳, 무캡션 구간 없음. 원본 영상 `z2m8RI1upl4` 미열람).
+
+- 폭주: *"그 뒤로 리뷰가 한 바퀴 돌 때마다 이론상으로만 가능한 문제를 쫓아서 커밋마다 1,000에서 2,500줄씩 [음악] 붙었어요."*(01:23~01:29) *"그런데 이 작업이 이틀 넘게 혼자 돌았어요."*(04:49~04:51) 끝내 AI 스스로: *"500줄짜리 버그 하나에 6만 줄을 합치지 말고 이 풀 리퀘스트는 닫자."*(05:05~05:07)
+- 처방(위 세 규칙의 첫째와 같다): *"방법은 단순합니다. 리뷰를 반영하는 스케일의 몇 번까지만 [음악] 고친다는 횟수를 정해 두는 거예요."*(07:32~07:36)
+- **새 항목 — 규칙이 닿는가**: *"그런데 테오는 이 규칙을 에이전츠 MD 파일에 이미 적어둔 것 같다고 합니다. 문제는 안티그래비티가 공용 규칙 파일을 읽지 않아서 그 규칙이 제미나이에게 닿지 않았다는 거죠."*(07:43~07:52)[=AGENTS.md · Antigravity · Gemini]
+
+멈춤 규칙은 **작성 모델이 실제로 읽는 자리** 에 있어야 한다 — 하네스마다 규칙 파일 관행이 다르다([[antigravity]]). 루프를 일으킨 리뷰 쪽 성질은 [[plausible-review-findings]](신규).
+
+## 2026-12-22 — 하룻밤 50번 오간 PR, 훅의 세 번 (Lydia Hallie 글 해설, [[tech-bridge-lydia-hallie-best-practices-blog-login-example]])
+
+한국어 해설(내레이션 전달, 원문 미열람). 끝나지 않는 루프의 사례와 상한 두 자리.
+
+- 리뷰 쪽: *"이때 사소한 흠까지 일일이 지적하면 의외의 일이 생깁니다."*(08:08~08:10) *"사람이라면 그냥 넘길 말해도 클로드는 코드를 고칩니다. 고쳤으니 또 검토하고 또 고칩니다."*(08:12~08:17)[=말에도] *"실제로 하룻밤에 50번 넘게 오간 PR도 있었답니다."*(08:19~08:20)
+- 처방: *"그래서 다시 볼 땐 달라진 부분에 집중하고 몇 번까지 주고받을지도 정해둡니다. 위험한 변경을 누가 승인할지도 미리 정해두고요."*(08:20~08:29)
+- 훅 쪽의 상한: *"리디아 팀은 세 번 시도하면 그만두게 해둔다고 합니다."*(07:04~07:06) → [[hook-enforced-workflow]]
+- 리뷰는 코드를 짠 세션과 분리한다: *"단 코드를 짠 대화 창과는 따로 열죠."*(08:01~08:03) ⚠️ 50번은 일화이고 저장소 · 설정은 없다.
+
+## 2026-12-22 — PR 하나가 밤새 쉰 번: 세 번 돌고도 나오면 방법부터 ([[tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]])
+
+[[addy-osmani|Addy Osmani]]의 X 글 해설. 한국어 해설(내레이션 전달 — 원본이 X 글이라 원음 발췌는 없다. 무캡션은 예고편 장면 한 곳뿐).
+
+- *"대신 끝없이 검토시키면 안 됩니다."*(06:05) *"엔트로픽에서는 PR 하나가 밤새 쉰 번 넘게 검토와 수정을 오간 적이 있거든요."*(06:07~06:11)
+- 규칙: *"세 번을 돌고도 문제가 계속 나오면 방법부터 다시 생각하라고 합니다."*(06:11~06:15)
+- 검토자에게 주는 정보: *"검토라면 거의 안 알려줍니다."*(05:45~05:47) *"왜 맞는지 설명을 들으면 믿어버니까요."*(05:48~05:50)[=믿어버리니까요]
+
+종료 조건을 **세 번** 이라는 숫자로 준 사례이고, 검토자의 컨텍스트를 일부러 비운다는 설계가 함께 나온다. ⚠️ 쉰 번 사례의 출처(설명란 *Solving code review at Anthropic*)는 위키 미열람.

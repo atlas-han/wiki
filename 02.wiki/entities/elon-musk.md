@@ -6,9 +6,9 @@ tags: [tesla, spacex, x, ceo, humanoid-robots, regulation, g20, power-grid]
 links:
   - https://www.tesla.com/
   - https://www.spacex.com/
-sources: [tech-bridge-elon-musk-g20-ai-future, tech-bridge-dario-amodei-cbs-interview, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-jensen-huang-cbs-interview, tech-bridge-white-house-superintelligence-panel, tech-bridge-musk-abundance-work-control, tech-bridge-musk-spacex-ai-compute-outlook]
+sources: [tech-bridge-elon-musk-g20-ai-future, tech-bridge-dario-amodei-cbs-interview, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-jensen-huang-cbs-interview, tech-bridge-white-house-superintelligence-panel, tech-bridge-musk-abundance-work-control, tech-bridge-musk-spacex-ai-compute-outlook, tech-bridge-elon-musk-tim-pool-already-in-singularity, tech-bridge-elon-musk-tim-pool-from-doing-to-directing]
 created: 2026-09-07
-updated: 2026-10-31
+updated: 2026-12-22
 ---
 
 # Elon Musk
@@ -118,3 +118,30 @@ Tech Bridge 한국어 해설 + 인터뷰 발췌(8:30)다. 진행자는 해설에
 - ⭐ **SpaceX–Tesla 합병** — *"overstating it"* 이라 하면서도 *"a good idea? Yes"* 라 한다. Tesla 쪽은 **전체 주식의 50%** 찬성이 필요하고, 특별위원회가 조건에 합의하지 못했다(06:29~07:12) → [[tesla]]
 
 ⚠️ 05:36의 단어가 트랙마다 다르다. en-orig는 *"Optimus"*, `en`/ko는 *"Grok"* 이다. 확정하지 않는다. 위 「유보」 절의 위치(회사 소유주의 자기 진술)는 이 편에 가장 강하게 적용된다. 수치가 전부 자기 회사의 전망이다.
+
+## 이미 특이점 안 — 시간상수 · 분기 · 원자 (2026-12-22 · [[tech-bridge-elon-musk-tim-pool-already-in-singularity]])
+
+Tim Pool Show 인터뷰(`JtqP8AufO64`, 위키 미열람)의 해설. 한국어 해설(인터뷰 원음이 ko-orig에 영어 글자로 잡힌 드문 편 — 무캡션 구간 없음, 영어 인용은 원음 ASR 그대로). 이 위키의 Musk 소스 가운데 **본인의 영어 문장이 캡션에 그대로 남은** 편이다.
+
+- 선언: *"Yeah, we're in the singularity, yeah."*(00:06) · 자기 고백 *"I mean, I've had I've I've had super intelligence ever psychosis probably like six times this year."*(00:13~00:18) — *"even if you know it's coming, it's kind of like a punch in the face."*(00:30~00:35)
+- 예측의 자기 평가: *"They're they're pretty pretty accurate plus minus a year or not not even that."*(00:45~00:50)
+- **수학이 근거**: *"they're running out of math puzzles that AI can't solve."*(01:05~01:08) *"And now it's solved."*(01:35)(리만 가설 — 내레이션은 *사람이 읽을 수 있는 증명은 아직 없다* 는 단서를 단다)
+- **분기 단위**: *"you really have to say like at least what year, and it might be even is it the first half of the year, the second half of the year, or which quarter in the year?"*(02:32~02:38)
+- **재귀**: *"We've been in recursive self-improvement for a while."*(04:16~04:18) *"it's just the time constant of that recursion has shortened."*(04:20~04:23) → [[automated-ai-research]]
+- 수학자: *"you could probably fill a lake with the tears of mathematicians at this point."*(04:57~05:00)
+- **브레이크**: *"But anything physical involves atoms. Like shaping atoms is much harder than moving electrons."*(05:57~06:02) *"No, it it it has no hands, you know."*(06:17~06:18)
+- 전망: *"I think the most likely outcome will be good. In fact, maybe great."*(06:55~06:57) *"Um but it will be disruptive and make people feel uncomfortable."*(06:59~07:03)
+
+위의 G20 · 백악관 패널 · 풍요 인터뷰가 **얼마나 빨리 · 얼마나 크게** 를 말했다면, 이 편은 **이미 그 안에 있다** 는 시점 판정과 **원자는 느리다** 는 제동을 함께 둔다. ⚠️ 리만 가설 증명 · 테슬라 공장 전환은 내레이션의 말이고 위키는 대조하지 않았다.
+
+## Tim Pool Show — 하는 사람에서 부리는 사람으로, universal high income (2026-12-22 · [[tech-bridge-elon-musk-tim-pool-from-doing-to-directing]])
+
+Tech Bridge 한국어 해설 + 인터뷰 원음 발췌(9:09). 원본은 *The Singularity is Here with Elon Musk | Tim Pool Show*(`JtqP8AufO64`, 위키 미열람), 진행자 [[tim-pool|Tim Pool]](신규). ⭐ 이 편은 원음이 영어 캡션으로 남아 있다(무캡션 0).
+
+- **세 가지 미래** — *"A great future, an okay future, and a bad future."*(00:50~00:55) *"I think the most likely outcome is universal high income."*(00:55~00:57) → [[universal-high-income]](신규)
+- **세 길** — 봇 여럿의 1인 회사(*"everyone can start a company provided it's it's doing digital."*(01:57~01:59)) · 자율주행차 20대(*"And we're going to make that happen at Tesla."*(03:04~03:05)) · Optimus 20대(*"you you're you're just managing a team of robots."*(04:09~04:13))
+- **사람에게 남는 것** — *"cuz people people want to see people."*(06:00~06:02)
+- **obsolescence가 아니라** — *"I'd say like force amplification of yourself is what's happening objectively."*(06:46~06:48)
+- **화폐와 시점** — *"it will be measured in energy and and mass."*(07:41~07:43) *"Let's call it Universal Epic Income."*(08:01) *"I, I would say somewhere five or at most 10 years."*(08:06~08:09)
+
+⚠️ 위 「유보」의 위치(AI · 로봇 회사 CEO)가 이 편에서 특히 직접적이다 — 세 길의 도구가 GrokBot · Tesla 자율주행차 · Optimus로 모두 자기 회사 제품이다. 10-27 편의 *participant or spectator* 와 이 편의 *구경꾼이 아니라 지휘자*(해설)는 같은 방향이다 — 위키의 연결.

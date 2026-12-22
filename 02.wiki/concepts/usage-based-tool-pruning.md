@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [tool-pruning, context-engineering, token-cost, claude-code, harness-design, tool-bloat, silent-change]
 aliases: [usage-based tool pruning, tool prune, 도구 끄기, 미사용 도구 제거, 사용 이력 기반 도구 제거]
-related: [deferred-tool-context, toolbox-pattern, harness-pruning, token-minimization-trap, agent-tool-design-practices, hidden-harness-calls, prompt-caching, no-silent-write, token-economizer]
+related: [deferred-tool-context, toolbox-pattern, harness-pruning, token-minimization-trap, agent-tool-design-practices, hidden-harness-calls, prompt-caching, no-silent-write, token-economizer, silent-tool-choice]
 first-seen: tech-bridge-ai-labs-token-economizer
-sources: [tech-bridge-ai-labs-token-economizer]
+sources: [tech-bridge-ai-labs-token-economizer, tech-bridge-utkarsh-shrivastava-netflix-tool-conflicts]
 created: 2026-11-04
-updated: 2026-11-04
+updated: 2026-12-22
 ---
 
 # 사용 이력 기반 도구 끄기 (Usage-Based Tool Pruning)
@@ -66,3 +66,12 @@ updated: 2026-11-04
 
 - [[tech-bridge-ai-labs-token-economizer]] — first-seen
 - [[token-economizer]] · [[deferred-tool-context]] · [[toolbox-pattern]] · [[harness-pruning]] · [[token-minimization-trap]] · [[no-silent-write]] · [[prompt-caching]]
+
+## 2026-12-22 — 붙이는 일은 잘해 왔지만 걷어내는 일은 아직 (Netflix, [[tech-bridge-utkarsh-shrivastava-netflix-tool-conflicts]])
+
+한국어 해설(내레이션 전달, 발표 원음은 끝 문장 하나만 캡션에 있다 — 발췌 자리 다섯 곳 약 2분 31초 — 영상의 25%가 무캡션, 원본 발표 `CPFzXqnxIfk` 미열람).
+
+- *"커넥터를 붙이는 일은 잘해 왔지만 걷어내는 일은 아직입니다."*(08:33~08:35) *"이대로 사이기만 하면 문제는 훨씬 풀기 어려워질 거라고 그는 걱정합니다."*(08:35~08:38)[=쌓이기만]
+- 새 커넥터를 확인하는 지표 하나: *"에이전트가 답을 찾아 도구 사이를 헤매는 일이 줄었는지도 봅니다."*(08:13~08:17)
+
+도구를 빼는 까닭이 이 페이지의 다른 사례(컨텍스트 비용)와 다르다 — 쌓인 커넥터가 **같은 질문에 서로 다른 맞는 답** 을 내 충돌이 늘어난다는 쪽이다. 어떻게 걷어낼지는 소스에 없다(*아직입니다*). → [[silent-tool-choice]]

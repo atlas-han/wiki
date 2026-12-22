@@ -6,9 +6,9 @@ tags: [developer-wellbeing, parallel-agents, productivity, compulsion, rest, sim
 aliases: [AI mania, AI 마니아, AI 매니아]
 related: [deep-blue-feeling, cognitive-debt, agent-attention-management, perceived-vs-actual-productivity]
 first-seen: tech-bridge-simon-willison-coding-solved-why-harder
-sources: [tech-bridge-simon-willison-coding-solved-why-harder]
+sources: [tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-scott-tolinski-more-productive-never-so-tired]
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-22
 ---
 
 # AI 마니아 (AI Mania)
@@ -45,3 +45,15 @@ updated: 2026-12-01
 ## References
 
 - [[tech-bridge-simon-willison-coding-solved-why-harder]] · [[simon-willison]] · [[deep-blue-feeling]] · [[cognitive-debt]] · [[agent-attention-management]]
+
+## 2026-12-22 — 같은 증상의 설문판: Scott Tolinski, 개발자 3,593명 ([[tech-bridge-scott-tolinski-more-productive-never-so-tired]])
+
+한국어 해설(내레이션 전달, 발표 원음은 Q&A 답 한 조각만 영어로 남았고 발췌 자리 열 곳 약 2분 52초 — 영상의 32%가 무캡션). Syntax의 [[scott-tolinski|Scott Tolinski]]가 AI Engineer Code Summit에서 발표한 설문이다.
+
+- 그만둘 시간을 넘긴다: *"그만하려는 시간을 넘겨서 계속 프롬프트를 치나요?"*(01:23~01:26) *"자주 또는 매일 그렇다는 사람이 쉰 두 퍼센트였습니다."*(01:28~01:30)[=52%]
+- 잠: *"자주 넘기는 사람 중 63%는 잠이 꽤 달라졌다고 답했습니다."*(01:44~01:48) *"거의 넘기지 않는 사람은 23%였고요."*(01:50~01:51)
+- 알림도 소용없다: *"점심과 저녁에는 쉬라고 AI가 알려 주게 해 놨는데 그 알림마저 무시한다고요."*(01:35~01:39)
+- **원인으로 든 것 — 가변 보상**: *"여백이 살짝 틀렸네. 다시. 이번엔 다른데가 깨졌네. 다시."*(02:02~02:07) *"바로 이게 가변 보상. 언제 터질지 모르는 보상입니다."*(02:11~02:13) *"거의 맞았는데 하나가 빗나간 화면. 그 아래 한 줄. 한 번만 더 프롬프트."*(02:46~02:51)
+- 처방은 장치: *"의지 만으로는 안 됩니다. 스콧은 스스로 멈추게 하는 장치가 필요하다고 말합니다."*(07:43~07:47) *"내가 멈추기로 한 시간이 이미 지나지 않았나?"*(08:47~08:49)
+
+위의 *소스에 있는 것* 은 한 사람의 자기 보고였고 *얼마나 흔한지, 어떻게 벗어나는지는 소스에 없다* 고 적었다. 이 편이 두 빈자리를 일부 채운다 — 흔함(설문 52%)과 처방(쉬는 시간 · 한 번에 하나 · 화면에서 떨어지기). 원인은 다르게 본다: Willison은 *일이 되기 때문에*, Scott은 **언제 터질지 모르는 보상** 과 **회사의 압박**(71%)을 든다. ⚠️ 두 편을 같은 현상으로 묶는 것은 위키의 읽기이고, 이 편은 *AI 마니아* 라는 말을 쓰지 않는다. 설문 수치는 내레이션이 옮긴 대로이며 결과 페이지와 대조하지 않았다.

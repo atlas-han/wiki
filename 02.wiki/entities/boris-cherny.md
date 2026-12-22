@@ -5,9 +5,9 @@ category: person
 tags: [anthropic, claude-code]
 aliases: [보리스 체르니, Boris]
 links: []
-sources: [tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-claude-duet-proactive-assistant, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-karpathy-hackertube-two-hours-five-words]
+sources: [tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-claude-duet-proactive-assistant, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-frank-coyle-ontologies-as-guardrails, tech-bridge-uber-cto-ai-adoption-mandate-failed, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents]
 created: 2026-10-23
-updated: 2026-11-19
+updated: 2026-12-22
 ---
 
 # Boris Cherny
@@ -39,3 +39,36 @@ updated: 2026-11-19
 ## 2026-11-19 — "검증할 방법을 주라" 세 번째 간접 인용: 시점이 붙는다 ([[tech-bridge-karpathy-hackertube-two-hours-five-words]])
 
 Karpathy 해설이 *루프에서 손을 떼려면 믿을 수 있어야 한다* 는 대목에서 전한다: *"가장 중요한 팁은 클로드에게 자기 작업을 검증할 방법을 주는 것이다."*(06:36~06:40) *"피드백 고리가 있으면 최종 결과물의 품질이 두 세 배가 된다."*(06:40~06:44) 11-02 · 11-08의 간접 인용과 같은 말이고, 이번에 **시점(올해 1월)과 매체(글 — 설명란의 X 링크 `bcherny/status/2007179861115511237`)** 가 처음 붙었다. ⚠️ 여전히 한국어 옮김의 간접 인용이고 위키는 원 글을 열지 않았다. → [[agent-verification-skill]]
+
+## 2026-12-22 — 슬라이드의 한 줄 "내 일은 루프를 짜는 것" (간접 인용, [[tech-bridge-frank-coyle-ontologies-as-guardrails]])
+
+[[frank-coyle|Frank Coyle]]의 발표 슬라이드에 그의 말이 실렸다고 해설이 전한다: *"슬라이드에는 클로드 코드 몽키를 만든 보리스 체니의 말도 있습니다. 내 일은 … 루프를 짜는 것이다."*(02:32~02:37)[=Boris Cherny] — 1966년 Böhm–Jacopini의 *순서 · 조건 · 반복* 다음에 놓여, 반복을 LLM에 맡긴 것이 지금의 에이전트라는 설명을 받친다. ⚠️ *몽키* 는 판독하지 못했다(더빙도 *Claude Code Monkey*). 원문 문장과 출처는 캡션에 없다.
+
+## 2026-12-22 — 진행자로: Uber CTO 인터뷰, *주 65,000건 · 90%* ([[tech-bridge-uber-cto-ai-adoption-mandate-failed]])
+
+[[uber|Uber]] CTO [[praveen-neppalli-naga|Praveen Neppalli Naga]]와의 인터뷰 *Running agents across Uber*(Claude 채널)를 진행한 사람으로 나온다(한국어 해설(내레이션 + 인터뷰 영어 원음 발췌 여덟 곳 약 3분 — 영상의 32%가 영어로 캡션에 잡힘, 무캡션 구간 없음. 원본 인터뷰 `H7RaHot-U7s` 미열람)). *"진행자인 보리스 처니가 인터뷰에서 꺼낸 숫자가 있습니다."*(05:17~05:20)[=Boris Cherny] *"일주일에 코드 변경한 65,000건."*(05:22)[=변경안] *"그 중 90%를 AI가 검토한다고 하는데요."*(05:25~05:28) ⚠️ 본인의 원음은 캡션에서 따로 판정하지 않았다 — 위 숫자는 내레이션이 *진행자가 꺼낸 숫자* 로 전한 것이다.
+
+## 2026-12-22 — 처음 들어온 원음: Lex Fridman #507 ([[tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews]])
+
+한국어 해설(내레이션 + 영어 원음 발췌 열두 곳이 두 트랙 모두에 영어로 잡힘, 무캡션 구간 없음 — 발췌의 화자는 캡션에 표시되지 않아 내레이션이 이름을 댄 곳만 그 사람으로 적었다). 앞선 기록은 전부 **간접 인용** 이었다(*검증할 방법을 주라* 세 번). 이 편에서 처음으로 그의 영어 문장이 캡션에 있다 — 내레이션이 *보리스* 라고 받는 발췌 다섯 곳.
+
+- 소개: *"클로드 코드를 만든 보리스 체르닌은 지금은 다르다고 합니다."*(02:03~02:05)[=Boris Cherny]
+- **좋은 질문**: *"I think now the thing I'm seeing is the best engineers are the ones that ask the right questions."*(02:07~02:11) — 예로 [[jarred-sumner|Jarred]]: *"he has Claude do all this completely insane stuff for the runtime that that we run on. and I just don't know any of this stuff."*(02:22~02:29)
+- **호기심**: *"Maybe it's like the the return to curiosity has increased."*(04:38~04:41)
+- **자동화가 핵심 기술 — 리뷰 코멘트를 린트로**: *"Even before Claude, whenever I reviewed my peers code, what I would do is uh I I kept a spreadsheet where I tallied every single comment that I ever made."*(05:12~05:19) *"anytime that I commented about the same kind of issue a lot, I automated it and I wrote A lint rule to essentially automatically detect that kind of comment"*(05:24~05:30) → [[executable-standards]]
+- **자동화할수록 일이 는다**: *"and the more that I automate, the more work there is."*(06:09~06:11)
+- **불안한 개발자에게**: *"Use all the tools. You're You're not going to figure it out by ignoring what's happening."*(06:27~06:32) *"This is probably what my grandpa felt when, you know, the world moved from punch cards to software, cuz he was a punch cards guy."*(06:47~06:52)
+- 망치와 집(내레이션): *"보리스는 이걸 집 짓기에 빗댑니다. 망치가 없어서 돌멩이로 못을 하나하나 박는다고 상상해 보세요."*(08:29~08:34)
+
+⚠️ 발췌 다섯 곳(*phased out* · *We hire the ones* · *jetpack* · *Mythos* 등)은 화자가 캡션에 없어 그의 말로 적지 않았다. 원본(`Ghu6Od2nCuA`) 미열람.
+
+## 2026-12-21 — Lex Fridman Podcast #507: 100% · 6개월째 안 읽는다 · 사람보다 나으면 기본값 ([[tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 무캡션 없음 — 영어 인용은 en-orig의 원음 자리, ko-orig도 같은 영어를 잡았다. 화자 표시는 없어 문맥으로 정했다). 그동안 이 페이지의 최근 기록은 간접 인용이었고, 이 편은 본인의 영어 원음이 캡션에 있다.
+
+- 비율: *"It's actually been 100%for better or worse."*(00:53~00:56) — Lex가 인용한 *90%* 에 대한 답.
+- 편집기를 놓은 때: *"And I realized that Claude was just writing all the code, and it was about as good as what I would have written, so I just let it write the code."*(01:31~01:37) *"That happened maybe February of this year, or something."*(01:55~01:57) ⚠️ 내레이션은 전환점을 *2025년 말 오퍼스 4.5* 로 둔다 — 녹화 시점을 몰라 *this year* 가 어느 해인지 정하지 않았다.
+- 중얼거린 한 마디: *"the night before, I mumbled something to my bot."*(03:36~03:38) — 다른 Claude들이 리뷰 · 보안 · 개인정보 검사 · 승인을 거쳐 사내 빌드에 들어갔다. *"And so this is I think actually fairly typical now."*(04:02~04:04)
+- *"I stopped reading the code maybe 6 months ago."*(04:35~04:38)
+- 기준: *"And so the bar for us is does this outperform what a human engineer would have done? And at the point where it does, we just switch to the system as the default."*(05:36~05:45) → [[beats-human-default-switch]](신규)
+- 엔지니어의 자리: *"Like we've gone up another level."*(08:17) *"now we're thinking about what are the properties of the system the agent should build."*(08:23~08:26)

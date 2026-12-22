@@ -4,11 +4,11 @@ type: entity
 category: tool
 tags: [gpt, training, education, pytorch, open-source]
 aliases: [나노GPT, nano GPT]
-sources: [tech-bridge-karpathy-transformers-stanford, tech-bridge-agents-vs-humans-optimizer-speedrun]
+sources: [tech-bridge-karpathy-transformers-stanford, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness]
 links:
   - https://github.com/karpathy/nanoGPT
 created: 2026-09-03
-updated: 2026-09-28
+updated: 2026-12-22
 ---
 
 # nanoGPT
@@ -52,3 +52,10 @@ updated: 2026-09-28
 [[prime-intellect|Prime Intellect]] 발표가 전하는 계보: [[andrej-karpathy|Karpathy]]의 GPT-2 재현 영상(약 **90분** — ⚠️ en-orig 후속 발화는 *19분* 으로 들림, 01:47~02:06) → 커뮤니티가 repo를 가져다 **modded-nanoGPT**(Keller Jordan 주도, 02:23~02:33)를 만들고 **45분 → 2분 미만**, *"it took like 2 years"*(02:36~02:50). 규칙은 **목표 loss(GPT-2의 validation loss)에 가장 빨리 도달**, 제약은 **같은 검증·훈련 데이터**뿐(03:05~03:25). 화자는 이를 *"a very strong benchmark"*(02:51~02:54)라 부르고, 파생인 **optimizer speedrun**(옵티마이저 관련 파라미터만 변경)을 코딩 에이전트의 연구 능력 측정 환경으로 쓴다. → [[automated-ai-research]]
 
 > ⚠️ 이 페이지 위쪽의 *"8-GPU 노드 1대 × 38시간"*(~2023 강연)과 이 소스의 *90분*·*2분 미만* 은 **시점·하드웨어·구현이 다른 수치**다. 이 소스는 하드웨어를 말하지 않는다.
+
+## 2026-12-07 — 기록 경쟁에서 모델 18개가 153번: 섞기는 했지만 새 생각은 없었다 (Yacine Mahdid · [[tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness]])
+
+한국어 해설(내레이션 전달, 원음은 끝머리 발췌 한 곳만 캡션에 있다 — 무캡션 일곱 곳 약 2분 4초 — 영상의 19%). ⚠️ 캡션은 *작은 GPT를 가장 빨리 훈련하는 기록 경쟁* 이라고만 하고 nanoGPT라는 이름은 없다 — 이 페이지에 붙인 것은 위키의 판단이다([[tech-bridge-agents-vs-humans-optimizer-speedrun]]의 speedrun과 같은 계열로 보인다).
+
+- *"작은 GPT를 가장 빨리 훈련하는 기록 경쟁에서 모델 18개가 153번을 돌았습니다. 가장 길게 돈 건 9일이었어요."*(04:40~04:47) *"가장 잘 한 모델은 사람 기록과의 차이를 80% 넘게 좁혔습니다."*(04:49~04:51)
+- *"그런데 새로운 방법은 하나도 없었습니다. 알려진 요령을 섞었을 뿐이죠."*(04:53~04:57) *"두 달 뒤 사람 한 명이 기록을 단 번에 83% 줄였습니다."*(04:58~05:00) *"다음에 자주 오는 글자를 적어 둔 표를 훈련하는 동안 힌트로 준 거죠."*(05:06~05:10) *"그 생각을 해 낸 건 사람이었습니다."*(05:12)

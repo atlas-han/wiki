@@ -5,9 +5,9 @@ category: architecture
 tags: [agent-infrastructure, decoupling, sandbox, harness]
 related: [agent-harness-design, pets-vs-cattle, context-resets-and-compaction, sutton-bitter-lesson, model-context-protocol, intelligence-as-infrastructure, humanoid-robot-scaling, always-on-agent-architecture]
 first-seen: anthropic-managed-agents
-sources: [anthropic-managed-agents, tech-bridge-jensen-huang-g20-agi, tech-bridge-altman-astra-hardware, tech-bridge-elon-musk-g20-ai-future, tech-bridge-vercel-rauch-agentic-workflow, tech-bridge-lee-robinson-always-on-agents, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-lance-martin-old-prompts-make-claude-worse]
+sources: [anthropic-managed-agents, tech-bridge-jensen-huang-g20-agi, tech-bridge-altman-astra-hardware, tech-bridge-elon-musk-g20-ai-future, tech-bridge-vercel-rauch-agentic-workflow, tech-bridge-lee-robinson-always-on-agents, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-elon-musk-tim-pool-already-in-singularity]
 created: 2026-05-25
-updated: 2026-11-09
+updated: 2026-12-22
 ---
 
 # Brain–Hands Decoupling
@@ -146,3 +146,13 @@ Token이 sandbox 안에 들어가지 않음:
 - [[anthropic-managed-agents]]
 - 외부: [TAOUP §3](http://www.catb.org/esr/writings/taoup/html/ch03s01.html), [The Bitter Lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html)
 - [[tech-bridge-jensen-huang-g20-agi]] · [[tech-bridge-altman-astra-hardware]] — 피지컬 AI (2026-09-06)
+
+## 2026-12-22 — 물리 세계 규모의 *손이 없다* (Musk) ([[tech-bridge-elon-musk-tim-pool-already-in-singularity]])
+
+한국어 해설(인터뷰 원음이 ko-orig에 영어 글자로 잡힌 드문 편 — 무캡션 구간 없음, 영어 인용은 원음 ASR 그대로).
+
+- *"But anything physical involves atoms. Like shaping atoms is much harder than moving electrons."*(05:57~06:02)
+- 진행자 *"Let SI take over, it'll do it faster."*(06:15) — [[elon-musk|Elon Musk]] *"No, it it it has no hands, you know."*(06:17~06:18) *"it will certainly be an amplification um and and and if it's using people, you know, humans as a meat proxy instead of robot."*(06:23~06:29)
+- 내레이션: *"택배로 치면 주문서는 눈 깜짝할 새 날아가도 상자는 트럭에 실려 길을 달려야 하는 것과 같습니다."*(06:30~06:34)
+
+이 페이지의 뇌 · 손 분리는 에이전트 설계의 원칙인데, 이 편은 같은 구도를 **슈퍼지능과 물리 세계** 사이에 놓는다 — 뇌는 빨라졌고 병목은 손(로봇 · 공급망)이다. ⚠️ 이 연결은 위키의 읽기이고 화자는 에이전트 설계를 말하지 않는다.

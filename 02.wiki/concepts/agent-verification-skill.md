@@ -4,11 +4,11 @@ type: concept
 category: technique
 tags: [verification, skills, tracing, cdp, correctness, agents]
 aliases: [verification skill, 에이전트가 스스로 확인하게 하기]
-related: [verification-bottleneck, feature-map, behavior-validated-trust, agent-trust-curve, generator-evaluator-pattern, verifiable-goals, skill-evals, ai-formal-verification, product-polish-patterns, three-level-agent-review, run-trace-skill-distillation]
+related: [verification-bottleneck, feature-map, behavior-validated-trust, agent-trust-curve, generator-evaluator-pattern, verifiable-goals, skill-evals, ai-formal-verification, product-polish-patterns, three-level-agent-review, run-trace-skill-distillation, agent-drivable-app]
 first-seen: tech-bridge-lauren-tan-trusting-agents
-sources: [tech-bridge-lauren-tan-trusting-agents, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-railway-polished-internal-tools, tech-bridge-three-level-agent-review, tech-bridge-anthropic-30k-merges-verification, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-walden-yan-cognition-no-laptop-development]
+sources: [tech-bridge-lauren-tan-trusting-agents, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-railway-polished-internal-tools, tech-bridge-three-level-agent-review, tech-bridge-anthropic-30k-merges-verification, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-walden-yan-cognition-no-laptop-development, tech-bridge-lydia-hallie-best-practices-blog-login-example, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]
 created: 2026-09-13
-updated: 2026-11-22
+updated: 2026-12-22
 ---
 
 # 검증 스킬
@@ -139,3 +139,21 @@ Lightcone 인터뷰 해설(⚠️ 해설 전달 — Tan이 화면에 그린 고�
 - 여러 사용자가 얽힌 기능도: 한 가상 머신에서 계정 여럿으로 같은 Zoom 통화에 들어가 음성을 주고받게 했다(내레이션 전달).
 
 [[lauren-tan|Lauren Tan]] 쪽 판본과 견주면 스킬을 사람이 쓰느냐 에이전트가 쓰느냐가 다르다 — 여기서는 작성도 유지도 [[devin|Devin]]이다. ⚠️ 해설의 대조: *"도커 컴포저 이전이나 매시간 재빌드는 발표에서만 나온 이야기입니다. 테스트 스킬은 코그니션이 5월에 블로그에도 적어 두었습니다."*(04:06~04:11) 위키는 그 블로그 글(*Verifying Agentic Development at Scale*)을 열지 않았다. 가짜로 바꾼 외부 서비스가 실제와 어긋날 때의 처리는 캡션에 없다.
+
+## 2026-12-22 — 로그인 예제의 verify 스킬: 부품 테스트가 다 통과해도 앱을 켜 본다 (Lydia Hallie 글 해설, [[tech-bridge-lydia-hallie-best-practices-blog-login-example]])
+
+한국어 해설(내레이션 전달, 원문 미열람).
+
+- *"작은 부품마다 따로 시험해서 전부 통과해도 한데 모아놓으면 동작이 어긋날 수 있습니다. 그래서 앱도 직접 켜보게 합니다. 사용자가 어디를 누르고 뭘 확인하는지 순서대로 적어두는 거예요."*(01:17~01:30)
+- *"베리파이(verify)라는 이름으로 스킬에 담아둡니다."*(01:31~01:33) *"클로드 코드가 변경 사항을 기록하기 전에 이 절차를 따라보라고 일러줍니다. 매번 내가 옆에서 일러주던 일을 하나 더는 셈이죠."*(01:35~01:41)
+- 앞단의 테스트: *"그 상태에서 내 계정 페이지를 다시 열어도 내 이름이 떠야 합니다."*(01:14~01:17) — 새로 로그인하는 사람이 아니라 **이미 로그인해 있던 사람** 의 시나리오를 적는 것이 요점이다.
+
+## 2026-12-22 — verify 스킬은 *앱을 켜서 확인하는 순서* 다 ([[tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]])
+
+[[addy-osmani|Addy Osmani]]의 X 글 해설. 한국어 해설(내레이션 전달 — 원본이 X 글이라 원음 발췌는 없다. 무캡션은 예고편 장면 한 곳뿐).
+
+- *"앱을 켜서 확인하는 순서는 베리파이라는 스킬로 적어둡니다. 그러면 클로드가 코드를 커밋하기 전에 알아서 꺼냅니다."*(02:45~02:51)[=verify]
+- 그 전제는 앱이 켜져야 한다는 것 — *"만든 앱을 켜볼 수 없는 AI가 딱 그렇습니다."*(01:56~01:58) → [[agent-drivable-app]](신규)
+- 증거: 녹화를 보내게 한다 — *"결제 화면을 2초 안으로 줄이고 고치기 전과 후를 녹화해 보내라고요."*(01:29~01:33)
+
+스킬보다 먼저 **앱 쪽의 손잡이**(시드 · 한 칸씩 넘기는 시계 · 자동 조정)가 있어야 스킬이 돌 수 있다는 순서를 준다. ⚠️ 설명란의 *How the Claude Code team thinks about verification* 은 위키 미열람.

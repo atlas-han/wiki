@@ -3,11 +3,11 @@ title: Codex
 type: entity
 category: product
 tags: [openai, coding-agent, gpt, fast-mode]
-sources: [openai-nextdoor-codex, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-brockman-agi-era-defender-window, tech-bridge-lopopolo-agent-harness, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-death-of-code-review, tech-bridge-altman-devday-dots, tech-bridge-cooking-with-codex, tech-bridge-brockman-start-building-before-ready, tech-bridge-codex-app-server, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-codex-agents-that-dont-quit, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]
+sources: [openai-nextdoor-codex, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-brockman-agi-era-defender-window, tech-bridge-lopopolo-agent-harness, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-death-of-code-review, tech-bridge-altman-devday-dots, tech-bridge-cooking-with-codex, tech-bridge-brockman-start-building-before-ready, tech-bridge-codex-app-server, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-codex-agents-that-dont-quit, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-nate-herk-chatgpt-skydive-games-not-spreadsheets, tech-bridge-vb-junior-hired-irrefutable-proof, tech-bridge-theo-openai-skydive-no-mouse-keyboard]
 links:
   - "https://openai.com/index/nextdoor/"
 created: 2026-06-27
-updated: 2026-11-29
+updated: 2026-12-22
 ---
 
 # Codex
@@ -172,3 +172,28 @@ DevDay 2026 발표 *"What Will You Build With Coding Agents That Don't Quit?"* �
 - 바깥의 사용 예: *"홋카이도의 도미야스 히로키는 챗 GPT와 코덱스로 브로콜리 농장을 운영합니다."*(09:00~09:03)[=ChatGPT · Codex] ⚠️ 이름 철자 미상 · 사실관계 미대조.
 
 ⚠️ 전부 한 직원이 자기 회사 제품에 대해 한 말의 전달이다. [[tech-bridge-ben-davis-codex-product-cohesion]]이 바깥에서 본 제품 표면의 이음매와 나란히 읽을 것.
+
+## 2026-12-22 — Skydive 뒤에서 도는 두 갈래: 말은 Skydive에, 일은 Codex에 ([[tech-bridge-nate-herk-chatgpt-skydive-games-not-spreadsheets]])
+
+[[nate-herk|Nate Herk]]의 [[openai-skydive|ChatGPT Skydive]] 실사용 해설(한국어 내레이션 + 본인 원음)에서 Codex는 **백그라운드 작업자** 자리다.
+
+- *"코덱스에서 한쪽은 게임을 계속 만들고 다른 쪽은 건물이나 자동차를 어떻게 그릴지 시안을 뽑는 겁니다."*(02:05~02:10) *"허크는 스카이다이브한테만 말하면 돼요."*(02:12~02:14)
+- Skydive가 탭을 오가며 Codex의 진행을 확인한다(원음): *"just to like literally check in to see what where Codex is, and then it switches back and keeps working on its other task."*(03:16~03:21)<!--k-->
+- 비용의 자각: *"이거 그냥 코덱스에 부탁했으면 사용량이 훨씬 적게 들었을 텐데."*(08:40~08:44) → [[live-steering-vs-delegation]]
+
+## 2026-12-22 — 하네스 개발자가 말하는 코드 이해의 스펙트럼 (VB) ([[tech-bridge-vb-junior-hired-irrefutable-proof]])
+
+[[vaibhav-srivastav|VB]](OpenAI 개발자 경험 팀)는 Codex의 오픈소스 하네스 작업에 시간을 쓴다며, 그래서 그 코드는 한 줄도 그냥 넣기 무섭다고 한다(원음).
+
+- *"I spend some of my time working on the open source harness, which is Codex, right?"*(05:46~05:51) *"just putting any code into that harness because that quite literally works for over, you know, 1.2 billion people across the globe weekly as they use ChatGPT."*(05:54~06:03) ⚠️ 12억 명이 어떤 경로로 Codex 하네스를 거치는지는 캡션에 없다(판독 미정).
+- 반대 끝은 혼자 쓰는 가계부 앱 — *"But if it's like a hobby project, then you're just like, that's fine. I'm just going to like let it rip"*(06:46~06:50)
+- 사용 사례: *"so I can just like have Codex look through GitHub issues for me and create a summary for me. And that's saved like couple hours every week from my life."*(09:17~09:23)
+- 그러면서도 신입에게는 *"VB는 오픈AI이지만 코덱스를 쓰라고 하진 않습니다."*(09:00~09:04)
+
+## 2026-12-22 — Skydive와 한 지갑: 사용 한도를 함께 쓴다 ([[tech-bridge-theo-openai-skydive-no-mouse-keyboard]])
+
+[[openai-skydive|OpenAI Skydive]] 해설의 한 줄. 한국어 해설(내레이션 + Theo의 영어 원음 발췌, 무캡션 6초 한 곳. 원본 영상 `UJMrCTgJi0I` · OpenAI 커뮤니티 글 미열람).
+
+- *"게다가 이 시간은 챗GPT와 코덱스를 쓰는 한도에서 같이 빠져나갑니다. 용돈 지갑이 하나인 거죠."*(07:22~07:26)[=ChatGPT · Codex]
+
+⚠️ 해설이 옮긴 OpenAI 안내이고 위키는 대조하지 않았다.

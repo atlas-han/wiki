@@ -7,9 +7,9 @@ aliases: [스트라이프]
 links:
   - https://stripe.com
   - https://stripe.dev/blog
-sources: [tech-bridge-stripe-collison-cherny-ai-dev-workflow]
+sources: [tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-george-fraser-dont-connect-everything-warehouse-context]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-12-22
 ---
 
 # Stripe
@@ -29,3 +29,11 @@ updated: 2026-10-23
 ## References
 
 - [[tech-bridge-stripe-collison-cherny-ai-dev-workflow]] · [[stripe-minions]] · [[patrick-collison]] · [[john-collison]]
+
+## 2026-12-22 — 사내 데이터 에이전트 *카이* (전언) ([[tech-bridge-george-fraser-dont-connect-everything-warehouse-context]])
+
+[[fivetran|Fivetran]] CEO [[george-fraser|George Fraser]]의 발표 해설에서 *앞서가는 회사* 의 하나로 한 줄 나온다. 한국어 해설(내레이션 전달, 발표 원음 인용 0 — 발췌 자리 여섯 곳 약 2분 52초 — 영상의 25%가 무캡션. 원본 발표 `sMkeP2FQWbc` · Fivetran 문서는 미열람).
+
+- *"스트라이프는 카이, 도어대시는 베라라는 이름으로 같은 일을 했습니다. 둘 다 정리된 사내 데이터에 AI를 붙인 겁니다."*(01:19~01:24)
+
+⚠️ 이름 *카이* 의 철자 · 출처 글은 캡션에도 설명란에도 없다. 위 [[stripe-minions|Minions]](코딩 에이전트)와는 다른, 데이터 분석 쪽 에이전트로 소개된다. → [[warehouse-as-agent-context]]

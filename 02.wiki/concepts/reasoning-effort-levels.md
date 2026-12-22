@@ -6,9 +6,9 @@ tags: [reasoning-effort, effort-level, cost, benchmark, fable-5-2, claude-code, 
 aliases: [effort level, reasoning effort, 추론 강도, effort setting, low/medium/high/xhigh/max, extra high, xhigh]
 related: [prompt-debt, ultracode, model-mixing-economics, token-roles, fable-5-2, claude-opus-5-5, model-temperament-routing]
 first-seen: tech-bridge-chase-ai-fable-5-2-prompting-rules
-sources: [tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-addy-osmani-which-claude-model, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-fable-5-2-start-with-opus, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages]
+sources: [tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-addy-osmani-which-claude-model, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-fable-5-2-start-with-opus, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses]
 created: 2026-11-12
-updated: 2026-11-24
+updated: 2026-12-22
 ---
 
 # 추론 강도 (Reasoning Effort Levels)
@@ -86,3 +86,13 @@ updated: 2026-11-24
 - 탐색에는 필요 없다는 쪽: *"맞는 파일을 읽으면 되죠."*(06:03~06:04)
 
 11-16 절(*max는 엉뚱해진다*)과 같은 방향의 실무자 진술이 하나 더해졌으나, 근거 문장이 비어 있어 독립된 논거로 세지 않는다. 그가 11-21 업로드 편에서 쓴 설정은 중간이었다.
+
+## 2026-12-22 — Anthropic 공식 권고: 지시를 더하기 전에 effort부터 ([[tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses]])
+
+한국어 해설(내레이션 전달 + Nate Herk 원음 발췌, 무캡션 구간 없음). Anthropic 블로그 *Unhobbling agent harnesses*(2026-12-08, 위키 미열람).
+
+- *"얼마나 열심히 일할지는 에포트라는 설정으로 정합니다."*(08:52~08:54) *"결과가 얕아 보이면 지시를 더하기 전에 에포트부터 올리라는 게 엔트로피의 권고입니다."*(08:54~09:00)[=effort · Anthropic]
+- 대문자 강조의 값: *"특히 조심해서 처리해라는 한 줄을 넣었더니 환불 티켓마다 고객의 환불 이력을 한 번 더 조회했고 비용이 11% 들었습니다."*(08:43~08:50)
+- 사용자의 습관(Nate Herk 원음): *"I would then add more instructions to that skill. That would be my default go to rather than my default being, Okay, let's just try this task on high."*(09:04~09:11)<!--k-->
+
+11-13 Addy Osmani 편의 *모델보다 effort 먼저* 가 벤더 가이드였다면, 이 편은 **지시보다 effort 먼저** 를 Anthropic 글의 권고로 전한다. ⚠️ effort를 올렸을 때의 비용 · 품질 수치는 캡션에 없다 — Nate Herk도 *둘 다 몇 번 돌려 비교해 볼 만하다* 고만 한다.

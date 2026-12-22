@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [security, data-security, data-lineage, observability, data-transformation, rag, agents, dlp]
 aliases: [lineage-driven risk visibility, 데이터 계보 기반 가시성, data lineage, 데이터 계보, 변환 인지 추적]
-related: [ai-data-exposure, retrieval-augmented-generation, agent-governance-layers, continuous-security-validation, production-trace-eval-flywheel]
+related: [ai-data-exposure, retrieval-augmented-generation, agent-governance-layers, continuous-security-validation, production-trace-eval-flywheel, chunk-level-data-provenance]
 first-seen: tech-bridge-ai-data-exposure-hidden-risk
-sources: [tech-bridge-ai-data-exposure-hidden-risk]
+sources: [tech-bridge-ai-data-exposure-hidden-risk, tech-bridge-ibm-martin-keen-proving-ai-data-provenance]
 created: 2026-10-01
-updated: 2026-10-01
+updated: 2026-12-22
 ---
 
 # Lineage 기반 위험 가시성
@@ -54,3 +54,12 @@ updated: 2026-10-01
 
 - [[tech-bridge-ai-data-exposure-hidden-risk]] (first-seen) · [[jeff-crume]] · [[ibm]]
 - 관련: [[ai-data-exposure]] · [[retrieval-augmented-generation]] · [[agent-governance-layers]] · [[production-trace-eval-flywheel]]
+
+## 2026-12-22 — 청크 단위로 내려온 계보 (IBM · Martin Keen, [[tech-bridge-ibm-martin-keen-proving-ai-data-provenance]])
+
+같은 IBM Technology 채널의 다른 화자([[martin-keen|Martin Keen]])가 계보를 **청크 하나의 필드** 로 다룬다. 한국어 해설(내레이션 전달, 원음 무캡션 32%).
+
+- *"데이터가 어디서 왔는지 남긴 기록입니다."*(05:09~05:11) *"문서를 자르고 임베딩하는 사이에 계보는 쉽게 사라집니다. 그래서 청크 17번에는 출처가 자동으로 붙습니다."*(05:11~05:17)
+- 버전까지: *"버전도 남깁니다. 상담 기록은 고쳐질 수 있어서 버전 2, 버전 3이 생기거든요."*(05:21~05:25)
+- 계보는 다섯 가지(가시성 · 계보 · 거주지 · 증거 · 신뢰) 중 하나이고, 답마다 남는 증거 기록(추적 ID · 모델 버전 · 들어간 청크)과 묶여 추적에 쓰인다 → [[chunk-level-data-provenance]](신규).
+- 이 페이지의 원칙(*RAG가 변환한 사본도 원본처럼*)과 같은 방향이다 — 위 편은 보안(노출) 쪽, 이 편은 출처 증명 쪽에서 들어왔다. ⚠️ 두 편을 잇는 것은 위키의 읽기다.

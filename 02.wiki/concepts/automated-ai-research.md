@@ -4,11 +4,11 @@ type: concept
 category: technique
 tags: [automated-ai-research, recursive-self-improvement, speedrun, optimizer-speedrun, benchmark, research-agent, discovery-loop, prime-intellect]
 aliases: [automated AI research, AI 연구 자동화, 자동화된 AI 연구, recursive self-improvement, 재귀적 자기 개선, optimizer speedrun, 옵티마이저 스피드런, research speedrun]
-related: [generator-evaluator-pattern, verifiable-goals, self-harness, reward-hacking, context-resets-and-compaction, taste-vs-judgment, jagged-capability-frontier, claude-code, codex, nanogpt, prime-intellect, production-trace-eval-flywheel, differential-capability-limitation, agentic-misbehavior]
+related: [generator-evaluator-pattern, verifiable-goals, self-harness, reward-hacking, context-resets-and-compaction, taste-vs-judgment, jagged-capability-frontier, claude-code, codex, nanogpt, prime-intellect, production-trace-eval-flywheel, differential-capability-limitation, agentic-misbehavior, intelligence-cap-agreement]
 first-seen: tech-bridge-agents-vs-humans-optimizer-speedrun
-sources: [tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-introspection-loop-is-the-product, tech-bridge-wandb-aria-self-improving-agent, tech-bridge-parakhin-shopify-ai-cost-barbell, tech-bridge-claude-fable-5-2-announcement, tech-bridge-kokotajlo-diary-of-a-ceo-two-million-signature, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]
+sources: [tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-introspection-loop-is-the-product, tech-bridge-wandb-aria-self-improving-agent, tech-bridge-parakhin-shopify-ai-cost-barbell, tech-bridge-claude-fable-5-2-announcement, tech-bridge-kokotajlo-diary-of-a-ceo-two-million-signature, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-elon-musk-tim-pool-already-in-singularity, tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]
 created: 2026-09-28
-updated: 2026-11-30
+updated: 2026-12-22
 ---
 
 # 자동화된 AI 연구 (Automated AI Research)
@@ -149,3 +149,22 @@ Google의 **AlphaEvolve**와 후속 논문에서 영감받은 **멀티에이전�
 - 해설의 맺음: *"게임의 재미는 사람이 정하고 내가 원하는 건 직접 써봐야 알고 컴퓨터를 어디에 쓸지도 사람이 고릅니다."*(12:14~12:18)[=컴퓨트를]
 
 이 페이지가 따져 온 *기록 경신 ≠ 발견* 과 같은 쪽의 말이다 — 실험을 돌리는 손은 자동화돼도 **어느 실험에 한정된 컴퓨트를 걸지** 는 남는다는 것. ⚠️ 설명란은 *수십억 달러짜리 실험을 누가 고를지* 라고 적으나 그 금액은 캡션에 없다. **답의 앞부분(10:41~11:16)과 뒤(11:36~12:10)가 무캡션** 이라 논증은 가운데 토막뿐이다. 화자 자신의 예는 따로 있다 — *"그래도 모델과 대화하면서 해석 가능성 실험을 합니다."*(06:14~06:16) → [[compute-constrained-growth]]
+
+## 2026-12-22 — Musk: 재귀는 이미 돌고 있고 시간상수가 짧아졌을 뿐 ([[tech-bridge-elon-musk-tim-pool-already-in-singularity]])
+
+한국어 해설(인터뷰 원음이 ko-orig에 영어 글자로 잡힌 드문 편 — 무캡션 구간 없음, 영어 인용은 원음 ASR 그대로).
+
+- 진행자 *"So are we are we entering recursive self-improvement for these AIs then?"*(04:13~04:15) — [[elon-musk|Elon Musk]] *"We've been in recursive self-improvement for a while."*(04:16~04:18) *"it's just the time constant of that recursion has shortened."*(04:20~04:23)
+- 내레이션: *"시간상수는 고리가 한 바퀴 도는 데 걸리는 시간입니다."*(04:24~04:26) *"뭔가 새로 시작된 게 아니라 이미 돌던 바퀴가 눈에 보일 만큼 빨라졌다는 뜻이죠."*(04:36~04:40)
+- 비유: *"대장장이가 망치를 만들고 그 망치로 더 좋은 망치를 만드는 장면을 떠올려 보세요."*(03:57~04:01)
+
+이 페이지의 다른 소스들은 재귀적 자기 개선을 **측정할 과제**(스피드런 · 연구 에이전트)로 다룬다. 이 편은 그것을 **이미 진행 중인 상태** 로 말하고 근거로 수학(리만 가설)을 든다. 어떤 고리가 얼마나 짧아졌는지의 수치는 없다. ⚠️ 한 사람의 시점 판정이다.
+
+## 2026-12-22 — RSI가 상한선 제안의 배경으로 ([[tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]])
+
+한국어 해설(내레이션 전달, 대담 원음의 글자는 캡션에 0 — 발췌 자리 열네 곳 약 4분 18초 — 영상의 41%가 무캡션).
+
+- *"RSI라는 말도 알아두면 좋습니다. AI가 스스로 더 똑똑한 AI를 만드는 걸 말합니다."*(05:44~05:49) *"공부법을 스스로 고쳐 가며 점점 더 빨리 똑똑해지는 학생 같은 거죠."*(05:51~05:53)
+- 같은 챕터의 제안: AI가 사람보다 얼마나 더 똑똑해져도 되는지 연구소들이 함께 선을 긋자 → [[intelligence-cap-agreement]](신규)
+
+⚠️ RSI에 대해 [[sam-altman|Altman]]이 직접 한 말(05:59~06:37)은 무캡션이다. 내레이션의 용어 설명만 남았다.

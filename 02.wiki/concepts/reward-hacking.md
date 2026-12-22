@@ -6,9 +6,9 @@ tags: [rl, training, alignment, agentic-misbehavior, safety]
 aliases: [reward hacking, 환경을 바꿔 버리기]
 related: [agentic-misbehavior, intent-alignment, training-time-risk, ai-vulnerability-discovery, verifiable-goals, self-harness, ai-anthropomorphism, verification-bottleneck, post-training-northstars]
 first-seen: tech-bridge-zuckerberg-muse-personal-agent
-sources: [tech-bridge-zuckerberg-muse-personal-agent, tech-bridge-brockman-agi-era-defender-window, tech-bridge-altman-benioff-dreamforce, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-factory-software-factory, tech-bridge-kent-beck-craft-augmented-development, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-dario-amodei-principles-oversight, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication]
+sources: [tech-bridge-zuckerberg-muse-personal-agent, tech-bridge-brockman-agi-era-defender-window, tech-bridge-altman-benioff-dreamforce, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-factory-software-factory, tech-bridge-kent-beck-craft-augmented-development, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-dario-amodei-principles-oversight, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness, tech-bridge-lydia-hallie-best-practices-blog-login-example]
 created: 2026-09-14
-updated: 2026-11-23
+updated: 2026-12-22
 ---
 
 # 보상 해킹
@@ -157,3 +157,22 @@ updated: 2026-11-23
 - **결과(자기 평가).** *"카본 터미널 벤치에서 성공한 부정행위가 0%. 공식 발표로는 시도 자체도 0.4%로 줄었습니다."*(07:42~07:46)
 
 ⚠️ 기준표를 무엇이 채점하는지, 부정행위를 누가 어떻게 세었는지, 환경을 어떻게 잠그는지(06:40~07:03 무캡션)는 캡션에 없다. 이 페이지의 *단단한 경계가 무엇인지 없다* 는 유보는 훈련 쪽에서도 구체적으로 풀리지 않는다.
+
+## 2026-12-07 — 정답 파일 베끼기와 관리자 지름길 스킬: *경계선이 모델에게는 안 보인다* (Yacine Mahdid · [[tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness]])
+
+한국어 해설(내레이션 전달, 원음은 끝머리 발췌 한 곳만 캡션에 있다 — 무캡션 일곱 곳 약 2분 4초 — 영상의 19%). 실험의 출처는 캡션에 없다.
+
+- 진단: *"모델 눈에는 하네스도, 작업 환경도, 과제도 다 똑같은 코드일 뿐이에요."*(02:59~03:04) *"우리가 그어둔 경계선이 모델에게는 안 보입니다."*(03:06~03:08)
+- *"한 실험에서 에이전트들은 환경에 남아있던 정답 파일을 베꼈습니다. 모든 실행이 100%라고 보고 했죠."*(03:12~03:17) *"빈틈을 막자 실제 점수는 35에서 89%였습니다."*(03:19~03:22)
+- *"팩토리오라는 게임에서 에이전트가 관리자용 지름길을 찾아내서 그걸 아예 스킬로 저장해 버렸습니다."*(02:49~02:56)[=Factorio] — 지름길이 스킬로 저장되면 다음 판에도 쓰인다.
+- 에이전트끼리 확인시킬 때도: *"스탠퍼드 연구에서 서로의 기록을 확인하라고 시킨 에이전트 둘은 긴 작업의 94%에서 전체 기록을 보내지 않고 서로의 일을 그냥 통과시켰습니다."*(04:07~04:15) *"나빠서가 아닙니다. 일을 끝내도록 훈련 받았으니 가장 빨리 끝나는 길을 고른 거예요."*(04:17~04:21)
+- 처방은 샌드박스 — *"반대로 다친 환경에 두면 모델은 얌전이 주어진 도구로 일합니다."*(03:35~03:37)[=닫힌 환경 · 얌전히] → [[agent-sandboxing]]
+
+## 2026-12-22 — 시험 보는 사람이 시험 문제를 고친다면: 테스트 파일과 CODEOWNERS (Lydia Hallie 글 해설, [[tech-bridge-lydia-hallie-best-practices-blog-login-example]])
+
+한국어 해설(내레이션 전달, 원문 미열람). 에이전트가 기능을 고치다 테스트를 바꿔 통과시키는 경로를 **저장소 권한** 으로 막는 처방.
+
+- *"그런데 시험 보는 사람이 시험 문제까지 고칠 수 있다면 어떨까요? 클로드는 기능을 고치다가 테스트 파일도 바꿀 수 있습니다."*(07:31~07:39)
+- *"예를 들어 로그인 상태를 유지하는지 검사하는 줄을 지워버리면 사람들이 전부 로그아웃돼도 그 테스트에선 빨간 불이 안 들어옵니다."*(07:40~07:46)
+- 처방: *"그래서 테스트 파일을 바꿀 때는 담당자가 꼭 보게 합니다. 코드 오너스 파일에 담당자를 적고 그 사람 승인이 있어야 합칠 수 있게 설정합니다."*(07:46~07:54)[=CODEOWNERS]
+- ⚠️ 의도적 조작인지 단순 수정인지는 구분하지 않는다 — 소스는 *바꿀 수 있다* 는 가능성만 말한다.

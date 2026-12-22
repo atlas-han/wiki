@@ -5,9 +5,9 @@ category: org
 tags: [frontier-lab, google, commerce, multimodal, agent]
 links:
   - "https://deepmind.google/"
-sources: [tech-bridge-multimodal-commerce-agent, tech-bridge-uncertainty-mathematics, tech-bridge-hassabis-fry-creativity-future, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-theo-gemini-4-neon-capability-vs-coherency]
+sources: [tech-bridge-multimodal-commerce-agent, tech-bridge-uncertainty-mathematics, tech-bridge-hassabis-fry-creativity-future, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-philipp-schmid-deleted-90-percent-harness]
 created: 2026-09-04
-updated: 2026-11-24
+updated: 2026-12-22
 ---
 
 # Google DeepMind
@@ -87,3 +87,7 @@ Gemini의 사후 학습을 이끄는 [[melvin-johnson|Melvin Johnson]]이 AI Eng
 - *"구글은 발표에서 일부러 낮춰 말했다는 게 태호의 설명입니다."*(10:26~10:28)[=태오]
 
 어제 [[melvin-johnson|Melvin Johnson]] 발표의 *사내 10만 명이 깨뜨린 것이 다음 훈련 과제* 와 Theo의 추측(*내부 엔지니어들의 요구*)은 방향이 닮았지만, 둘을 잇는 말은 어느 소스에도 없다.
+
+## 2026-12-22 — 하네스의 도구 90%를 지운 엔지니어 ([[tech-bridge-philipp-schmid-deleted-90-percent-harness]])
+
+[[philipp-schmid|Philipp Schmid]]의 [[ai-engineer|AI Engineer]] 발표 해설. 코딩 에이전트의 도구 16개를 bash 하나(+ 이미지 보기)로 줄여 과제당 비용을 거의 절반으로 낮춘 사내 실험과, [[gemini-4|Gemini 4 Carbon]]이 명령을 묶어 스크립트를 짠다는 비교가 나온다 → [[computer-over-toolbox]]. *"구글 딥마인드의 한 엔지니어가 코딩 에이전트에게 주던 도구의 90%를 지웠습니다."*(00:00~00:04) ⚠️ 발표 원음은 캡션에 없다.

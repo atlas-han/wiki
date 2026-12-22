@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [credentials, sandbox, proxy, access-control, privilege-escalation, security, multiplayer]
 aliases: [사용자 자격증명 패스스루, 샌드박스에 자격증명 없음]
-related: [agent-governance-layers, prompt-injection, multiplayer-agent-context, company-brain, action-reversibility, black-box-agent-approach, bound-parameters, agent-identity-separation, agent-sandboxing]
+related: [agent-governance-layers, prompt-injection, multiplayer-agent-context, company-brain, action-reversibility, black-box-agent-approach, bound-parameters, agent-identity-separation, agent-sandboxing, machine-trust-layers]
 first-seen: tech-bridge-company-brain-security
-sources: [tech-bridge-company-brain-security, anthropic-managed-agents, tech-bridge-build-time-vs-runtime-tools, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-unblocked-context-engine-structured-queries, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code]
+sources: [tech-bridge-company-brain-security, anthropic-managed-agents, tech-bridge-build-time-vs-runtime-tools, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-unblocked-context-engine-structured-queries, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-cj-avilla-machine-trust]
 created: 2026-09-10
-updated: 2026-11-28
+updated: 2026-12-22
 ---
 
 # 샌드박스 밖 자격증명 주입
@@ -124,3 +124,11 @@ updated: 2026-11-28
 - 바로 앞 문장은 머리가 잘려 있다: *"는 일을 실행할 때만 띄우고 세션은 따로 저장합니다."*(06:02~06:04)
 
 ⚠️ **무엇의 구조를 말하는지 알 수 없다.** 이 문장들은 무캡션 구간(04:10~06:02) 직후, 챕터 *중간에 다 버리고 다시* 안에 있고 주어가 그 구간에 들어 있다. [[managed-agents]]의 세션 · 하네스 · 샌드박스 분할과 겹쳐 보이지만 캡션은 그렇게 말하지 않는다. 볼트 + 나가는 순간의 프록시 주입 + 샌드박스 비진입이라는 세 요소가 한 문장에 있다는 것만 적는다.
+
+## 2026-12-22 — Anthropic 제품의 사례: 금고와 출구 주입 ([[tech-bridge-cj-avilla-machine-trust]])
+
+[[cj-avilla|CJ Avilla]]의 *Machine Trust* 발표 해설(내레이션 전달)이 [[managed-agents|Claude Managed Agents]]의 키 처리를 [[machine-trust-layers|신뢰 4층]] 가운데 경계 층의 예로 든다.
+
+- *"내 키를 통째로 주지 않고 그 호스트에만 쓰는 좁은 키를 줍니다."*(05:45~05:49)
+- *"API 키는 금고에 넣어 두고 에이전트 루프에도 샌드박스에도 주지 않습니다. 요청이 밖으로 나가는 출구에서만 키를 끼워 넣습니다."*(05:50~05:57)
+- 한계를 함께 말한다: *"장악당한 에이전트라도 쥐어 준 도구와 허용한 호스트는 여전히 쓸 수 있습니다. 그래서 경계가 좁아야 하죠."*(05:59~06:05) — 키를 숨겨도 키가 끼워지는 경로는 남는다.

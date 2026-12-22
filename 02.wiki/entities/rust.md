@@ -3,9 +3,9 @@ title: Rust
 type: entity
 category: tool
 tags: [language, systems, type-system, borrow-checker, coding-agents]
-sources: [tech-bridge-ambitious-software-agent-era, tech-bridge-theo-coding-is-gardening, tech-bridge-claude-fable-5-2-announcement, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]
+sources: [tech-bridge-ambitious-software-agent-era, tech-bridge-theo-coding-is-gardening, tech-bridge-claude-fable-5-2-announcement, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-theo-prompts-should-feel-delusional]
 created: 2026-09-14
-updated: 2026-12-01
+updated: 2026-12-22
 ---
 
 # Rust
@@ -76,3 +76,7 @@ Rust의 대표적 진입 장벽은 **빌림 검사기(borrow checker)** 와 타�
 - 대신 고른 길은 언어를 그대로 두고 **컴파일러를 바꾸는 것** 이었다(Bun의 AOT JavaScript 컴파일러) — *"자바스크립트 그대로 번호로 컴파일한 쪽이 4.2초, 고로 옮긴 쪽이 4.8초입니다."*(02:40~02:44)[=Bun으로] 는 TypeScript 팀이 컴파일러를 Go로 옮긴 것과 견준 수치다. ⚠️ 측정 조건은 캡션에 없다.
 
 재작성의 가부를 **테스트가 어디에 붙어 있느냐** 가 갈랐다는 설명이다 → [[model-proof-tests]] · [[legacy-code-modernization]].
+
+## 2026-12-22 — TypeScript 검사기의 Rust 이전: *기존 Go 버전의 1/3 남짓* ([[tech-bridge-theo-prompts-should-feel-delusional]])
+
+위 11-11 절과 같은 사람([[theo|Theo]])의 같은 작업으로 보이는 대목이 *미친 프롬프트* 의 사례로 다시 나온다(한국어 해설(내레이션 + Theo의 영어 원음 발췌 아홉 곳 약 3분 21초 — 영상의 39%가 영어로 캡션에 잡힘, 무캡션 구간 없음. 원본 영상 `DkNUoPbqdQ4` · PR 원문 미열람)): *"타입스크립트 검사기를 어스로 옮기는 일도 같았습니다."*(03:55~03:59)[=Rust로] *"크기는 절반, 속도는 경쟁자보다 빠르게 될 때까지 멈추지 말라고 했죠."*(03:59~04:03) *"결과물은 기존 고 버전 크기의 1/3 남짓까지 줄었다고 합니다."*(04:03~04:08)[=Go 버전] ⚠️ *기존 Go 버전* 이 무엇인지(공식 TypeScript Go 포트인지)는 캡션에 없고 위키는 정하지 않았다. 11-11 절과 같은 작업인지도 확인하지 않았다.

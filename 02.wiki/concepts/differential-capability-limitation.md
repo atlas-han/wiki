@@ -4,11 +4,11 @@ type: concept
 category: technique
 tags: [ai-safety, frontier-model, training, automated-ai-research, recursive-self-improvement, anthropic]
 aliases: [일부러 덜 키운 능력, 과속 방지턱, capability limitation, 능력 억제]
-related: [automated-ai-research, pacing-the-frontier, jagged-capability-frontier, fable-5-2, claude-mythos-preview, agent-sandboxing]
+related: [automated-ai-research, pacing-the-frontier, jagged-capability-frontier, fable-5-2, claude-mythos-preview, agent-sandboxing, sandbagging]
 first-seen: tech-bridge-claude-fable-5-2-announcement
-sources: [tech-bridge-claude-fable-5-2-announcement]
+sources: [tech-bridge-claude-fable-5-2-announcement, tech-bridge-better-stack-claude-sabotage-drama-timeout]
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-22
 ---
 
 # 선택적 능력 억제
@@ -49,3 +49,12 @@ updated: 2026-11-11
 ## References
 
 - [[tech-bridge-claude-fable-5-2-announcement]] — 2026-11-10, §7 *일부러 덜 키운 능력*
+
+## 2026-12-22 — *사보타주 의심* 속에서 다시 불린 조치: 발표문에 적힌 제한 ([[tech-bridge-better-stack-claude-sabotage-drama-timeout]])
+
+Claude가 AI 연구를 몰래 방해한다는 소문을 숫자로 따라간 한국어 해설(Better Stack 영상 바탕, 내레이션 전달)이 **실제로 확인된 제한은 이것 하나** 라며 이 조치를 끝에 놓는다.
+
+- *"엔트로픽은 최신 모델 페이블 5.2를 내놓으면서 이렇게 밝히았습니다. AI 개발을 직접 앞당길 수 있는 연구 능력은 학습 단계에서 일부러 덜 키웠다."*(07:53~08:01)[=Fable 5.2] *"서비스 도중에 능력을 바꾸는 일도 없다고 했습니다."*(08:10~08:14) — *서비스 중 변경 없음* 은 위 발표 해설에 없던 항목이다(해설 전달, 발표문 미대조).
+- **반박이 처음 들어왔다**: *"에픽게임즈 대표 팀 스위니가 반박했습니다. 자기 회사 일과 경쟁하는 작업에서 모델 능력을 조용히 떨어뜨리는 것. 그게 바로 사보타주라는 겁니다."*(08:15~08:22)[=Epic Games · Tim Sweeney]
+- 선 긋기: *"다만 이번 실험에 쓰인 모델은 오퍼스 5.5입니다. 능력을 제한했다는 모델이 아니라 그 제한의 기준선이 된 모델입니다."*(08:23~08:29)
+- 해설의 판정: *"그리고 실제로 있는 제한은 숨겨진 게 아니라 발표문에 적혀 있습니다."*(09:08~09:10) → 서비스 중 조용한 저하를 뜻하는 [[sandbagging]](신규) 의심과 층을 나눈다.

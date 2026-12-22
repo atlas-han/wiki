@@ -4,11 +4,11 @@ type: concept
 category: theory
 tags: [ontology, schema, data-transformation, universal-schema, decision-context, provenance, reuse, data-engineering]
 aliases: [just-in-time ontology, JIT ontology, 적시형 온톨로지, 적시 온톨로지, 보편 스키마는 없다, no universal schema, four schemas]
-related: [cross-model-prior-intersection, pareto-surfing, multimodal-elicitation, deterministic-agent-pipeline, intelligence-abundance, system-1-model, document-context-layer]
+related: [cross-model-prior-intersection, pareto-surfing, multimodal-elicitation, deterministic-agent-pipeline, intelligence-abundance, system-1-model, document-context-layer, ontology-guardrails]
 first-seen: tech-bridge-just-in-time-ontology
-sources: [tech-bridge-just-in-time-ontology]
+sources: [tech-bridge-just-in-time-ontology, tech-bridge-frank-coyle-ontologies-as-guardrails]
 created: 2026-10-18
-updated: 2026-10-18
+updated: 2026-12-22
 ---
 
 # 적시형 온톨로지 (Just-in-Time Ontology)
@@ -58,3 +58,13 @@ updated: 2026-10-18
 - [[tech-bridge-just-in-time-ontology]] — first-seen
 - [[hrishi-olickel]] · [[southbridge]]
 - 관련: [[cross-model-prior-intersection]] · [[pareto-surfing]] · [[multimodal-elicitation]] · [[system-1-model]] · [[deterministic-agent-pipeline]] · [[intelligence-abundance]]
+
+## 2026-12-22 — 대비: 기존 어휘를 빌려 시작하는 온톨로지 가드레일 ([[tech-bridge-frank-coyle-ontologies-as-guardrails]])
+
+[[frank-coyle|Frank Coyle]]의 AI Engineer 발표 해설(내레이션 전달)은 에이전트 가드레일의 기준을 온톨로지로 세우자고 하면서 이 페이지와 같은 경고를 한다 — 처음부터 짓지 말라.
+
+- *"코일의 조언은 처음부터 만들지 말라는 겁니다."*(06:12~06:14) *"스키마 다 노알지, … 포프, 스코스처럼 이미 다듬어진 어휘가 있습니다."*(06:14~06:17)[=schema.org · FOAF · SKOS]
+- *"회사만의 규칙은 전문가에게서 받거나 문서와 고객 문의에서 뽑아냅니다."*(06:30~06:32)
+- 사다리의 끝: *"규칙은 맨 나중에 얻는 겁니다."*(06:06~06:08)
+
+갈리는 곳은 출발점이다 — 이 페이지는 *보편 스키마는 없다* 며 결정이 필요할 때 그때의 스키마를 세우고, Coyle은 **기존 어휘를 빌려** 합의한 용어집부터 쌓는다. ⚠️ 이 대비는 위키의 읽기다 → [[ontology-guardrails]]

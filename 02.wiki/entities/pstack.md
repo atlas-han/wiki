@@ -3,9 +3,9 @@ title: Pstack
 type: entity
 category: tool
 tags: [cursor, plugin, skills, verification, evals, lauren-tan]
-sources: [tech-bridge-lauren-tan-trusting-agents, tech-bridge-pstack-third-party-review, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-garry-tan-agents-two-years, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-lauren-tan-all-code-is-slop]
+sources: [tech-bridge-lauren-tan-trusting-agents, tech-bridge-pstack-third-party-review, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-garry-tan-agents-two-years, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-lauren-tan-restate-in-own-words-skills]
 created: 2026-09-13
-updated: 2026-11-17
+updated: 2026-12-22
 ---
 
 # Pstack
@@ -143,3 +143,12 @@ updated: 2026-11-17
 ## 2026-11-17 — no-comment 스킬 ([[tech-bridge-lauren-tan-all-code-is-slop]])
 
 한국어 해설이 스킬 하나를 더 전한다: no-comment(ASR *노 코멘트*, 철자 추정)가 주석을 걷어낸다 — *"주석이 말하던 제약이 진짜라면 주석이 아니라 타입이나 검사로 옮겨 적으라는 겁니다."*(05:49~05:53) 설명란의 저장소 링크는 여전히 `cursor/plugins`.
+
+## 2026-12-22 — 한 문장 스킬 · 59개 중 58개 · 평가 플레이북 · 전제를 의심하라 ([[tech-bridge-lauren-tan-restate-in-own-words-skills]])
+
+12-06 업로드, Lauren Tan · Matt Palmer의 Latent Space 대담 한국어 해설(내레이션 전달, 대담 원음 인용 0 — 발췌 자리 아홉 곳 약 3분 24초 — 영상의 37%가 무캡션. 원본 대담 `wyM8cSv85hk` · pstack 저장소 미열람). 해설이 저장소를 열어 본 결과를 화면으로 보여 준다고 내레이션이 말한다(위키 미대조).
+
+- **한 줄 스킬**: *"그록봇을 만드는 로렌타니 공개한 스킬 묶음, 피스택에 들어있는 파일입니다."*(00:28~00:31)[=Lauren Tan이 · pstack] *"본문은 딱 한 줄이죠."*(00:33) → [[restate-in-own-words]]
+- **부를 때만**: *"에이전트가 알아서 꺼내 쓰지 말고 내가 부를 때만 쓰라는 뜻입니다."*(03:59~04:02) *"실제로 피스텍 저장소를 열어보면 스킬 쉰 아홉개 가운데 쉰 여덟 개에 이 줄이 붙어 있습니다."*(04:06~04:10) ⚠️ 설정 키의 이름은 캡션에 없다.
+- **전제를 의심하라**: *"같은 전제를 깐 수정이 두 번 넘게 같은 곳에서 실패하면 수정이 아니라 전제를 의심하라."*(05:25~05:32) *"다음 수정이 들어가기 전에 그 전제를 한 문장으로 적고 먼저 시험해 보라고 합니다."*(05:33~05:37) — 스킬 이름은 캡션에 없다.
+- **평가 플레이북**: *"피스텍의 평가 플레이북입니다."*(05:49) *"채점 기준을 세 개에서 여섯 개쯤 구체적으로 적어 채점자에게만 줍니다."*(05:51~05:53) *"실제 스킬에도 채점자는 절대 부모 모델과 같은 회사에서 고르지 않는다고 적혀 있습니다."*(06:12~06:16) → [[skill-evals]]

@@ -3,11 +3,11 @@ title: Agent Visual QA
 type: concept
 category: technique
 tags: [qa, verification, multimodal, completeness, design]
-related: [generator-evaluator-pattern, agent-verification-skill, verification-bottleneck, skill-evals, multimodal-elicitation, design-handoff-friction]
+related: [generator-evaluator-pattern, agent-verification-skill, verification-bottleneck, skill-evals, multimodal-elicitation, design-handoff-friction, watermelon-slicing-review, agent-prepared-evaluation]
 first-seen: tech-bridge-one-designer-plus-ai
-sources: [tech-bridge-one-designer-plus-ai, tech-bridge-factory-software-factory, tech-bridge-agentcraft-strategy-game, tech-bridge-railway-polished-internal-tools, tech-bridge-greptile-daksh-gupta-build-review-agent]
+sources: [tech-bridge-one-designer-plus-ai, tech-bridge-factory-software-factory, tech-bridge-agentcraft-strategy-game, tech-bridge-railway-polished-internal-tools, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-lauren-tan-dont-build-factory-yet, tech-bridge-yk-sugi-google-ai-code-review-watermelon, tech-bridge-lucas-meijer-agent-prepares-your-evaluation]
 created: 2026-09-15
-updated: 2026-11-04
+updated: 2026-12-22
 ---
 
 # Agent Visual QA
@@ -59,3 +59,36 @@ updated: 2026-11-04
 - 조건 둘: *"you have to document all the flows through your application."*(12:42~12:43) · *"a sufficiently simple build script"*(12:44~12:46). 10-19 절의 *한 문장으로 시킨다* 와 달리 여기서는 **환경 준비가 본체**다 — Greptile은 *"forward deployed engineers"*(12:51~12:52)를 둔다.
 - 비용 쪽: 사용자 흐름 시험에는 *"a very lightweight computer use model"*(14:03~14:05)을 쓴다고 한다 → [[model-mixing-economics]]
 - ⚠️ *"For the first time I think endtoend QA is nearly solved."*(12:37~12:40)는 자사 제품을 설명하는 자리의 평가이고, 탐지율 수치가 없다.
+
+## 2026-12-22 — 릴리스 전 VM 퍼징과 *given enough tokens, all bugs are shallow* ([[tech-bridge-lauren-tan-dont-build-factory-yet]])
+
+[[lauren-tan|Lauren Tan]]([[grokbot|Grok Bot]]) × [[matt-palmer|Matt Palmer]] 대담 해설. 한국어 해설 — 대담 영어 원음 발췌가 ko-orig에 잡혀 있다(무캡션 구간 없음, 발췌 화자 배정은 위키의 추정).
+
+- 〔Lauren Tan〕 *"that will go out and actually fuzz the build."*(06:22~06:23) *"boot it up on its own virtual machine, like the production build"*(06:25~06:28) *"And only when it passes those fuzz tests do we uh actually roll the the build out."*(06:42~06:48)
+- 속성 기반 테스트: *"글자를 넣으면 무조건 글자가 나와야 한다 같은 규칙만 정해두면 수천, 수백만 개의 입력을 알아서 던져봅니다."*(06:55~07:02)
+- 화면 퍼징 도구: *"NTCs의 본바디라는 도구는 이걸 화면에서 합니다. 아무데나 누르고 마구 치고 단축키를 전부 눌러봅니다."*(07:03~07:08) ⚠️ 도구 이름은 판독하지 못했다(더빙 *Bone Body*).
+- 〔Lauren Tan〕 *"But I've been thinking like given enough tokens, all bugs are shallow."*(07:20~07:22) *"you're more confident than having human QA testers going through your software."*(07:36~07:40)
+
+에이전트 QA를 **릴리스 게이트** 로 쓰는 사례다 — 프로덕션 빌드를 VM에 띄우고 퍼징을 통과해야만 배포한다. ⚠️ 통과 기준 · 발견 건수는 발췌에 없다.
+
+## 2026-12-22 — 화면 크기 셋 × 영상 · 정지 화면 = 비평가 여섯 (Google Cloud) ([[tech-bridge-yk-sugi-google-ai-code-review-watermelon]])
+
+[[yk-sugi|YK Sugi]]의 Google Cloud 공식 영상 해설, 칼 5. 한국어 해설(원본 영상의 영어 원음이 ko-orig에 그대로 잡힌 편 — 무캡션 0, 영어 인용은 원음 ASR 그대로).
+
+- *"먼저 제미나이포 하이드로젠이 웹사이트를 휴대폰, 태블릿, 데스크톱 크기로 띄우고 화면을 녹화합니다."*(05:37~05:42)[=Gemini 4 Hydrogen] *"그다음 하이드로젠 비평가 여섯이 영상과 스크린샷을 나눠봅니다."*(05:42~05:45) *"화면 크기 셋마다 영상 하나, 정지 화면 하나씩이죠."*(05:47~05:49)
+- 합치기: *"문제를 찾으면 본 작업 쪽에 보고하고 제미나이포 카본이 보고서 여섯 개를 하나로 합칩니다."*(05:49~05:54)[=Gemini 4 Carbon] 그 뒤 알리기만 하거나 직접 고친다.
+- 예: *"아래쪽 메뉴가 지도를 가리던 문제, 위쪽 막대가 글자를 가리던 문제도 같은 방식으로 찾아서 고쳤습니다."*(06:04~06:10)
+- 수치: *"실제 UI 버그 서른세 개 중에 하이드로젠은 스물여섯 개를, 제미나이 3.8 플래시는 스물세 개를 찾았습니다."*(06:12~06:17) — *구글 내부 앱 기준* 단서.
+- 원음의 단서: *"you still need to do QA testing yourself."*(06:28~06:31)
+
+이 페이지의 사례들에 **비평가를 관점별로 쪼개고 합치는 구성**(크기 × 매체 = 6)이 더해진다. ⚠️ 33 · 26 · 23은 Google 내부 시연 값이고 조건은 캡션에 없다. → [[gemini-4]] · [[watermelon-slicing-review]]
+
+## 2026-12-22 — 사람을 위해 화면을 열어 두기 · 가상 아이폰 · 재현 영상 (Lucas Meijer · [[tech-bridge-lucas-meijer-agent-prepares-your-evaluation]])
+
+한국어 해설(내레이션 전달 + 강연 원음 발췌, 무캡션 구간 없음). [[lucas-meijer|Lucas Meijer]]의 AI Engineer Code Summit 강연.
+
+- 결과 화면을 사람이 볼 자리까지 열어 둔다: *"So it opens the browser, but it makes sure to not open the browser at the beginning of this math project; but it opens it in the correct lesson."*(00:58~01:06)<!--k-->
+- 리눅스에서 일하던 에이전트에 맥 미니를 붙였다: *"AI가 거기서 가상의 아이폰을 켜고 앱을 실행할 수 있게 한 겁니다."*(06:47~06:51) *"마이어는 AI가 직접 키보드를 띄워 볼 수 있게 된 뒤로 버튼이 엉뚱한 데로 밀리는 문제가 사라졌다고 합니다."*(07:00~07:06)
+- 버그 재현 영상: *"마이어는 AI한테 사용자처럼 직접 주문해 보고 그 과정을 녹화해서 설명까지 붙여달라고 했습니다."*(08:23~08:27) 에이전트가 만든 해설(원음): *"Press plus again, and it's 111 lattes for 388.50."*(08:43~08:46)<!--k-->
+
+이 페이지의 앞선 절이 에이전트의 **자기 검증**(가상 컴퓨터에서 직접 클릭)이었다면, 이 편은 같은 능력을 **사람의 검토를 위한 준비** 에 쓴다 → [[agent-prepared-evaluation]]. ⚠️ 버튼 문제가 사라졌다는 것 말고 효과 수치는 없다.

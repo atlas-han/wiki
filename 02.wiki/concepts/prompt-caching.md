@@ -6,9 +6,9 @@ tags: [prompt-caching, context-engineering, cost, latency, harness-design, compa
 aliases: [prompt caching, prompt cache, 프롬프트 캐시, 캐시 적중, cache hit, cache miss, cache warming, 캐시 예열, KV cache hit ratio]
 related: [context-engineering, harness-engineering, context-resets-and-compaction, deferred-tool-context, toolbox-pattern, scripts-that-talk-back, transcript-classifier, automatic-model-routing, model-mixing-economics, trusted-throughput, always-on-agent-architecture, openclaw, fireworks-ai, hidden-harness-calls, fork-subagent]
 first-seen: tech-bridge-lee-robinson-always-on-agents
-sources: [tech-bridge-lee-robinson-always-on-agents, tech-bridge-fireworks-train-to-deploy-open-models, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-addy-osmani-which-claude-model, tech-bridge-fable-5-2-start-with-opus]
+sources: [tech-bridge-lee-robinson-always-on-agents, tech-bridge-fireworks-train-to-deploy-open-models, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-addy-osmani-which-claude-model, tech-bridge-fable-5-2-start-with-opus, tech-bridge-tejas-kumar-harness-before-bigger-model]
 created: 2026-10-18
-updated: 2026-11-18
+updated: 2026-12-22
 ---
 
 # 프롬프트 캐싱 (Prompt Caching)
@@ -82,3 +82,13 @@ updated: 2026-11-18
 ## 2026-11-18 — 캐시도 추론도 모델을 따라가지 않는다 ([[tech-bridge-fable-5-2-start-with-opus]])
 
 Fable 5.2 종합 해설이 11-13 절을 한 번 더 말한다: *"프롬프트 캐시는 그걸 쓴 모델의 것입니다."*(07:56~07:57) 모델을 바꾸면 새 모델의 첫 턴에서 대화 전체의 캐시 쓰기 값을 다시 낸다. 새 조각은 생각이다 — *"페이블에서 다른 모델로 옮기면 페이블이 해둔 추론은 버려집니다."*(08:05~08:06) 그래서 전환은 작업이 한 덩어리 끝난 자리에서, compact를 먼저 돌리거나 짧은 계획서를 들고 새 세션으로. → [[context-resets-and-compaction]] ⚠️ 해설 전달.
+
+## 2026-12-22 — 프롬프트가 곧 청구서: 캐시를 켜니 값이 1/3 ([[tech-bridge-tejas-kumar-harness-before-bigger-model]])
+
+[[tejas-kumar|Tejas Kumar]]([[ibm|IBM]]) 워크숍 해설. 한국어 해설(내레이션 전달, 워크숍 원음의 글자는 캡션에 0 — 발췌 자리 여덟 곳 약 1분 45초, 영상의 21%가 무캡션).
+
+- 왜 문제인가: *"모델을 부를 때마다 지금까지의 처음부터 통째로 다시 보냅니다."*(03:58~04:03) ⚠️ 말이 빠져 있다(더빙 *the whole history from the beginning*). *"시스템 프롬프트, 도구 목록, 지금까지 받은 도구 결과까지 전부야."*(04:05~04:07)
+- 하네스의 세 가지: *"안 바뀌는 앞부분은 캐시에 넣어두고 너무 긴 도구 결과는 잘라서 조금만 달라고 하라는 메모를 붙입니다."*(04:16~04:21) *"그리고 대화가 9만 토큰에 닿으면 요약해서 압축합니다."*(04:23~04:25)
+- 나란히 돌린 비교: *"캐시를 끈 쪽은 2센트 반쯤 들었고 켠 쪽은 1센트도 안 들었어요."*(04:37~04:42) *"켠 쪽이 토큰을 오히려 더 많이 썼는데도 값은 1/3 수준이었습니다."*(04:44~04:45)
+
+⚠️ 어느 모델 · 어느 요청으로 비교했는지는 캡션에 없다. 한 번의 나란한 실행이다.

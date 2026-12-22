@@ -4,11 +4,11 @@ type: concept
 category: technique
 tags: [evals, hill-climbing, overfitting, train-test-split, eval-design, self-improvement, anthropic, claude-code, cost-optimization]
 aliases: [climbable eval, 오를 수 있는 평가, hill climbing, 힐 클라이밍, hillclimb, build-eval, 학습용 시험용 분할, eval overfitting]
-related: [eval-experiment-anatomy, skill-evals, pareto-surfing, production-trace-eval-flywheel, self-harness, verifiable-goals, prompt-debt, model-mixing-economics, cost-vs-score-frontier]
+related: [eval-experiment-anatomy, skill-evals, pareto-surfing, production-trace-eval-flywheel, self-harness, verifiable-goals, prompt-debt, model-mixing-economics, cost-vs-score-frontier, target-plus-floors]
 first-seen: tech-bridge-lance-martin-old-prompts-make-claude-worse
-sources: [tech-bridge-lance-martin-old-prompts-make-claude-worse]
+sources: [tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-anthropic-hill-climbing-five-traps]
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-22
 ---
 
 # 오를 수 있는 평가 (Climbable Eval)
@@ -62,3 +62,18 @@ updated: 2026-11-09
 - [[tech-bridge-lance-martin-old-prompts-make-claude-worse]] (4절 · 5절 · 6절) — first-seen
 - [[lance-martin]] · [[anthropic]]
 - 관련: [[eval-experiment-anatomy]] · [[skill-evals]] · [[pareto-surfing]] · [[production-trace-eval-flywheel]] · [[prompt-debt]]
+
+## 2026-12-22 — 같은 글의 두 번째 해설: Anthropic 공식 영상의 함정 다섯 ([[tech-bridge-anthropic-hill-climbing-five-traps]])
+
+한국어 해설 + Anthropic 공식 영상의 영어 원음 발췌 아홉 곳(두 트랙 일치, 무캡션 없음 — 문장 끝 잘림 넷). 원본 영상 `rjI-Xieb9v8` · 블로그 글 미열람.
+
+- 실패 사례(원음): *"If our score went up, but our assistant got worse."*(00:20~00:22) *"but hill climbing only measures the proxy, not the real thing. So a change that's worse for customers can still look like a win."*(01:33~01:39) *"In our case, the eval mistook longer replies for better ones."*(01:42~01:44)
+- **함정 다섯과 처방**
+  1. 애매한 채점 기준 — *"The new one asks whether the reply leads with what the customer needs."*(02:46~02:48) 블로그: *"채점 기준은 1점에서 5점 척도가 아니라 맞다, 틀리다로 확인할 수 있는 문장으로 쓰라고 합니다."*(02:54~03:01)
+  2. 지어낸 질문 — *"To fix this, use real inputs from production."*(03:41~03:43) 블로그의 순서: 실제 대화 기록 → 신고 · 문의 → 손으로 쓴 5~10개 → 코드를 보고 만든 질문.
+  3. 노이즈 — *"run the same Eval a few times and look at the gap between the lowest and the highest scores."*(04:48~04:53) *"From now on, we only keep a change if the score goes up by more than that."*(05:02~05:04)
+  4. 과적합 — *"Let Claude read the Train set only, but score each change on both."*(06:20~06:23) *"So, keep a change only if both scores go up by more than the noise."*(06:29~06:31)
+  5. 맞바꾸기 — 목표는 하나, 나머지는 바닥선 → [[target-plus-floors]]
+- 블로그의 과적합 처방 셋(내레이션): *"문제를 연습용과 시험용으로 나누고, 실패한 답을 프롬프트에 그대로 붙이지 말고, 정답은 AI 손 닿지 않는 곳에 두라는 겁니다."*(06:48~06:57)
+- ⚠️ **위 *미해결* 첫 항목에 대해**: 원음의 채택 규칙(*keep a change only if both scores go up*)은 **시험 점수를 채택 판단에 쓴다** — 시험 세트가 선택에 새는 방식 그대로다. 원음은 이 문제를 다루지 않는다.
+- ⚠️ **수치 차이**: 위 *해설이 전한 결과* 의 *Opus 5.0(ASR)* · *Sonnet 5* · *87.9%* 를 이 편은 *오퍼스 5.5* · *한 단계 아래 소네트* · *약 88%* 로 적는다. 같은 블로그를 전한 두 해설이 갈린다 — 원문 미대조.

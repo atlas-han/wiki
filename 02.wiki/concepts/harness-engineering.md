@@ -3,11 +3,11 @@ title: Harness Engineering
 type: concept
 category: pattern
 tags: [agent, harness, ai-layer, coding-agent, orchestration, llm-engineering]
-related: [agent-harness-design, self-harness, context-engineering, ralph-wiggum-method, dynamic-workflows, generator-evaluator-pattern, model-context-protocol, llm-coding-guidelines, brain-hands-decoupling, verifiable-goals, spec-driven-development, agent-org-adoption, frontier-engineering, tools-and-context-over-harness, shift-left-interventions, agent-loop-size, yaml-agent-eval-pipeline, research-production-agent-parity, human-plumbing, feedforward-feedback-steering, domain-specific-scripts, harness-as-platform, deterministic-agent-pipeline, inner-outer-meta-loops, factory-engineering, software-factory, model-scaling-durability]
+related: [agent-harness-design, self-harness, context-engineering, ralph-wiggum-method, dynamic-workflows, generator-evaluator-pattern, model-context-protocol, llm-coding-guidelines, brain-hands-decoupling, verifiable-goals, spec-driven-development, agent-org-adoption, frontier-engineering, tools-and-context-over-harness, shift-left-interventions, agent-loop-size, yaml-agent-eval-pipeline, research-production-agent-parity, human-plumbing, feedforward-feedback-steering, domain-specific-scripts, harness-as-platform, deterministic-agent-pipeline, inner-outer-meta-loops, factory-engineering, software-factory, model-scaling-durability, chain-length-reliability]
 first-seen: tech-bridge-harness-engineering
-sources: [tech-bridge-harness-engineering, self-harness-paper, tech-bridge-spec-driven-development, tech-bridge-figma-coding-agents, tech-bridge-frontier-engineering, tech-bridge-ai-native-skills, tech-bridge-cursor-legacy-refactoring, tech-bridge-lopopolo-agent-harness, tech-bridge-skill-engineering-dark-arts, tech-bridge-introspection-loop-is-the-product, tech-bridge-wandb-aria-self-improving-agent, tech-bridge-sdd-enterprise-lessons, tech-bridge-rails-harness-engineering, tech-bridge-uber-debug-assist, tech-bridge-tessl-harness-engineering-factory, tech-bridge-brockman-start-building-before-ready, tech-bridge-lee-robinson-always-on-agents]
+sources: [tech-bridge-harness-engineering, self-harness-paper, tech-bridge-spec-driven-development, tech-bridge-figma-coding-agents, tech-bridge-frontier-engineering, tech-bridge-ai-native-skills, tech-bridge-cursor-legacy-refactoring, tech-bridge-lopopolo-agent-harness, tech-bridge-skill-engineering-dark-arts, tech-bridge-introspection-loop-is-the-product, tech-bridge-wandb-aria-self-improving-agent, tech-bridge-sdd-enterprise-lessons, tech-bridge-rails-harness-engineering, tech-bridge-uber-debug-assist, tech-bridge-tessl-harness-engineering-factory, tech-bridge-brockman-start-building-before-ready, tech-bridge-lee-robinson-always-on-agents, tech-bridge-tejas-kumar-harness-before-bigger-model, tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness]
 created: 2026-06-03
-updated: 2026-10-18
+updated: 2026-12-22
 ---
 
 # Harness Engineering
@@ -206,3 +206,23 @@ harness engineering의 핵심은 기술 스킬을 넘어 **태도의 전환**이
 ## "같은 것"이라는 용례 (2026-10-18 · [[tech-bridge-lee-robinson-always-on-agents]])
 
 [[lee-robinson|Lee Robinson]]은 *"context engineering is also known as harness engineering. Like I feel like it's kind of the same thing."*(27:26~27:33)라고 한다. 이 페이지의 정의(context engineering을 포함하는 더 큰 우산)와 넓이가 다르다. 강의 전체로 보면 그가 "harness"라고 부르는 것은 서버 구조·큐·도구·메모리까지 포함한다(→ [[always-on-agent-architecture]]). "같은 것"은 컨텍스트를 아끼는 기법 절에서만 쓰인 말로 읽는다.
+
+## 2026-12-22 — 빈 반복문에서 짓는 하네스: 모델은 대답만 한다 ([[tech-bridge-tejas-kumar-harness-before-bigger-model]])
+
+[[tejas-kumar|Tejas Kumar]]([[ibm|IBM]])의 [[ai-engineer|AI Engineer]] 워크숍. 한국어 해설(내레이션 전달, 워크숍 원음의 글자는 캡션에 0 — 발췌 자리 여덟 곳 약 1분 45초, 영상의 21%가 무캡션).
+
+- 출발점: *"차이는 모델 바깥에 있습니다. 모델은 대답만 하고 나머지는 전부 하네스가 합니다."*(00:16~00:21)
+- 부품을 붙이는 순서 — 빈 반복문 → 도구 하나와 안쪽 반복문 → 도구 목록 → 가드레일(예산 · 관문) → 캐시 · 결과 자르기 · 9만 토큰 압축 → 단계 나누기. 다 붙인 뒤의 정리: *"모델이 부탁하고 코드가 답하는 도구, 매번 무엇을 보여 주고 얼마를 낼지 정하는 컨텍스트, 그리고 언제 멈추고 누가 정하는 가드레일."*(07:59~08:07)
+- 갈아 끼우기 시험: 모델을 IBM의 작은 모델 Granite로 바꿔 와이파이 없이 노트북에서 돌리고, 도구를 브라우저로 바꿔 행사 발표 공모를 찾게 했다 — *"캐시도, 예산도, 단계도 그대로였습니다. 바뀐 건 도구 목록과 규칙뿐이었죠."*(06:42~06:45)
+- 교훈 네 줄 중 셋이 하네스 쪽이다: *"더 큰 모델을 사기 전에 사슬을 줄여라."*(07:23~07:25) *"값이 뛰기 전에 압축해라."*(07:27) *"되돌릴 수 없는 행동 앞에는 관문을 둬라."*(07:30~07:32) → [[chain-length-reliability]](신규)
+
+이 페이지의 *하네스 = 모델 바깥의 전부* 라는 정의를 처음부터 손으로 지어 보이는 입문형 사례다. ⚠️ 해설 전달이고, 원본 워크숍(`hUCn9ZnXujQ`)과 원문 글은 위키 미열람이다.
+
+## 2026-12-07 — 마구의 비유와 *사람이 하네스에 적어 넣는 규칙* (Yacine Mahdid · [[tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness]])
+
+한국어 해설(내레이션 전달, 원음은 끝머리 발췌 한 곳만 캡션에 있다 — 무캡션 일곱 곳 약 2분 4초 — 영상의 19%).
+
+- 정의: *"모델이 무엇을 보고 어떤 도구를 쓰고 결과를 어디에 다시 넣을지 이걸 정하는 바깥 틀이 하네스예요."*(00:39~00:44) 비유는 말의 마구 — *"말이 아무리 빨라도 마구가 있어야 수레를 끌고 원하는 곳으로 갑니다."*(00:34~00:36)
+- 긴 일에서 무너지는 세 곳: 맥락이 길어짐(*"80만 토큰을 넘기면 모델이 놓치는 게 두 배에서 서른 배까지 늘어납니다."*(00:53~00:57)) · 너무 오래 걸림 · *"셋째, 하네스가 배우지 않습니다."*(01:06)
+- 현장에서 버틴 방식: *"긴 일은 작은 고정 단계로 쪼갭니다. 단계마다 새 에이전트가 디스크에서 상태를 읽어요."*(08:53~09:00) *"포기는 열린 질문을 없애서 막습니다."*(09:01) *"규칙은 전문가가 하네스 안에 직접 적어 둡니다."*(09:07~09:09)
+- 맺음: *"모델은 계속 좋아집니다. 하지만 내 일의 규칙은 그 일을 아는 사람이 하네스에 적어 넣어야 합니다."*(10:50~10:55) — 하네스가 모델 발전과 함께 줄어든다는 입장([[harness-pruning]])과 다른 쪽이다. 이 편에서 하네스는 **일의 규칙을 담는 그릇** 이다.

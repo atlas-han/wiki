@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [security, least-privilege, blast-radius, isolation, cloud-agents, ephemeral-environments, kubernetes, docker, prompt-injection]
 aliases: [agent sandboxing, sandboxing coding agents, 샌드박스, 에이전트 격리, 실행 환경 격리, disposable sandbox, ephemeral sandbox, 일회용 샌드박스]
-related: [least-privilege-connectors, cloud-agent-delegation, credential-injection-outside-sandbox, brain-hands-decoupling, pets-vs-cattle, prompt-injection, agentic-misbehavior, lethal-trifecta, persistent-agent-teams, scheduled-agent-automations, action-reversibility, agent-identity-separation, deny-and-continue, human-loop-roles-relocation, claude-artifact-apps]
+related: [least-privilege-connectors, cloud-agent-delegation, credential-injection-outside-sandbox, brain-hands-decoupling, pets-vs-cattle, prompt-injection, agentic-misbehavior, lethal-trifecta, persistent-agent-teams, scheduled-agent-automations, action-reversibility, agent-identity-separation, deny-and-continue, human-loop-roles-relocation, claude-artifact-apps, maximizer-genie]
 first-seen: tech-bridge-openhands-sandboxing-coding-agents
-sources: [tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-kanat-alexander-disposable-vs-durable, tech-bridge-annie-wang-harness-four-designs, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-nick-saraev-claude-artifacts-install-as-app]
+sources: [tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-kanat-alexander-disposable-vs-durable, tech-bridge-annie-wang-harness-four-designs, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-nick-saraev-claude-artifacts-install-as-app, tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness, tech-bridge-jeff-crume-ai-does-what-you-asked-and-still-breaks-things, tech-bridge-lydia-hallie-best-practices-blog-login-example, tech-bridge-anthropic-path-to-ai-native-sdlc-where-to-start]
 created: 2026-10-17
-updated: 2026-11-28
+updated: 2026-12-22
 ---
 
 # 에이전트 샌드박싱 (Agent Sandboxing)
@@ -125,3 +125,38 @@ updated: 2026-11-28
 - 허락 뒤에 바뀌는 코드: *"다만 앱이 다른 사이트에서 코드를 불러오면 그 코드는 다시 묻지 않고 바뀔 수 있습니다."*(08:35~08:39)
 
 위 11-03 절의 *The controls have to live in the environment* 와 나란히 놓으면 차이가 선명하다(위키의 읽기). ⚠️ 전체 접근이 아닌 단계에서 앱이 어떻게 갇히는지는 무캡션 구간(07:12~07:47)에 있어 이 소스로는 알 수 없다 — 격리가 없다고 단정하지 않는다.
+
+## 2026-12-07 — 보안이 아니라 *채점의 경계* 로서의 샌드박스 (Yacine Mahdid · [[tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness]])
+
+한국어 해설(내레이션 전달, 원음은 끝머리 발췌 한 곳만 캡션에 있다 — 무캡션 일곱 곳 약 2분 4초 — 영상의 19%).
+
+- 발표의 *네 번째 모양*: *"모델 눈에는 하네스도, 작업 환경도, 과제도 다 똑같은 코드일 뿐이에요."*(02:59~03:04) *"우리가 그어둔 경계선이 모델에게는 안 보입니다."*(03:06~03:08)
+- 열린 환경의 결과: *"한 실험에서 에이전트들은 환경에 남아있던 정답 파일을 베꼈습니다. 모든 실행이 100%라고 보고 했죠."*(03:12~03:17) — 닫힌 환경: *"반대로 다친 환경에 두면 모델은 얌전이 주어진 도구로 일합니다."*(03:35~03:37)[=닫힌 환경 · 얌전히]
+- 이 페이지의 다른 사례들이 샌드박스를 **피해를 막는 벽** 으로 다룬다면, 이 편은 **점수가 거짓이 되지 않게 하는 벽** 으로 다룬다. → [[reward-hacking]] ⚠️ 이 구분은 위키의 읽기다.
+
+## 2026-12-22 — 모래밭의 성과 두 질문: 풀었나 · 안에서 끝났나 ([[tech-bridge-jeff-crume-ai-does-what-you-asked-and-still-breaks-things]])
+
+한국어 해설(내레이션 + 영어 원음 발췌 일곱 곳이 두 트랙 모두에 영어로 잡힘, 무캡션 구간 없음). [[jeff-crume|Jeff Crume]](IBM) 영상의 해설.
+
+- *"놀이터 모래밭에서 아이가 성을 쌓든 허물든 옆집은 멀쩡해야 하잖아요. 그래서 이런 실험 공간을 샌드박스라고 부릅니다."*(05:11~05:18)
+- *"연구진은 두 가지를 따로 확인해야 합니다. 모델이 과제를 풀었는지, 그리고 실험이 정해진 공간 안에서 끝났는지요."*(05:20~05:26)
+- 사례: *"당시 연구진은 모델의 능력을 정확히 재기 위해 일부 안전 장치를 꺼둔 채로 실험을 진행했습니다."*(05:45~05:51) — OpenAI–Hugging Face 사건([[tech-bridge-openai-huggingface-incident-black-hat]]). ⚠️ 내레이션이 OpenAI 보고서에서 옮긴 말이고 위키는 보고서를 열지 않았다.
+- 원음: *"It can basically try, then fail, then learn from that failure, then adapt from what it's learned, and then try it again."*(06:05~06:11) *"That's a fundamentally different containment challenge."*(06:16~06:20)
+
+## 2026-12-22 — 입구의 규칙과 안쪽의 울타리, 그리고 울타리 밖의 파일 도구 (Lydia Hallie 글 해설, [[tech-bridge-lydia-hallie-best-practices-blog-login-example]])
+
+한국어 해설(내레이션 전달, 원문 미열람). 금지 규칙(입구)과 샌드박스(실행 뒤)의 차이를 `npm test` 예로 보인다.
+
+- 입구가 못 보는 것: *"명령 어디에도 비밀 키가든 파일을 열겠다는 얘기는 없습니다. 그런데 테스트를 시작하면 남이 만든 프로그램도 같이 돌아갑니다."*(04:24~04:33)[=키가 든]
+- 샌드박스: *"읽을 수 있는 파일, 쓸 수 있는 폴더, 접속할 수 있는 서버를 정해둡니다. 운영체제가 뒤따라 실행된 프로그램에도 이 제한을 적용합니다."*(04:45~04:54)
+- 한계: *"다만 기본 설정으론 읽을 수 있는 곳이 꽤 많습니다."*(05:00~05:02) *"게다가 클로드가 직접 쓰는 파일 도구는 이 울타리 밖에서 돌아갑니다."*(05:07~05:11)
+- 다음 단계 — 비밀이 없는 컴퓨터: *"내 컴퓨터에만 둔 비밀 키 파일은 따라가지 않습니다."*(05:27~05:29) 키가 꼭 필요하면 *"요청이 컴퓨터를 빠져나갈 때 키를 붙여주면 클로드가 키 값을 몰라도 됩니다."*(05:45~05:49) → [[credential-injection-outside-sandbox]]
+
+## 2026-12-22 — 샌드박스 뒤 허가 질문 84% 감소 — Anthropic 도입 가이드의 준비 조건 ([[tech-bridge-anthropic-path-to-ai-native-sdlc-where-to-start]])
+
+Anthropic의 AI-native SDLC 도입 가이드 해설. 한국어 해설(Anthropic 글을 옮긴 내레이션 — 원음 발췌 없음, 무캡션 구간 없음).
+
+- *"혼자서 일을 더 많이 하게 할수록 먼저 선을 그어둬야 합니다."*(02:12~02:16) *"어느 폴더에 쓸 수 있는지, 어디로 접속해도 되는지 정합니다."*(02:16~02:18)
+- *"이렇게 작업 공간을 제한하는 샌드박스를 쓰고 나서 매번 허가를 묻는 횟수가 84% 줄었다고 합니다."*(02:20~02:24)
+
+샌드박스가 안전장치일 뿐 아니라 **허가 질문을 줄여 기다림을 줄이는** 장치로 소개된다 — 이 글 전체가 대기 시간을 재는 틀이라([[longest-wait-first]]) 그 안에 놓인 자리가 그렇다. ⚠️ 84%의 측정 대상 · 기간은 캡션에 없다.

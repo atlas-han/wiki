@@ -5,9 +5,9 @@ category: pattern
 tags: [agent, intent, elicitation, state, information-gain, consumer]
 related: [multimodal-elicitation, adaptive-response-format, context-engineering, generator-evaluator-pattern, verifiable-goals, outcome-engineering, signal-layer, intent-alignment, no-one-shot-design, ai-slop]
 first-seen: tech-bridge-multimodal-commerce-agent
-sources: [tech-bridge-multimodal-commerce-agent, tech-bridge-altman-frontier-rl-pause, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-voice-agent-failure-modes, tech-bridge-top-1-percent-ai-habits]
+sources: [tech-bridge-multimodal-commerce-agent, tech-bridge-altman-frontier-rl-pause, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-voice-agent-failure-modes, tech-bridge-top-1-percent-ai-habits, tech-bridge-lauren-tan-restate-in-own-words-skills]
 created: 2026-09-04
-updated: 2026-10-21
+updated: 2026-12-22
 ---
 
 # Fuzzy Intent Discovery
@@ -150,3 +150,7 @@ counterfactual sensitivity를 **양방향**으로 재는 것이 정교한 지점
 - 관련: [[context-engineering]] · [[generator-evaluator-pattern]] · [[verifiable-goals]] · [[outcome-engineering]]
 - [[tech-bridge-altman-frontier-rl-pause]] — 의도 이해가 병목 (Sam Altman, 2026-09-06)
 - [[tech-bridge-top-1-percent-ai-habits]] — 사용자 쪽 "나에게 물어봐" 처방 ([[nick-saraev]], 2026-10-21)
+
+## 2026-12-22 — 묻기 대신 되읽기: *네 말로 다시 말해 봐* ([[tech-bridge-lauren-tan-restate-in-own-words-skills]])
+
+코딩 에이전트 쪽에서 의도를 맞추는 한 줄 스킬 — *"사용자의 목표가 뭔지, 어떤 문제를 풀려는지 네 말로 다시 말해 보라는 겁니다."*(00:35~00:39) 근거는 맡기는 시간이 길어졌다는 것이다: *"출발할 때 방향이 조금만 틀어져도 며칠 뒤에는 엉뚱한 곳에 가 있겠죠."*(01:47~01:49) 이 페이지의 패턴이 에이전트가 *물어서* 좁히는 쪽이라면, 이 스킬은 에이전트가 이해를 먼저 내놓고 사람이 틀린 곳을 잡는다. → [[restate-in-own-words]](신규) · 한국어 해설(내레이션 전달, 대담 원음 인용 0 — 발췌 자리 아홉 곳 약 3분 24초 — 영상의 37%가 무캡션. 원본 대담 `wyM8cSv85hk` · pstack 저장소 미열람).

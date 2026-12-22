@@ -5,9 +5,9 @@ category: pattern
 tags: [agent, organization, verification, culture, figma]
 related: [verifiable-goals, harness-engineering, spec-driven-development, sprint-contract, outcome-engineering, frontier-engineering, persistent-agent-teams, trusted-throughput, token-roles, company-brain]
 first-seen: tech-bridge-figma-coding-agents
-sources: [tech-bridge-figma-coding-agents, tech-bridge-frontier-engineering, tech-bridge-dhh-agent-productivity, tech-bridge-ai-native-skills, tech-bridge-grokbot-agent-teams, tech-bridge-claude-platform-agent-era, tech-bridge-trusted-throughput, tech-bridge-company-brain-security, tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-alexandr-wang-muse-launch]
+sources: [tech-bridge-figma-coding-agents, tech-bridge-frontier-engineering, tech-bridge-dhh-agent-productivity, tech-bridge-ai-native-skills, tech-bridge-grokbot-agent-teams, tech-bridge-claude-platform-agent-era, tech-bridge-trusted-throughput, tech-bridge-company-brain-security, tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-alexandr-wang-muse-launch, tech-bridge-uber-cto-ai-adoption-mandate-failed]
 created: 2026-08-29
-updated: 2026-10-16
+updated: 2026-12-22
 ---
 
 # Agent Org Adoption
@@ -136,3 +136,15 @@ Amazon 현장([[tech-bridge-frontier-engineering]], [[frontier-engineering]])은
 이 위키의 기존 도입 서술이 대체로 **조직**(팀·회사)을 단위로 삼았다면, 이 셋은 **개인**을 단위로 삼는다. 진행자가 든 값이 특히 조직 쪽 지표와 다르다 — *"시간 측면이 있고, 저에게는 **영감(inspiration)** 측면도 있었습니다"*. **하지 않았을 일이 생긴 것**이 값이다.
 
 **네 번째 답 — 첫 사용을 지켜본다 (2026-10-15 · [[tech-bridge-alexandr-wang-muse-launch]]).** 해설: *"What does someone try first after downloading the app? Wang says he watched new users interact with Muse many times."*(04:32~04:39). 그 흐름은 *"thinking of what to tell the agent, checking the results, and assigning the next task"*(04:56~05:03)다. 위 세 갈래가 제품 기능이라면 이것은 **제작 절차**다. ⚠️ 원음은 자막에 없다(무캡션 04:39→04:56).
+
+## 2026-12-22 — *AI를 쓰라* 는 지시 대신 짝: AI-first 엔지니어 + 실무 전문가 (Uber · [[tech-bridge-uber-cto-ai-adoption-mandate-failed]])
+
+[[uber|Uber]] CTO [[praveen-neppalli-naga|Praveen Neppalli Naga]]의 인터뷰(한국어 해설(내레이션 + 인터뷰 영어 원음 발췌 여덟 곳 약 3분 — 영상의 32%가 영어로 캡션에 잡힘, 무캡션 구간 없음. 원본 인터뷰 `H7RaHot-U7s` 미열람)).
+
+- 실패: *"우버에서 직원들에게 AI를 쓰라고 시켰더니 효과가 없었습니다."*(00:00~00:02) 원음: *"It doesn't work because people are confused."*(00:08~00:10)
+- 처방: *"We deployed few AI first engineers, where we're going to pair up this engineer with the functional expert"*(00:35~00:42) — 매주 도시별 자금 배정 업무가 15시간에서 30분으로. *"우버는 이렇게 서너 가지 일을 추려서 실험했습니다."*(01:09~01:11)
+- 결정의 기한: *"clearly gave guidelines of two-day decision framework where if you're stuck with a decision, second day you need to come to me directly. I'll make the decision for you."*(03:16~03:24)
+- 사람을 키우는 쪽: *"I put my best couple of engineers on this to help coach and bring them along."*(06:50~06:54) *"A Lot of engineers at the lowest level, they came to limelight in this."*(06:57~07:00) — 인도 해커톤에서 나온 비서가 *회사에서 가장 큰 AI 비서* 가 됐다.
+- 해설의 정리: *"효과를 보여준 건 매주 오래 걸리는 일 하나를 골라서 그 일을 제일 잘하는 사람과 함께 끝까지 고쳐본 경험이었습니다."*(09:08~09:14)
+
+이 페이지의 도입 문제들에 **단위는 도구가 아니라 일 하나, 방식은 짝** 이라는 경영진 쪽 처방이 붙는다.

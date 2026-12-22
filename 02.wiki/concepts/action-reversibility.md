@@ -6,9 +6,9 @@ tags: [reversibility, blast-radius, sandbox, trust, undo]
 aliases: [가역성, undo 없음, 폭발 반경, one-way door, two-way door]
 related: [agent-governance-layers, knowledge-work-agent-gap, agentic-misbehavior, trusted-throughput, deny-and-continue, black-box-agent-approach, no-silent-write, build-time-vs-runtime-tools, secure-tool-evolution, risk-proportional-human-review, product-polish-patterns, shaping-the-build, human-loop-roles-relocation]
 first-seen: tech-bridge-knowledge-work-agent-infrastructure
-sources: [tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-agent-to-agent-as-search, tech-bridge-build-time-vs-runtime-tools, tech-bridge-pocock-pr-bottleneck, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-railway-polished-internal-tools, tech-bridge-claude-duet-proactive-assistant, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-andrew-ng-ai-engineering-skills-map, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices]
+sources: [tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-agent-to-agent-as-search, tech-bridge-build-time-vs-runtime-tools, tech-bridge-pocock-pr-bottleneck, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-railway-polished-internal-tools, tech-bridge-claude-duet-proactive-assistant, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-andrew-ng-ai-engineering-skills-map, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-kent-c-dodds-closing-the-agentic-loop]
 created: 2026-09-09
-updated: 2026-11-13
+updated: 2026-12-22
 ---
 
 # 행동 가역성
@@ -120,3 +120,14 @@ Composio 편이 *코드 vs 지식 노동* 으로 가역성을 갈랐다면, 이�
 - 리디아의 *질문 하나* 원문은 무캡션이다(챕터 제목 *거절 → 규칙: 되돌릴 수 있는가?*).
 - 클라우드 세션에서도 같은 선이 남는다 — *"머신은 버리면 되지만 푸시된 커믹과 전송된 메시지는 남습니다."*(05:49~05:51)[=커밋] 머신은 가역, 외부로 나간 것은 비가역.
 - 맺음: *"되돌릴 수 없는 것만 규칙으로 막고 나머지는 환경과 검사에 맡기는 것이었죠."*(08:28~08:33) → [[human-loop-roles-relocation]]
+
+## 2026-12-22 — 두 종류의 문: PR 양식의 되돌리기 칸과 기능 플래그 (Kent C. Dodds · [[tech-bridge-kent-c-dodds-closing-the-agentic-loop]])
+
+한국어 해설(내레이션 전달, 발표 원음의 글자는 캡션에 0 — 발췌 자리 아홉 곳 약 4분 5초 — 영상의 32%가 무캡션).
+
+- *"두 번째 칸은 되돌리기 쉬운지 묻습니다. 문으로 치면 두 종류예요."*(04:21~04:22) *"들어갔다 바로 나올 수 있는 문. 그리고 한 번 들어가면 돌아올 수 없는 문."*(04:25~04:28)
+- 예: *"하지만 이름과 성 칸을 하나로 합치면 이름 안에 띄어쓰기 때문에 다시는 정확히 나눌 수 없습니다."*(04:32~04:38) *"그래서 되돌릴 수 있는 변경이면 에이전트가 알아서 뭐지 하고 한 방향 문이면 뭐지 하지 않고 그가 볼 때까지 기다립니다."*(04:38~04:45)[=머지]
+- 한 방향 문을 양방향으로: *"첫째는 기능 플래그. 기능을 스위치로 껐다 켤 수 있으면 한 방향 문도 양 방향 문이 됩니다."*(09:58~10:02) *"플래그마다 주인과 지표, 언제 걷어낼지를 정해 둡니다."*(10:02~10:05)
+- 백업은 시험해야 백업이다: *"그래서 그는 말합니다. 직접 시험해 보지 않았다면 그건 그냥 연극이라고."*(10:48~10:50) ⚠️ 사고의 경위(10:12~10:41)는 무캡션.
+
+가역성을 **에이전트가 PR마다 스스로 적는 칸** 으로 만들고 그 값으로 머지 여부를 가른다 — 사람의 개입 지점을 가역성으로 정하는 사례다.

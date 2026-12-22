@@ -6,9 +6,9 @@ tags: [security, supply-chain, dependencies, licensing, ai-assisted-development]
 aliases: [생성된 의존성, 소프트웨어 공급망, dependency validation]
 related: [shift-left-security, continuous-security-validation, secure-tool-evolution, credential-injection-outside-sandbox, behavior-validated-trust, ai-vulnerability-discovery]
 first-seen: tech-bridge-shift-left-security-ai-code
-sources: [tech-bridge-shift-left-security-ai-code, tech-bridge-vercel-rauch-agentic-workflow]
+sources: [tech-bridge-shift-left-security-ai-code, tech-bridge-vercel-rauch-agentic-workflow, tech-bridge-rob-shocks-how-hackers-get-into-your-app]
 created: 2026-09-17
-updated: 2026-10-16
+updated: 2026-12-22
 ---
 
 # 생성된 의존성 검토
@@ -73,3 +73,13 @@ updated: 2026-10-16
 - [[tech-bridge-shift-left-security-ai-code]] · [[jeff-crume]] · [[ibm]]
 - 같은 묶음: [[shift-left-security]] · [[continuous-security-validation]]
 - 관련: [[secure-tool-evolution]] · [[credential-injection-outside-sandbox]] · [[ai-vulnerability-discovery]] · [[behavior-validated-trust]]
+
+## 2026-12-22 — 에이전트가 지어낸 패키지 이름을 먼저 등록해 두는 공격, 그리고 48시간 기다리기 ([[tech-bridge-rob-shocks-how-hackers-get-into-your-app]])
+
+[[rob-shocks|Rob Shocks]]의 앱 보안 아홉 문 중 일곱째 *뒷문: 남이 만든 패키지*. 한국어 해설(내레이션 전달, 원본 영상의 소리는 캡션에 0 — 발췌 자리로 보이는 여덟 곳 약 3분 5초 — 영상의 32%가 무캡션).
+
+- *"NPM 설치 한 줄이면 남의 코드가 내 프로젝트로 들어와요. 그 패키지가 또 다른 패키지를 데려오기도 하고요."*(05:53~05:58)
+- **지어낸 이름**: *"게다가 AI 에이전트는 있지도 않은 패키지 이름을 지어내기도 합니다."*(05:59~06:03) *"해커들은 AI가 자주 틀리는 그 이름을 먼저 등록해두고 기다리죠."*(06:04~06:05) *"추천받은대로 설치하면 해커 코드가 들어옵니다."*(06:08~06:10)
+- **기다리기**: *"에이키도의 세이프체인은 새로 나온 버전을 48시간 동안 설치하지 않는 게 기본값입니다."*(06:26~06:30)[=Aikido Safe Chain으로 보인다] *"그 사이 누군가 나쁜 버전을 찾아 내릴 시간을 버는 거죠."*(06:31~06:33)
+
+이 페이지가 다뤄 온 *생성된 코드가 끌어오는 의존성* 에 **생성된 이름 자체** 가 공격면이 되는 경우가 더해진다. 소스는 이 수법에 이름을 붙이지 않는다. ⚠️ 사례(06:11~06:26)는 무캡션이고, Safe Chain의 48시간은 내레이션의 설명이다(위키 미대조).

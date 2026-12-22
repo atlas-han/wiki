@@ -4,11 +4,11 @@ type: entity
 category: product
 tags: [anthropic, agent, cli, coding-agent]
 aliases: [클로드 코드]
-sources: [anthropic-claude-code-auto-mode, anthropic-managed-agents, multica-karpathy-skills-claude-md, anthropic-dynamic-workflows, lum1104-understand-anything, charlychoi-claude-code-best-practices, tech-bridge-impeccable-design-steering, tech-bridge-graft-code-knowledge-graph, tech-bridge-vercel-eve-filesystem-agent, tech-bridge-rlhf-assistance-vs-automation, tech-bridge-lopopolo-agent-harness, tech-bridge-jensen-huang-cbs-interview, tech-bridge-sdd-full-course, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-anthropic-dreaming-memory, tech-bridge-sdd-enterprise-lessons, tech-bridge-conductor-orchestras-not-factories, tech-bridge-codex-app-server, tech-bridge-braintrust-agentic-vs-vector-search-eval, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-anthropic-30k-merges-verification, tech-bridge-mehul-mohan-herdr-app-vs-cmux, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-ai-labs-token-economizer, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-nick-saraev-karpathy-ai-habits, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-addy-osmani-which-claude-model, tech-bridge-fable-5-2-start-with-opus, tech-bridge-nadella-pragmatic-engineer-after-code-is-cheap, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-anthropic-founders-secret-making-of-anthropic, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to, tech-bridge-simon-willison-coding-solved-why-harder]
+sources: [anthropic-claude-code-auto-mode, anthropic-managed-agents, multica-karpathy-skills-claude-md, anthropic-dynamic-workflows, lum1104-understand-anything, charlychoi-claude-code-best-practices, tech-bridge-impeccable-design-steering, tech-bridge-graft-code-knowledge-graph, tech-bridge-vercel-eve-filesystem-agent, tech-bridge-rlhf-assistance-vs-automation, tech-bridge-lopopolo-agent-harness, tech-bridge-jensen-huang-cbs-interview, tech-bridge-sdd-full-course, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-anthropic-dreaming-memory, tech-bridge-sdd-enterprise-lessons, tech-bridge-conductor-orchestras-not-factories, tech-bridge-codex-app-server, tech-bridge-braintrust-agentic-vs-vector-search-eval, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-anthropic-30k-merges-verification, tech-bridge-mehul-mohan-herdr-app-vs-cmux, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-ai-labs-token-economizer, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-nick-saraev-karpathy-ai-habits, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-addy-osmani-which-claude-model, tech-bridge-fable-5-2-start-with-opus, tech-bridge-nadella-pragmatic-engineer-after-code-is-cheap, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-anthropic-founders-secret-making-of-anthropic, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-mitchell-hashimoto-ghostty-creator-new-terminal-rex, tech-bridge-lydia-hallie-best-practices-blog-login-example, tech-bridge-anthropic-path-to-ai-native-sdlc-where-to-start, tech-bridge-addy-osmani-testing-for-coding-agents, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents]
 links:
   - "https://code.claude.com/docs"
 created: 2026-05-25
-updated: 2026-12-01
+updated: 2026-12-22
 ---
 
 # Claude Code
@@ -348,3 +348,64 @@ Claude Code 팀에 1년 넘게 있다가 10월 말 떠난 [[thariq-shihipar|Thar
 - 내레이션의 정리: *"AI가 코드를 쓰는 시대에도 무엇이 가능한지 아는 건 여전히 사람의 실력이라는 겁니다."*(06:18~06:21)
 
 코드베이스 작업이 아니라 **한 번 쓰고 버릴 측정 시스템** 을 만들게 한 사례다. 요점은 도구가 아니라 시킨 사람 쪽에 있다 — 브라우저의 WebSockets와 Web Audio로 된다는 것을 알았기에 시킬 수 있었다. ⚠️ 설명란은 본인 글 *Locating the source of a mysterious beep with Claude* 를 링크한다. 위키는 열지 않았고, 걸린 시간 · 측위 방식은 캡션에 없다.
+
+## 2026-12-22 — 잠들기 전 맡기고 아침에 폰으로 읽는다 (Mitchell Hashimoto, [[tech-bridge-mitchell-hashimoto-ghostty-creator-new-terminal-rex]])
+
+한국어 해설(내레이션 전달, 인터뷰 원음의 글자는 캡션에 0 — 발췌 자리 열 곳 약 4분 45초 — 영상의 47%가 무캡션).
+
+- *"어제 밤 클로드 코드에 맡긴 문제도 열어 보여 줍니다. 출시할 것도 정식 제안서도 아닙니다."*(03:30~03:34) *"데이터가 많은 문제라 다이어그램까지 그려 달라고 해 두고 아침에 폰으로 읽습니다."*(03:35~03:39)
+- 출발점의 시간 기준으로도 나온다: *"고스티를 시작한 건 클라우드 코드가 나오기 2년 전입니다."*(01:18~01:20)[=Claude Code]
+- 같은 편의 새 터미널 [[rex-terminal|Rex]]는 폰에서 새 탭을 열어 맥의 탭에서 *클라우드* 를 띄우는 장면을 보여 준다 — ⚠️ Claude(Code)인지 cloud인지 판독하지 못했다.
+
+## 2026-12-22 — 로그인 예제로 본 운영 세부: 저장된 허용 규칙 · 샌드박스 밖 파일 도구 · 클라우드 작업과 설정 파일 ([[tech-bridge-lydia-hallie-best-practices-blog-login-example]])
+
+[[lydia-hallie|Lydia Hallie]]의 글 *Rethinking Claude Code best practices* 의 한국어 해설(내레이션 전달, 원문 미열람). 11-12의 발표 해설에 없던 운영 세부가 넷 나온다.
+
+- **저장된 허용 규칙은 auto mode 분류기를 건너뛴다**: *"혹시 예전에 허용하고 다시 묻지 말라는 버튼을 누른 적 있으신가요? 그때 저장한 규칙이 남아 있을 수 있어요."*(03:44~03:51) *"예를 들어 깃 푸시 뒤에 뭐가 붙든 허용해 뒀다면 강제로 덮어 쓰는 옵션까지 통과합니다."*(03:53~03:57)[=git push]
+- **Claude의 파일 도구는 샌드박스 밖**: *"게다가 클로드가 직접 쓰는 파일 도구는 이 울타리 밖에서 돌아갑니다."*(05:07~05:11)
+- **클라우드 작업은 저장소의 Claude 설정 파일을 읽지 않는다**: *"이 기능으로 띄운 클라우드 작업은 저장소 안에 둔 클로드 설정 파일을 읽지 않는다고 리디아가 집습니다."*(08:38~08:44)[=짚습니다] *"프로젝트 지침은 전달되지만 거기에 테스트를 꼭 돌리라고 써둬도 결국 말로만 부탁입니다."*(08:45~08:49)
+- **지침 점검 도구**: *"뭘 지울지 애매하면 닥터 프롬프트 오딧을 실행해 봅니다. 지금 쓰는 모델을 기준으로 지침 파일과 스키마를 훑어줍니다."*(02:37~02:46) ⚠️ 이름은 판독 미정(더빙 *Doctor Prompt Audit*).
+- 과잉 순응: *"클로드가 말을 너무 잘 들어서 생기는 문제죠."*(02:19~02:21) — 지침 파일의 *반드시* 가 원래 쓰지 않을 곳에까지 도우미 함수를 끌어온다.
+
+## 2026-12-22 — Claude Code 팀의 목표: 대부분의 PR을 작성자 혼자 합친다, 단 되돌림 · 장애 없이 ([[tech-bridge-anthropic-path-to-ai-native-sdlc-where-to-start]])
+
+Anthropic의 AI-native SDLC 도입 가이드 해설. 한국어 해설(Anthropic 글을 옮긴 내레이션 — 원음 발췌 없음, 무캡션 구간 없음).
+
+- *"실제로 클로드 코드 팀은 대부분의 PR을 작성자 혼자서 합칠 수 있게 하자는 목표를 세웠습니다."*(03:31~03:36) *"되돌리는 일도, 장애도 내면 안 된다는 겁니다."*(03:38~03:40)
+- 결과: *"합친 PR 수는 두 배를 넘겼고 그중에서 다시 되돌려야 했던 비율은 40% 넘게 줄었다고 합니다."*(03:45~03:52) ⚠️ 기간 *6월부터 9월까지* — 연도는 캡션에 없다.
+- 도입 조건으로서: *"적어도 한 팀은 매주 실제 업무에 클로드 코드를 쓰고 있습니다."*(01:26~01:31) *"이제 클로드가 고친 코드로 프로그램을 만들고 테스트까지 돌릴 수 있게 합니다. 명령 한 번이면 되도록 해 두는 겁니다."*(02:05~02:12)
+
+속도(합친 PR 수)와 품질(되돌림 비율)을 함께 보는 목표의 실례로 나온다. → [[target-plus-floors]] · [[longest-wait-first]]
+
+## 2026-12-20 — 팀 코드의 약 90%, 그리고 처음 맡길 일의 순서 ([[tech-bridge-addy-osmani-testing-for-coding-agents]])
+
+[[addy-osmani|Addy Osmani]]의 X 글 *Testing for coding agents* 의 한국어 해설(내레이션 전달, 글 미열람).
+
+- *"클로드 코드 팀에선 코드의 약 90%를 AI가 씁니다."*(00:00~00:02)
+- 첫 요청: *"우선 프로젝트 코드를 읽고 사용자가 여기서 하는 중요한 일들을 뽑아달라고 합니다. 이 목록은 직접 읽어보세요."*(07:09~07:16) → 브라우저 테스트 도구(Playwright)와 결제 테스트 하나 → *"실패하면 뭘 고치기 전에 테스트가 틀렸는지 앱이 틀렸는지부터 물어보세요."*(07:49~07:54)
+- 지침 파일 + 훅: *"작업을 마칠 때 검사를 돌리고 허락 없이 테스트를 고치려 하면 막도록 설정하는 거죠."*(08:17~08:21) ⚠️ *"다만 이 훅은 일부 편집 도구에만 적용됩니다."*(08:21~08:23) → [[hook-enforced-workflow]]
+- *"오스만이는 이렇게 스스로 검사하고 고칠 수 있어야 클로드를 수십 개씩 동시에 돌릴 수 있다고 설명합니다."*(08:41~08:44) → [[agent-runnable-tests]]
+
+*약 90%* 는 팀 내부 사람의 글을 내레이션이 옮긴 수치이고 측정 방법은 캡션에 없다.
+
+## 2026-12-22 — Addy Osmani의 작업 방식: 한 문단 · verify 스킬 · /goal · 조정자 · CLAUDE.md ([[tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]])
+
+[[addy-osmani|Addy Osmani]]의 X 글 해설. 한국어 해설(내레이션 전달 — 원본이 X 글이라 원음 발췌는 없다. 무캡션은 예고편 장면 한 곳뿐).
+
+- 한 문단으로 크게 맡기기: *"이 게임도 쉰 번 주고받는 대신 이런 문단 하나로 시작하면 된다고 합니다."*(00:34~00:37)
+- verify 스킬: *"앱을 켜서 확인하는 순서는 베리파이라는 스킬로 적어둡니다. 그러면 클로드가 코드를 커밋하기 전에 알아서 꺼냅니다."*(02:45~02:51)[=verify]
+- `/goal`: *"질 수 있게 되면 목표를 걸 수 있습니다. 골이라는 명령입니다."*(03:14~03:18) *"클로드가 한 차례 일을 마칠 때마다 두 번째 모델이 검사하고 목표에 못 미치면 돌려보냅니다."*(03:28~03:33) *"검사하는 모델은 대화 내용만 볼 수 있습니다. 그래서 증거를 대화에 찍어두게 해야 합니다."*(03:33~03:37)
+- 조정자: *"조정자를 맡은 클로드 하나에게만 말합니다."*(06:19~06:22) *"내 컴퓨터에서 여럿을 돌릴 때는 받은 편지함처럼 봅니다. 나를 기다리는 것부터 열어보면 됩니다."*(06:50~06:54)
+- CLAUDE.md: *"대화가 길어지면 클로드는 앞부분을 요약하고 이어갑니다. 이때 가장 쉽게 사라지는 게 이유입니다."*(07:29~07:33) *"요약한 뒤에도 다시 읽는 파일이니까요."*(07:46~07:47)
+
+⚠️ `/goal` 의 동작(두 번째 모델 · 대화 내용만 봄)은 내레이션의 설명이다 — 설명란의 Claude Code 문서는 위키 미열람.
+
+## 2026-12-21 — 1년째 100%, 리뷰와 머지 결정도 자동, 코드는 약 10배 · 장애는 감소 ([[tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 무캡션 없음 — 영어 인용은 en-orig의 원음 자리, ko-orig도 같은 영어를 잡았다. 화자 표시는 없어 문맥으로 정했다).
+
+- *"It's actually been 100%for better or worse."*(00:53~00:56) — Claude Code의 코드를 Claude가 쓰는 비율.
+- 자동화된 칸: 리뷰(*"This is now fully automated."*(02:31)) · 머지 결정 · 아직 아닌 칸은 유지보수.
+- 중얼거림에서 사내 빌드까지: *"It uh put up the code. Another quad reviewed the code. Uh, another quad scanned for security. Another quad scanned for privacy stuff."*(03:48~03:54)[=Another Claude] *"It passed all these checks, and uh, another quad approved it; and then it landed, and then it went into the employee build"*(03:54~04:00)
+- 결과: *"It was up like 10x since the beginning of the year or something. I forget the exact number. But over that same time, the incidents are way down."*(00:08~00:14) → [[beats-human-default-switch]]
+- ⚠️ 데스크톱 앱에서 사내 시험 중인 기능이라는 것 외에 기능의 이름은 캡션에 없다.

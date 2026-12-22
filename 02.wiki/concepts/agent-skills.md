@@ -3,11 +3,11 @@ title: Agent Skills
 type: concept
 category: pattern
 tags: [skills, harness, governance, mcp, workflow]
-related: [harness-engineering, spec-driven-development, frontier-engineering, agent-org-adoption, model-context-protocol, self-harness, prompt-injection, generator-evaluator-pattern, claude-code, agent-knowledge-sourcing, retrieval-augmented-generation, agent-memory, adjective-verb-steering, impeccable, no-one-shot-design, google-skills, harness-as-platform, mcp-skill-distribution, run-trace-skill-distillation, product-polish-patterns, three-level-agent-review, connector-skill-plugin-layers]
+related: [harness-engineering, spec-driven-development, frontier-engineering, agent-org-adoption, model-context-protocol, self-harness, prompt-injection, generator-evaluator-pattern, claude-code, agent-knowledge-sourcing, retrieval-augmented-generation, agent-memory, adjective-verb-steering, impeccable, no-one-shot-design, google-skills, harness-as-platform, mcp-skill-distribution, run-trace-skill-distillation, product-polish-patterns, three-level-agent-review, connector-skill-plugin-layers, bare-model-baseline]
 first-seen: tech-bridge-ai-native-skills
-sources: [tech-bridge-ai-native-skills, tech-bridge-flutter-ai-workflow, tech-bridge-six-agent-skills, tech-bridge-agent-knowledge-four-ways, tech-bridge-cursor-legacy-refactoring, tech-bridge-company-brain-security, tech-bridge-agent-to-agent-as-search, tech-bridge-impeccable-design-steering, tech-bridge-lauren-tan-trusting-agents, tech-bridge-graft-code-knowledge-graph, tech-bridge-vercel-eve-filesystem-agent, tech-bridge-bm25-agentic-search, tech-bridge-lopopolo-agent-harness, tech-bridge-sdd-full-course, tech-bridge-skill-engineering-dark-arts, tech-bridge-anthropic-dreaming-memory, tech-bridge-sdd-enterprise-lessons, tech-bridge-pocock-pr-bottleneck, tech-bridge-uber-debug-assist, tech-bridge-composio-dashboard-is-dead, tech-bridge-tessl-harness-engineering-factory, tech-bridge-runlayer-self-improving-skills-mcp, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-railway-polished-internal-tools, tech-bridge-three-level-agent-review, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-matt-pocock-home-repo-pattern, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]
+sources: [tech-bridge-ai-native-skills, tech-bridge-flutter-ai-workflow, tech-bridge-six-agent-skills, tech-bridge-agent-knowledge-four-ways, tech-bridge-cursor-legacy-refactoring, tech-bridge-company-brain-security, tech-bridge-agent-to-agent-as-search, tech-bridge-impeccable-design-steering, tech-bridge-lauren-tan-trusting-agents, tech-bridge-graft-code-knowledge-graph, tech-bridge-vercel-eve-filesystem-agent, tech-bridge-bm25-agentic-search, tech-bridge-lopopolo-agent-harness, tech-bridge-sdd-full-course, tech-bridge-skill-engineering-dark-arts, tech-bridge-anthropic-dreaming-memory, tech-bridge-sdd-enterprise-lessons, tech-bridge-pocock-pr-bottleneck, tech-bridge-uber-debug-assist, tech-bridge-composio-dashboard-is-dead, tech-bridge-tessl-harness-engineering-factory, tech-bridge-runlayer-self-improving-skills-mcp, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-railway-polished-internal-tools, tech-bridge-three-level-agent-review, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-matt-pocock-home-repo-pattern, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to, tech-bridge-lauren-tan-restate-in-own-words-skills, tech-bridge-lauren-tan-dont-build-factory-yet, tech-bridge-owain-lewis-deleted-all-claude-code-skills]
 created: 2026-08-31
-updated: 2026-12-01
+updated: 2026-12-22
 ---
 
 # Agent Skills
@@ -405,3 +405,38 @@ Flutter 팀 진행자: 공식 스킬의 *"유지 관리해야 할 양이 거의 
 위 09-02 절의 실무자 정의 · 11-05 절의 입문자 정의에 이어 **비용 논거** 가 붙은 정의다 — 모델이 방법을 스스로 찾을 수 있다는 것을 인정하고, 그 탐색에 드는 토큰과 회사가 원하는 길(해피 패스)을 이유로 든다. 10-10 절의 *skills is just a band-aid* 와는 반대 방향의 비용 계산이다(그쪽은 스킬이 맥락을 먹는다고 했고, 이쪽은 스킬이 탐색을 줄인다고 한다). ⚠️ 측정은 없다.
 
 배포 쪽 변화(서버가 스킬을 싣고 온다 · `서버 이름:스킬 이름` 표기 · 버전 허용 물음)는 [[mcp-skill-distribution]]에, 커넥터 · 스킬 · 플러그인의 구분은 [[connector-skill-plugin-layers]]에 적었다.
+
+## 2026-12-22 — 스킬이 컨텍스트를 먹는다: 책상 메모 100장 · 부를 때만 · 저장해 둔 프롬프트 ([[tech-bridge-lauren-tan-restate-in-own-words-skills]])
+
+Lauren Tan · Matt Palmer의 Latent Space 대담 한국어 해설(내레이션 전달, 대담 원음 인용 0 — 발췌 자리 아홉 곳 약 3분 24초 — 영상의 37%가 무캡션. 원본 대담 `wyM8cSv85hk` · pstack 저장소 미열람).
+
+- 비용: *"스킬은 이름과 설명이 늘 에이전트의 작업 기억 컨텍스트에 미리 올라가 있습니다. 책상에 붙여둔 메모 같은 거예요."*(03:15~03:21) *"정작 일할 자리가 없어집니다."*(03:24) *"다른 스킬이 있다는 것만으로 내 스킬이 영향을 받을 수 있다는 거죠."*(03:50~03:51)
+- 상한: *"진행자는 100개가 현실적인 최대치라고 봤고 로린도 동의했습니다."*(03:45~03:47)
+- 해법: *"에이전트가 알아서 꺼내 쓰지 말고 내가 부를 때만 쓰라는 뜻입니다."*(03:59~04:02) *"이러면 설명이 기본 컨텍스트에 올라가지 않습니다."*(04:02~04:04) — [[pstack]] 59개 중 58개에 붙어 있다고 한다. ⚠️ 설정 키 이름은 캡션에 없다.
+- 정의와 변화: *"로렌은 스킬을 저장해 둔 프롬프트라고 부릅니다."*(04:20~04:22) *"모델이 좋아지면서 그 부분이 줄고 있다는 겁니다."*(04:29~04:31)
+- 쓰는 법: 버그 목록은 과적합(*"기출문제 답만 외우는 것과 같죠."*(04:42)), 대신 *"사고 하나에서 출발하되 그 사고만이 아니라 한 단계 위의 교훈을 적어 두는 겁니다."*(05:38~05:43)
+
+위 절들이 스킬을 *자동으로 골라 쓰는 것* 을 장점으로 다뤄 온 것과 반대 방향의 실무 선택이다 — 자동 선택을 끄고 사람이 부른다. 근거는 컨텍스트 예산과 스킬끼리의 간섭이다. 도구 정의에 대한 같은 걱정은 [[deferred-tool-context]]에 있다.
+
+## 2026-12-22 — 스킬 설명은 매 대화에 실린다: 시작부터 컨텍스트 10% ([[tech-bridge-lauren-tan-dont-build-factory-yet]])
+
+[[lauren-tan|Lauren Tan]] × [[matt-palmer|Matt Palmer]] 대담 해설. 한국어 해설 — 대담 영어 원음 발췌가 ko-orig에 잡혀 있다(무캡션 구간 없음, 발췌 화자 배정은 위키의 추정).
+
+- *"스킬은 설명이 전부 하나로 이어붙어서 대화를 시작할 때마다 에이전트에게 먼저 읽힙니다."*(04:44~04:49)
+- 〔Lauren Tan〕 *"you start your conversation and you're like, Why am I already at like 10% context window used? That's why"*(05:06~05:10) *"not just for you, but everyone working in your codebase is just wasting tokens."*(05:23~05:26)
+- 효과 확인의 값: *"게다가 그 글이 정말 효과가 있는지 알려면 평가를 돌려야 합니다. 다른 AI에게 채정을 시키는 식이죠."*(05:28~05:32)[=채점] *"그런데 새 모델이 나올 때마다 다시 돌려야 합니다."*(05:35~05:36) → [[skill-evals]]
+
+스킬을 *쌓을수록 좋은 자산* 이 아니라 **매 대화 · 팀 전체가 내는 고정비** 로 본다. ⚠️ 10%는 화자의 예시이고 측정이 아니다.
+
+## 2026-12-22 — 스킬을 전부 지운 사람: 98개 중 92개는 차이 없음 · 56%는 열지도 않았다 ([[tech-bridge-owain-lewis-deleted-all-claude-code-skills]])
+
+한국어 해설(내레이션 + 원음 발췌 네 곳 약 55초가 두 트랙에 영어로 잡힘, 무캡션 구간 없음).
+
+- 원음: *"I moved on to gravity recently and I decided just to remove all of my skills completely and start from fresh."*(00:03~00:07)[=Antigravity] → [[owain-lewis]](신규) · [[bare-model-baseline]](신규)
+- 이미 아는 일: *"그런데 워크 트리가 뭔지부터 어떻게 만드는지까지 가르치는 스킬을 따로 붙이면 어떨까요?"*(02:02~02:09)
+- SWE-Skills-Bench: *"실험에 쓴 스킬 아흔여덟 개 가운데 아흔두 개에선 통계적으로 의미 있는 차이를 찾지 못했습니다."*(02:51~02:55) 해석: *"설명서를 끝까지 읽고도 일이 잘 안 풀린 걸까요? 아니면 설명서가 있는 줄도 모르고 그냥 일을 끝낸 걸까요?"*(03:02~03:08)
+- 발견 실패: *"그런데 스킬을 써 보라고 따로 일러주지 않았을 때 평가 사례의 56%에서 AI는 그 스킬을 한 번도 열지 않았어요."*(03:23~03:31) 해법은 첫 안내서의 짧은 목차: *"버셀의 이 테스트에선 목차를 미리 보여 준 쪽이 더 잘 풀었습니다."*(03:48~03:51)
+- 고르는 부담: *"그러면 일을 하나 끝낼 때마다 다음에 무슨 스킬을 꺼낼지도 결정해야 하죠."*(04:14~04:18)
+- 남길 기준: *"그리고 같은 일을 시켜봤을 때 내 마음에 드는 결과를 꾸준히 내주는 스킬이라면 그건 남길 이유가 있습니다."*(08:57~09:05)
+
+점진적 공개가 기대는 **발견** 단계가 실패하는 경우(Vercel 56%)와, 반복 절차를 스킬 대신 스크립트로 옮기는 흐름이 함께 나온다. ⚠️ 두 실험의 수치는 내레이션 전달이고 원문(arXiv 2603.15401 · Vercel 글)은 미열람.

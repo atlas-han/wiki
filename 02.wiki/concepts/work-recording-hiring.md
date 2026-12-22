@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [hiring, work-sample, screen-recording, ranking-agent, paid-trial, agent-era-skills]
 aliases: [작업 녹화 채용, 영상 채용, work sample hiring, screen recording hiring]
-related: [agent-change-evidence, agent-manager-analogy, ai-jobs-impact, ai-engineering-skills-map]
+related: [agent-change-evidence, agent-manager-analogy, ai-jobs-impact, ai-engineering-skills-map, curiosity-maxing, one-layer-below]
 first-seen: tech-bridge-ryan-carson-managing-20-agents
-sources: [tech-bridge-ryan-carson-managing-20-agents, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code]
+sources: [tech-bridge-ryan-carson-managing-20-agents, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-vb-junior-hired-irrefutable-proof, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews]
 created: 2026-11-17
-updated: 2026-11-28
+updated: 2026-12-22
 ---
 
 # 작업 녹화 채용 (Work-Recording Hiring)
@@ -52,3 +52,22 @@ updated: 2026-11-28
 - 레벨 기준도 흔들린다고 한다: *"예전에 2년 걸린 프로젝트를 이끌었다면 그 자체로 복잡한 일을 했다는 증거였습니다. 그런데 2년 짜리로 보이던 이번 이전은 다섯에서 여섯 달에 끝났습니다."*(09:15~09:25)
 
 공통점은 *손으로 코드를 치는 능력* 을 보던 자리가 *에이전트와 일한 결과를 보는* 자리로 바뀐다는 것. ⚠️ **없앤 이유(08:42~09:02)는 무캡션** 이라 두 회사의 근거를 견줄 수 없다. 에이전트 면접은 *시험하고 있습니다* — 확정된 절차가 아니다.
+
+## 2026-12-22 — 지원자 쪽의 답: 만든 것의 더미 (OpenAI VB) ([[tech-bridge-vb-junior-hired-irrefutable-proof]])
+
+이 페이지가 *회사가 일하는 화면을 본다* 쪽이라면, [[vaibhav-srivastav|VB]](OpenAI 개발자 경험 팀)는 같은 질문에 **지원자 쪽** 에서 답한다 — 연차 대신 반박할 수 없는 증거, 그 증거는 n = 1 제품의 포트폴리오다.
+
+- 원음: *"Like if you can show with like an irrefutable sort of like proof that you have the skill set to get any task thrown at you today"*(01:17~01:24) *"It's just stuff that is built for n equals one"*(01:50~01:52)
+- 내레이션: *"이게 오늘의 그 하나입니다. 몇 년 일했느냐가 아니라 무엇이든 해낼 수 있다는 반박할 수 없는 증거."*(01:33~01:38)
+
+→ [[curiosity-maxing]]. ⚠️ 이 짝짓기는 위키의 읽기다. 이 편은 채용 절차(면접 · 과제)를 말하지 않는다.
+
+## 2026-12-22 — Anthropic: 코딩 면접을 없애고 Claude와 고치고 만들고 설명하게 한다 ([[tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews]])
+
+한국어 해설(내레이션 + 영어 원음 발췌 열두 곳이 두 트랙 모두에 영어로 잡힘, 무캡션 구간 없음 — 발췌의 화자는 캡션에 표시되지 않아 내레이션이 이름을 댄 곳만 그 사람으로 적었다). [[katelyn-lesse|Katelyn Lesse]] · [[boris-cherny|Boris Cherny]]의 Lex Fridman #507.
+
+- *"앤스로픽은 이제 개발자를 뽑을 때 코딩 면접을 보지 않습니다."*(00:00~00:02)[=Anthropic] 원음(화자 미표시): *"We have phased out coding interviews."*(00:11)
+- 원음(Katelyn Lesse): *"Some system and you work with Claude to like fix issues in it, or maybe you're starting from scratch and you're using Claude to build something interesting and ambitious, and you're able to explain why it works the way it works and what it's able to do."*(00:53~01:03)
+- 해설: *"결과물만 내는 게 아니라 이해했는지까지 보는 거죠."*(01:18~01:19)
+- 누구를 뽑나(화자 미표시): *"But we hire the versions of those people who are like, I'm going to be AGI piled and I'm going to work in the way that we work today."*(03:10~03:20)[=AGI-pilled] — 반대로 *"그래서 5년 전 방식 그대로 ID를 열고 직접 코드부터 짜겠다는 사람은 뽑지 않는다고 합니다."*(02:46~02:51)[=IDE]
+- 이 페이지의 *작업 녹화* 와 같은 방향(일하는 모습을 본다)이지만, 여기서는 **설명** 이 시험의 끝에 붙는다. ⚠️ 본인 표현으로 *몇 가지 면접을 실험 중* 이다.

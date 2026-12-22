@@ -4,11 +4,11 @@ type: concept
 category: theory
 tags: [ai-slop, design, quality, homogenization, generation, taste]
 aliases: [slop, 슬롭, AI slop]
-related: [taste-vs-judgment, slop-probes, intentional-out-of-distribution, structured-brand-context, no-one-shot-design, signal-layer, generator-evaluator-pattern, cognitive-offloading, adjective-verb-steering, agent-state-machine, human-provenance-value, slopcodebench, compressed-review-surface, high-agency, no-ai-slop-manifesto, generator-discriminator-gap]
+related: [taste-vs-judgment, slop-probes, intentional-out-of-distribution, structured-brand-context, no-one-shot-design, signal-layer, generator-evaluator-pattern, cognitive-offloading, adjective-verb-steering, agent-state-machine, human-provenance-value, slopcodebench, compressed-review-surface, high-agency, no-ai-slop-manifesto, generator-discriminator-gap, plausible-review-findings, delusional-prompts]
 first-seen: tech-bridge-taste-labs-measuring-slop
-sources: [tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-lauren-tan-trusting-agents, tech-bridge-ambitious-software-agent-era, tech-bridge-one-designer-plus-ai, tech-bridge-brockman-agi-era-defender-window, tech-bridge-skill-engineering-dark-arts, tech-bridge-conductor-orchestras-not-factories, tech-bridge-death-of-code-review, tech-bridge-goodbye-slop-state-machines, tech-bridge-hassabis-fry-creativity-future, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-g2i-generation-cheap-evaluation-expensive, tech-bridge-peter-steinberger-2027-developer, tech-bridge-theo-coding-is-gardening, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]
+sources: [tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-lauren-tan-trusting-agents, tech-bridge-ambitious-software-agent-era, tech-bridge-one-designer-plus-ai, tech-bridge-brockman-agi-era-defender-window, tech-bridge-skill-engineering-dark-arts, tech-bridge-conductor-orchestras-not-factories, tech-bridge-death-of-code-review, tech-bridge-goodbye-slop-state-machines, tech-bridge-hassabis-fry-creativity-future, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-g2i-generation-cheap-evaluation-expensive, tech-bridge-peter-steinberger-2027-developer, tech-bridge-theo-coding-is-gardening, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-kent-c-dodds-closing-the-agentic-loop, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app]
 created: 2026-09-12
-updated: 2026-12-01
+updated: 2026-12-22
 ---
 
 # AI 슬롭
@@ -269,3 +269,38 @@ Paul의 정의는 Thais의 *낮은 의도* 를 한 문장으로 압축한다.
 - 교훈(내레이션이 옮긴 여섯 줄 가운데): *"테스트는 나쁜 설계를 잡지 못한다. 고쳐쓰기보다 다시 써라."*(10:48~10:52)
 
 **숫자가 좋고 테스트가 초록인 슬롭** 의 사례다 — 시작 2.2배 · 메모리 3.4배가 나온 컴파일러를 화자가 보고 버렸다. 처방은 고치기가 아니라 **다시 쓰기** 였고(46일에 다섯 번), 더한 줄 1,474만에 지운 줄 1,016만이 그 흔적이다. 슬롭이라는 판정은 사람이 내렸다 → [[model-proof-tests]].
+
+## 2026-12-22 — 안 읽은 코드는 슬롭인가: 공을 들이지 않아 바른 것과 달라진 것 (Kent C. Dodds · [[tech-bridge-kent-c-dodds-closing-the-agentic-loop]])
+
+한국어 해설(내레이션 전달, 발표 원음의 글자는 캡션에 0 — 발췌 자리 아홉 곳 약 4분 5초 — 영상의 32%가 무캡션).
+
+- *"아무도 안 읽은 코드면 그게 바로 슬롭 아닐까요?"*(06:17~06:19)
+- 정의: *"그가 말하는 슬롭은 공을 들이지 않아서 결과가 원래 바른 것과 달라진 것입니다."*(06:19~06:24) ⚠️ 화자가 푸는 자리(06:27~07:00)는 무캡션.
+- *"그러니까 슬롭을 막는 건 코드를 읽는 사람의 눈이 아닙니다. 의도를 분명히 전하고 에이전트가 스스로 확인할 수 있게 해 두는 것."*(07:00~07:07)
+
+슬롭을 *사람이 읽지 않음* 이 아니라 **의도와 결과의 어긋남** 으로 정의한다 — 읽지 않아도 의도 전달과 자기 검증이 있으면 슬롭이 아니라는 입장이다.
+
+## 2026-12-22 — 보고하는 쪽의 슬롭: SQLite에 쏟아진 *AI 버그* 리포트 ([[tech-bridge-theo-dont-use-gpt-6-2-for-code-review]])
+
+[[theo|Theo]]의 영상 해설이 한 챕터를 SQLite에 쓴다. 한국어 해설(내레이션 + Theo의 영어 원음 발췌 일곱 곳, 무캡션 구간 없음. 원본 영상 `z2m8RI1upl4` 미열람).
+
+- *"두 달 동안 들어온 버그 리포트가 600건이 넘습니다. 대부분은 사람 프로그래머라면 떠올릴 수 없는 이상한 것들, 이른바 AI 버그였어요."*(06:27~06:32) *"SQLite를 쓰는 데는 아무 영향이 없는 것들이죠."*(06:35~06:37)
+- 예: *"마이너스 0과 플러스 0을 구분하지 못한다. 생성열을 4,000개쯤 줄줄이 엮으면 멈춘다. 서기 9,999년 12월에는 월말 날짜 계산이 비어서 나온다."*(06:38~06:47)
+- 대응: *"AI가 만든 버그 리포트가 쏟아져서 따라잡으려면 에이전트의 도움을 받아야 했거든요."*(06:21~06:25)
+
+슬롭이 *만든 코드* 가 아니라 **보고 · 지적** 의 형태로 남의 시간을 먹는 판본이다 — 같은 편의 리뷰 루프 폭주([[plausible-review-findings]])와 해설이 잇는다. ⚠️ SQLite 뉴스 페이지는 위키가 열지 않았다.
+
+## 2026-12-22 — 슬롭을 일부러 만들고 버린다: 36,000줄은 *가능하다는 증거* ([[tech-bridge-theo-prompts-should-feel-delusional]])
+
+[[theo|Theo]]의 원음(한국어 해설(내레이션 + Theo의 영어 원음 발췌 아홉 곳 약 3분 21초 — 영상의 39%가 영어로 캡션에 잡힘, 무캡션 구간 없음. 원본 영상 `DkNUoPbqdQ4` · PR 원문 미열람)): *"Because the PR was exploratory. It was to see what could be done."*(05:11~05:15) *"simply proving to your agents that it is possible to get the wins you're looking for helps steer them. towards the place that you want to end up long term."*(06:05~06:13) *"It's only useless if you don't have the right systems to get value out of it."*(06:18~06:21) 해설의 비유: *"AI가 만든 커다란 결과물은 흑더미입니다. 버리는 게 아니라 금이 어디 있는지 알려 주는 증거로 쓰는 겁니다."*(05:52~05:58)[=흙더미]
+
+이 페이지의 다른 절들이 슬롭을 막거나 걸러내는 쪽이라면, 이것은 **머지하지 않을 슬롭을 탐색 비용으로 치르는** 쪽이다 — 36,000줄 PR에서 다른 에이전트가 300줄을 다시 뽑았다. → [[delusional-prompts]]
+
+## 2026-12-16 — 흔해져서 슬롭이 된다, 처방은 의견 있는 기본값 (Fabian Hedin · [[tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app]])
+
+한국어 해설(내레이션 + 인터뷰 영어 원음 발췌 열 곳, 무캡션 없음 — 영어 인용은 en-orig의 원음 자리, ko-orig도 같은 영어를 잡았다).
+
+- *"It it, it wasn't slop when it started. But then, when you have so many people doing the same thing, you start recognizing."*(05:41~05:45) *"you start recognizing that there was no kind of effort put into it and therefore it's slop."*(05:45~05:49)
+- 처방: *"Um we've put a lot of Effort into the generation of Lovable to to be more opinionated."*(05:50~05:54) 디자인 팀이 첫 시안들을 큰 eval 셋으로 돌려 *사용자가 의견이 없을 때의 방향* 을 정했다.
+- 해설의 그림: *"커다란 제목 아래 둥근 버튼이 있고 배경에는 [음악] 보라색이 은은하게 번집니다. 분명 처음 온 가게인데 왠지 낯이 익죠."*(05:24~05:29)
+- 이 페이지의 다른 정의들이 생성과 판단의 비율을 본다면, 이 정의는 **흔해짐** 이 슬롭을 만든다고 본다 — 같은 결과물도 처음엔 슬롭이 아니었다. ⚠️ 이 대비는 위키의 읽기다.

@@ -3,9 +3,9 @@ title: GrokBot
 type: entity
 category: product
 tags: [persistent-agents, messaging-ui, agent-teams, cursor]
-sources: [tech-bridge-grokbot-agent-teams, tech-bridge-cursor-legacy-refactoring, tech-bridge-lauren-tan-trusting-agents, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-lee-robinson-always-on-agents, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama]
+sources: [tech-bridge-grokbot-agent-teams, tech-bridge-cursor-legacy-refactoring, tech-bridge-lauren-tan-trusting-agents, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-lee-robinson-always-on-agents, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama, tech-bridge-lauren-tan-restate-in-own-words-skills, tech-bridge-elon-musk-tim-pool-from-doing-to-directing, tech-bridge-lauren-tan-dont-build-factory-yet]
 created: 2026-09-01
-updated: 2026-11-25
+updated: 2026-12-22
 ---
 
 # GrokBot
@@ -181,3 +181,27 @@ Y Combinator Lightcone에 나온 팀(Lauren Tan · [[roman-ugarte|Roman Ugarte]]
 - **승인과 금고**: 내장 연동은 *"보내기 전에 늘 승인을 받는다고 답했습니다."*(09:22~09:23) *"비밀번호는 봇이 보지 못하는 금고에 넣습니다."*(09:25~09:27) ⚠️ 위 11-03 절의 사용자 불편(자격증명을 봇이 쥔다 · vault가 보이지 않는다)에 대한 답은 아니다 — 이 편은 그 불만을 다루지 않는다.
 - **사용자 사례**(자기 보고): 고교 풋볼 스카우트가 X에서 선수를 찾아 *"3일만에 3,000명 넘게 구글 시트에 모았습니다."*(09:04~09:05) · 명함 사진 → 스프레드시트 · 장학금 찾는 루틴 · 병원 청구서 대조 · 트럭 정비 봇 · 샌프란시스코의 카페 주인.
 - **소속 표기**: 설명란은 *xAI의 그록봇* 이라고 쓰고 공식 문서는 docs.x.ai다. 위 11-19 절과 같다 — 조직 구조는 추정하지 않는다.
+
+## 2026-12-22 — 플래그 뒤에 숨기고 동료가 먼저 쓴다 ([[tech-bridge-lauren-tan-restate-in-own-words-skills]])
+
+Lauren Tan · Matt Palmer의 Latent Space 대담 한국어 해설(내레이션 전달, 대담 원음 인용 0 — 발췌 자리 아홉 곳 약 3분 24초 — 영상의 37%가 무캡션. 원본 대담 `wyM8cSv85hk` · pstack 저장소 미열람).
+
+- *"그룹 포 팀은 새 기능을 플래그 뒤에 숨겨두고 동료들에게 먼저 써 보게 합니다."*(08:01~08:04) *"팀 안에서 반응을 못 얻으면 내보내지 않고 이미 낸 기능도 수시로 뺍니다."*(08:07~08:11) ⚠️ *그룹 포 팀* 은 판독 미정(더빙 *Group for Teams*) — 이 팀의 이름인지 제품 이름인지 정하지 않았다.
+- 같은 편의 다른 대목: Grok Bot 팀의 스킬 쓰는 법(한 문장 스킬 · 부를 때만 · 세대마다 걷어내기)은 [[restate-in-own-words]] · [[agent-skills]] · [[harness-pruning]]에 적었다.
+
+## 2026-12-22 — Musk가 말하는 GrokBot: 직원이 구경하는 회사와 1인 회사 ([[tech-bridge-elon-musk-tim-pool-from-doing-to-directing]])
+
+Tim Pool Show 인터뷰의 한국어 해설 + 원음 발췌. GrokBot이 처음으로 **[[elon-musk|Elon Musk]]의 입** 과 **사용자 회사의 실제 자동화** 로 나온다. ⚠️ 원음 ASR은 두 군데서 *Rockbot* 으로 적는다.
+
+- 사용자 쪽([[tim-pool|Tim Pool]], 미디어 회사): *"Grokbot has automated a lot of the jobs in my company."*(00:25~00:27) *"what do I do when you know, I have employees who just sit in a chair looking at Grokbot do the work."*(00:07~00:10) *"Uh someone just gave me a a Grokbot prompt for uh writing a newspaper every day."*(06:28~06:34)
+- Musk 쪽: *"now with with with Grokbot um uh you know, one person can can start a company."*(01:47~01:53) *"it it means that you know any anyone can be CEO of a company of and have a large number of bots."*(02:17~02:22)
+- 어떤 일이 자동화됐는지, 회사 규모 · 직원 수는 캡션에 없다. 위 *소속 표기* 절들과 마찬가지로 조직 구조는 추정하지 않는다 — 이 편은 GrokBot을 *Musk가 자기 쪽 제품으로 말하는* 첫 발화다.
+
+## 2026-12-22 — 트리거 · 루틴으로 짓는 공장, 그리고 릴리스 전 퍼징 ([[tech-bridge-lauren-tan-dont-build-factory-yet]])
+
+[[lauren-tan|Lauren Tan]] × [[matt-palmer|Matt Palmer]] 대담 해설. 한국어 해설 — 대담 영어 원음 발췌가 ko-orig에 잡혀 있다(무캡션 구간 없음, 발췌 화자 배정은 위키의 추정).
+
+- 루틴: *"if you use uh Grokbot or Grokbuild, formerly known as Crusor, like we have these things called triggers or routines, right?"*(01:39~01:45)[=Cursor] *"every time I get an email or uh every time someone posts on Slack, uh or I can even do like a a cron routine"*(01:52~01:58)
+- 릴리스 전 퍼징: *"before we do a client release for Graph Bolt, we will like our our bots, our Graph Bot will spawn a project, a Graph Bolt project, which is an orchestrator of agents"*(06:10~06:20)[=Grok Build · Grok Bot으로 보인다, 추정] *"boot it up on its own virtual machine, like the production build"*(06:25~06:28) *"And only when it passes those fuzz tests do we uh actually roll the the build out."*(06:42~06:48)
+
+⚠️ *Grokbuild, formerly known as Crusor* 는 원음 ASR 그대로다 — Grok Build가 Cursor의 새 이름이라는 말로 들리나 이 위키의 다른 기록과 대조하지 않았다. *Graph Bolt* 의 판독도 추정이다.

@@ -3,11 +3,11 @@ title: Context Resets vs. Compaction
 type: concept
 category: technique
 tags: [context-window, agent, context-engineering]
-related: [context-anxiety, context-engineering, agent-harness-design, transformer, llm-wiki-pattern, automated-ai-research, prompt-caching, context-failure-modes]
+related: [context-anxiety, context-engineering, agent-harness-design, transformer, llm-wiki-pattern, automated-ai-research, prompt-caching, context-failure-modes, chain-length-reliability]
 first-seen: anthropic-harness-design-long-running-apps
-sources: [anthropic-harness-design-long-running-apps, anthropic-managed-agents, tech-bridge-karpathy-transformers-stanford, tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-cooking-with-codex, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-lee-robinson-always-on-agents, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-context-engineering-four-failure-modes, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-codex-agents-that-dont-quit, tech-bridge-pocock-21k-lines-questions-before-code]
+sources: [anthropic-harness-design-long-running-apps, anthropic-managed-agents, tech-bridge-karpathy-transformers-stanford, tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-cooking-with-codex, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-lee-robinson-always-on-agents, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-context-engineering-four-failure-modes, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-codex-agents-that-dont-quit, tech-bridge-pocock-21k-lines-questions-before-code, tech-bridge-tejas-kumar-harness-before-bigger-model, tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]
 created: 2026-05-25
-updated: 2026-11-22
+updated: 2026-12-22
 ---
 
 # Context Resets vs. Compaction
@@ -152,3 +152,31 @@ optimizer speedrun 실험에서 [[codex|Codex]]는 *"only had like 250k context 
 [[matt-pocock|Matt Pocock]]은 질문 40개의 문답을 스펙과 티켓으로 정리한 다음에 대화를 압축한다(한국어 해설 전달): *"대화 내용이 이미 문서로 정리돼 있으니 압축해도 잃을 게 거의 없다고 봅니다."*(07:27~07:30) 압축의 손실을 압축 알고리즘이 아니라 **압축 전에 남긴 산출물**(용어집 · ADR · 스펙 이슈 · 티켓)로 막는 순서다 → [[grill-with-docs]].
 
 같은 영상에서 리셋 쪽의 판단도 나온다 — 26만 토큰을 쓴 서브 에이전트에 대해 *"그는 새 서브 에이전트를 띄우는 편이 나았을 거라고 말합니다."*(06:35~06:37) 비용 논거: *"75만 토큰짜리 대화는 캐시가 만료되면 그 토큰을 전부 다시 처리하는 비용을 또 냅니다."*(07:02~07:06) → [[context-rot]]
+
+## 2026-12-22 — "압축은 비용을 고치고, 성공률은 단계가 고친다" ([[tech-bridge-tejas-kumar-harness-before-bigger-model]])
+
+[[tejas-kumar|Tejas Kumar]]([[ibm|IBM]]) 워크숍 해설. 한국어 해설(내레이션 전달, 워크숍 원음의 글자는 캡션에 0 — 발췌 자리 여덟 곳 약 1분 45초, 영상의 21%가 무캡션).
+
+- 압축의 문턱: *"그리고 대화가 9만 토큰에 닿으면 요약해서 압축합니다."*(04:23~04:25) 까닭은 값이다 — *"이 모델은 프롬프트가 10만 토큰을 넘으면 그 요청 전체 값이 다섯 배가 된다는 게 그의 설명입니다."*(04:29~04:33)
+- 리셋 쪽 설계: 단계마다 새 에이전트 — *"빈 기억으로 시작해서 짧은 지시서만 받고 일을 마치면 다섯 줄 이내의 메모를 돌려줘요."*(05:41~05:45) *"긴 대화를 끌고 다니지 않으니 길을 잃을 일도 줄어들죠."*(05:50~05:52)
+- 블로그의 정리: *"압축은 비용을 고치고 성공률을 고치는 건 단계뿐이라고요."*(05:55~05:58)
+
+이 페이지가 압축 · 리셋을 *길을 잃지 않게* 하는 장치로 다뤄 온 것과 달리, 이 편은 **압축을 비용 쪽에만** 두고 성공률은 리셋(단계마다 빈 기억)에 맡긴다. → [[chain-length-reliability]] ⚠️ 10만 토큰에서 다섯 배가 되는 모델이 무엇인지는 캡션에 없다.
+
+## 2026-12-07 — 버리기 vs 요약, 요약을 훈련하기, 그리고 서랍에 넣기 (Yacine Mahdid · [[tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness]])
+
+한국어 해설(내레이션 전달, 원음은 끝머리 발췌 한 곳만 캡션에 있다 — 무캡션 일곱 곳 약 2분 4초 — 영상의 19%). 연구 결과를 내레이션이 옮긴 것이고 연구의 제목 · 저자는 캡션에 없다.
+
+- *"가장 흔한 처방은 정리입니다. 오래된 내용을 줄이거나 버려서 자리를 만드는 거죠. 이걸 콤팩션이라고 부릅니다."*(01:23~01:29)[=compaction]
+- 버리기가 요약보다: *"칭화대 연구에서는 이렇게 버리는 쪽이 요약보다 점수는 조금 높고 비용은 27% 넘게 적었습니다."*(01:31~01:35)[=Tsinghua]
+- 요약하는 법을 훈련: *"데이터브릭스는 요약하는 법 자체를 모델에게 훈련시켰습니다. 그러자 점수가 0.39에서 0.57로 올랐습니다."*(01:37~01:43)[=Databricks]
+- 세 번째 길 — 외부 컨텍스트(챕터 표기): *"긴 글을 프롬프트에 통째로 붙지 않고 변수로 바깥에 둡니다."*(01:49~01:51) *"모델은 코드를 짜서 필요한 쪽만 꺼내 보고 그 조각을 들고 자기 자신을 다시 부릅니다."*(01:53~01:57) 까닭은 *"모델이 한 번에 보는 건 늘 익숙한 짧은 조각이에요."*(02:05~02:07) ⚠️ 이름(*머그 컨텍스트*)은 판독하지 못했고, 수치 문장(*훈련 때보다 여덟 배에서 서른 두 배 긴 1,200만 토큰까지*)은 캡션에서 끊겨 있다.
+
+## 2026-12-22 — 요약에서 가장 먼저 사라지는 것은 *이유* ([[tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]])
+
+[[addy-osmani|Addy Osmani]]의 X 글 해설. 한국어 해설(내레이션 전달 — 원본이 X 글이라 원음 발췌는 없다. 무캡션은 예고편 장면 한 곳뿐).
+
+- *"대화가 길어지면 클로드는 앞부분을 요약하고 이어갑니다. 이때 가장 쉽게 사라지는 게 이유입니다."*(07:29~07:33)
+- 예: *"이 게임의 저장 이름은 클로드버스입니다."*(07:33~07:36) *"제목에 맞춰 예쁘게 바꾸면 플레이어들이 모은 보드가 전부 날아갑니다. 그래서 바꾸지 말라고 클로드 MD 파일에 적어둡니다."*(07:38~07:44)[=`CLAUDE.md`] *"요약한 뒤에도 다시 읽는 파일이니까요."*(07:46~07:47)
+
+compaction이 잃는 것을 **결정의 이유** 로 콕 집고, 그 처방을 *요약 뒤에도 다시 읽히는 파일* 에 둔다. 위의 *문서로 옮긴 뒤 압축한다*(11-22)와 같은 방향이다.

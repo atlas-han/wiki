@@ -4,11 +4,11 @@ type: entity
 category: product
 tags: [anthropic, agent-infrastructure, meta-harness, claude-platform]
 aliases: [Claude Managed Agents]
-sources: [anthropic-managed-agents, anthropic-dynamic-workflows, tech-bridge-claude-platform-agent-era, tech-bridge-tokens-should-have-jobs, tech-bridge-anthropic-dreaming-memory, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-lance-martin-old-prompts-make-claude-worse]
+sources: [anthropic-managed-agents, anthropic-dynamic-workflows, tech-bridge-claude-platform-agent-era, tech-bridge-tokens-should-have-jobs, tech-bridge-anthropic-dreaming-memory, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-tejas-kumar-harness-before-bigger-model, tech-bridge-cj-avilla-machine-trust]
 links:
   - "https://platform.claude.com/docs/en/managed-agents/overview"
 created: 2026-05-25
-updated: 2026-11-09
+updated: 2026-12-22
 ---
 
 # Managed Agents
@@ -152,3 +152,22 @@ updated: 2026-11-09
 > ⚠️ Contradiction: dreaming의 출력. 09-01([[tech-bridge-claude-platform-agent-era]])은 *"메모리에 쓰고 스킬을 작성"*, 워크숍은 메모리 스토어 전용이고 스킬·프롬프트·에이전트 정의는 *"you can imagine that we can continue to expand"*(미래형). → [[agent-dreaming]]
 
 ⚠️ 벤더 당사자 워크숍. *"hours, days, weeks, and even months"*(13:14~13:18)는 근거 없음. Nvidia 데모는 사전 실행분이고 결과 수치 없음. deployments API·map-reduce·dreaming 시연은 3/4·4/4 대기.
+
+## 2026-12-22 — "하네스를 통째로 빌려주는 서비스" — 살 것과 만들 것의 선 ([[tech-bridge-tejas-kumar-harness-before-bigger-model]])
+
+[[tejas-kumar|Tejas Kumar]]([[ibm|IBM]]) 워크숍 해설. 한국어 해설(내레이션 전달, 워크숍 원음의 글자는 캡션에 0 — 발췌 자리 여덟 곳 약 1분 45초, 영상의 21%가 무캡션).
+
+- *"그럼 이걸 다 직접 만들어야 할까요? 엔트로픽은 하네스를 통째로 빌려주는 서비스도 내놨습니다."*(06:48~06:52)[=Anthropic] ⚠️ 서비스 이름은 캡션에 없다 — 이 페이지로 잇는 것은 위키의 판단이다.
+- 답: *"반복문, 캐시와 압축, 배포에도 살아남는 세션은 누구에게나 똑같으니 사도 됩니다."*(06:57~07:01) *"하지만 도구 목록, 관문, 단계, 예산은 내 일의 규칙입니다. 남이 대신 써 줄 수가 없어요."*(07:02~07:07)
+
+Anthropic 바깥(IBM) 화자가 호스팅 하네스를 *사도 되는 층* 으로 본 첫 기록이다. ⚠️ *꽤 현실적인 이유*(07:13~07:23)는 무캡션.
+
+## 2026-12-22 — 경계 · 관찰 · 대응의 손잡이들: CJ Avilla의 *Machine Trust* ([[tech-bridge-cj-avilla-machine-trust]])
+
+Anthropic [[cj-avilla|CJ Avilla]]의 AI Engineer Code Summit 발표 해설(내레이션 전달, 원음 0)이 이 서비스의 설정을 [[machine-trust-layers|신뢰 4층]]의 예로 든다. ⚠️ 기능은 내레이션이 옮긴 대로이고 문서와 대조하지 않았다.
+
+- 네트워크: *"네트워크는 활짝 열지도 다 막지도 않고 필요한 호스트에만 엽니다."*(05:40~05:42)
+- 키: *"API 키는 금고에 넣어 두고 에이전트 루프에도 샌드박스에도 주지 않습니다. 요청이 밖으로 나가는 출구에서만 키를 끼워 넣습니다."*(05:50~05:57) → [[credential-injection-outside-sandbox]]
+- 자기 클라우드: *"결과는 엔트로픽쪽으로 가도 코드와 파일과 네트워크는 내 쪽에 머뭅니다."*(06:12~06:14)
+- 관찰: *"매니지드 에이전트에는 아직 이 후기가 없지만 도구 정책을 항상 묶기로 두고 내 코드가 승인이나 거절을 답하게 만들 수 있습니다."*(08:18~08:24)[=추론 훅] · *"오픈 텔레메트리 지원도 생겼습니다."*(08:39)
+- 대응: *"매니지드 에이전트는 복잡한 흐름도 멈췄다가 그 자리에서 이어갑니다."*(09:13~09:15) 점검은 Claude Code의 Claude API 스킬로 세션을 검사해 보고서를 낸다(내레이션).

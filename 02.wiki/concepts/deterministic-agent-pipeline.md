@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [agents, workflow, determinism, langgraph, planning, guardrails, max-turns, context-pruning, model-routing]
 aliases: [고정 계획 에이전트, 결정론 노드 + LLM 노드, deterministic and LLM nodes, We control the plan]
-related: [workflow-vs-agent, linear-vs-closed-loop-harness, agent-harness-design, harness-engineering, dynamic-workflows, harness-as-platform, context-engineering, context-rot, agent-verification-skill, pareto-surfing]
+related: [workflow-vs-agent, linear-vs-closed-loop-harness, agent-harness-design, harness-engineering, dynamic-workflows, harness-as-platform, context-engineering, context-rot, agent-verification-skill, pareto-surfing, agent-friction-log]
 first-seen: tech-bridge-uber-debug-assist
-sources: [tech-bridge-uber-debug-assist, tech-bridge-human-is-async-api, tech-bridge-unblocked-context-engine-structured-queries, tech-bridge-dental-clinic-ax-transformation, tech-bridge-just-in-time-ontology, tech-bridge-stripe-collison-cherny-ai-dev-workflow]
+sources: [tech-bridge-uber-debug-assist, tech-bridge-human-is-async-api, tech-bridge-unblocked-context-engine-structured-queries, tech-bridge-dental-clinic-ax-transformation, tech-bridge-just-in-time-ontology, tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-kent-c-dodds-closing-the-agentic-loop, tech-bridge-owain-lewis-deleted-all-claude-code-skills]
 created: 2026-10-09
-updated: 2026-10-23
+updated: 2026-12-22
 ---
 
 # 결정론 골격 에이전트 파이프라인 (Deterministic Agent Pipeline)
@@ -56,3 +56,24 @@ updated: 2026-10-23
 [[stripe-minions|Minions]]([[stripe|Stripe]] 사내 코딩 에이전트, [[goose]] 기반)의 흐름에는 *"모델이 판단하는 단계와 정해진 코드가 실행하는 단계를 함께 둡니다. 구현에는 에이전트를 쓰고 정해둔 검사에는 일반 코드를 쓰는 방식입니다. 공식 기술 글에서는 이를 블루프린트라고 부릅니다."*(03:53~04:06, 해설이 Stripe 블로그를 인용). [[debug-assist|Uber Debug Assist]]에 이은 **두 번째 기업 사례**이고, 이번엔 디버깅이 아니라 **구현 → 정해진 검사(포맷 · 타입 · 관련 테스트, 해설 예시)** 의 순서다. 해설은 실패 시 *"어떤 명령이 실패했고 어떤 오류가 나왔는지 에이전트가 확인할 수 있어야"* 한다고 덧붙인다(04:25~04:30).
 
 > ⚠️ 이 위키는 Stripe 블로그를 열어 보지 않았다 — blueprint의 노드 구성·턴 예산·모델 선택은 자막에 없다. 포맷 → 타입 → 테스트 순서는 Tech Bridge의 소규모 팀 예시다.
+
+## 2026-12-22 — *다음은 뭐지?*: PR 내보내기를 스크립트가 이끈다 (Kent C. Dodds · [[tech-bridge-kent-c-dodds-closing-the-agentic-loop]])
+
+한국어 해설(내레이션 전달, 발표 원음의 글자는 캡션에 0 — 발췌 자리 아홉 곳 약 4분 5초 — 영상의 32%가 무캡션).
+
+- *"그런데 그는 의외로 에이전트에게 덜 맡기라고 강조합니다. 에이전트는 느리고 돈이 들고 할 때마다 결과가 조금씩 다르니까요."*(07:12~07:21) *"그래서 늘 같은 순서로 하는 일은 스크립트로 옮깁니다. PR을 내보내는 과정이 대표적입니다."*(07:22~07:26)
+- *"에이전트는 한 칸 갈 때마다 스크립트에 묻습니다. 다음은 뭐지?"*(07:28~07:31) *"스크립트가 PR 상태를 읽고 답하면 에이전트가 그 일을 합니다. CI가 실패했으면 고치고 AI 리뷰가 달렸으면 반영하고요."*(07:32~07:38)
+- *"긴 설명서를 처음에 다 주는 대신 필요한 순간에 필요한 것만 받으니 까먹을 일이 없습니다."*(07:40~07:44)
+
+골격을 스크립트가 쥐는 점은 같지만, 여기서는 스크립트가 에이전트를 부르는 대신 **에이전트가 스크립트에 다음 칸을 묻는** 방향이다. 지시문을 처음에 다 주지 않고 상태에 따라 그때그때 내준다.
+
+## 2026-12-22 — 검사는 진입점 하나로, 작업 공간은 늘 똑같이 (Owain Lewis · [[tech-bridge-owain-lewis-deleted-all-claude-code-skills]])
+
+한국어 해설(내레이션 + 원음 발췌 네 곳 약 55초가 두 트랙에 영어로 잡힘, 무캡션 구간 없음).
+
+- 원음: *"So instead of telling your agents to run the formatter, run the linter, run the type checker, run the tests, you can just put all of them in a single entry point or a single deterministic script."*(05:57~06:06)
+- *"이제 AI한테는 이 파일을 실행하고 거기서 나온 문제를 고치라고 하면 돼요."*(06:08~06:12) *"어떤 검사를 어떤 순서로 돌릴지는 파일 안에 이미 적혀 있습니다."*(06:12~06:16)
+- 성공과 무결은 다르다: *"검사가 끝날 때까지 잘 돌아갔다는 말과 검사에서 아무것도 안 나왔다는 말은 이렇게 다를 수 있어요."*(06:34~06:40)
+- Machinist: *"작업 공간을 만드는 방식은 매번 똑같이 두고 그 안에서 문제를 어떻게 풀지는 AI에게 맡겨요."*(05:29~05:34)
+
+같은 날 ingest한 Kent C. Dodds 편(*다음은 뭐지?* 스크립트)과 같은 갈래다 — 늘 같은 절차는 코드가, 판단은 에이전트가.

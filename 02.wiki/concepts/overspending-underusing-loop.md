@@ -6,9 +6,9 @@ tags: [token-economics, adoption, budget, fomo, austerity]
 aliases: [둠 루프, overspending and underusing, 토큰 맥싱 악순환]
 related: [trusted-throughput, token-roles, model-mixing-economics, agent-roi-measurement, agent-org-adoption, compute-constrained-growth, value-maxing, token-minimization-trap, reserve-then-settle]
 first-seen: tech-bridge-mousepower-measuring-agents
-sources: [tech-bridge-mousepower-measuring-agents, tech-bridge-tokenmaxxing-to-valuemaxxing, tech-bridge-factory-software-factory, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-stigg-ai-companies-building-banks, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-factory-bug-report-to-production]
+sources: [tech-bridge-mousepower-measuring-agents, tech-bridge-tokenmaxxing-to-valuemaxxing, tech-bridge-factory-software-factory, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-stigg-ai-companies-building-banks, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-factory-bug-report-to-production, tech-bridge-uber-cto-ai-adoption-mandate-failed]
 created: 2026-09-13
-updated: 2026-10-17
+updated: 2026-12-22
 ---
 
 # 과지출·저활용 둠 루프
@@ -96,3 +96,9 @@ updated: 2026-10-17
 ## 벤더의 처방 — 모델 비종속과 "don't token max" (2026-10-17 · [[tech-bridge-factory-bug-report-to-production]])
 
 [[davis-palmie|Davis Palmie]]([[factory-ai|Factory]])는 비용 폭증을 *"headlines"*(Uber CTO의 *"by April"*, Microsoft의 Claude Code 라이선스 회수, 02:45~02:56)로 꺼내고, 답으로 모델 비종속을 든다: *"You want the maximum uh cost efficiency and the minimum effectiveness necessary for each task."*(03:08~03:15) 맺음은 *"And don't token max. Measure what actually matters."*(17:43~17:48)이다. 같은 날 업로드된 Tailscale 편과 함께 **벤더 둘이 "단일 공급자에 묶이지 말라"를 비용 처방으로** 낸다. ⚠️ 일화는 출처 미제시. ko는 맺음을 **"그리고 아닙니다 / 토큰을 최대화하세요."**(17:40~17:44)로 뒤집는다.
+
+## 2026-12-22 — *spend tiers, not caps*: 많이 쓰는 사람에게서 배우려고 (Uber · [[tech-bridge-uber-cto-ai-adoption-mandate-failed]])
+
+[[uber|Uber]] CTO [[praveen-neppalli-naga|Praveen Neppalli Naga]]의 원음(한국어 해설(내레이션 + 인터뷰 영어 원음 발췌 여덟 곳 약 3분 — 영상의 32%가 영어로 캡션에 잡힘, 무캡션 구간 없음. 원본 인터뷰 `H7RaHot-U7s` 미열람)): *"we said spend tiers but people have misunderstood as spend caps. Like there's no cap, it's tiers."*(04:24~04:31) *"Because we just wanted to see who's spending what and if they're spending a lot, we just want to understand what they're doing."*(04:31~04:37) *"maybe we should learn from you"*(04:38~04:40)
+
+배경(내레이션): *"우버가 4월에 예산을 다 써버렸다는 얘기가 인터뷰에서 나옵니다."*(03:59~04:01) 예산은 편집기 안의 보조만 상정했고 에이전트의 반복 작업 비용은 넣지 않았다. 사용 구간을 나누자 직원들은 이를 상한으로 오해했다 — 과지출을 막으려는 장치가 **저활용 신호** 로 읽힐 수 있다는, 이 페이지의 루프와 맞물리는 사례다.

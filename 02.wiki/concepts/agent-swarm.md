@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [parallelism, sub-agents, context-window, pstack, aggregation]
 aliases: [swarm, 겁 없는 병렬성, fearless parallelism]
-related: [agent-arena, dynamic-workflows, sweeper-agent, context-engineering, multiplayer-agent-context, files-vs-database-agent-memory, three-level-agent-review, kimi]
+related: [agent-arena, dynamic-workflows, sweeper-agent, context-engineering, multiplayer-agent-context, files-vs-database-agent-memory, three-level-agent-review, kimi, capability-time-window]
 first-seen: tech-bridge-pstack-third-party-review
-sources: [tech-bridge-pstack-third-party-review, tech-bridge-brockman-agi-era-defender-window, tech-bridge-oracle-agent-memory-harness, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-factory-software-factory, tech-bridge-altman-devday-dots, tech-bridge-three-level-agent-review, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5]
+sources: [tech-bridge-pstack-third-party-review, tech-bridge-brockman-agi-era-defender-window, tech-bridge-oracle-agent-memory-harness, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-factory-software-factory, tech-bridge-altman-devday-dots, tech-bridge-three-level-agent-review, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-ishaan-dey-judgement-is-the-last-job, tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]
 created: 2026-09-14
-updated: 2026-11-01
+updated: 2026-12-22
 ---
 
 # 에이전트 스웜
@@ -115,3 +115,21 @@ DevDay 2026 대담에서 진행자가 *"if an agent solves a Navier Stokes in a 
 [[nick-saraev|Nick Saraev]](추정)가 [[kimi|Kimi]] 앱의 swarm 버튼을 시연한다: *"if you click on that button, it'll actually task like hundreds of agents to go out and find information for you."*(08:41~08:49) — 요청은 *"put together 10 independent landing pages for fake products"*(08:49~08:53), *"instead of me just speaking with a single agent (…) I'm actually uh delegating to a a swarm. This is just natively supported by Kimmy[=Kimi] out of the box."*(08:54~09:02)
 
 이 페이지의 스웜은 Pstack 스킬 · 사내 하네스 · 연구 실험처럼 **사람이 짜는 구성**이었다. 여기서는 **제품 UI의 기본 기능**이고, 실행 중 스웜이 *"cool UX panel"*(09:19~09:22)로 **사용자에게 되묻는다**(제품 구성 · 스타일). ⚠️ 실제 에이전트 수 · 분업 방식 · 결과물은 영상에 나오지 않는다(*"hundreds"* 는 화자 표현).
+
+## 2026-12-22 — Antigravity의 스웜은 사용자 플러그인에서 시작했다 (Ishaan Dey, [[tech-bridge-ishaan-dey-judgement-is-the-last-job]])
+
+한국어 해설 + 발표 원음 영어 발췌 여덟 곳(두 트랙 일치, 무캡션 구간 없음). 원본 발표 `JNcLmpm7Gds` 미열람.
+
+- 이력(내레이션): *"그래서 여러 에이전트가 한 팀처럼 일하는 기능을 만들었죠."*(02:08~02:12) *"다만 그때는 모델이 아직 부족해서 할 일을 꽤 촘촘히 정해줘야 했습니다."*(02:12~02:16) *"최근에는 이것이 에이전트 스웜이 됐습니다."*(02:18~02:20) *"모델이 똑똑해진 만큼 제약을 풀었고 구글 사람들은 더 큰 일을 맡깁니다."*(02:24~02:28)
+- **출처(원음)**: *"The agent swarm example I mentioned earlier actually started as a plugin through our extensibility system."*(04:38~04:42) *"by giving the users surface area to explore and create value for themselves, we were able to learn from it and iterate on the products to make the core better."*(04:46~04:55)
+
+스웜이 위에서 설계된 기능이 아니라 **사용자 확장에서 올라와 제품의 핵심이 된** 사례이고, 제약의 촘촘함이 모델 능력에 따라 풀렸다는 기록이다(→ [[capability-time-window]]).
+
+## 2026-12-22 — 수학을 빨리 잘하게 된 까닭: 한 문제에 에이전트 1만 개 ([[tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]])
+
+한국어 해설(내레이션 전달, 대담 원음의 글자는 캡션에 0 — 발췌 자리 열네 곳 약 4분 18초 — 영상의 41%가 무캡션).
+
+- *"올트먼은 에이전트 때를 꼽습니다. 여러 AI가 한 문제를 나눠 맞는 방식이에요."*(07:22~07:26)[=에이전트 떼 · 나눠 맡는] *"문제 하나에 쏟을 수 있는 컴퓨터 힘이 해마다 엄청나게 늘었고 이제는 에이전트 만 개를 한 문제를 붙일 수 있다는 거죠."*(07:27~07:33)
+- *"그런데도 올트먼은 우리가 아직 너무 작게 생각한다고 말합니다."*(08:01~08:03)
+
+⚠️ *만 개* 는 내레이션 · 챕터 제목(*에이전트 1만 개*)의 표현이고 더빙은 *thousands* 다. 뒤(07:37~08:02)는 무캡션. [[ai-formal-verification]]에 적힌 *1만 개의 에이전트가 푼 결과* 와 같은 사례인지는 캡션으로 정할 수 없다.

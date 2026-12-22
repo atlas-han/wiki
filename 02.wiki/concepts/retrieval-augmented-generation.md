@@ -4,11 +4,11 @@ type: concept
 category: technique
 tags: [rag, retrieval, vector-db, semantic-search, context]
 aliases: [RAG, 검색 증강 생성]
-related: [agent-memory, agent-knowledge-sourcing, context-engineering, agentic-sites, llm-wiki-pattern, code-knowledge-graph, agent-collaboration-as-search, ai-data-exposure, lineage-driven-risk-visibility]
+related: [agent-memory, agent-knowledge-sourcing, context-engineering, agentic-sites, llm-wiki-pattern, code-knowledge-graph, agent-collaboration-as-search, ai-data-exposure, lineage-driven-risk-visibility, chunk-level-data-provenance]
 first-seen: tech-bridge-agent-knowledge-four-ways
-sources: [tech-bridge-agent-knowledge-four-ways, tech-bridge-agentic-sites, karpathy-llm-wiki-gist, tech-bridge-agent-to-agent-as-search, tech-bridge-graft-code-knowledge-graph, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-bm25-agentic-search, tech-bridge-oracle-agent-memory-harness, tech-bridge-llamaindex-document-context-layer, tech-bridge-ai-data-exposure-hidden-risk, tech-bridge-unblocked-context-engine-structured-queries]
+sources: [tech-bridge-agent-knowledge-four-ways, tech-bridge-agentic-sites, karpathy-llm-wiki-gist, tech-bridge-agent-to-agent-as-search, tech-bridge-graft-code-knowledge-graph, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-bm25-agentic-search, tech-bridge-oracle-agent-memory-harness, tech-bridge-llamaindex-document-context-layer, tech-bridge-ai-data-exposure-hidden-risk, tech-bridge-unblocked-context-engine-structured-queries, tech-bridge-ibm-martin-keen-proving-ai-data-provenance]
 created: 2026-09-08
-updated: 2026-10-16
+updated: 2026-12-22
 ---
 
 # Retrieval-Augmented Generation (RAG)
@@ -144,3 +144,12 @@ updated: 2026-10-16
 ## 2026-10-15 — "RAG의 다른 절반"은 쿼리다
 
 [[tech-bridge-unblocked-context-engine-structured-queries]]에서 [[peter-werry|Peter]]([[unblocked|Unblocked]])는 검색을 *"two halves"*(07:40~07:42)로 나눈다. 내용 질문은 RAG + agent loop가 *"really really far"*(06:38~06:40) 가지만, 구조적 질문(*"PRs that I merged last week"*)은 *"not where that information's encoded"*(07:28~07:30) — 벡터 저장소엔 집계·필터가 없다. 그가 만드는 것은 *"something that can effectively handle all of the, uh, other half of Reg[=RAG]"*(17:00~17:03) → [[nl-to-structured-query-scaffolding]]. ⚠️ 영상 제목 *"RAG만으로는 부족합니다"* 는 업로더 표기 — 화자는 *"RAG nails the content part"*(06:25)라 말한다.
+
+## 2026-12-22 — 출처를 증명할 수 있는 갈래로서의 RAG (IBM · Martin Keen, [[tech-bridge-ibm-martin-keen-proving-ai-data-provenance]])
+
+한국어 해설(내레이션 전달, 원음 무캡션 32%). 데이터가 모델에 들어오는 네 갈래 중 RAG와 프롬프트만 **청크 단위까지** 출처를 짚을 수 있다는 관점.
+
+- 파이프라인: *"문서를 청크라는 작은 조각으로 자르고 조각마다 임베딩을 만듭니다."*(01:31~01:34) *"누가 질문하면 시스템이 질문과 가장 비슷한 청크를 찾아 텍스트 창에 붙여 넣고 이 텍스트 창이 모델로 넘어갑니다."*(01:42~01:49)
+- 추적 가능성: *"정리하면 이렇습니다. 프롬프트와 RAG는 컨텍스트 창에서 청크까지 짚을 수 있습니다. 파인 튜닝은 데이터셋 단위까지입니다."*(03:44~03:51)
+- 정황 단서: *"그래도 답에 나온 숫자가 RAG로 찾아온 청크에 그대로 있다면 거기서 왔을 가능성이 꽤 높다고 볼 수 있죠."*(02:17~02:23)
+- 청크에 실을 메타데이터 다섯 가지 → [[chunk-level-data-provenance]](신규). 분할 · 임베딩이 계보를 지운다는 경고: *"문서를 자르고 임베딩하는 사이에 계보는 쉽게 사라집니다. 그래서 청크 17번에는 출처가 자동으로 붙습니다."*(05:11~05:17)

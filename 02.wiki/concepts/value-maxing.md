@@ -6,9 +6,9 @@ tags: [token-economics, metrics, value-maxing, tokenmaxxing, goodhart, roi, adop
 aliases: [밸류맥싱, valuemaxxing, value maxing, 토큰맥싱, tokenmaxxing, token maxing, 토큰 최소화]
 related: [token-minimization-trap, trusted-throughput, overspending-underusing-loop, agent-roi-measurement, true-cost-to-perfect-answer, token-roles, model-mixing-economics, context-engineering, mousepower]
 first-seen: tech-bridge-tokenmaxxing-to-valuemaxxing
-sources: [tech-bridge-tokenmaxxing-to-valuemaxxing, tech-bridge-introspection-loop-is-the-product, tech-bridge-conductor-orchestras-not-factories, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-brockman-start-building-before-ready, tech-bridge-tailscale-aperture-ai-without-lock-in]
+sources: [tech-bridge-tokenmaxxing-to-valuemaxxing, tech-bridge-introspection-loop-is-the-product, tech-bridge-conductor-orchestras-not-factories, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-brockman-start-building-before-ready, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-lauren-tan-restate-in-own-words-skills]
 created: 2026-09-24
-updated: 2026-10-17
+updated: 2026-12-22
 ---
 
 # 밸류맥싱 (Value Maxing)
@@ -108,3 +108,7 @@ IBM 해설의 첫 국면(토큰맥싱 → 대시보드가 곧 조작된다)을 *
 토큰맥싱을 부정하며 시작하지 않는다는 점이 IBM 해설과 다르다. 지난 12개월은 *"it's really made truly agentic coding possible"*(01:21~01:23)였다. 문제는 비용과 *"wasted tokens by default"*(02:07~02:12), 그리고 수직 통합이다.
 
 ⚠️ 가치를 *어떻게* 증명하는지는 발화되지 않는다. 처방은 자사 제품 범주([[ai-gateway]])로 귀결되는 벤더 발표다. ko는 *"I don't just mean cutting costs"* 를 **"비용 절감을 말씀하시는 거죠?"**(05:17)라는 되물음으로 바꾼다.
+
+## 2026-12-22 — *1,000억 토큰을 썼다면 그래서 뭘 내놨나* ([[tech-bridge-lauren-tan-restate-in-own-words-skills]])
+
+Latent Space 대담에서 진행자가 던진 질문으로 전해진다(한국어 해설(내레이션 전달, 대담 원음 인용 0 — 발췌 자리 아홉 곳 약 3분 24초 — 영상의 37%가 무캡션. 원본 대담 `wyM8cSv85hk` · pstack 저장소 미열람)): *"이번 주의 토큰을 1,000억 개 썼다면 그래서 뭘 내놨냐고요."*(08:15~08:20) 해설의 정리: *"공장은 멋지게 지었는데 나오는 게 없다."*(08:45~08:48) *"결국 질문은 하나입니다. 처음에 하려던 일을 해냈나."*(08:49~08:51) ⚠️ 답(08:22~08:46)은 무캡션이다. 토큰 사용량이 아니라 처음 의도의 달성으로 재라는 쪽이라 이 페이지의 *토큰맥싱 너머* 와 같은 방향이다.

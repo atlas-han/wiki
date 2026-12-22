@@ -4,10 +4,10 @@ type: entity
 category: model
 tags: [anthropic, claude, opus]
 aliases: [Opus 4.5]
-sources: [anthropic-harness-design-long-running-apps, anthropic-managed-agents, tech-bridge-company-brain-security, tech-bridge-vercel-eve-filesystem-agent, tech-bridge-horthy-state-of-software-factory, tech-bridge-claude-managed-agents-workshop-1]
+sources: [anthropic-harness-design-long-running-apps, anthropic-managed-agents, tech-bridge-company-brain-security, tech-bridge-vercel-eve-filesystem-agent, tech-bridge-horthy-state-of-software-factory, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents]
 links: []
 created: 2026-05-25
-updated: 2026-10-19
+updated: 2026-12-22
 ---
 
 # Claude Opus 4.5
@@ -45,3 +45,10 @@ updated: 2026-10-19
 - [[anthropic-harness-design-long-running-apps]]
 - [[anthropic-managed-agents]]
 - [[tech-bridge-company-brain-security]] — 제3자 사용 언급 (2026-09-10)
+
+## 2026-12-21 — Claude Code 팀의 전환점으로 꼽힌 모델 ([[tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 무캡션 없음 — 영어 인용은 en-orig의 원음 자리, ko-orig도 같은 영어를 잡았다. 화자 표시는 없어 문맥으로 정했다).
+
+- 내레이션: *"전환점은 2025년 말 오퍼스 4.5 모델이 나왔을 때였습니다."*(01:07~01:12)[=Claude Opus 4.5] *"클로드가 90%를 쓰면 나머지 10%는 손으로 다듬었죠."*(01:16~01:20) *"편집기를 한 달 동안 한 번도 열지 않았다는 걸 깨닫습니다."*(01:23~01:24)
+- ⚠️ 모델 이름은 내레이션에만 있고 Boris의 원음 발췌에는 없다. 원음의 시점 표현은 *"That happened maybe February of this year, or something."*(01:55~01:57) 이고, 둘의 관계는 녹화 시점을 몰라 정하지 않았다.

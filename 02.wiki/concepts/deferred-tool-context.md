@@ -3,11 +3,11 @@ title: "지연 도구 컨텍스트 (Deferred Tool Context)"
 type: concept
 category: technique
 tags: [tools, tool-bloat, progressive-disclosure, context-engineering, lazy-loading, mcp, tokens]
-related: [toolbox-pattern, context-engineering, agent-skills, context-rot, context-resets-and-compaction, model-context-protocol, agent-tool-design-practices, software-factory, push-vs-pull-context-retrieval, harness-as-platform, codex-app-server, embedded-agent-harness, prompt-caching, context-failure-modes, usage-based-tool-pruning]
+related: [toolbox-pattern, context-engineering, agent-skills, context-rot, context-resets-and-compaction, model-context-protocol, agent-tool-design-practices, software-factory, push-vs-pull-context-retrieval, harness-as-platform, codex-app-server, embedded-agent-harness, prompt-caching, context-failure-modes, usage-based-tool-pruning, clef]
 first-seen: tech-bridge-factory-software-factory
-sources: [tech-bridge-factory-software-factory, tech-bridge-uber-debug-assist, tech-bridge-composio-dashboard-is-dead, tech-bridge-codex-app-server, tech-bridge-lee-robinson-always-on-agents, tech-bridge-context-engineering-four-failure-modes, tech-bridge-ai-labs-token-economizer, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]
+sources: [tech-bridge-factory-software-factory, tech-bridge-uber-debug-assist, tech-bridge-composio-dashboard-is-dead, tech-bridge-codex-app-server, tech-bridge-lee-robinson-always-on-agents, tech-bridge-context-engineering-four-failure-modes, tech-bridge-ai-labs-token-economizer, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to, tech-bridge-michelle-chen-cloudflare-neolab-system-1]
 created: 2026-10-02
-updated: 2026-12-01
+updated: 2026-12-22
 ---
 
 # 지연 도구 컨텍스트 (Deferred Tool Context)
@@ -141,3 +141,13 @@ MCP에 대한 올해의 불만을 해설은 이렇게 옮긴다: *"도구 설명
 - 파일: *"PDF나 표를 대화 맥락을 거치지 않고 서버로 바로 보냅니다."*(01:02~01:03) — File Uploads는 *곧 나올* 것으로만 불린다.
 
 ⚠️ 뒤(04:19~04:40)는 무캡션이라 Rob이 이 셋을 두고 무슨 말을 했는지는 적지 못했다.
+
+## 2026-12-22 — 도구 40개 중 10개를 작은 모델이 고른다 ([[tech-bridge-michelle-chen-cloudflare-neolab-system-1]])
+
+[[cloudflare|Cloudflare]] [[michelle-chen|Michelle Chen]] 발표의 빨간불 CI 데모. 한국어 해설(내레이션 전달, 발표 원음의 글자는 캡션에 0 — 발췌 자리 다섯 곳 약 1분 51초 — 영상의 20%가 무캡션). 도구 목록을 늦게 싣는 대신 **작은 [[system-1-model|System 1 모델]]이 미리 골라** LLM에 보낸다.
+
+- 보통의 에이전트: *"그렇게 LLM과 다섯 번 반복하고 매번 도구 설명 40개를 통째로 보내고 날것의 로그 8,000 토큰을 문맥에 밀어 넣습니다."*(06:52~06:57)
+- System 1을 붙이면: *"먼저 클레버 플래시가 도구 40개 중 필요한 열 개만 고릅니다."*(07:02~07:04)[=Clef Flash 로 보인다 — [[clef]]] *"클리어링이 질문에서 PR 번호 같은 인자를 뽑고 평범한 코드가 그 도구들을 부릅니다."*(07:05~07:09)
+- 결과: *"LLM 호출은 다섯 번에서 한 번으로, LLM 토큰은 31,000개에서 1,900개로 줄었습니다. 94% 감소입니다."*(08:00~08:05)
+
+이 페이지의 다른 사례들은 *에이전트가 필요할 때 도구 정의를 불러오는* 방식인데, 이 데모는 **고르는 일 자체를 LLM 밖으로 뺀다**. 절감이 도구 설명 · 로그 · 호출 횟수 중 어디서 얼마나 왔는지는 캡션에 없다. ⚠️ 벤더 데모, 수치는 *열 번씩 돌린 중간 값* 이라고 한다.

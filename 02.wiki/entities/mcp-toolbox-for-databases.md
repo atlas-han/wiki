@@ -6,9 +6,9 @@ tags: [mcp, database, sql, open-source, google-cloud, security, yaml]
 aliases: [Toolbox, MCP Toolbox, genai-toolbox]
 links:
   - https://github.com/googleapis/genai-toolbox
-sources: [tech-bridge-build-time-vs-runtime-tools]
+sources: [tech-bridge-build-time-vs-runtime-tools, tech-bridge-george-fraser-dont-connect-everything-warehouse-context]
 created: 2026-09-11
-updated: 2026-09-11
+updated: 2026-12-22
 ---
 
 # MCP Toolbox for Databases
@@ -63,3 +63,12 @@ updated: 2026-09-11
 - [[tech-bridge-build-time-vs-runtime-tools]] · [[google-cloud]] · [[averi-kitsch]] · [[prerna-kakkar]]
 - 관련: [[secure-tool-evolution]] · [[bound-parameters]] · [[build-time-vs-runtime-tools]] · [[model-context-protocol]]
 - 외부: <https://github.com/googleapis/genai-toolbox>
+
+## 2026-12-22 — 같은 질문의 데이터 팀 쪽 답: 서버 뒤에 정리된 웨어하우스 ([[tech-bridge-george-fraser-dont-connect-everything-warehouse-context]])
+
+[[george-fraser|George Fraser]]([[fivetran|Fivetran]])의 발표 해설. 한국어 해설(내레이션 전달, 발표 원음 인용 0 — 발췌 자리 여섯 곳 약 2분 52초 — 영상의 25%가 무캡션. 원본 발표 `sMkeP2FQWbc` · Fivetran 문서는 미열람).
+
+- *"MCP는 도구를 잇는 규약일 뿐이고 문제는 그 뒤에 붙은 도구들이었다는 겁니다."*(04:27~04:31)
+- *"여기서도 그는 따로 벡터 데이터베이스를 살 필요가 없다고 합니다. 주요 데이터 플랫폼이 이미 벡터 인덱스를 내장하고 있어서입니다."*(06:42~06:47)
+
+이 페이지가 DB 앞 MCP 서버의 **설정** 에 가드레일을 둔다면, 이 편은 서버 뒤 DB **안** 에 지도(AGENTS 스키마)를 둔다 — 둘 다 *원천에 직접* 이 아니라 데이터베이스를 지나 붙는다. → [[warehouse-as-agent-context]] ⚠️ 두 소스를 잇는 것은 위키의 읽기다.

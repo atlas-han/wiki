@@ -5,9 +5,9 @@ category: pattern
 tags: [design-system, context-engineering, constraints, slop, brand]
 related: [structured-brand-context, ai-slop, atomic-design, llm-coding-guidelines, no-one-shot-design, adjective-verb-steering, product-polish-patterns, codebase-gardening]
 first-seen: tech-bridge-one-designer-plus-ai
-sources: [tech-bridge-one-designer-plus-ai, tech-bridge-railway-polished-internal-tools]
+sources: [tech-bridge-one-designer-plus-ai, tech-bridge-railway-polished-internal-tools, tech-bridge-lucas-meijer-agent-prepares-your-evaluation]
 created: 2026-09-15
-updated: 2026-10-19
+updated: 2026-12-22
 ---
 
 # Design System as Agent Context
@@ -53,3 +53,11 @@ updated: 2026-10-19
 ## References
 
 - [[tech-bridge-one-designer-plus-ai]] · [[vincent-wendy]] · [[atomic-design]] · [[ai-slop]]
+
+## 2026-12-22 — 같은 버튼을 네 번 고치지 않으려고: 부품 목록에서만 고르게 (Lucas Meijer · [[tech-bridge-lucas-meijer-agent-prepares-your-evaluation]])
+
+한국어 해설(내레이션 전달, 무캡션 구간 없음).
+
+- *"네 번째쯤 되면 자기한테 좀 실망한다고 합니다."*(06:05~06:07) *"그래서 버튼이나 팝업처럼 앱에서 자주 쓰는 부품을 한 곳에 모았습니다."*(06:07~06:11) *"컴퓨터와 휴대폰에서 모두 보기 좋게 미리 다듬어 둡니다."*(06:11~06:14) *"이제 AI한테 버튼이 필요하면 이 목록 안에서만 골라 쓰라고 합니다."*(06:16~06:19)
+
+이 페이지가 브랜드 · 슬롭 쪽에서 본 디자인 시스템을, 개인 개발자가 **같은 수정 요청을 반복하지 않으려고** 만든 사례다. ⚠️ 목록의 형식(컴포넌트 라이브러리인지 문서인지)은 캡션에 없다.

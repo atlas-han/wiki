@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [security, sdlc, devsecops, validation, ai-assisted-development]
 aliases: [shift left, 보안을 왼쪽으로, 시프트 레프트]
-related: [continuous-security-validation, generated-dependency-scrutiny, behavior-validated-trust, ai-native-sdlc, executable-standards, decision-quality, verification-bottleneck, agent-governance-layers, shift-left-interventions, ai-data-exposure]
+related: [continuous-security-validation, generated-dependency-scrutiny, behavior-validated-trust, ai-native-sdlc, executable-standards, decision-quality, verification-bottleneck, agent-governance-layers, shift-left-interventions, ai-data-exposure, row-level-security]
 first-seen: tech-bridge-shift-left-security-ai-code
-sources: [tech-bridge-shift-left-security-ai-code, tech-bridge-legacy-code-modernization-ai, tech-bridge-ai-data-exposure-hidden-risk]
+sources: [tech-bridge-shift-left-security-ai-code, tech-bridge-legacy-code-modernization-ai, tech-bridge-ai-data-exposure-hidden-risk, tech-bridge-rob-shocks-how-hackers-get-into-your-app]
 created: 2026-09-17
-updated: 2026-10-01
+updated: 2026-12-22
 ---
 
 # 시프트 레프트 보안
@@ -137,3 +137,14 @@ updated: 2026-10-01
 ## 같은 화자, 코드에서 데이터로 (2026-10-01 · [[tech-bridge-ai-data-exposure-hidden-risk]])
 
 [[jeff-crume|Jeff Crume]]의 두 번째 소스는 이 페이지의 원칙 ②·⑤를 **데이터 흐름**에 적용한다 — AI 인지 분류·발견은 *"continuous because the system is changing constantly"*(09:31~09:35), 위험 식별은 *"proactively, not just after all of the data has escaped"*(07:50~07:53). 원인 진단도 같다 — *"AI adoption is moving faster than traditional security approaches can actually protect"*(00:16~00:22). 다만 이번 편은 *왼쪽으로 옮기기* 보다 **끝까지 따라가기**(lineage)에 무게가 있다 → [[ai-data-exposure]] · [[lineage-driven-risk-visibility]].
+
+## 2026-12-22 — 커밋 직전과 머지 직전: 개인 개발자의 시프트 레프트 ([[tech-bridge-rob-shocks-how-hackers-get-into-your-app]])
+
+[[rob-shocks|Rob Shocks]]의 앱 보안 영상 해설. 한국어 해설(내레이션 전달, 원본 영상의 소리는 캡션에 0 — 발췌 자리로 보이는 여덟 곳 약 3분 5초 — 영상의 32%가 무캡션). 이 페이지의 원칙이 도구 이름이 붙은 두 지점으로 나온다.
+
+- 커밋 직전: *"그래서 깃릭스 같은 도구를 씁니다. 커밋하기 직전에 비밀 키가 섞였는지 보고 섞였으면 커밋을 멈춥니다."*(01:33~01:38)[=Gitleaks]
+- 머지 직전: *"둘째, 머지하기 전에 편집기에 있는 보안 리뷰를 돌립니다."*(08:10~08:12) *"클로드 코드와 커서에 보안 리뷰 명령이 있어서 이번 브랜치에서 바뀐 부분부터 봅니다."*(08:15~08:18)[=Claude Code · Cursor]
+- 새는 일이 생긴 뒤: *"찾으면 지우는 걸로 끝내지 말고 폐기하고 새로 발급하세요."*(08:05~08:09)
+- 규칙을 테스트로: *"코드가 바뀔 때마다 밥이 앨리스 기록을 못 읽는지 다시 확인되더라고요."*(04:03~04:06) — 접근 제어 규칙을 일회성 점검이 아니라 테스트로 남긴다.
+
+⚠️ 명령 이름과 도구 설정은 캡션에 없다.

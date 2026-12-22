@@ -4,11 +4,11 @@ type: entity
 category: org
 tags: [ai-lab, frontier-lab, claude]
 aliases: [앤트로픽]
-sources: [anthropic-project-glasswing-update-2026-05, anthropic-claude-code-auto-mode, anthropic-harness-design-long-running-apps, anthropic-managed-agents, anthropic-dynamic-workflows, tech-bridge-altman-frontier-rl-pause, tech-bridge-altman-astra-hardware, tech-bridge-cursor-legacy-refactoring, tech-bridge-company-brain-security, tech-bridge-agent-to-agent-as-search, tech-bridge-mousepower-measuring-agents, tech-bridge-dario-amodei-cbs-interview, tech-bridge-tokens-should-have-jobs, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-anthropic-dreaming-memory, tech-bridge-death-of-code-review, tech-bridge-white-house-superintelligence-panel, tech-bridge-stigg-ai-companies-building-banks, tech-bridge-horthy-state-of-software-factory, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-claude-duet-proactive-assistant, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-anthropic-30k-merges-verification, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-claude-fable-5-2-announcement, tech-bridge-alex-karp-wealth-tax-surveillance, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-bill-gates-cbs-more-dangerous-than-nukes, tech-bridge-anthropic-founders-secret-making-of-anthropic, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-nick-saraev-claude-artifacts-install-as-app, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]
+sources: [anthropic-project-glasswing-update-2026-05, anthropic-claude-code-auto-mode, anthropic-harness-design-long-running-apps, anthropic-managed-agents, anthropic-dynamic-workflows, tech-bridge-altman-frontier-rl-pause, tech-bridge-altman-astra-hardware, tech-bridge-cursor-legacy-refactoring, tech-bridge-company-brain-security, tech-bridge-agent-to-agent-as-search, tech-bridge-mousepower-measuring-agents, tech-bridge-dario-amodei-cbs-interview, tech-bridge-tokens-should-have-jobs, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-anthropic-dreaming-memory, tech-bridge-death-of-code-review, tech-bridge-white-house-superintelligence-panel, tech-bridge-stigg-ai-companies-building-banks, tech-bridge-horthy-state-of-software-factory, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-claude-duet-proactive-assistant, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-anthropic-30k-merges-verification, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-claude-fable-5-2-announcement, tech-bridge-alex-karp-wealth-tax-surveillance, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-bill-gates-cbs-more-dangerous-than-nukes, tech-bridge-anthropic-founders-secret-making-of-anthropic, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-nick-saraev-claude-artifacts-install-as-app, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to, tech-bridge-better-stack-claude-sabotage-drama-timeout, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses]
 links:
   - "https://www.anthropic.com"
 created: 2026-05-25
-updated: 2026-12-01
+updated: 2026-12-22
 ---
 
 # Anthropic
@@ -347,3 +347,23 @@ ko는 20:48 *Anthropic's code reviewer* 를 **"인류는 확신할 수 있다"**
 - 앱스토어: *"그래서 클라우드의 앱 스토어라는 말까지 나옵니다."*(04:57~04:58)[=Claude의 앱 스토어] *"수익 배분도, 등록 조건도, 인증 절차도 공개된 게 없습니다."*(05:01~05:05)
 
 MCP는 공개 표준으로 내놓고 플러그인은 자기 형식을 쓴다는 대비가 이 편에 있다. 해설은 Skills over MCP가 그 사이를 잇는다고 읽는다 — 형식을 맞추지 않고 서버로 보낸다. → [[connector-skill-plugin-layers]] ⚠️ 발표 글과 문서를 위키는 열지 않았다.
+
+## 2026-12-22 — 보이지 않는 안전장치의 전례와 사보타주 소문 ([[tech-bridge-better-stack-claude-sabotage-drama-timeout]])
+
+Claude가 AI 연구를 몰래 방해한다는 소문을 따라간 한국어 해설(내레이션 전달)이 소문이 쉽게 믿긴 까닭을 Anthropic의 전례에서 찾는다.
+
+- 전례: *"지난 6월 페일 5 모델의 공식 문서에는 최첨단 언어 모델 개발을 돕는 요청에 새 안전 장치를 건다고 적혀 있었습니다."*(03:06~03:12) *"요청을 거절하는 대신 모델 내부를 조정해 효과만 떨어뜨린다는 겁니다."*(03:18~03:20) ⚠️ *페일 5* 가 어느 모델인지 판독하지 못했다(더빙 *Claude 3.5*).
+- 철회: *"앤트로픽은 이틀만엔 물러섰습니다. 보이지 않는 안전 장치는 잘못된 선택이었다고 사과했습니다."*(03:30~03:33)
+- 지금 규칙(공식 문서, 내레이션 전달): *"모든 차단은 투명하게 이루어지고 모델의 답을 몰래 바꾸지 않는다고도 못 박았습니다."*(04:36~04:39)
+- 직원의 답: *"클로드는 작업을 방해하도록 훈련되지 않았다."*(04:58~05:00) 재현 실험: *"제한을 45분으로 늘리자 양쪽 모두 98%가 나왔습니다."*(06:10~06:12) — ⚠️ 해설 스스로 *자기 회사 모델을 자기가 시험한 결과* 라는 점을 감안하라고 적는다. → [[sandbagging]]
+
+## 2026-12-22 — 블로그 글 *Unhobbling agent harnesses*: 자사 하네스의 덧댐을 덜어낸 실험 ([[tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses]])
+
+한국어 해설(내레이션 전달 + Nate Herk 원음 발췌, 무캡션 구간 없음). 원문은 2026-12-08 블로그 글(설명란 표기, 위키 미열람).
+
+- *"클로드를 만든 앤트로픽이 직접 공개한 실험입니다."*(00:05~00:07)
+- 자기 제품에 한 일: Claude Code 시스템 프롬프트를 80% 넘게 지웠고, Opus 4.6에서는 게임 제작 도구의 평가 에이전트를 중간에서 끝으로 옮겼다 — *"오퍼스 4.6에서는 그 평가를 중간에서 빼고 마지막 완성물을 한 번 검사하는 것으로 옮겼고요."*(03:44~03:49)
+- 기업 현장에서 본 것: *"엔트로픽이 여러 기업 현장에서 보니 스킬로 맥락을 관리하는 에이전트 하나가 미리 짜던 전문가 팀보다 나은 경우가 많았습니다."*(05:42~05:48)
+- 맺음의 단서: *"엔트로픽은 이 기준도 모델이 좋아지면 또 바뀐다고 말합니다."*(10:30~10:34)
+
+→ [[prompt-debt]] · [[harness-pruning]] · [[layered-verification-every-loop]]. ⚠️ 수치는 내레이션이 옮긴 자사 벤치마크(고객 상담) 결과다.

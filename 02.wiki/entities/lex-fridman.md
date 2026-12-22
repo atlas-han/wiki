@@ -6,9 +6,9 @@ tags: [podcast, interviewer, ai, mathematics, education]
 aliases: [Lex Fridman, 렉스 프리드먼, 렉스, Lex Fridman Podcast]
 links:
   - https://lexfridman.com/math-ai-crisis-transcript/
-sources: [tech-bridge-lex-fridman-mathematicians-advice-ai-era]
+sources: [tech-bridge-lex-fridman-mathematicians-advice-ai-era, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents]
 created: 2026-11-16
-updated: 2026-11-16
+updated: 2026-12-22
 ---
 
 # Lex Fridman
@@ -31,3 +31,20 @@ updated: 2026-11-16
 
 - [[tech-bridge-lex-fridman-mathematicians-advice-ai-era]] — 2026-11-15 한국어 해설(8:54), #503의 2차 전달
 - 전사본: https://lexfridman.com/math-ai-crisis-transcript/ (설명란, 위키 미열람)
+
+## #507에서 — Boris Cherny · Katelyn Lesse (2026-12-22 · [[tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews]])
+
+한국어 해설(내레이션 + 영어 원음 발췌 열두 곳이 두 트랙 모두에 영어로 잡힘, 무캡션 구간 없음 — 발췌의 화자는 캡션에 표시되지 않아 내레이션이 이름을 댄 곳만 그 사람으로 적었다). #503(수학자들)에 이어 두 번째 회차가 들어왔다. 해설이 전하는 진행자의 몫:
+
+- 질문: *"진행자 렉스 프리드먼이 짓궂게 물었습니다. 이제 헬로 월드도 못 짜는 엔지니어가 있냐고요."*(01:24~01:28) *"렉스가 또 물었습니다. 지금 18살이라면 대학은 가야 하고 무엇부터 해야 할까요?"*(03:28~03:32)
+- 보탠 말: *"렉스는 그 바닥을 디버깅하며 보낸 수만 시간이라고 불렀죠."*(02:42~02:44) *"렉스는 이제 파이썬이 그 어셈블리가 됐다고 보태습니다."*(04:24~04:26)[=보탰습니다] → [[one-layer-below]](신규) *"하지만 렉스는 진짜 어려운 건 산만해지지 않는 거라고 짚었습니다."*(04:58~05:00)
+
+⚠️ 진행자 본인의 원음은 첫 질문 조각(화자 미표시 — *"the coding interviews anymore? Is this a thing? Or not a thing?"*(00:04~00:08))뿐이고, 위 말들은 내레이션이 옮긴 것이다.
+
+## #507에서 — Boris Cherny · Katelyn Lesse (해설 전달, 2026-12-21 · [[tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 무캡션 없음 — 영어 인용은 en-orig의 원음 자리, ko-orig도 같은 영어를 잡았다. 화자 표시는 없어 문맥으로 정했다).
+
+- 질문(원음): *"But in October, uh I saw a statement that Claude writes about 90%of Claude Code's code."*(00:38~00:43) *"Where does it stand today?"*(00:44)
+- 내레이션이 전하는 지적: *"코드를 안 읽는다는 게 보안 같은 걸 신경 쓰지 않는다는 뜻은 아니지 않냐고요."*(05:03~05:07) — 답이 *사람보다 나으면 기본값* 규칙이다([[beats-human-default-switch]]).
+- ⚠️ 같은 회차(#507)의 다른 대목은 이 회차의 다른 해설(`j7A1ng6y8HQ`)이 다룬다. 녹화일은 캡션에 없다.

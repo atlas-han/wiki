@@ -6,9 +6,9 @@ tags: [taste, judgment, design, differentiation, learning, scarcity, ai-slop]
 aliases: [taste, judgment, 취향, 판단력, amplified craft]
 related: [signal-layer, ai-slop, decision-quality, cognitive-offloading, multimodal-elicitation, slop-probes, no-one-shot-design, sutton-bitter-lesson, dhh, lena-hall, human-provenance-value, primitives-before-features, high-agency, generator-discriminator-gap]
 first-seen: tech-bridge-taste-labs-measuring-slop
-sources: [tech-bridge-dhh-agent-productivity, tech-bridge-signal-layer, tech-bridge-multimodal-commerce-agent, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-lauren-tan-trusting-agents, tech-bridge-one-designer-plus-ai, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-skill-engineering-dark-arts, tech-bridge-introspection-loop-is-the-product, tech-bridge-hassabis-fry-creativity-future, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-chieng-lee-ai-video-production, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-peter-steinberger-2027-developer, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]
+sources: [tech-bridge-dhh-agent-productivity, tech-bridge-signal-layer, tech-bridge-multimodal-commerce-agent, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-lauren-tan-trusting-agents, tech-bridge-one-designer-plus-ai, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-skill-engineering-dark-arts, tech-bridge-introspection-loop-is-the-product, tech-bridge-hassabis-fry-creativity-future, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-chieng-lee-ai-video-production, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-peter-steinberger-2027-developer, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-bri-kopecki-seven-ai-skills-beyond-tools, tech-bridge-mitchell-hashimoto-ghostty-creator-new-terminal-rex, tech-bridge-ishaan-dey-judgement-is-the-last-job, tech-bridge-lauren-tan-dont-build-factory-yet, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]
 created: 2026-09-12
-updated: 2026-11-29
+updated: 2026-12-22
 ---
 
 # 취향과 판단
@@ -179,3 +179,52 @@ Paul의 것이 가장 구조적이다 — 학습 가능 여부의 문제가 아�
 - 화자가 한 일: *"그래서 그는 지난 1년 동안 단어를 배웠습니다."*(06:35~06:37) *"타이포그래피의 커닝과 행간, 레이아웃의 시각적 무게와 여백, 모션의 이징과 스프링."*(06:41~06:45)
 
 이 페이지의 논쟁(취향인가 판단인가 · 기계가 배울 수 있는가)에서 이 소스는 취향을 **언어의 문제** 로 옮긴다 — 설명할 수 있어야 취향이고, 설명은 배울 수 있다. 마지막 문장은 *판단* 이라는 말도 함께 쓴다(*내 눈과 판단*). ⚠️ 정의의 뒤쪽 절반(*남이 좋아할 것을 예측*)을 어떻게 확인하는지는 캡션에 없다. → [[generator-discriminator-gap]]
+
+## 2026-12-05 업로드 — 데이터에 없는 답, 책임지는 사람이 정한다 ([[tech-bridge-bri-kopecki-seven-ai-skills-beyond-tools]])
+
+[[ibm|IBM]]의 [[bri-kopecki|Bri Kopecki]]가 꼽은 여섯째 기술 *정답 없을 때의 판단* (한국어 해설 전달, 화자 원음 무캡션).
+
+- *"그런데 출처를 다 맞춰봐도 정답이 없을 때가 있습니다."*(06:00~06:02)
+- *"지금 출시할까 좀 기다릴까, 안전한 고객을 잡을까, 위험한 고객에 걸어 볼까."*(06:08~06:13)
+- *"이런 질문의 답은 어떤 데이터에도 들어 있지 않습니다. 결과를 책임지는 누군가가 정하는 거죠."*(06:14~06:18)
+
+*판단* 쪽 입장에 한 표를 더한다. 사람에게 남는 까닭을 능력이 아니라 **책임** 에서 찾는 것이 이 판본의 특징이다. ⚠️ 챕터 본문(06:21~07:06)은 무캡션이라 화자가 판단을 어떻게 기르라고 하는지는 캡션에 없다.
+
+## 2026-12-22 — *그냥 제일 기분이 좋다*: 제목 표시줄 색 하나 (Mitchell Hashimoto, [[tech-bridge-mitchell-hashimoto-ghostty-creator-new-terminal-rex]])
+
+한국어 해설(내레이션 전달, 인터뷰 원음의 글자는 캡션에 0 — 발췌 자리 열 곳 약 4분 45초 — 영상의 47%가 무캡션).
+
+- *"고스택을 쓰는 개발자에게 이유를 물으면 답이 늘 같습니다."*(00:30~00:31)[=고스티(Ghostty)] *"모르겠다. 그냥 제일 기분이 좋다."*(00:33) *"테라폼을 만든 하시코프의 공동 창업자 미첼 하시모토는 이게 바로 취향이라고 말합니다."*(00:36~00:41)
+- 처음 한 일: *"창 맨 위 제목 표시줄의 색을 터미널 배경색과 똑같이 맞췄습니다."*(00:59~01:03) *"사람 100명에게 물으면 58명은 그런 거 신경 안 쓴다고 할 거라고 그도 인정합니다."*(01:08~01:12) *"그런데 둘을 나란히 놓고 고르라면 다들 맞춰 놓은 쪽을 고른다는 거죠."*(01:13~01:16)
+- 맺음: *"기능을 많이 내 놓는 것보다 맞는 모양을 내 놓는 게 먼저라는 겁니다."*(09:57~10:01)
+- 위 표의 입장들에 견주면 **말로 설명하지 못하지만 나란히 놓으면 고른다** 쪽이다 — 취향을 사용자가 *기분* 으로만 보고하는 것으로 정의한다. ⚠️ 화자가 취향을 직접 푸는 자리(00:43~00:57)는 무캡션이다. *58명* 은 더빙도 같다.
+
+## 2026-12-22 — *Judgement Is the Last Job*: 정의는 사람마다 달라도 되고, 판단은 빼기로 보인다 (Ishaan Dey, [[tech-bridge-ishaan-dey-judgement-is-the-last-job]])
+
+한국어 해설 + 발표 원음 영어 발췌 여덟 곳(두 트랙 일치, 무캡션 구간 없음). 원본 발표 `JNcLmpm7Gds` 미열람.
+
+- 원음: *"So if anything can be made by anyone, then it's more important than ever to know what the right thing to even make is."*(01:19~01:26) *"I'll argue that human judgment is more important than ever."*(05:31~05:34) *"So, it'll solve every problem. But does every problem need to be solved?"*(05:47~05:51)
+- 정의에 대해(내레이션): *"그가 말하는 판단을 흔히 취향이라고도 부릅니다."*(01:27~01:29) *"그는 정의가 사람마다 달라도 괜찮다고 말합니다."*(01:33~01:36)
+- 결론(내레이션): *"무엇을 만들고 무엇을 뺄지 정하는 일만큼은 에이전트에게 넘길 수 없어서입니다."*(08:12~08:17) 원음 끝: *"Protect your judgment and build things that people want."*(08:46~08:48)
+
+11-29 Jason Liu 절(취향 = 설명하고 예측하는 능력)과 달리 이 편은 정의를 내리지 않고, 판단이 드러나는 자리를 **무엇을 빼느냐** 로 보여 준다(에이전트 매니저 화면에서 글자 벽과 도구 호출 목록을 걷어냄).
+
+## 2026-12-22 — 안목은 실수로 쌓인다: *build it a thousand times* ([[tech-bridge-lauren-tan-dont-build-factory-yet]])
+
+[[lauren-tan|Lauren Tan]] × [[matt-palmer|Matt Palmer]] 대담 해설. 한국어 해설 — 대담 영어 원음 발췌가 ko-orig에 잡혀 있다(무캡션 구간 없음, 발췌 화자 배정은 위키의 추정).
+
+- *"채팅창에 누군가 이렇게 썼습니다. 안목이란 실수를 안 하는 거라고."*(09:57~10:01) *"로렌턴은 반대로 말합니다. 안목은 실수를 아주 많이 해 봐야 생긴다고요."*(10:02~10:06)
+- 〔Lauren Tan〕 *"if you want to learn anything you should build it a thousand times."*(10:18~10:22) *"that process of doing so will help you build up a lot of taste, a lot of judgment for what constitutes like quality"*(10:23~10:31)
+- 피드백의 속도: *"피드백이 빠를수록 빨리 배웁니다."*(10:45)
+- Ira Glass의 간극(그녀가 읽은 글): *"And your taste is why your work disappoints you."*(11:10~11:13) *"And the most important thing you can do is a lot of work."*(11:30~11:33)
+
+taste와 judgment를 한 문장에 나란히 쓴다(*a lot of taste, a lot of judgment*). 이 페이지의 구분과 달리 둘을 가르지 않고 **반복 생산의 산물** 로 묶는다. 공장에도 같은 논리를 건다 — *"내 에이전트가 저지르는 실수를 많이 지켜볼수록 더 좋은 공장을 만들 수 있다고요."*(11:37~11:41)
+
+## 2026-12-22 — 기계가 알려 주고 사람이 정한다: 다섯 살 아이에게 맞는가 ([[tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]])
+
+[[addy-osmani|Addy Osmani]]의 X 글 해설. 한국어 해설(내레이션 전달 — 원본이 X 글이라 원음 발췌는 없다. 무캡션은 예고편 장면 한 곳뿐).
+
+- *"기계가 못 정하는 것도 있습니다. 카메라는 캐릭터 바로 뒤가 좋을까요, 멀찍이 떨어지는 게 좋을까요?"*(04:56~05:02)
+- *"키 하나로 눈사태를 따돌릴 수 있다는 건 클로드가 알려줍니다. 그게 너무 쉬운지 크리스마스 아침에 다섯 살 아이에게 딱 맞는지는 사람이 정합니다."*(05:28~05:37)
+
+사실(키 하나로 이길 수 있다)은 기계가, 그 사실이 좋은지 나쁜지는 사람이 — taste를 *누구를 위한 것인가* 의 판단으로 놓는다. 고르는 도구는 아티팩트다 → [[claude-artifact-apps]]

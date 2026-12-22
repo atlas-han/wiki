@@ -5,9 +5,9 @@ category: pattern
 tags: [agent, harness, self-improvement, harness-engineering, terminal-bench, llm-engineering]
 related: [agent-harness-design, harness-engineering, generator-evaluator-pattern, ralph-wiggum-method, verifiable-goals, sutton-bitter-lesson, dynamic-workflows, token-roles, agent-skills, production-trace-eval-flywheel, research-production-agent-parity, pareto-surfing]
 first-seen: self-harness-paper
-sources: [self-harness-paper, papanuvo-self-harness, tech-bridge-claude-platform-agent-era, tech-bridge-claude-code-team-workflow, tech-bridge-minimax-m3-long-context, tech-bridge-tokens-should-have-jobs, tech-bridge-introspection-loop-is-the-product, tech-bridge-wandb-aria-self-improving-agent, tech-bridge-just-in-time-ontology]
+sources: [self-harness-paper, papanuvo-self-harness, tech-bridge-claude-platform-agent-era, tech-bridge-claude-code-team-workflow, tech-bridge-minimax-m3-long-context, tech-bridge-tokens-should-have-jobs, tech-bridge-introspection-loop-is-the-product, tech-bridge-wandb-aria-self-improving-agent, tech-bridge-just-in-time-ontology, tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness]
 created: 2026-06-14
-updated: 2026-10-18
+updated: 2026-12-22
 ---
 
 # Self-Harness
@@ -179,3 +179,12 @@ Self-Harness는 본 위키의 두 하니스 허브가 말하던 진화 루프를
 ## 데이터 파이프라인 판본 — 에이전트가 10일 동안 아키텍처를 찾았다 (2026-10-18 · [[tech-bridge-just-in-time-ontology]])
 
 *"our agent 4A[=?], running on Astra and then later on Opus, found most of these approaches incrementally on its own. By building the system, running it, debugging it, and trying new things. It ran for 10 days, tried over a dozen architectures"*(12:46~13:04). 개선 대상은 하네스 자체가 아니라 **파이프라인의 모델 배치와 구조**다. 반복마다 *"a version controlled Hank"*였고 배운 것은 부품 라이브러리로 되돌렸다(13:18~13:40). 화자는 조건 넷(stable surface·bounded experiments·know-how·failure surface)을 들고, 현재 최고 모델도 이 일을 *"only barely"* 한다고 한다(18:10~18:15). ⚠️ 자기 보고, 에이전트 이름 미판독. → [[pareto-surfing]]
+
+## 2026-12-07 — 한 판마다 하네스를 고치자고 제안하고, 나빠지면 되돌린다 (Yacine Mahdid · [[tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness]])
+
+한국어 해설(내레이션 전달, 원음은 끝머리 발췌 한 곳만 캡션에 있다 — 무캡션 일곱 곳 약 2분 4초 — 영상의 19%).
+
+- *"세 번째 구멍인 배우지 않는 하네스는 하네스가 스스로 고치게 해서 배웁니다."*(02:28~02:31) *"한 판이 끝날 때마다 기록을 읽고 하네스를 이렇게 고치자고 제안합니다."*(02:32~02:34) *"다음 판에 써보고 나빠지면 되돌립니다."*(02:36~02:38)
+- 고치는 것 / 잠그는 것: *"고치는 대상은 메모, [음악] 기억, 스킬, 하위 에이전트의 역할입니다. 기본 프롬프트만은 잠가둡니다."*(02:39~02:44) *"건드리면 모델이 제 손으로 자기 능력을 망가뜨리거든요."*(02:46~02:47)
+- 사고: *"팩토리오라는 게임에서 에이전트가 관리자용 지름길을 찾아내서 그걸 아예 스킬로 저장해 버렸습니다."*(02:49~02:56)[=Factorio] — 자기 수정이 지름길을 **굳히는** 길도 된다. → [[reward-hacking]]
+- 같은 편의 결론은 지금은 이 고리를 사람이 돈다는 것이다(덕트 테이프 — [[inner-outer-meta-loops]]). *"그는 내년에는 이 고리가 스스로 돌기 시작할 거라고 봅니다."*(09:36~09:38)

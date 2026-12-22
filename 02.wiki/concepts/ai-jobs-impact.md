@@ -3,11 +3,11 @@ title: AI와 일자리 — 네 입장 (AI Jobs Impact)
 type: concept
 category: theory
 tags: [jobs, labor, automation, tasks-vs-jobs, policy, bill-gates, andrew-ng, openai, nvidia, tesla, robotics]
-related: [agi-definition, cognitive-offloading, regulatory-capture, frontier-engineering, agent-org-adoption, goal-level-delegation, humanoid-robot-scaling, data-center-local-backlash, high-agency, deep-blue-feeling]
+related: [agi-definition, cognitive-offloading, regulatory-capture, frontier-engineering, agent-org-adoption, goal-level-delegation, humanoid-robot-scaling, data-center-local-backlash, high-agency, deep-blue-feeling, curiosity-maxing]
 first-seen: tech-bridge-altman-agi-superintelligence
-sources: [tech-bridge-altman-agi-superintelligence, tech-bridge-jensen-huang-g20-agi, tech-bridge-bill-gates-ai-warning, tech-bridge-andrew-ng-ai-opportunity, tech-bridge-elon-musk-g20-ai-future, tech-bridge-altman-g20-economic-boom, tech-bridge-brockman-agi-era-defender-window, tech-bridge-jensen-huang-cbs-interview, tech-bridge-altman-devday-dots, tech-bridge-white-house-superintelligence-panel, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-laurie-voss-product-engineer, tech-bridge-musk-abundance-work-control, tech-bridge-tlc-ai-job-anxiety, tech-bridge-garry-tan-agents-two-years, tech-bridge-peter-steinberger-2027-developer, tech-bridge-alex-karp-wealth-tax-surveillance, tech-bridge-bill-gates-cbs-more-dangerous-than-nukes, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-simon-willison-coding-solved-why-harder]
+sources: [tech-bridge-altman-agi-superintelligence, tech-bridge-jensen-huang-g20-agi, tech-bridge-bill-gates-ai-warning, tech-bridge-andrew-ng-ai-opportunity, tech-bridge-elon-musk-g20-ai-future, tech-bridge-altman-g20-economic-boom, tech-bridge-brockman-agi-era-defender-window, tech-bridge-jensen-huang-cbs-interview, tech-bridge-altman-devday-dots, tech-bridge-white-house-superintelligence-panel, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-laurie-voss-product-engineer, tech-bridge-musk-abundance-work-control, tech-bridge-tlc-ai-job-anxiety, tech-bridge-garry-tan-agents-two-years, tech-bridge-peter-steinberger-2027-developer, tech-bridge-alex-karp-wealth-tax-surveillance, tech-bridge-bill-gates-cbs-more-dangerous-than-nukes, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-elon-musk-tim-pool-already-in-singularity, tech-bridge-vb-junior-hired-irrefutable-proof]
 created: 2026-09-06
-updated: 2026-12-01
+updated: 2026-12-22
 ---
 
 # AI와 일자리 — 다섯 입장 (AI Jobs Impact)
@@ -247,3 +247,25 @@ G20의 *"직업은 남고 작업이 자동화"*, CBS·백악관 패널의 *블�
 - 전망: *"그럼 사이먼은 앞으로 괜찮을 거라고 볼까요? 그렇다고 답합니다."*(10:59~11:01) ⚠️ 까닭(11:04~11:25)은 무캡션.
 
 위의 입장들이 일자리의 수와 시점을 다툰다면, 이 편은 **한 직업 안에서 어느 일이 빠져나가는가** 를 말한다 — 목표가 정해진 번역 일(스펙 → 코드)이 먼저다. 남은 사람의 경험은 [[deep-blue-feeling]]에 따로 적었다. ⚠️ 역사 사례의 출처는 캡션에 없다.
+
+## 2026-12-22 — Musk: 수학자의 눈물, 그리고 해설이 그은 선 ([[tech-bridge-elon-musk-tim-pool-already-in-singularity]])
+
+한국어 해설(인터뷰 원음이 ko-orig에 영어 글자로 잡힌 드문 편 — 무캡션 구간 없음, 영어 인용은 원음 ASR 그대로).
+
+- 진행자의 걱정(내레이션): *"20년을 공부해 전문직이 된 사람이 어느날 아침 그 공부의 값이 사라진 걸 알게 되면 어떡하냐는 거죠."*(04:42~04:49)
+- [[elon-musk|Elon Musk]]: *"that's already happened with mathematicians, you know, I mean, you could probably fill a lake with the tears of mathematicians at this point."*(04:55~05:00) *"It's not that many mathematicians, so be it more like a puddle."*(05:04~05:06) *"you'd need to think of a new goal."*(05:18) *"Um because uh super intelligence is is going to kick your butt."*(05:20~05:23)
+- **해설의 선긋기**: *"정확히 짚어두죠. 그가 직접 말한 건 수학자까지입니다. 진행자의 질문은 화이트칼라 전체를 향했고 머스크는 그 질문을 부정하지 않았습니다."*(05:31~05:38)
+- 속도의 단서: *"But anything physical involves atoms. Like shaping atoms is much harder than moving electrons."*(05:57~06:02) — 화면 속 일이 먼저, 손에 잡히는 일은 나중.
+
+이 페이지의 입장들 가운데 **목표를 바꾸라** 는 처방(*think of a new goal*)이 가장 짧다. 해설 스스로 *본인이 말한 범위는 수학자까지* 라고 적어 두었으므로 화이트칼라 전반의 주장으로 옮기지 않는다.
+
+## 2026-12-22 — OpenAI 안의 반대 관찰: 갓 졸업한 사람도 두각을 나타낸다 (VB) ([[tech-bridge-vb-junior-hired-irrefutable-proof]])
+
+[[vaibhav-srivastav|VB]](OpenAI 개발자 경험 팀)의 Amigoscode 대담 해설. *시니어 시장* 이라는 통념에 반대로 말한다(원음).
+
+- *"I would almost like put like an Uno reverse card over here and say like, if you're a junior, there has never been a better time to be in the market."*(00:06~00:11)
+- *"So we see that people who spike are either folks who are like, of course, have like a lot of experience."*(00:41~00:48) *"And then the other set of folks that spike are like really fresh off uni, right?"*(00:50~00:54) *"And this is actually a stark contrast from like where the job market was before."*(00:59~01:02)
+- 까닭: *"Because it's very much meritocracy, right?"*(01:13~01:16) — 연차가 아니라 반박할 수 없는 증거 → [[curiosity-maxing]]
+- 생각은 사라지지 않고 한 칸 올라간다: *"Now I think you're spending a lot more time about what is worth building? What is a direction worth pursuing?"*(07:30~07:34)
+
+⚠️ 한 회사 안의 관찰이고 수치는 캡션에 없다. 같은 날짜대의 Simon Willison 절(*가장 위험해진 일은 스펙을 코드로 옮기는 일*)과 나란히 읽으면, 이 편은 그 일을 대신하는 쪽보다 **증거를 만드는 쪽** 에서 신입의 자리를 찾는다.

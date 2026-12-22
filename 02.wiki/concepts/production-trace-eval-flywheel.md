@@ -6,9 +6,9 @@ tags: [evals, production-traces, regression-tasks, hill-climbing, observability,
 aliases: [eval flywheel, eval 플라이휠, 평가 플라이휠, production traces to eval tasks, 프로덕션 트레이스를 평가 태스크로]
 related: [research-production-agent-parity, yaml-agent-eval-pipeline, self-harness, skill-evals, generator-evaluator-pattern, verifiable-goals, automated-ai-research, field-level-unit-test-evals, agent-state-machine, eval-platform-maturity-stages, taste-encoded-evals, trace-to-memory-loop, open-model-customization-loop, post-training-northstars]
 first-seen: tech-bridge-wandb-aria-self-improving-agent
-sources: [tech-bridge-wandb-aria-self-improving-agent, tech-bridge-goodbye-slop-state-machines, tech-bridge-braintrust-eval-platform-systems-problem, tech-bridge-langchain-learning-agent-memory, tech-bridge-braintrust-agentic-vs-vector-search-eval, tech-bridge-fireworks-train-to-deploy-open-models, tech-bridge-lee-robinson-always-on-agents, tech-bridge-harrison-chase-agent-improvement-loop, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication]
+sources: [tech-bridge-wandb-aria-self-improving-agent, tech-bridge-goodbye-slop-state-machines, tech-bridge-braintrust-eval-platform-systems-problem, tech-bridge-langchain-learning-agent-memory, tech-bridge-braintrust-agentic-vs-vector-search-eval, tech-bridge-fireworks-train-to-deploy-open-models, tech-bridge-lee-robinson-always-on-agents, tech-bridge-harrison-chase-agent-improvement-loop, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-anthropic-hill-climbing-five-traps]
 created: 2026-09-30
-updated: 2026-11-23
+updated: 2026-12-22
 ---
 
 # 프로덕션 트레이스 → eval 태스크 플라이휠
@@ -124,3 +124,25 @@ updated: 2026-11-23
 - 과제로 바꾸기: 구글 사내의 병합된 변경을 훈련 과제로 만든다 — 평균 변경 크기가 SWE-bench Verified의 20배라고 한다.
 
 위 2026-10-18 절들(가중치로 도는 flywheel · 모델 학습까지 닫히는 판본)의 랩 규모 사례다. ⚠️ 이 구간의 발표 원음(09:41~10:18)은 무캡션이라 실패를 과제로 바꾸는 절차는 캡션에 없다.
+
+## 2026-12-07 — 기록 옆에 결과를 적고, 하네스부터 고친다 (Yacine Mahdid · [[tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness]])
+
+한국어 해설(내레이션 전달, 원음은 끝머리 발췌 한 곳만 캡션에 있다 — 무캡션 일곱 곳 약 2분 4초 — 영상의 19%).
+
+- 지금 당장 할 일 셋: 첫째 에이전트의 출력을 전부 남긴다 — *"프롬프트, 도구 호출, 결과까지요."*(10:09) *"둘째, 그 옆에 결과를 적습니다."*(10:12) *"티켓이 다쳤는지, PR이 합쳐졌는지, 사용자가 다시 왔는지."*(10:15~10:17)[=닫혔는지] *"셋째, 그 기록을 보고 하네스를 고칩니다."*(10:19~10:21)
+- 순서: *"모델 훈련은 [음악] 그게 더는 안 통할 때 해도 늦지 않습니다."*(10:21~10:25) 원음: *"Either the harness or the tooling or, right, whatever you're giving to the system, right, by using this."*(10:34~10:37)
+- 이 페이지의 순환과 칸은 같지만(트레이스 → 결과 라벨 → 개선), 이 편이 고치는 것은 eval 셋이 아니라 **하네스** 이고 모델 학습은 마지막 수단이다. ⚠️ *새 집* 으로 잡힌 첫 낱말(더빙 *logging everything*)은 판독하지 못했다.
+
+## 2026-12-22 — 개인 규모: 엉뚱한 대화를 모아 시험 문제로 ([[tech-bridge-theo-prompts-should-feel-delusional]])
+
+[[theo|Theo]]의 습관으로 전해진다(한국어 해설(내레이션 + Theo의 영어 원음 발췌 아홉 곳 약 3분 21초 — 영상의 39%가 영어로 캡션에 잡힘, 무캡션 구간 없음. 원본 영상 `DkNUoPbqdQ4` · PR 원문 미열람), 이 대목은 내레이션): *"AI가 엉뚱한 짓을 한 대화를 모아두는 겁니다. 그리고 비슷한 실수를 기록 전체에서 더 찾게 하죠."*(03:08~03:12) *"이걸 시험 문제로 바꿔두면 고칠 때마다 같은 실수를 또 하는지 채점할 수 있습니다."*(03:15~03:19) 같은 편의 다른 조언: *"태오는 AI에게 직접 물어보라고 합니다. 내 작업을 확인하려면 뭐가 더 필요하냐고요."*(03:01~03:06) — 이 페이지의 플라이휠을 한 사람의 대화 기록 규모로 돌린 판본이다. ⚠️ 어떤 도구로 모으고 채점하는지는 캡션에 없다.
+
+## 2026-12-22 — 지어낸 질문은 맨 뒤: 입력을 어디서 가져올지의 순서 ([[tech-bridge-anthropic-hill-climbing-five-traps]])
+
+한국어 해설 + Anthropic 공식 영상의 영어 원음 발췌 아홉 곳(두 트랙 일치, 무캡션 없음 — 문장 끝 잘림 넷). 원본 영상 `rjI-Xieb9v8` · 블로그 글 미열람.
+
+- 원음: *"We wrote them from our website's FAQ."*(03:20~03:23) *"In production, customers run into edge cases like changing the address on an order that's already shipped."*(03:28~03:33) *"we can take the questions from past support chats, making sure to remove any personal details."*(03:45~03:51)
+- 블로그 글의 순서(내레이션): *"첫째는 실제 대화 기록, 둘째는 신고와 고객 문의입니다. 셋째가 직접 손으로 쓴 다섯에서 열 개, 마지막이 코드를 보고 만들어낸 질문입니다."*(03:58~04:08)
+- 반대쪽 경고: *"지금 모델이 틀리는 문제만 골라 담으면 시험이 그 모델의 약점만 찌게 된다고 합니다."*(04:14~04:19)
+
+운영 기록 → eval 입력이라는 이 페이지의 흐름에 **우선순위 사다리** 와 **개인 정보 제거** 를 더한다.

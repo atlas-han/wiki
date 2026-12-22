@@ -3,11 +3,11 @@ title: AI가 여는 형식 검증
 type: concept
 category: technique
 tags: [formal-verification, lean, proof, security, navier-stokes, verifiable-code]
-related: [executable-standards, verifiable-goals, defense-factory, agent-swarm, verification-bottleneck, ai-vulnerability-discovery, agent-verification-skill, reward-hacking]
+related: [executable-standards, verifiable-goals, defense-factory, agent-swarm, verification-bottleneck, ai-vulnerability-discovery, agent-verification-skill, reward-hacking, post-quantum-transition, property-based-testing, agent-drivable-app]
 first-seen: tech-bridge-brockman-agi-era-defender-window
-sources: [tech-bridge-brockman-agi-era-defender-window, tech-bridge-altman-benioff-dreamforce, tech-bridge-lauren-tan-2000-prs, tech-bridge-altman-devday-dots, tech-bridge-kent-beck-craft-augmented-development, tech-bridge-lex-fridman-mathematicians-advice-ai-era, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-zechner-ronacher-verification-is-overrated]
+sources: [tech-bridge-brockman-agi-era-defender-window, tech-bridge-altman-benioff-dreamforce, tech-bridge-lauren-tan-2000-prs, tech-bridge-altman-devday-dots, tech-bridge-kent-beck-craft-augmented-development, tech-bridge-lex-fridman-mathematicians-advice-ai-era, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap, tech-bridge-addy-osmani-testing-for-coding-agents, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]
 created: 2026-09-20
-updated: 2026-11-21
+updated: 2026-12-22
 ---
 
 # AI가 여는 형식 검증
@@ -92,3 +92,35 @@ updated: 2026-11-21
 - 같은 자리에서 [[mario-zechner|Mario Zechner]]가 짚은 단위의 문제: *"순수 함수 하나는 쉽게 검증한다. 하지만 모듈 하나하나가 검증됐다고 그 조합까지 검증된 건 아니다."*(07:55~07:59)
 
 위 [[lauren-tan|Lauren Tan]] 절의 *아직 실험 중* 보다 한 걸음 더 비관적인 실무자 보고다. ⚠️ 무엇을 증명했는지는 *파이의 일부* 뿐이고 Ronacher의 원음은 캡션에 없다. 사례 하나.
+
+## 2026-12-22 — 같은 능력의 다른 면: 길어도 되고 못생겨도 되는 증명, 그리고 암호 ([[tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]])
+
+한국어 해설(내레이션 전달, 대담 원음의 글자는 캡션에 0 — 발췌 자리 열네 곳 약 4분 18초 — 영상의 41%가 무캡션).
+
+- *"올트먼은 린이라는 걸 예로 듭니다. 린은 증명이 맞는지 컴퓨터가 한 줄씩 검사해 주는 언어예요."*(01:17~01:22)[=Lean] ⚠️ 예의 내용(01:25~01:33)은 무캡션.
+- *"사람은 25만 쪽 짜리 증명을 쓸 일이 없었다고요."*(01:13~01:15)(Horowitz) *"사람의 증명은 짧고 아름다워야 했지만 기계에게는 그런 제약이 없고요. 길어도 되고 못생겨도 됩니다."*(01:36~01:40) *"맞기만 하면 되니까요."*(01:42)
+- 그 결과: *"자물쇠의 안전이 사람 머리의 한계에 기대고 있었던 셈입니다. 그 한계를 AI가 넘기 시작했고요."*(02:11~02:15) → [[post-quantum-transition]](신규)
+
+이 페이지가 다뤄 온 *검사기가 맞는지 확인해 주니 길고 못생긴 증명도 된다* 는 흐름이, 여기서는 **어려운 수학 문제에 기대던 암호** 를 흔드는 쪽으로 이어진다. ⚠️ 25만 쪽 증명이 무엇인지는 캡션에 없다.
+
+## 2026-12-20 — 두 번 청구와 TLA+: *검사를 통과한 건 설계까지* ([[tech-bridge-addy-osmani-testing-for-coding-agents]])
+
+[[addy-osmani|Addy Osmani]]의 X 글 *Testing for coding agents* 의 한국어 해설(내레이션 전달, 글 미열람). 결제 일을 나눠 맡은 직원 비유 — 시간이 지나면 다른 직원이 넘겨받게 했는데 첫 직원이 그냥 느렸던 경우.
+
+- *"일어나는 순서가 문제니까요. 그래서 코드를 짜기 전에 주문서를 주고받는 규칙을 먼저 적습니다. 이때 쓰는 언어가 TLA+입니다."*(06:19~06:28)
+- *"이렇게 적어놓은 설계안에서 가능한 순서를 검사 도구가 하나하나 따져봅니다. 돈을 두 번 받는 순서가 나오면 알려주죠."*(06:29~06:35) 고침: 주문서마다 번호, 예전 번호를 들고 오면 거절.
+- **한계**: *"다만 검사를 통과한 건 설계까지입니다. 실제 프로그램이 그 번호를 제대로 확인하는지는 따로 검사해야 합니다. 애초에 설계에 빠진 규칙이 있을 수도 있고요."*(06:47~06:54)
+- **범위**: *"오스만도 대부분의 앱에 이 정도까진 필요하진 않다고 합니다."*(06:54~06:58) *"결제처럼 한 번 잘못되면 대가가 큰 곳에서 고려할 만하죠."*(06:59~07:01)
+
+11-17(Lauren Tan — 실험 중) · 11-21(Zechner · Ronacher — 하고 나서 왜 했나)에 이어 세 번째 실무자 쪽 서술이고, 셋 다 **좁은 곳에만** 쓰라는 쪽이다. 이 판본은 *설계와 구현 사이의 간극* 을 명시한다. ⚠️ 모델이 TLA+ 명세를 쓰는지 사람이 쓰는지는 캡션에 없다.
+
+## 2026-12-22 — 36판이 놓친 3초 버그를 TLA+ 18줄이 찾다 ([[tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]])
+
+[[addy-osmani|Addy Osmani]]의 X 글 해설. 한국어 해설(내레이션 전달 — 원본이 X 글이라 원음 발췌는 없다. 무캡션은 예고편 장면 한 곳뿐).
+
+- 버그: *"49만 점을 넘겼는데 최고 기록은 0점이 된 겁니다."*(03:55~03:59) *"그 3초 사이에 일시 정지를 누르고 다시 시작하면 점수는 저장되기 전에 사라집니다."*(04:05~04:09)
+- 왜 실행으로 못 찾았나: *"기계는 조급해하지 않거든요. 축하 장면을 못 참고 재시작을 누르는 건 사람입니다."*(04:13~04:16)
+- TLA+: *"일이 벌어질 수 있는 순서를 하나도 빼놓지 않고 따져봅니다."*(04:21~04:22) *"배우기 어려워 엄두를 못 내던 도구인데 이제는 클로드에게 써달라고 하면 됩니다."*(04:25~04:28) *"18줄짜리 모형에 규칙을 하나 넣었습니다. 끝낸 판은 반드시 기록된다."*(04:30~04:34) *"규칙은 네 단계만에 깨졌습니다."*(04:35)
+- 단서: *"다만 검사한 건 진짜 코드가 아니라 모형입니다. 그래서 그는 규칙을 직접 읽고 실제로 재현해 보이라고 요구합니다."*(04:41~04:48)
+
+모형 검사를 **실행 기반 검증이 못 닿는 순서 버그** 에 쓰고, 결과를 브라우저 재현으로 다시 확인한다. 사람의 몫은 규칙(불변식)을 읽는 것이다. 가벼운 대안으로 속성 테스트를 든다 → [[property-based-testing]]

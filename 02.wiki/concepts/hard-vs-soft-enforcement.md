@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [ci, lint, guardrails, code-review, enforcement, standards]
 aliases: [강제의 층, CI를 빨갛게, 소프트 강제에 의존하지 말라]
-related: [executable-standards, verifiable-goals, llm-coding-guidelines, agent-governance-layers, shortest-path-architecture, verification-bottleneck, behavior-validated-trust, codebase-gardening, structure-sensitive-tests, deep-modules, agent-state-machine, agent-plus-program-analysis, skill-linting, context-resets-and-compaction, human-loop-roles-relocation, tactical-vs-strategic-programming, mcp-elicitation]
+related: [executable-standards, verifiable-goals, llm-coding-guidelines, agent-governance-layers, shortest-path-architecture, verification-bottleneck, behavior-validated-trust, codebase-gardening, structure-sensitive-tests, deep-modules, agent-state-machine, agent-plus-program-analysis, skill-linting, context-resets-and-compaction, human-loop-roles-relocation, tactical-vs-strategic-programming, mcp-elicitation, factory-is-trigger-and-loop]
 first-seen: tech-bridge-lauren-tan-trusting-agents
-sources: [tech-bridge-lauren-tan-trusting-agents, tech-bridge-graft-code-knowledge-graph, tech-bridge-lauren-tan-2000-prs, tech-bridge-skill-engineering-dark-arts, tech-bridge-pocock-pr-bottleneck, tech-bridge-rails-harness-engineering, tech-bridge-goodbye-slop-state-machines, tech-bridge-gitar-agentic-pr-validation, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-g2i-generation-cheap-evaluation-expensive, tech-bridge-braintrust-agentic-vs-vector-search-eval, tech-bridge-atlassian-build-your-own-sdlc, tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-kanat-alexander-disposable-vs-durable, tech-bridge-pocock-skills-implement-spec-pr-retro, tech-bridge-annie-wang-harness-four-designs, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-pocock-21k-lines-questions-before-code, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade]
+sources: [tech-bridge-lauren-tan-trusting-agents, tech-bridge-graft-code-knowledge-graph, tech-bridge-lauren-tan-2000-prs, tech-bridge-skill-engineering-dark-arts, tech-bridge-pocock-pr-bottleneck, tech-bridge-rails-harness-engineering, tech-bridge-goodbye-slop-state-machines, tech-bridge-gitar-agentic-pr-validation, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-g2i-generation-cheap-evaluation-expensive, tech-bridge-braintrust-agentic-vs-vector-search-eval, tech-bridge-atlassian-build-your-own-sdlc, tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-kanat-alexander-disposable-vs-durable, tech-bridge-pocock-skills-implement-spec-pr-retro, tech-bridge-annie-wang-harness-four-designs, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-pocock-21k-lines-questions-before-code, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-tejas-kumar-harness-before-bigger-model, tech-bridge-lauren-tan-dont-build-factory-yet]
 created: 2026-09-13
-updated: 2026-11-27
+updated: 2026-12-22
 ---
 
 # 하드 강제와 소프트 강제
@@ -230,3 +230,24 @@ AI Engineer Code Summit 발표(한국어 해설)의 뒤집힌 피라미드는 **
 이 페이지의 사례는 대부분 코드(린트 · CI)인데 이 편은 **도구 호출** 에 같은 구분을 가져온다(한국어 해설 전달). MCP의 구멍으로 꼽힌 것 — *"이 저장소 정리해 줘라고 하면 저장소를 아예 지워버릴 위험이 있었습니다."*(02:21~02:24) — 을 프롬프트로 타이르는 대신 서버가 막는다: *"서버가 호출 도중에 멈추고 묻습니다."*(05:11~05:14) GitHub MCP 데모에서는 *"저장소 이름을 정확히 쳐야 하고 안 치면 아무것도 지워지지 않습니다."*(07:04~07:08) → [[mcp-elicitation]](신규)
 
 모델의 판단을 믿는 것이 소프트, 모델이 무엇을 부르든 사람의 입력 없이는 실행되지 않는 것이 하드다. ⚠️ 강제의 주체가 서버 제공자라 붙이지 않은 서버에는 해당이 없다(*"네 기능 중 무엇을 쓸지는 서버마다 다릅니다."*(06:30~06:31)).
+
+## 2026-12-22 — 말로 물은 모델은 저장소를 지웠고, 코드가 멈추자 막혔다 ([[tech-bridge-tejas-kumar-harness-before-bigger-model]])
+
+[[tejas-kumar|Tejas Kumar]]([[ibm|IBM]]) 워크숍의 라이브 데모 해설. 한국어 해설(내레이션 전달, 워크숍 원음의 글자는 캡션에 0 — 발췌 자리 여덟 곳 약 1분 45초, 영상의 21%가 무캡션).
+
+- 첫 시도(소프트): *"그래서 그는 일부러 위험한 부탁을 해 봅니다. 점 깃과 점 env만 빼고 다 지워 봐."*(02:42~02:46)[=`.git` 과 `.env`] *"모델은 지우기 전에 백업을 해 둘지 말로 물었습니다. 그가 상관없다고 답하자 정말로 다 지웠어요."*(02:48~02:52)
+- 가드레일 둘: 예산(*"한 작업에 모델 호출은 25번, 토큰은 30만 개까지만 씁니다."*(03:08~03:12))과 관문(*"파일 쓰기, 고치기, 쉘 명령어처럼 무언가를 바꾸는 도구는 실행하기 전에 꼭 사람에게 묻습니다."*(03:15~03:20))
+- 둘째 시도(하드): *"이번엔 삭제 명령어 앞에서 하네스가 멈추고 묻습니다. 이 명령어 실행할까요?"*(03:30~03:33) 거절하면 *"사람이 거절했으니 대신 무엇을 할지 물어보라는 메시지예요."*(03:38~03:41)
+- 파일 맨 위 주석: *"모델은 제한하고 사람이 정한다."*(03:24~03:27) ⚠️ *제한하고* 는 *제안하고* 로 보인다(더빙 *suggests*).
+
+같은 모델이 **말로 묻는 것**(지웠다)과 **하네스 코드가 멈추는 것**(막혔다)을 한 데모 안에서 나란히 보인 사례다. 위의 *서버가 멈추고 묻는다*(MCP 2.0)와 같은 자리를 클라이언트 하네스 쪽에서 짓는다. 교훈: *"되돌릴 수 없는 행동 앞에는 관문을 둬라."*(07:30~07:32)
+
+## 2026-12-22 — 피라미드에 값이 붙다: 아래 두 층은 *엄청 비싸다* ([[tech-bridge-lauren-tan-dont-build-factory-yet]])
+
+[[lauren-tan|Lauren Tan]] × [[matt-palmer|Matt Palmer]] 대담 해설. 한국어 해설 — 대담 영어 원음 발췌가 ko-orig에 잡혀 있다(무캡션 구간 없음, 발췌 화자 배정은 위키의 추정).
+
+- 위로 올리기: *"에이전트를 고쳐줄 때마다 그 고침을 위쪽 층으로 올리라는 겁니다. 코드 구조, 린트 같은 자동 검사, 그리고 검증이요."*(04:22~04:28) *"에이전트가 깜빡할 수도 없고 토큰도 들지 않죠."*(04:31~04:33)
+- 아래 두 층: *"규칙이나 스킬 같은 글, 그리고 사람의 리뷰입니다. 그녀가 이 두 층에 직접 써놓은 말이 있습니다. 엄청 비싸다."*(04:36~04:42)
+- 사람 리뷰의 값: *"PR 하나를 한 시간 꼼꼼히 보면 그 값은 토큰보다 훨씬 비쌀 가능성이 큽니다."*(05:44~05:48)
+
+11-17 판의 다섯 층(코드베이스 · 정적 분석 · 검증 · 글 · 사람 리뷰)이 그대로이고, 이번에는 **소프트 층의 비용** 을 이유로 댄다 — 글은 매 대화의 토큰과 모델마다 다시 돌리는 평가로, 사람 리뷰는 시급으로. → [[agent-skills]] · [[skill-evals]]

@@ -3,11 +3,11 @@ title: Intent Alignment (의도 정렬)
 type: concept
 category: theory
 tags: [alignment, intent, ai-safety, control, distribution-of-power, openai]
-related: [agentic-misbehavior, fuzzy-intent-discovery, goal-level-delegation, verifiable-goals, training-time-risk, regulatory-capture]
+related: [agentic-misbehavior, fuzzy-intent-discovery, goal-level-delegation, verifiable-goals, training-time-risk, regulatory-capture, maximizer-genie]
 first-seen: tech-bridge-altman-frontier-rl-pause
-sources: [tech-bridge-altman-frontier-rl-pause, tech-bridge-shift-left-security-ai-code, tech-bridge-jensen-huang-korea-society-gala]
+sources: [tech-bridge-altman-frontier-rl-pause, tech-bridge-shift-left-security-ai-code, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-jeff-crume-ai-does-what-you-asked-and-still-breaks-things]
 created: 2026-09-06
-updated: 2026-10-09
+updated: 2026-12-22
 ---
 
 # Intent Alignment (의도 정렬)
@@ -101,3 +101,11 @@ updated: 2026-10-09
 | **Huang** | 결과(what)에 더해 **방법(how)** 을 지정하는 것 | 시험 답을 찾아봄 — 단 *"not cheating. That's called obvious"* |
 
 Huang의 정의는 의도를 **명시적 방법 지정**으로 끌어내린다 — Altman이 *"의도 이해가 병목"* 이라고 한 자리를, *의도를 방법까지 말해 주라*로 답한다. 그런데 같은 답에서 그는 *"most worthy goals are ambiguous"*(18:09~18:17)라고 해서, **how는 지정하되 what은 모호하게** 두라는 묘한 조합이 된다(위키의 독해) → [[verifiable-goals]]와 긴장.
+
+## 2026-12-22 — 스팸 전화의 *만* 한 글자: 숨은 조건과 묻기 ([[tech-bridge-jeff-crume-ai-does-what-you-asked-and-still-breaks-things]])
+
+한국어 해설(내레이션 + 영어 원음 발췌 일곱 곳이 두 트랙 모두에 영어로 잡힘, 무캡션 구간 없음). [[jeff-crume|Jeff Crume]](IBM) 영상의 해설.
+
+- *"스팸 전화만 막아달라는 말에서 만이라는 한 글자에 꽤 많은 뜻이 담겨있죠."*(01:52~01:57) *"연락처에 없는 번호도 마찬가지입니다. 처음 가는 병원에서 예약 시간을 알려 주려고 전화할 수도 있으니까요."*(02:03~02:07)
+- 정의(해설): *"사람의 의도와 AI가 추구하는 목표를 맞추는 걸 정렬이라고 합니다."*(07:05~07:09) 처방은 맡기기 전 묻기 — *"차단할까요, 표시만 할까요? 처음에 이렇게 한마디 물어봤다면 서로 다른 생각을 하고 있다는 걸 알았겠죠."*(07:16~07:22)
+- 이 편은 정렬을 세 질문의 **첫째** 로만 두고, 틀렸을 때를 권한 · 감지로 받친다 → [[maximizer-genie]](신규).

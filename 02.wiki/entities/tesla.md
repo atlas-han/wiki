@@ -5,9 +5,9 @@ category: org
 tags: [automotive, self-driving, humanoid-robots, physical-ai, manufacturing]
 links:
   - https://www.tesla.com/
-sources: [tech-bridge-elon-musk-g20-ai-future, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-musk-spacex-ai-compute-outlook]
+sources: [tech-bridge-elon-musk-g20-ai-future, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-musk-spacex-ai-compute-outlook, tech-bridge-elon-musk-tim-pool-already-in-singularity, tech-bridge-elon-musk-tim-pool-from-doing-to-directing]
 created: 2026-09-07
-updated: 2026-10-31
+updated: 2026-12-22
 ---
 
 # Tesla
@@ -49,3 +49,21 @@ updated: 2026-10-31
 같은 편의 다른 연결: [[terafab]] 일정. 그리고 05:36에서 컴퓨트 최대 사용자를 en-orig는 *"Optimus"*(Tesla 휴머노이드)로 적는다. ⚠️ `en`/ko 트랙은 같은 자리를 *"Grok"* 으로 옮겼고, 이 위키는 어느 쪽도 확정하지 않는다.
 
 ⚠️ 합병 검토와 특별위원회는 **당사자 발화로만** 확인된다. 거래 조건 · 일정 · 위원회 구성은 없다. 50% 기준의 법적 근거도 발화되지 않았고, 이 위키는 확인하지 않았다.
+
+## Model S · X 생산 종료와 Optimus 공장 (2026-12-22 · [[tech-bridge-elon-musk-tim-pool-already-in-singularity]])
+
+[[elon-musk|Elon Musk]]의 Tim Pool Show 인터뷰 해설에서 **내레이션이** 덧붙인 대목(원음 발췌 아님).
+
+- *"실제로 테슬라는 올해 모델 S와 X 생산을 끝냈습니다. 그 공장 자리는 사람 모양 로봇 옵티머스를 만드는 곳으로 바뀌고 있습니다."*(03:11~03:20)[=Optimus]
+- *"왜 그렇게 급히 바꿨냐는 질문에 그의 답은 짧았습니다. 미래는 자율이다. 그리고 슈퍼 지능은 3개월, 6개월 단위로 봐야 한다."*(03:20~03:27)
+
+⚠️ 언제 · 어디서 한 답인지는 캡션에 없고 위키는 대조하지 않았다. 같은 편 원음의 *there will be most likely billions of robots* 와 이어진다 → [[humanoid-robot-scaling]].
+
+## 2026-12-22 — 차 20대를 가진 Uber 기사, 리스로 푸는 자본 ([[tech-bridge-elon-musk-tim-pool-from-doing-to-directing]])
+
+[[elon-musk|Elon Musk]]의 Tim Pool Show 인터뷰(한국어 해설 + 원음 발췌)에서 자율주행차 소유가 *사람이 부리는 일* 의 둘째 길로 나온다 → [[universal-high-income]](신규).
+
+- *"you run a fleet and you own a fleet of autonomous vehicles like you own 20 vehicles and they're driving for you 24/7."*(02:47~02:53) *"Isn't that much better than being an Uber driver?"*(02:59~03:01) *"And we're going to make that happen at Tesla."*(03:04~03:05)
+- 살 돈은? *"You just rent them."*(03:23) *"As long as as long as the revenue you make from leasing is greater than uh you know the lease cost, uh you don't need capital."*(03:28~03:35)
+- 셋째 길의 Optimus: *"now you can get um you know 20 Optimus robots to help you build houses."*(04:01~04:03)
+- ⚠️ 일정 · 가격 · 리스 조건은 캡션에 없다. 전망이다.

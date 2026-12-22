@@ -5,9 +5,9 @@ category: person
 tags: [cursor, grokbot, agents, refactoring]
 links:
   - https://x.com/poteto
-sources: [tech-bridge-grokbot-agent-teams, tech-bridge-lauren-tan-trusting-agents, tech-bridge-pstack-third-party-review, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-theo-coding-is-gardening, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama]
+sources: [tech-bridge-grokbot-agent-teams, tech-bridge-lauren-tan-trusting-agents, tech-bridge-pstack-third-party-review, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-theo-coding-is-gardening, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama, tech-bridge-lauren-tan-restate-in-own-words-skills, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-lauren-tan-dont-build-factory-yet]
 created: 2026-09-01
-updated: 2026-11-25
+updated: 2026-12-22
 ---
 
 # Lauren Tan
@@ -174,3 +174,34 @@ Y Combinator Lightcone에 제품 매니저 [[roman-ugarte|Roman Ugarte]]와 함�
 - **맡기지 않는 것**: *"글쓰기는 생각하는 과정이라 정보는 봇에게 모아 오게 해도 글은 직접 쓴다고 했습니다."*(07:52~07:58) → [[learning-by-thinking]]
 - 일상: 회의에 대신 들어가 회의록을 쓰는 기능과 Slack 팀 봇을 아끼는 기능으로 꼽았고, 회의하느라 바쁠 때 치과 예약을 바꾸는 전화를 봇에 맡긴다고 했다.
 - 사용량 불만에는 설정의 사용량 화면부터 보라고 답했다(무엇별로 거르는지는 판독 불가).
+
+## 2026-12-22 — Latent Space 대담 해설: 가장 아끼는 스킬은 한 문장, 그리고 스킬을 줄이는 이유 ([[tech-bridge-lauren-tan-restate-in-own-words-skills]])
+
+12-06 업로드. Matt Palmer와 함께한 Latent Space 대담(*Why Bots are Hot* — 설명란 표기)의 한국어 해설(내레이션 전달, 대담 원음 인용 0 — 발췌 자리 아홉 곳 약 3분 24초 — 영상의 37%가 무캡션. 원본 대담 `wyM8cSv85hk` · pstack 저장소 미열람).
+
+- 가장 아끼는 스킬: *"사용자의 목표가 뭔지, 어떤 문제를 풀려는지 네 말로 다시 말해 보라는 겁니다."*(00:35~00:39) → [[restate-in-own-words]](신규)
+- 스킬을 쌓지 않는다: *"그럼 이런 요령을 스킬로 잔뜩 모아두면 좋을까요?"*(03:10~03:11) *"로린의 답은 반대입니다."*(03:11~03:13)[=Lauren] 해법은 *부를 때만 쓰는* 설정 한 줄 — *"실제로 피스텍 저장소를 열어보면 스킬 쉰 아홉개 가운데 쉰 여덟 개에 이 줄이 붙어 있습니다."*(04:06~04:10)[=pstack]
+- 스킬의 정의: *"로렌은 스킬을 저장해 둔 프롬프트라고 부릅니다."*(04:20~04:22)
+- 채점자의 계열: *"모델은 자기와 같은 집안 모델이 쓴 답을 더 좋게 쳐줍니다."*(06:04~06:06) *"그래서 채점자는 일부러 다른 회사 모델로 고릅니다."*(06:08~06:10) → [[skill-evals]]
+- 스킬의 수명: *"그렇게 공들인 스킬 묶음도 로렌은 결국 지워질 거라고 봅니다."*(06:27~06:29) *"로렌은 6개월에서 1년이면 그 부분이 점점 줄 거라고 예상합니다."*(07:16~07:18) → [[harness-pruning]]
+- 다시 꺼낸 숫자: *"로렌은 지난 발표의 숫자를 다시 꺼냅니다."*(07:31~07:34) ⚠️ 그 숫자(07:36~07:59)는 무캡션 — 위 11-17 절의 10월 성적표인지는 확인할 수 없다.
+
+⚠️ 본인의 말은 한 마디도 원음으로 잡히지 않았다. 위는 전부 내레이션이 옮긴 것이다.
+
+## 2026-12-22 — 트윗 한 줄이 남의 영상 제목이 되다: *프롬프트는 조금 미쳐 보여야 한다* ([[tech-bridge-theo-prompts-should-feel-delusional]])
+
+[[theo|Theo]]의 영상 *Your prompts should feel delusional* 의 출발점으로 인용된다(한국어 해설(내레이션 + Theo의 영어 원음 발췌 아홉 곳 약 3분 21초 — 영상의 39%가 영어로 캡션에 잡힘, 무캡션 구간 없음. 원본 영상 `DkNUoPbqdQ4` · PR 원문 미열람)). *"시작은 그록봇을 만든 개발자 로렌탄의 트윗 한 줄이었습니다. 프롬프트는 조금 미쳐 보여야 한다."*(00:26~00:31)[=Lauren Tan] 트윗에 붙은 예시 넷: *"이 앱을 100배 빠르게."*(00:34~00:36) *"코드 절반을 지우되 아무것도 깨뜨리지 말 것. 지금까지 고친 버그를 전부 테스트로 만들 것. 코드의 숨은 규칙을 모두 찾아 증명하거나 반례를 찾을 것."*(00:37~00:46) → [[delusional-prompts]](신규). ⚠️ 위키는 트윗 원문 · 날짜를 확인하지 않았다.
+
+## 2026-12-22 — 열한 번째 소스: Matt Palmer 라이브 대담 — *공장은 트리거 하나와 루프 하나* ([[tech-bridge-lauren-tan-dont-build-factory-yet]])
+
+한국어 해설 — 대담 영어 원음 발췌가 ko-orig에 잡혀 있다(무캡션 구간 없음, 발췌 화자 배정은 위키의 추정). 이 인물의 앞선 해설들 상당수가 원음 0이었던 것과 달리 **본인의 영어 문장이 캡션에 있다.**
+
+- 정의: *"So I prefer to just call it what for what it is, which is an automation."*(01:34~01:36) *"if you don't have a good loop, you should fix that, right, before you start automating it."*(11:58~12:02) → [[factory-is-trigger-and-loop]](신규)
+- 말에 대한 태도: *"I didn't call it a weasel word. I think maybe in hindsight that was a bit too harsh of a term"*(00:36~00:40)
+- 비싼 글: 피라미드 아래 두 층(규칙 · 스킬 같은 글, 사람의 리뷰)에 *"엄청 비싸다."* — *"you start your conversation and you're like, Why am I already at like 10% context window used? That's why"*(05:06~05:10)
+- 토큰 공주: *"그녀는 토큰을 무제한으로 쓰는 회사에 다녀서 토큰 공주라는 놀림도 받았답니다."*(05:48~05:52)
+- 퍼징: *"But I've been thinking like given enough tokens, all bugs are shallow."*(07:20~07:22)
+- 장비부터 사는 친구: *"so that's almost like this beginner trap, right?"*(08:18~08:19)
+- 배우는 법: *"if you want to learn anything you should build it a thousand times."*(10:18~10:22) — 그리고 Ira Glass의 *The Gap* 을 소개했다.
+
+⚠️ 화자 배정은 내레이션 문맥에 따른 위키의 추정이다. 원본 대담(`7_kbBlaCQ9k`) 미열람. 원음 ASR의 *Grokbuild, formerly known as Crusor*(Cursor)는 그대로 두었다.

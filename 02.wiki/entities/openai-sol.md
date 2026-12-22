@@ -5,9 +5,9 @@ category: model
 tags: [openai, model-family, pricing, everyday-model, gpt-6-2]
 aliases: [Sol, GPT-6.2 Sol, GPT 6.2 Sol, GPT-5.6 Sol, 솔, Soul]
 links: []
-sources: [tech-bridge-gpt-6-2-astra-launch-day-reactions]
+sources: [tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-theo-dont-use-gpt-6-2-for-code-review]
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-22
 ---
 
 # Sol (OpenAI)
@@ -42,3 +42,15 @@ updated: 2026-11-19
 
 - [[tech-bridge-gpt-6-2-astra-launch-day-reactions]]
 - 관련: [[openai]] · [[openai-astra]] · [[openai-terra]] · [[cost-vs-score-frontier]] · [[demo-collaboration-gap]]
+
+## 2026-12-22 — 리뷰어로서의 GPT-6.2 Sol: 1등 점수와 *그럴듯한 지적* ([[tech-bridge-theo-dont-use-gpt-6-2-for-code-review]])
+
+[[theo|Theo]]의 영상 해설. 한국어 해설(내레이션 + Theo의 영어 원음 발췌 일곱 곳, 무캡션 구간 없음. 원본 영상 `z2m8RI1upl4` 미열람). 원음은 *Soul* 로 적힌다(설명란 · 내레이션은 Sol).
+
+- 점수: *"GPT 6.2 아스트라와 솔이 나란히 1, 2등, 바로 아래 페이벌 5.21은 [음악] 20점 넘게 벌어집니다."*(01:48~01:55) 값: *"같은 벤치를 쏘렐은 26달러, 오퍼스는 50달러, 페이블은 187달러가 들었어요."*(01:57~02:02)[=Sol · Opus · Fable]
+- 과잉(원음): *"62 Soul and Max made 171 citations compared to Fable 52's 78."*(02:39~02:42)
+- 비율: *"쏘렐은 맞는 지적 20개에 그럴듯한 지적이 10개 따라붙습니다. 페이블은 24개 중에 단 하나였고요."*(03:10~03:16)
+- 비용: *"그중 400달러 남짓이 코드를 고친 내역 몫이고 나머지는 거의 다 소레 리뷰에서 나왔습니다."*(04:36~04:41)[=Sol의 리뷰]
+- 되돌림: *"태와 함께 일하는 줄리어스도 6.2 모델을 완전히 내려놓고 리뷰는 이전 버전인 [음악] 6.1 솔로 돌아갔다고 합니다."*(06:01~06:07)
+
+→ [[plausible-review-findings]](신규) ⚠️ Theo 한 사람의 경험과 자기 eval 보드다. 위 11-19 절(입력 $2 / 출력 $10)과 다른 축 — 같은 값싼 모델이 리뷰 루프에서는 가장 비싼 선택이 됐다.

@@ -6,9 +6,9 @@ tags: [subagents, delegation, multi-agent, threads, visibility, codex, context-i
 aliases: [thread-to-thread handoff, 스레드 간 핸드오프, side thread, 위임 가시성]
 related: [agent-swarm, orchestrator-searcher-split, persistent-agent-teams, goal-level-delegation, multiplayer-agent-context, agent-attention-management, dynamic-workflows, cross-harness-skill-compilation, always-on-agent-architecture, fork-subagent]
 first-seen: tech-bridge-cooking-with-codex
-sources: [tech-bridge-cooking-with-codex, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-lee-robinson-always-on-agents, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-codex-agents-that-dont-quit, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]
+sources: [tech-bridge-cooking-with-codex, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-lee-robinson-always-on-agents, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-codex-agents-that-dont-quit, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-mitchell-hashimoto-ghostty-creator-new-terminal-rex]
 created: 2026-10-11
-updated: 2026-12-01
+updated: 2026-12-22
 ---
 
 # 서브에이전트 vs 스레드 간 핸드오프
@@ -94,3 +94,12 @@ updated: 2026-12-01
 - 다른 쓰임 — 파일 단위 병렬: *"세 번째 컴파일러는 하룻밤에 썼습니다. 설계 문서를 쓰고 검토한 다음 에이전트 140개가 파일을 하나씩 맡았습니다."*(05:33~05:38)
 
 두 가지 나눔이 한 프로젝트에 함께 있다. **단계별로 끊던 것**(조사 · 계획 · 작성 · 리뷰)은 맥락을 버리는 값이 커서 그만뒀고, **아이디어 단위로 오래 붙는 서브에이전트** 로 바꿨다. 한편 설계가 정해진 뒤의 대량 작성은 파일마다 에이전트 하나였다. 위 2026-11-03 절의 *fork vs fresh*(무엇을 들려 보내나)와 같은 축 — 맥락을 이어 가는 쪽의 손을 들어 준 사례다. ⚠️ 하네스의 구체(어떤 기능으로 며칠을 붙였는지)는 캡션에 없다.
+
+## 2026-12-22 — 문서로 넘기기: 단계 → 작업 → PR 하나 (Mitchell Hashimoto, [[tech-bridge-mitchell-hashimoto-ghostty-creator-new-terminal-rex]])
+
+한국어 해설(내레이션 전달, 인터뷰 원음의 글자는 캡션에 0 — 발췌 자리 열 곳 약 4분 45초 — 영상의 47%가 무캡션).
+
+- *"계획은 비싼 모델과 다듬고 구현은 다른 에이전트에게 넘깁니다. 그때 쓰는 문장이 이겁니다."*(03:43~03:47) ⚠️ 그 문장은 캡션에 없다(03:57~04:08 무캡션).
+- *"핸드오프 문서는 단계로 나뉘고 단계는 다시 작업으로 쪼개집니다."*(04:08~04:10) *"작업 하나는 PR 하나 크기입니다. 리뷰하고 바로 내보낼 수 있을 만큼이죠."*(04:12~04:15)
+- *"그 다음엔 이 문서 주소를 복사해 에이전트에게 붙여 놓고 이렇게만 말합니다. PE1 T1 해."*(04:17~04:20) *"1단계의 1번 작업을 하라는 뜻입니다."*(04:23~04:25)
+- 이 절의 축으로 보면 **사용자에게 보이는 위임** 쪽이다 — 나눔이 사람이 읽는 문서에 있고, 다음 작업을 고르는 것도 사람이다. 작업 크기를 **리뷰할 수 있는 PR 하나** 로 정한 것이 이 사례의 특징이다. ⚠️ 이 배치는 위키의 읽기다.

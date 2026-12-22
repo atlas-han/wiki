@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [ci, testing, flaky-tests, long-running-agents, codex, verification]
 aliases: [flaky test, flaky tests, 플레이키 테스트, 불안정한 테스트, 하이젠버그]
-related: [goal-level-delegation, verification-bottleneck, scheduled-agent-automations, generator-evaluator-pattern, subagent-vs-thread-handoff, trusted-throughput]
+related: [goal-level-delegation, verification-bottleneck, scheduled-agent-automations, generator-evaluator-pattern, subagent-vs-thread-handoff, trusted-throughput, agent-runnable-tests]
 first-seen: tech-bridge-codex-agents-that-dont-quit
-sources: [tech-bridge-codex-agents-that-dont-quit]
+sources: [tech-bridge-codex-agents-that-dont-quit, tech-bridge-addy-osmani-testing-for-coding-agents]
 created: 2026-11-15
-updated: 2026-11-15
+updated: 2026-12-22
 ---
 
 # 플레이키 테스트 (Flaky Tests)
@@ -41,3 +41,13 @@ updated: 2026-11-15
 - [[tech-bridge-codex-agents-that-dont-quit]]
 - [[tech-bridge-trusted-throughput]]
 - [[tech-bridge-gitar-agentic-pr-validation]]
+
+## 2026-12-20 — 에이전트에게 플레이키는 버그다 ([[tech-bridge-addy-osmani-testing-for-coding-agents]])
+
+[[addy-osmani|Addy Osmani]]의 X 글 *Testing for coding agents* 의 한국어 해설(내레이션 전달).
+
+- *"코드를 고치지도 않았는데 됐다 안 됐다 하는 검사도 버그로 보고 고쳐야 합니다."*(04:33~04:37) *"AI는 진짜 오류와 구별하기 어렵거든요."*(04:38~04:39)
+- 결정성: *"같은 조건에선 결과도 같아야 합니다. 아니면 될 때까지 통과할 수도 있거든요."*(01:56~02:00)
+- 흔한 원인 하나와 처방: 고정 대기 대신 조건 대기 — *"결제가 끝났다는 문구가 나타날 때까지 기다리면 됩니다."*(04:28~04:30) · 검사마다 손님 · 주문 데이터를 따로 준비.
+
+이 페이지의 비용 서술(누군가 들여다봐야 한다)이 사람 쪽이었다면, 이 글은 **에이전트가 들여다볼 때** 의 비용을 말한다 — 에이전트는 *다시 돌리면 통과* 를 *고쳤다* 로 읽을 수 있다. → [[agent-runnable-tests]]

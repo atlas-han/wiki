@@ -3,11 +3,11 @@ title: Goal-Level Delegation
 type: concept
 category: pattern
 tags: [delegation, abstraction, slack-agent, claude-code, trust]
-related: [harness-pruning, dynamic-workflows, persistent-agent-teams, token-roles, intent-alignment, openai-astra, flaky-tests, software-factory]
+related: [harness-pruning, dynamic-workflows, persistent-agent-teams, token-roles, intent-alignment, openai-astra, flaky-tests, software-factory, bare-model-baseline]
 first-seen: tech-bridge-claude-code-team-workflow
-sources: [tech-bridge-claude-code-team-workflow, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-one-designer-plus-ai, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-knowledge-agents-not-coding-agents, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-codex-agents-that-dont-quit, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-walden-yan-cognition-no-laptop-development, tech-bridge-simon-willison-coding-solved-why-harder]
+sources: [tech-bridge-claude-code-team-workflow, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-one-designer-plus-ai, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-knowledge-agents-not-coding-agents, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-codex-agents-that-dont-quit, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-walden-yan-cognition-no-laptop-development, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-owain-lewis-deleted-all-claude-code-skills, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]
 created: 2026-09-05
-updated: 2026-12-01
+updated: 2026-12-22
 ---
 
 # Goal-Level Delegation
@@ -160,3 +160,23 @@ Karpathy 해설(⚠️ 2차 전달). 목표 수준 위임의 가장 짧은 형�
 - 경계: *"스펙을 받아 코드로 옮기는 일. 정해진 목표가 있는 AI가 가장 잘하는 루프입니다."*(09:56~09:59) *"하지만 무엇을 바꾸고 싶은지, 왜 바꾸고 싶은지는 스스로 정하지 않습니다."*(11:27~11:30)
 
 목표가 *재미* 처럼 검증하기 어려운 것이어도 도구(플레이 테스트)가 있으면 루프가 돈다는 사례이고, 동시에 **목표가 이미 정해진 일이 가장 먼저 넘어간다** 는 경고다 — 위임의 반대편에 남는 것은 목표를 정하는 일이다.
+
+## 2026-12-22 — 마이크로매니지먼트는 모델의 창의를 묶는다 (Owain Lewis · [[tech-bridge-owain-lewis-deleted-all-claude-code-skills]])
+
+한국어 해설(내레이션 + 원음 발췌 네 곳 약 55초가 두 트랙에 영어로 잡힘, 무캡션 구간 없음).
+
+- 원음: *"So the bad way to manage people is to micromanage them and tell them exactly how to do every single task."*(02:18~02:22) *"As models get more capable and as people get more capable, this is a terrible way to to basically manage things in general because you're constraining the creativity of that person or that model"*(02:24~02:32) *"and you're missing out on potential ways to solve the problem that you didn't think of yourself."*(02:34~02:38)
+- 맥락: 모델이 이미 아는 일(git worktree)까지 절차를 적은 스킬을 붙이는 대신, 알려줄 것은 *"우리 팀이 그 폴더를 어디에 두기로 했는지 같은 사정"*(02:10~02:13)이라는 대목.
+
+방법이 아니라 사정과 목표를 주라는 쪽 — 스킬 설계에 적용된 형태다 → [[bare-model-baseline]](신규)
+
+## 2026-12-22 — 쪼개는 버릇을 버려라: 느낌을 적은 한 문단 ([[tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]])
+
+[[addy-osmani|Addy Osmani]]의 X 글 해설. 한국어 해설(내레이션 전달 — 원본이 X 글이라 원음 발췌는 없다. 무캡션은 예고편 장면 한 곳뿐).
+
+- *"사람들은 대부분 클로드가 할 수 있는 일의 일부만 시킨다고 합니다."*(00:22~00:25) *"예전 AI는 약해서 일을 잘게 쪼개줘야 했습니다. 모델은 좋아졌는데 쪼개는 버릇은 그대로 남았다는 거죠."*(00:25~00:32)
+- 한 문단: *"햇빛 비치는 정상에서 출발해 오로라 아래 마을로 들어갈 것. 큰 점프는 정말 크게 느껴질 것."*(00:39~00:43) *"프레임워크나 물리 엔진 이야기는 한 마디도 없습니다. 대신 놀 때 어떤 느낌이어야 하는지를 적었죠."*(00:49~00:56)
+- 막히면: *"클로드에게 나를 인터뷰해 달라고 하면 됩니다. 내가 답하지 못한 질문이 만들기 전에 정해야 할 일이거든요."*(01:35~01:41)
+- 맡길 때의 기준: *"결과를 보며 자꾸 바꾸고 싶으면 옆에 있고 무엇이 끝인지 말할 수 있으면 넘깁니다."*(07:10~07:16)
+
+목표를 *느낌* 으로 적고 구현 결정은 모델이 채우게 한다 — *"이런 자잘한 결정을 클로드가 알아서 채운 겁니다."*(01:01~01:06) 단, 끝을 말할 수 있어야 넘긴다는 단서가 붙는다.

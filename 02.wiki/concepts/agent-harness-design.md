@@ -5,9 +5,9 @@ category: pattern
 tags: [agent, harness, scaffolding, llm-engineering]
 related: [harness-engineering, self-harness, generator-evaluator-pattern, sprint-contract, brain-hands-decoupling, context-anxiety, context-resets-and-compaction, transcript-classifier, agentic-misbehavior, pets-vs-cattle, sutton-bitter-lesson, ralph-wiggum-method, model-context-protocol, dynamic-workflows, intelligence-as-infrastructure, agi-definition, tools-and-context-over-harness, linear-vs-closed-loop-harness, files-vs-database-agent-memory]
 first-seen: anthropic-harness-design-long-running-apps
-sources: [anthropic-harness-design-long-running-apps, anthropic-managed-agents, anthropic-claude-code-auto-mode, anthropic-dynamic-workflows, tech-bridge-harness-engineering, self-harness-paper, tech-bridge-claude-platform-agent-era, tech-bridge-claude-code-team-workflow, tech-bridge-jensen-huang-g20-agi, tech-bridge-acp-universal-remote, tech-bridge-graft-code-knowledge-graph, tech-bridge-lopopolo-agent-harness, tech-bridge-oracle-agent-memory-harness, tech-bridge-human-is-async-api, tech-bridge-gitar-agentic-pr-validation, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-annie-wang-harness-four-designs]
+sources: [anthropic-harness-design-long-running-apps, anthropic-managed-agents, anthropic-claude-code-auto-mode, anthropic-dynamic-workflows, tech-bridge-harness-engineering, self-harness-paper, tech-bridge-claude-platform-agent-era, tech-bridge-claude-code-team-workflow, tech-bridge-jensen-huang-g20-agi, tech-bridge-acp-universal-remote, tech-bridge-graft-code-knowledge-graph, tech-bridge-lopopolo-agent-harness, tech-bridge-oracle-agent-memory-harness, tech-bridge-human-is-async-api, tech-bridge-gitar-agentic-pr-validation, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-annie-wang-harness-four-designs, tech-bridge-tejas-kumar-harness-before-bigger-model]
 created: 2026-05-25
-updated: 2026-10-26
+updated: 2026-12-22
 ---
 
 # Agent Harness Design
@@ -256,3 +256,14 @@ OS 메타포: `read()`가 1970s 디스크팩과 SSD에 동일하게 동작한 �
 ## 하네스를 고르는 네 질문 — 기억 · 도구와 순서 · 접근 범위 · 완료 기준 (2026-10-26 · [[tech-bridge-annie-wang-harness-four-designs]])
 
 [[annie-wang|Annie Wang]](Google, 발췌)의 정의: 하네스는 *"[connections?], connect tools and enforce permissions and also manage all the back-and-forth communication"*(00:25~00:33). Tech Bridge 해설은 이를 네 질문으로 접는다. *"무엇을 기억하나요? 어떤 도구를 어떤 순서로 쓰나요? 어디까지 접근할 수 있나요? 무엇을 확인해야 완료인가요?"*(06:56~07:05) 예제는 고객 명단 CSV 내려받기 버튼 하나다. 10-23 [[tech-bridge-jediah-katz-harness-whats-left]]의 *"모델이 좋아져도 남는 것"* 과 같은 질문을 입문자용으로 푼 편이다.
+
+## 2026-12-22 — 두 반복문과 "도구 목록이 곧 직업" ([[tech-bridge-tejas-kumar-harness-before-bigger-model]])
+
+[[tejas-kumar|Tejas Kumar]]([[ibm|IBM]])가 열 줄짜리 반복문에서 시작해 코딩 에이전트를 지은 워크숍의 해설. 한국어 해설(내레이션 전달, 워크숍 원음의 글자는 캡션에 0 — 발췌 자리 여덟 곳 약 1분 45초, 영상의 21%가 무캡션).
+
+- 기억의 자리: *"기억은 모델이 아니라 대화를 차곡차곡 모아 두는 목록에 있습니다."*(00:53~00:56) *"그 목록을 쥐고 있는 쪽이 하네스예요."*(00:58~00:59)
+- **두 반복문**: *"바깥 반복문은 내 말을 기다리고 안쪽 반복문은 모델과 도구 사이를 오갑니다. 채팅 봇과 에이전트의 차이가 바로 안쪽 반복문이에요."*(01:51~01:59)
+- **도구 목록이 직업을 정한다**: *"그리고 이 목록이 에이전트의 직업을 정합니다."*(02:23~02:25) *"핀테크라면 장부와 송금이겠죠? 그래도 반복문은 넷 다 똑같습니다."*(02:33~02:36)
+- **살 것과 만들 것**: *"반복문, 캐시와 압축, 배포에도 살아남는 세션은 누구에게나 똑같으니 사도 됩니다."*(06:57~07:01) *"하지만 도구 목록, 관문, 단계, 예산은 내 일의 규칙입니다. 남이 대신 써 줄 수가 없어요."*(07:02~07:07) — 교훈의 넷째 줄: *"그리고 제품이란 결국 내 일의 규칙이다."*(07:32~07:34)
+
+위의 *호스팅 하네스는 하나, 사용자 하네스는 그 위에* 와 같은 층 나누기를, 위층에 들어갈 것(도구 목록 · 관문 · 단계 · 예산)을 이름으로 꼽아 말한다. ⚠️ 살 것을 고른 *현실적인 이유* (07:13~07:23)는 무캡션이다.

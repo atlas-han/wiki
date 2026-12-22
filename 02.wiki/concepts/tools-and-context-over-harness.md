@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [harness, tools, context, model-upgrade, scaffolding, sunk-cost]
 aliases: [하네스를 만들지 않는다, 도구와 컨텍스트라는 두 인터페이스, over-scaffolding]
-related: [harness-pruning, ride-the-optimization-trajectory, harness-engineering, agent-harness-design, shift-left-interventions, context-engineering, executable-standards, agent-skills, embedded-agent-harness]
+related: [harness-pruning, ride-the-optimization-trajectory, harness-engineering, agent-harness-design, shift-left-interventions, context-engineering, executable-standards, agent-skills, embedded-agent-harness, computer-over-toolbox]
 first-seen: tech-bridge-lopopolo-agent-harness
-sources: [tech-bridge-lopopolo-agent-harness, tech-bridge-oracle-agent-memory-harness, tech-bridge-codex-app-server]
+sources: [tech-bridge-lopopolo-agent-harness, tech-bridge-oracle-agent-memory-harness, tech-bridge-codex-app-server, tech-bridge-philipp-schmid-deleted-90-percent-harness]
 created: 2026-09-23
-updated: 2026-10-16
+updated: 2026-12-22
 ---
 
 # 하네스는 고정하고 도구와 컨텍스트에 투자하라
@@ -66,3 +66,7 @@ updated: 2026-10-16
 ## 하네스 제작사가 같은 말을 한다 (2026-10-14 · [[tech-bridge-codex-app-server]])
 
 [[dominik-kundel|Dominik Kundel]]([[openai|OpenAI]] Codex)의 팁 ②·③ — 새 함수는 deferred로 **더하고**, system prompt는 갈아엎지 말고 developer instructions를 **덧붙여라**(*"make sure that the actual prompt is in distribution"* 17:11~17:16). 이 페이지의 "하네스는 고정, 노력은 도구·컨텍스트에"를 **하네스를 만든 쪽**이 근거(모델별 프롬프트 튜닝)와 함께 준다. ⚠️ 당사자 진술, 근거의 측정 없음. → [[embedded-agent-harness]]
+
+## 2026-12-22 — 반대 처방: 새 모델마다 하네스를 다시 짓고 한 겹을 지운다 ([[tech-bridge-philipp-schmid-deleted-90-percent-harness]])
+
+[[philipp-schmid|Philipp Schmid]](Google DeepMind)는 이 페이지와 같은 전제(하네스에 쌓은 것이 모델 발전에 묻힌다)에서 반대 단위의 처방을 낸다 — 하네스를 고정하지 않고 *"반 년 쯤마다 에이전트를 처음부터 다시 만들어 봅니다."*(01:46~01:49) 정리 둘째: *"새 모델이 나오면 하네스를 다시 만들고 한 겹을 지워 본 뒤 평가를 돌린다."*(08:12~08:16) 남는 것은 bash와 파일 시스템이라는 최소 표면이고(→ [[computer-over-toolbox]]), 이 점에서는 *모든 하네스가 공유하는 최소 표면* 이라는 이 페이지의 말과 만난다. ⚠️ 대비는 위키의 읽기다.

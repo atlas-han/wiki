@@ -7,9 +7,9 @@ aliases: [Saraev, 닉 사라예프]
 links:
   - https://www.youtube.com/watch?v=FSXHk4hMrY8
   - https://www.youtube.com/watch?v=He-NyJjzWM0
-sources: [tech-bridge-learn-anything-with-ai, tech-bridge-top-1-percent-ai-habits, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-nick-saraev-karpathy-ai-habits, tech-bridge-claude-fable-5-2-announcement, tech-bridge-nick-saraev-claude-artifacts-install-as-app]
+sources: [tech-bridge-learn-anything-with-ai, tech-bridge-top-1-percent-ai-habits, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-nick-saraev-karpathy-ai-habits, tech-bridge-claude-fable-5-2-announcement, tech-bridge-nick-saraev-claude-artifacts-install-as-app, tech-bridge-nick-saraev-gpt-6-3-astra-switch-now]
 created: 2026-10-09
-updated: 2026-11-28
+updated: 2026-12-22
 ---
 
 # Nick Saraev
@@ -99,3 +99,16 @@ Tech Bridge가 그의 영상(*The NEW Era of Vibecoding Has Officially Started (
 - 시연 화면에 경고창이 찍혀 있었다는 것은 해설자의 관찰이다(*"닉의 시연 화면에 그 경고가 그대로 찍혀 있습니다."*(08:02~08:04)) — Saraev가 그 경고를 두고 무슨 말을 했는지는 알 수 없다.
 
 11-08 편에서 그가 전한 [[share-data-and-prompt-not-app|앱 대신 데이터와 프롬프트를 준다]]와는 방향이 반대인 기능을 *새 시대* 라 부른 셈인데, 두 말을 그가 어떻게 잇는지는 캡션에 없다(위키의 메모). 해설은 이번에도 그의 전망과 문서를 갈라 놓는다.
+
+## 2026-12-13 업로드 — GPT-6.3 Astra 첫 사용기, 처음으로 원음이 캡션에 ([[tech-bridge-nick-saraev-gpt-6-3-astra-switch-now]])
+
+Tech Bridge가 그의 영상(*GPT‑6.3 Astra Might be The Most Powerful Model Ever Released*, `DmQOx8Hm9FA`, 설명란 표기 · 위키 미열람)을 따라간 해설. 설명란은 그를 **AI 에이전시 LeftClick 대표** 로 소개한다(11-28의 *영업 시스템을 만들어 주는 에이전시* 에 이름이 붙었다). ⭐ **이번에는 원음 발췌 열두 곳(약 3분 43초)이 두 자막 트랙 모두에 영어로 잡혔다** — 앞선 해설들(11-11 · 11-28)과 달리 본인의 말을 인용할 수 있다.
+
+- 결론: *"I would 100% jump on this opportunity right now and feed a big chunk of what you're doing to Astra 6."*(00:06~00:09)[=GPT-6.3 Astra]
+- 이긴 것만 말하지 않는다: *"You guys could see right over here that Fable 5.2 actually beat it at 64.8."*(00:42~00:44) — 그래도 갈아타라는 까닭은 가격이다: *"it's capable of doing the same task at $2 that Fable 5.2 might cost you $50 for."*(02:12~02:16) → [[cost-vs-score-frontier]]
+- 늘 내는 첫 시험(자기 랜딩 페이지)과 요령: *"I always say I want to show this to a million people or 5 million people or there's a chance 10 million people see this. Performance always goes way through the roof"*(04:24~04:33) ⚠️ 본인의 체감이다.
+- 테스트 고르는 기준: 3D · 물리 — *"this demonstrates its intuitive understanding of physics Of motion."*(06:42~06:44)
+- 교육자로서: *"I feel like these frontier LLMs are soon going to be the gold standard for education."*(07:42~07:45) *"And I say that as an educator as well."*(07:47) — 10-09 · 10-21 편의 학습 · 습관 이야기와 닿는 자기 규정이다.
+- 6.2와의 비교: *"6.3 Astra, I'm happy to report, has some personality"*(08:07~08:10)
+
+원음 ASR은 그의 이름과 사이트를 *Nick Saraf · nicksaraf.com* 으로 적는다. 11-01 · 11-02의 모델 데모 비교와 같은 틀(3D · 물리 · 게임 · 한 줄 프롬프트)이다.

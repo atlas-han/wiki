@@ -6,9 +6,9 @@ tags: [verification, zero-trust, defense-in-depth, deterministic-checks, agentic
 aliases: [zero trust multi-layered verification, 다층 검증, 루프마다 검증, layered verification]
 related: [swiss-cheese-defense-in-depth, automated-code-review, verification-bottleneck, software-factory, agent-verification-skill, three-level-agent-review, generator-evaluator-pattern, agent-plus-program-analysis]
 first-seen: tech-bridge-anthropic-30k-merges-verification
-sources: [tech-bridge-anthropic-30k-merges-verification, tech-bridge-anthropic-code-review-seven-layers]
+sources: [tech-bridge-anthropic-30k-merges-verification, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses]
 created: 2026-10-31
-updated: 2026-11-08
+updated: 2026-12-22
 ---
 
 # 루프마다 다층 검증
@@ -56,3 +56,13 @@ updated: 2026-11-08
 ## References
 
 - [[tech-bridge-anthropic-30k-merges-verification]]
+
+## 2026-12-22 — 반대쪽 수치: 도구 호출마다 검토하면 +89%, 정확도는 그대로 (Anthropic · [[tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses]])
+
+한국어 해설(내레이션 전달 + Nate Herk 원음 발췌, 무캡션 구간 없음). Anthropic 블로그 *Unhobbling agent harnesses*(2026-12-08, 위키 미열람).
+
+- *"클로드가 도구를 부를 때마다 검토 모델이 하나하나 들여다보게 했더니 정확도는 오르지 않고 티켓당 비용이 1.82센트에서 3.4비센트로 뛰었습니다."*(03:51~04:01) *"89%입니다."*(04:01)
+- Anthropic의 정리: *"끝난 결과물을 분명한 완료 기준으로 검사하고 실패하면 구체적인 이유를 클로드에게 돌려주고 재시도 횟수는 제한하라. 중간 검토 단계는 빼라."*(03:19~03:27)
+- Nate Herk(원음): *"What they're saying to remove is the intermediate steps."*(02:42~02:44)<!--k--> *"You just kind of run verification at the very, very end before it gets back to the human for the final handoff."*(02:50~02:55)<!--k-->
+
+이 페이지의 *루프마다 다층 검증* 과 같은 회사에서 나온 반대 방향의 수치다. 다만 단위가 다르다 — 이 페이지의 층은 **머지 단위의 결과물**(사람에게 넘기기 전)을 검사하고, 이 편이 빼라는 것은 **한 작업 안의 중간 단계**(도구 호출마다)다. 끝에서의 검증은 이 편도 남기라고 한다. ⚠️ 이 구분은 위키의 읽기다. 두 소스 모두 벤더 자기 보고이고 벤치마크의 성격(고객 상담 vs 코드 머지)이 다르다.

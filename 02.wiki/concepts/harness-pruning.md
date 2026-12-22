@@ -3,11 +3,11 @@ title: Harness Pruning
 type: concept
 category: pattern
 tags: [harness, claude-code, model-capability, deletion, anthropic]
-related: [agent-harness-design, harness-engineering, self-harness, skill-self-improvement, tools-and-context-over-harness, human-readable-folder]
+related: [agent-harness-design, harness-engineering, self-harness, skill-self-improvement, tools-and-context-over-harness, human-readable-folder, capability-time-window, computer-over-toolbox, prompt-debt]
 first-seen: tech-bridge-claude-code-team-workflow
-sources: [tech-bridge-claude-code-team-workflow, tech-bridge-bm25-agentic-search, tech-bridge-lopopolo-agent-harness, tech-bridge-runlayer-self-improving-skills-mcp, tech-bridge-lee-robinson-always-on-agents, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-armin-ronacher-workshop-before-software-factory]
+sources: [tech-bridge-claude-code-team-workflow, tech-bridge-bm25-agentic-search, tech-bridge-lopopolo-agent-harness, tech-bridge-runlayer-self-improving-skills-mcp, tech-bridge-lee-robinson-always-on-agents, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-lauren-tan-restate-in-own-words-skills, tech-bridge-ishaan-dey-judgement-is-the-last-job, tech-bridge-philipp-schmid-deleted-90-percent-harness, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses]
 created: 2026-09-05
-updated: 2026-11-26
+updated: 2026-12-22
 ---
 
 # Harness Pruning
@@ -160,3 +160,48 @@ pruning은 축소가 아니라 **재배치**다.
 - 그런데 넣을 것도 꼽는다: *"마지막으로 그는 하네스가 바뀌어야 할 것 두 가지를 꼽았습니다."*(08:57~08:58) — 긴 작업을 견디는 실행(스스로 멈췄다 다시 일어나기 · 사람의 늦은 답 기다리기 · 할인 일정에 맞춰 재우기 → [[durable-execution]])과 코드 모드 + 분류 모델.
 
 위키의 읽기: 위 10-24 절(*지웠던 것을 다시 넣는다*)과 같은 모양이다 — 모델이 흡수하는 것은 **모델이 일을 잘하게 돕는 요령** 이고, 새로 필요한 것은 **모델이 오래 · 싸게 · 많이 일하게 하는 실행 기반** 이다. 14분짜리 작업이 2분짜리와 다른 하네스를 요구한다는 것. ⚠️ *대체됐다* 의 예시(01:53~02:11)는 무캡션이라 어떤 요령이 사라졌는지는 모른다.
+
+## 2026-12-22 — 스킬은 버그 수정이다: 세대마다 걷어내고, 6개월에서 1년 ([[tech-bridge-lauren-tan-restate-in-own-words-skills]])
+
+Lauren Tan · Matt Palmer의 Latent Space 대담 한국어 해설(내레이션 전달, 대담 원음 인용 0 — 발췌 자리 아홉 곳 약 3분 24초 — 영상의 37%가 무캡션. 원본 대담 `wyM8cSv85hk` · pstack 저장소 미열람).
+
+- *"그렇게 공들인 스킬 묶음도 로렌은 결국 지워질 거라고 봅니다."*(06:27~06:29)
+- 진행자: *"진행자 스위스의 말로는 시스템 프롬프트 도 스킬도 결국 모델이 아직 못 하는 걸 메우는 버그 수정입니다."*(06:50~06:56)[=swyx] *"모델이 배우면 떼어내면 되죠."*(06:58)
+- 실무: *"매트도 모델 세대가 바뀔 때마다 스킬을 걷어낸다고 했습니다."*(07:00~07:02) *"안 그러면 낡은 스킬이 쌓여 엉뚱한 내용이 컨텍스트로 들어가니까요."*(07:02~07:06)
+- 시점: *"그러니까 모델을 감싸고 도구를 지워주는 틀이 모델을 업고 가는 단계라고 봅니다."*(07:10~07:14)[=쥐어주는] *"로렌은 6개월에서 1년이면 그 부분이 점점 줄 거라고 예상합니다."*(07:16~07:18)
+- 남는 것: *"누구 말을 더 들어야 하는지 같은 사회적 신호입니다."*(07:26~07:28) — 여럿이 쓰는 채팅방에서 누가 말하는지 · 누구 말을 더 들을지는 아직 모델이 못 한다.
+
+위 11-23 절(*대부분 머지않아 필요 없어진다*)에 **기한(6개월~1년)** 과 **걷어내는 주기(모델 세대마다)** 가 붙는다. 다만 같은 편이 *가장 아끼는* 스킬로 꼽은 [[restate-in-own-words]]는 모델의 빈틈이 아니라 의도 확인이라, 지워질 대상인지는 말하지 않는다.
+
+## 2026-12-22 — 제품 쪽 실례: 지시 대기열을 걷어냈다 (Antigravity, [[tech-bridge-ishaan-dey-judgement-is-the-last-job]])
+
+한국어 해설 + 발표 원음 영어 발췌 여덟 곳(두 트랙 일치, 무캡션 구간 없음). 원본 발표 `JNcLmpm7Gds` 미열람.
+
+- 전: *"그래서 지시를 줄 세워두는 대기열이 있었습니다."*(02:45~02:48) *"모델이 한꺼번에 다 알아듣지 못하니 조금씩 떠먹여 주는 게 맞았습니다."*(02:48~02:52)
+- 후: *"그래서 줄 세우기를 걷어내고 사용자가 원하는 걸 바로 건넵니다."*(03:06~03:08)
+- 원음: *"The decision we made in the past can easily become obsolete as intelligence grows, and you need to challenge your prior assumptions."*(03:16~03:23)
+
+하네스 안쪽이 아니라 **사용자 화면의 장치**(대기열)를 걷어낸 사례다. 화자는 이것을 지금 / 곧 / 나중의 시간축으로 일반화한다 → [[capability-time-window]].
+
+## 2026-12-22 — 지우기의 비교 실험: 도구 16개 → bash 하나, 과제당 비용 절반 ([[tech-bridge-philipp-schmid-deleted-90-percent-harness]])
+
+[[google-deepmind|Google DeepMind]]의 [[philipp-schmid|Philipp Schmid]] 발표 해설(내레이션 전달, 발표 원음은 캡션에 0 — 약 1분 39초, 영상의 19% 무캡션). 이 페이지의 줄기에 **처음으로 같은 과제 · 같은 모델의 하네스 비교 숫자** 가 들어왔다.
+
+- 습관: *"필립 슈미트는 반 년 쯤마다 에이전트를 처음부터 다시 만들어 봅니다."*(01:46~01:49) *"이 중에 모델에게 아직 필요한 건 얼마나 될까?"*(01:52~01:54)
+- 연표와 결과: *"슬라이드 제목 그대로 다시 만들 때마다 모델이 한 겹씩 먹어치웠습니다."*(02:07~02:10) *"정해진 순서를 먹고 계획과 할 일 목록, 파일과 검색 도구까지 먹었습니다."*(02:12~02:16)
+- 숫자: *"도구 여덟 개를 준 쪽은 모델을 47번 불렀고, 배시만 준 쪽은 18번 불렀습니다."*(03:35~03:39) *"점수는 비슷한데 비용은 거의 두 배."*(05:14) *"같은 하네스에서 모델만 바꾸자 토큰이 34% 줄었습니다. 같은 모델에서 하네스만 바꿨더니 차이가 39%였습니다."*(06:32~06:38)
+- 처방: *"새 모델이 나오면 하네스를 다시 만들고 한 겹을 지워 본 뒤 평가를 돌린다."*(08:12~08:16)
+
+⚠️ 같은 편에 반례가 있다 — *"다만 배쉬 하나만 준 쪽은 오히려 비쌌습니다."*(05:22~05:24) 최종형은 bash + 이미지 보기이고, 반년 전 모델(Gemini 3.5 Flash)은 도구 수에 거의 반응하지 않았다. 지우기의 이득은 모델이 명령을 묶을 수 있을 때 나온다 → [[computer-over-toolbox]]
+
+## 2026-12-22 — 골디락스 존: 알맞은 구조는 모델이 좋아질수록 적은 쪽으로 옮겨간다 (Anthropic · [[tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses]])
+
+한국어 해설(내레이션 전달 + Nate Herk 원음 발췌, 무캡션 구간 없음). Anthropic 블로그 *Unhobbling agent harnesses*(2026-12-08, 위키 미열람).
+
+- *"앤트로픽은 이걸 골디락스 존으로 설명합니다."*(01:31~01:33) *"구조가 너무 적으면 모델이 헤매고 너무 많으면 모델을 묶습니다."*(01:38~01:40) *"그리고 모델이 좋아질수록 그 알맞은 자리가 구조가 적은 쪽으로 옮겨갑니다."*(01:40~01:46)
+- Anthropic 자신의 가지치기: *"그래서 엔트로픽은 오퍼스와 페이블 파이브 같은 모델에 맞춰 클로드 코드의 시스템 프롬프트를 80% 넘게 지웠습니다."*(04:25~04:30)[=Anthropic · Opus · Fable 5] *"그런데 코딩 평가 점수는 눈에 띄게 떨어지지 않았습니다."*(04:33~04:37) 그리고 평가 에이전트의 자리 이동: *"오퍼스 4.6에서는 그 평가를 중간에서 빼고 마지막 완성물을 한 번 검사하는 것으로 옮겼고요."*(03:44~03:49)
+- 전용 플랫폼 대신 평범한 도구(페르마의 마지막 정리 형식화): *"그러자 리드 에이전트가 공지, 배정, 메모, 할 일, 끝난 일표를 직접 만들었고 에이전트 1,000명이 거기에 쓰고 읽었습니다."*(05:13~05:20) *"앞선 증명 일부에서 출발한 이 팀은 더 빨리 끝냈고 출력 토큰은 3분의 1만 썼습니다."*(05:22~05:26)
+- **반대 방향의 균형추 — 너무 적게 줘도 문제다**: *"보이지 않는 한도에는 계획을 맞출 수 없고 너무 작은 한도는 일을 일찍 멈추게 합니다."*(07:35~07:39) *"한도를 강제하지도 않았는데 카운트다운이 줄자 클로드는 일을 멈추고 인계 메모를 썼습니다. 그 메모는 아무도 읽지 않았고요."*(07:48~07:54)
+- 다시 재라: *"바꾸기 전으로 평가를 돌려 점수와 비용을 비교해 보라고요."*(10:35~10:38)
+
+이 페이지의 *지우기만 하는 것은 아니다 — 균형추* 절에 Anthropic 스스로 **골디락스 존** 이라는 이름을 붙인 셈이다. 지울 것(중간 검토 · 방법 지정 · 강제 위임 · 대문자)과 남길 것(목표와 이유 · 완료 기준 · 진짜 한도)을 한 글에서 나눈다. ⚠️ 이 연결은 위키의 읽기이고, 수치는 내레이션이 옮긴 벤더 실험이다.

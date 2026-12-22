@@ -7,9 +7,9 @@ aliases: [Theo, t3.gg, Theo - t3.gg, 태오, 테오, Tae-o, Teo, T3 Code, T3 Cha
 links:
   - https://www.youtube.com/watch?v=GtJKFhztgdM
   - https://github.com/pingdotgg/t3code
-sources: [tech-bridge-theo-coding-is-gardening, tech-bridge-codex-app-server, tech-bridge-pstack-third-party-review, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-theo-gemini-4-neon-capability-vs-coherency]
+sources: [tech-bridge-theo-coding-is-gardening, tech-bridge-codex-app-server, tech-bridge-pstack-third-party-review, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-theo-gpt-6-3-astra-openai-is-back, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-theo-openai-skydive-no-mouse-keyboard]
 created: 2026-11-11
-updated: 2026-11-24
+updated: 2026-12-22
 ---
 
 # Theo
@@ -90,3 +90,52 @@ GPT-6.2 [[openai-astra|Astra]] 출시 당일(2026-11-17) Theo는 *"오픈 AI가 
 - **숨기지 않은 흠.** 스킬 이름을 대충 불렀더니 실행하지 않고 멈췄다 — *"모델 탓인지 안티 그래비티 탓인지는 모르겠다면서도 그는 이 일을 숨기지 않고 짚었습니다."*(05:29~05:33)
 
 11-16 편의 기준 모델은 Opus 5.5였고 11-19 편까지 그랬다. 이 편에서 처음으로 *가장 좋아하는 모델* 이 Anthropic 밖으로 나간다 — 다만 그의 그래프에서 Neon · Fable · Opus는 같은 구석에 있다. ⚠️ 11-19 편의 *2주 예측*(Astra는 잊힌다)과는 별개의 주제다.
+
+## 2026-12-22 — *Stop Trusting GPT 6.2*: 리뷰어 Sol이 581줄을 6만 줄로 ([[tech-bridge-theo-dont-use-gpt-6-2-for-code-review]])
+
+한국어 해설(내레이션 + Theo의 영어 원음 발췌 일곱 곳, 무캡션 구간 없음. 원본 영상 `z2m8RI1upl4` 미열람). 이 위키의 Theo 편 가운데 **본인의 영어 원음이 캡션에 잡힌** 편이다.
+
+- 경고(원음): *"I do like legitimately recommend you stop using Soul for reviews until there's a better Soul version."*(00:03~00:08)[=Sol]
+- 사례(원음): *"And here's one where it blew up a 500 line of code change to 61,000 lines. I have never seen over engineering this bad in my life."*(00:49~00:59)
+- 자기 벤치에 대한 결론: *"점수는 지금껏 본 것 중 최고인데 막상 써보면 아주 불쾌하다. 그러니 내 벤치마크가 엉터리였다."*(02:08~02:12)
+- 실망(원음): *"This is the one thing I've relied on open AI models for is to be a thorough reviewer that finds useful things. And now it's just sending my agents down death loops that make no sense at all."*(05:49~05:59)
+- 처방: 리뷰 반영 횟수 상한 + 규칙이 작성 모델에 닿는지 확인 → [[plausible-review-findings]](신규) · [[review-loop-termination]]
+- 원음: *"I really hope the next releases from OpenAI clean some of this up because 62 is shaping up to be the worst models they've ever shipped."*(08:10~08:15)[=6.2]
+
+11-19 절의 *내가 Astra를 싫어하는 이유* 와 11-24 절의 *일관성* 에 이어, 이번엔 Sol을 **리뷰어 자리에서** 내린다. 동료 Julius도 리뷰를 6.1 Sol로 되돌렸다고 한다(해설).
+
+## 2026-12-22 — GPT-6.3 Astra: *싫어하는 이유* 에서 *가장 믿는 모델* 로 ([[tech-bridge-theo-gpt-6-3-astra-openai-is-back]])
+
+한국어 해설(내레이션 전달 + Theo 원음 발췌 — 두 트랙 모두 원음을 영어로 잡았고 무캡션 구간이 없다, 공개 전 얼리 액세스 기간의 평가). 원본은 *holy sh*t, they're back*(`yvVo3eq0UKE`, 위키 미열람). ⭐ 이 위키의 Theo 소스 중 **본인의 영어 문장이 캡션에 그대로 남은** 편이다.
+
+- 결론: *"The only thing I think OpenAI got wrong here is the name. This shouldn't be 6.3 Astra. This should be GPT-7."*(00:07~00:14) *"This is a great release and it puts OpenAi not just in second place again but back in first."*(08:16~08:20)
+- 쓰는 양: *"써본 뒤 닷세 동안은 새 코덱스 스레드 145개 가운데 130개에서 아스트라를 골랐습니다."*(03:03~03:08)[=닷새 · Codex]
+- 자기 원칙의 반복: *"토큰 가격과 실제로 일을 시킬 때 드는 돈은 전혀 다르다는 게 태오의 오랜 주장입니다."*(04:14~04:18) — 자기 제품 T3 Code의 실제 이슈로 쟀다.
+- 믿음의 기준: *"태오는 새 모델을 오래 쓰다 보면 그 모델의 말과 행동을 믿어도 되는지 감이 생긴다고 말합니다."*(07:17~07:24) *"Astra is my new most trusted model. This is the one that if it says the code is ready to merge, I trust it and I merge."*(07:35~07:40)
+- 독립성 주장: *"얼리 액세스를 받긴 했지만 오픈에이아이가 말을 막은 건 없다고도 강조합니다. 6.2 때는 대놓고 오픈했으니까요."*(03:26~03:33)
+
+한 달 전 같은 계열 6.2에 *내가 Astra를 싫어하는 이유* 를 말하고 열흘 전 Gemini 4 Neon으로 돌아섰던 리뷰어가 기본 모델을 다시 바꿨다. 그래도 *남의 작업 리뷰* 와 *끝까지 버티는 성능 작업* 은 아직 맡기지 않는다고 한다. ⚠️ 표기 *테오 · 태오* 가 한 편 안에서 섞인다.
+
+## 2026-12-22 — *Your prompts should feel delusional*: 미친 정도 7.5점과 조건 셋 ([[tech-bridge-theo-prompts-should-feel-delusional]])
+
+12-13 업로드(12-14 07:00 KST). 한국어 해설(내레이션 + Theo의 영어 원음 발췌 아홉 곳 약 3분 21초 — 영상의 39%가 영어로 캡션에 잡힘, 무캡션 구간 없음. 원본 영상 `DkNUoPbqdQ4` · PR 원문 미열람). 이번엔 본인의 영어 문장이 캡션에 있다.
+
+- 주장: *"I want to encourage you guys to try and make your agents do things that shouldn't be possible."*(00:04~00:08) → [[delusional-prompts]](신규)
+- 자기 점수: *"결과는 10점 만점에 7.5. 자정이 넘으면 9.2까지 올라갔습니다."*(01:08~01:13)
+- 사례 넷(T3 Code): 테스트 *"26,000개 가운데 만 천 개."*(01:32) · 대화방 데이터 *"전체로는 85%가 줄었습니다."*(03:45) · TypeScript 검사기의 Rust 이전(*기존 고 버전 크기의 1/3 남짓*) · 대화방 재열기 — Opus 8% · Fable 30% · Gemini 계열 *Neo* 86%(12시간, 36,000줄 PR) → Fable이 300줄로 다시 뽑음.
+- 측정부터: *"And I often start these types of delusional explorations with finding a way to measure the thing, because the agent will gladly work indefinitely on crazy things as long as there's some end goal that it can validate against."*(04:51~05:02)
+- 탐색용 PR: *"Because the PR was exploratory. It was to see what could be done. And now I have a reference point that I can throw other agents at."*(05:11~05:19)
+- 맺음: *"or are you just using it to close Jira tickets as you have for the rest of your career?"*(08:13~08:17)
+
+위 11-11 절의 *정원사* (코드베이스를 가꾼다)와 이번 *미친 프롬프트* 는 같은 사람의 두 얼굴로 읽힌다 — 크게 시키되 결과는 정원사처럼 다시 가꾼다(36,000줄 → 300줄). ⚠️ 이 연결은 위키의 읽기다.
+
+## 2026-12-22 — *This Might Change Computers Forever*: Skydive 생방송 시험과 접근성 ([[tech-bridge-theo-openai-skydive-no-mouse-keyboard]])
+
+한국어 해설(내레이션 + Theo의 영어 원음 발췌, 무캡션 6초 한 곳. 원본 영상 `UJMrCTgJi0I` · OpenAI 커뮤니티 글 미열람). 앞 절(Sol 리뷰어)과 같은 달, 이번엔 OpenAI 제품에 **열광하는** 쪽이다.
+
+- 접근성(원음): *"Do you have any idea how useful this is for people who don't have like proper dexterity with their hands?"*(01:37~01:41) *"Like like this is what people imagined when we talked about AI initially."*(01:49~01:51) — 해설은 그가 손에 깁스를 했던 때를 떠올렸다고 옮긴다.
+- 닿지 않던 앱(원음): *"Discord does not have good integrations for things like agents."*(03:11~03:13) *"If you hit me up on Discord, my agents don't see that."*(03:23~03:27)
+- 비교(원음): *"The closest thing I can think of to this for my recent experience is is how it felt after you set up the Apple Vision Pro for the first time."*(07:55~08:03)
+- 유보: *"테오도 아직 허술한 데가 있고 완벽과는 거리가 멀다고 인정합니다."*(07:47~07:49)
+
+→ [[openai-skydive]]. Theo의 OpenAI 평가가 모델(Astra · Sol)에는 박하고 이 제품에는 후하다 — 같은 회사라도 무엇을 보느냐로 갈린다(위키의 읽기).

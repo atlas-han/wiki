@@ -6,9 +6,9 @@ tags: [guardrails, governance, standards, automation, tribal-knowledge]
 aliases: [실행 가능한 가드레일, 문서로서의 표준, executable policy]
 related: [decision-quality, behavior-validated-trust, agent-governance-layers, llm-coding-guidelines, trusted-throughput, intent-md, scheduled-agent-automations, codebase-gardening, skill-linting, hard-vs-soft-enforcement]
 first-seen: tech-bridge-ai-era-code-quality
-sources: [tech-bridge-ai-era-code-quality, tech-bridge-lauren-tan-trusting-agents, tech-bridge-lauren-tan-2000-prs, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-atlassian-build-your-own-sdlc]
+sources: [tech-bridge-ai-era-code-quality, tech-bridge-lauren-tan-trusting-agents, tech-bridge-lauren-tan-2000-prs, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-atlassian-build-your-own-sdlc, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews]
 created: 2026-09-09
-updated: 2026-10-17
+updated: 2026-12-22
 ---
 
 # 실행 가능한 표준
@@ -107,3 +107,11 @@ Lauren Tan의 "리뷰 댓글에서 꺼내 코드베이스에 인코딩"(위 09-2
 [[atlassian|Atlassian]]은 팀·조직 기준을 **Markdown standards**로 중앙 관리한다. 저장소를 패턴으로 지정하면 AI reviewer와 AutoDev가 PR에서 위반을 댓글로 단다(데모 *"design token enforcement"* 37:11~38:17). [[andrei-bocan|Andrei Bocan]]은 이를 *"pretty similar to linting to some degree but they're a lot more uh loose uh when you have the uh agents uh enforce them"*(40:54~41:04)이라고 말한다. 강제 경로는 두 갈래다. 새 코드는 리뷰어가 막고(*"going forward"* 41:13~41:18), 기존 코드는 AutoDev가 점진적 PR로 맞춘다(41:20~41:31).
 
 > ⚠️ 청중이 *"Do you have any way to map those to something like a CI check?"*(51:28~51:33)라고 묻자 답은 *"I don't think we can pro we provides that out of box"*(51:58~52:00)였다. 청중은 *"make it a little bit more deterministic"*(52:05~52:07)을 원했다. 이 페이지의 "문서가 아니라 프로세스에" 축으로 보면 **에이전트 리뷰에 심었지만 결정적 게이트는 아니다**.
+
+## 2026-12-22 — 리뷰 코멘트를 세어 린트 규칙으로 (Boris Cherny, [[tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews]])
+
+한국어 해설(내레이션 + 영어 원음 발췌 열두 곳이 두 트랙 모두에 영어로 잡힘, 무캡션 구간 없음 — 발췌의 화자는 캡션에 표시되지 않아 내레이션이 이름을 댄 곳만 그 사람으로 적었다).
+
+- 원음(Boris Cherny): *"Even before Claude, whenever I reviewed my peers code, what I would do is uh I I kept a spreadsheet where I tallied every single comment that I ever made."*(05:12~05:19) *"And I kind of grouped it by like what kind of issue and then anytime that I commented about the same kind of issue a lot, I automated it and I wrote A lint rule to essentially automatically detect that kind of comment, and just so I, I didn't have to do it."*(05:22~05:32)
+- 해설: *"린트 규칙은 정해진 실수를 자동으로 찾아주는 검사기입니다."*(05:35~05:37) *"달라진 건 클로드가 자동화를 아주 잘한다는 점입니다."*(05:41~05:43)
+- 이 페이지의 *기준을 실행 가능한 것으로* 의 사람 쪽 출발점 — 반복되는 리뷰 지적을 **세는 것** 이 무엇을 규칙으로 만들지 정하는 방법이다.

@@ -5,9 +5,9 @@ category: product
 tags: [debugging-agent, root-cause-analysis, langgraph, mcp, subagents, uber, internal-tool]
 aliases: [Debug Assist, Debugger Assist, 디버거 어시스트, Uber Debug Assist]
 links: []
-sources: [tech-bridge-uber-debug-assist]
+sources: [tech-bridge-uber-debug-assist, tech-bridge-uber-cto-ai-adoption-mandate-failed]
 created: 2026-10-09
-updated: 2026-10-09
+updated: 2026-12-22
 ---
 
 # Debug Assist (Uber)
@@ -43,3 +43,7 @@ PR 이후: diff fixer(작은 증분 수정) · Ask AI(교정 → *"improve its o
 
 - [[tech-bridge-uber-debug-assist]] — first-seen
 - [[uber]] · [[kriti-dangi]] · [[langchain]] · [[arize-ai]]
+
+## 2026-12-22 — 같은 회사의 재현 에이전트와 Minion — 같은 것인지는 미확인 ([[tech-bridge-uber-cto-ai-adoption-mandate-failed]])
+
+[[uber|Uber]] CTO 인터뷰(한국어 해설(내레이션 + 인터뷰 영어 원음 발췌 여덟 곳 약 3분 — 영상의 32%가 영어로 캡션에 잡힘, 무캡션 구간 없음. 원본 인터뷰 `H7RaHot-U7s` 미열람))가 지역별 앱 버그를 재현하는 에이전트를 말한다: *"And now we have an agent for it where it's able to capture all the data when the bug was filed"*(07:59~08:05) *"and being able to quickly reproduce and really understand it."*(08:10~08:12) 고치는 쪽은 사내 코딩 에이전트 **Minion** — *"which is automatically able to go fix that bug and then send the diff to an engineer."*(08:18~08:23) ⚠️ 이 재현 에이전트의 이름은 캡션에 없다. 위 Debug Assist(신고 · 크래시 데이터로 원인을 찾는 에이전트)와 기능이 겹쳐 보이나 **같은 것인지 확인되지 않았다**.

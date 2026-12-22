@@ -3,11 +3,11 @@ title: Context Engineering
 type: concept
 category: technique
 tags: [llm, context-window, agent, prompting]
-related: [context-resets-and-compaction, context-anxiety, agent-harness-design, harness-engineering, agi-definition, agent-org-adoption, agent-knowledge-sourcing, long-context-agents, retrieval-augmented-generation, agent-memory, agent-collaboration-as-search, company-brain, shift-left-interventions, tools-and-context-over-harness, token-minimization-trap, context-rot, toolbox-pattern, agent-dreaming, production-memory-guardrails, prompt-caching, context-failure-modes]
+related: [context-resets-and-compaction, context-anxiety, agent-harness-design, harness-engineering, agi-definition, agent-org-adoption, agent-knowledge-sourcing, long-context-agents, retrieval-augmented-generation, agent-memory, agent-collaboration-as-search, company-brain, shift-left-interventions, tools-and-context-over-harness, token-minimization-trap, context-rot, toolbox-pattern, agent-dreaming, production-memory-guardrails, prompt-caching, context-failure-modes, warehouse-as-agent-context]
 first-seen: anthropic-managed-agents
-sources: [anthropic-managed-agents, anthropic-harness-design-long-running-apps, tech-bridge-harness-engineering, tech-bridge-multimodal-commerce-agent, tech-bridge-jensen-huang-g20-agi, tech-bridge-altman-g20-economic-boom, tech-bridge-agent-knowledge-four-ways, tech-bridge-minimax-m3-long-context, tech-bridge-agent-to-agent-as-search, tech-bridge-company-brain-security, tech-bridge-graft-code-knowledge-graph, tech-bridge-voice-agent-failure-modes, tech-bridge-vercel-eve-filesystem-agent, tech-bridge-lopopolo-agent-harness, tech-bridge-tokenmaxxing-to-valuemaxxing, tech-bridge-oracle-agent-memory-harness, tech-bridge-llamaindex-document-context-layer, tech-bridge-anthropic-dreaming-memory, tech-bridge-factory-software-factory, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-lee-robinson-always-on-agents, tech-bridge-context-engineering-four-failure-modes, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding]
+sources: [anthropic-managed-agents, anthropic-harness-design-long-running-apps, tech-bridge-harness-engineering, tech-bridge-multimodal-commerce-agent, tech-bridge-jensen-huang-g20-agi, tech-bridge-altman-g20-economic-boom, tech-bridge-agent-knowledge-four-ways, tech-bridge-minimax-m3-long-context, tech-bridge-agent-to-agent-as-search, tech-bridge-company-brain-security, tech-bridge-graft-code-knowledge-graph, tech-bridge-voice-agent-failure-modes, tech-bridge-vercel-eve-filesystem-agent, tech-bridge-lopopolo-agent-harness, tech-bridge-tokenmaxxing-to-valuemaxxing, tech-bridge-oracle-agent-memory-harness, tech-bridge-llamaindex-document-context-layer, tech-bridge-anthropic-dreaming-memory, tech-bridge-factory-software-factory, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-lee-robinson-always-on-agents, tech-bridge-context-engineering-four-failure-modes, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding, tech-bridge-george-fraser-dont-connect-everything-warehouse-context]
 created: 2026-05-25
-updated: 2026-11-25
+updated: 2026-12-22
 ---
 
 # Context Engineering
@@ -229,3 +229,13 @@ IBM Technology 영상([[grace-ableidinger|Grace Ableidinger]])의 한국어 해�
 - IBM 글(ASR 추정 판독): *"에이전트는 강력하지만 독심술사는 아니다. 성공 기준을 분명히 정하고 최신 코드와 설계 문서를 건네라고요."*(05:57~06:03)
 
 해설은 화자가 **사람의 분별력** 을 컨텍스트로 설명한다고 옮긴다 — 무엇을 넣을지 고르는 일이 사람의 몫이라는 뜻으로 읽힌다(위키의 읽기). → [[vibe-vs-agentic-coding]](신규)
+
+## 2026-12-22 — 맥락을 데이터 팀이 맡는다: 웨어하우스 안의 지도 ([[tech-bridge-george-fraser-dont-connect-everything-warehouse-context]])
+
+[[george-fraser|George Fraser]]([[fivetran|Fivetran]])의 발표를 따라가는 한국어 해설(내레이션 전달, 발표 원음 인용 0 — 발췌 자리 여섯 곳 약 2분 52초 — 영상의 25%가 무캡션. 원본 발표 `sMkeP2FQWbc` · Fivetran 문서는 미열람).
+
+- **팀의 일로서의 맥락**: *"그래서 데이터 팀의 새 일은 AI의 맥락을 이어 주는 것이라고 말합니다."*(00:49~00:53) 맺음: *"대시보드를 만들던 데이터 팀의 일이 이제 AI에게 맥락을 주는 일로 바뀌고 있습니다."*(11:33~11:37)
+- **지도는 데이터 옆에**: *"그러니 회사 데이터도 그 데이터의 지도도 데이터베이스에 넣어두면 됩니다."*(06:24~06:27) 시스템 프롬프트는 *"에이전트 루트를 보면 나머지는 다 나온다는 게 거의 전부입니다. 그래서 데이터가 바뀌어도 에이전트가 알아서 따라갑니다."*(07:48~07:53)
+- **양**: *"얼마나 줘야 가장 좋은지는 아직 실험 중이지만 많이 필요하지는 않다고 해요."*(08:27~08:31)
+
+이 위키의 컨텍스트 엔지니어링 소스들이 대개 하네스 · 세션 안의 일을 다뤘다면, 이 편은 그 일을 **조직의 한 팀(데이터 팀)과 기존 인프라(웨어하우스)** 에 맡긴다. → [[warehouse-as-agent-context]]

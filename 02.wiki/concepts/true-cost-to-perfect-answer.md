@@ -6,9 +6,9 @@ tags: [token-economics, cost, reliability, expected-value, evaluation, token-rol
 aliases: [진짜 비용, 예산 나누기 합격률, 기대 실행 횟수, 완료한 작업당 비용, cost per completed task, 작업당 비용]
 related: [all-or-nothing-accuracy, fixed-budget-alpha, token-roles, trusted-throughput, overspending-underusing-loop, model-mixing-economics, verification-cost-asymmetry, compute-constrained-growth, token-minimization-trap, value-maxing, automatic-model-routing, reasoning-effort-levels, bring-your-own-subscription]
 first-seen: tech-bridge-tokens-should-have-jobs
-sources: [tech-bridge-tokens-should-have-jobs, tech-bridge-tokenmaxxing-to-valuemaxxing, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-addy-osmani-which-claude-model, tech-bridge-theo-fable-vs-opus-when-to-use]
+sources: [tech-bridge-tokens-should-have-jobs, tech-bridge-tokenmaxxing-to-valuemaxxing, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-addy-osmani-which-claude-model, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-theo-gpt-6-3-astra-openai-is-back]
 created: 2026-09-18
-updated: 2026-11-16
+updated: 2026-12-22
 ---
 
 # 완벽한 답까지의 진짜 비용
@@ -104,3 +104,16 @@ updated: 2026-11-16
 ## 2026-11-16 — 작업당 비용은 과금 방식에 따라 뒤집힌다 ([[tech-bridge-theo-fable-vs-opus-when-to-use]])
 
 이 페이지의 *Fable high가 Opus max와 점수는 같고 작업당 비용은 절반* 은 **API 가격 기준** 이다. [[theo|Theo]]가 자기 계정 3달 · 요청 110만 건으로 잰 **구독** 환산(해설 전달)은 반대다: 월 200달러 요금제로 Opus만 쓰면 API 값 약 14,600달러 치, Fable만 쓰면 3,000달러 치 — Fable은 주간 한도의 절반까지만 쓸 수 있다. *완료한 작업당 비용* 의 분모가 토큰 단가가 아니라 **한도** 일 때는 같은 비교가 Opus 쪽으로 기운다. ⚠️ 계정 하나의 측정, 요금 정책이 바뀌면 달라진다(해설). → [[bring-your-own-subscription]]
+
+## 2026-12-22 — 토큰당 비싸도 일의 값은 절반: GPT-6.3 Astra로 잰 T3 Code 이슈 ([[tech-bridge-theo-gpt-6-3-astra-openai-is-back]])
+
+[[theo|Theo]]의 GPT-6.3 Astra 평가 해설. 한국어 해설(내레이션 전달 + Theo 원음 발췌 — 두 트랙 모두 원음을 영어로 잡았고 무캡션 구간이 없다, 공개 전 얼리 액세스 기간의 평가).
+
+- *"토큰 당 가격만 보면 싸지 않습니다. 그래서 태오는 실제 일로 쟀습니다."*(04:07~04:11)
+- *"토큰 가격과 실제로 일을 시킬 때 드는 돈은 전혀 다르다는 게 태오의 오랜 주장입니다."*(04:14~04:18)
+- *"자기 제품 T3 코드의 실제 이슈 몇 개를 아스트라, 제미나이 포 데온, 페이블, 오퍼스에게 똑같이 시켰습니다."*(04:18~04:26)[=T3 Code · Gemini 4 Neon]
+- *"첫 시도 비용은 아스트라가 51달러 남짓으로 네온과 거의 같았고 페이블과 오퍼스는 그 두 배쯤 들었습니다. 토큰을 훨씬 적게 쓰기 때문입니다."*(04:34~04:42)
+- 원음: *"It's not that it generates tokens super fast, it's just that through its efficiency and its desire to complete the task faster, it's able to get the work done way quicker."*(04:48~04:55)
+- 피드백 라운드: *"다른 모델들의 피드백을 받아 다시 고치게 하자 오퍼스는 평균 점수가 오히려 떨어졌습니다."*(05:20~05:25)
+
+이 페이지의 *완벽한 답까지의 비용* 에 **덜 돌아서 싸진다** 는 경우가 더해진다 — 큰 테스트 스위트를 언제 돌릴지 아는 *시간 비용의 감각* 이 원음의 설명이다. ⚠️ *"단 아직 공개 전이라 아스트라 비용은 이전 6.2 요금으로 계산한 추정치입니다."*(04:42~04:46)

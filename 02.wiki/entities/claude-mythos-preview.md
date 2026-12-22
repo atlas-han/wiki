@@ -4,10 +4,10 @@ type: entity
 category: model
 tags: [anthropic, frontier-model, unreleased, cybersecurity]
 aliases: [Mythos Preview, Mythos-class]
-sources: [anthropic-project-glasswing-update-2026-05, tech-bridge-altman-frontier-rl-pause, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-claude-fable-5-2-announcement, tech-bridge-openai-gpt-6-cyber-keynote, tech-bridge-anthropic-founders-secret-making-of-anthropic]
+sources: [anthropic-project-glasswing-update-2026-05, tech-bridge-altman-frontier-rl-pause, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-claude-fable-5-2-announcement, tech-bridge-openai-gpt-6-cyber-keynote, tech-bridge-anthropic-founders-secret-making-of-anthropic, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews]
 links: []
 created: 2026-05-25
-updated: 2026-11-24
+updated: 2026-12-22
 ---
 
 # Claude Mythos Preview
@@ -78,3 +78,11 @@ OpenAI 키노트 발표자가 *이번 주에 나온 Anthropic Mythos 5.2* 를 Ex
 - 회사가 이 결정에 붙인 이유는 교훈의 형태로 나온다: *"문제를 먼저 보면 그 문제를 다룰 시간도 가장 많이 생깁니다."*(07:29~07:31)
 
 ⚠️ 취약점 발견 능력에 대한 창업자들의 설명(08:04~08:43)은 무캡션이라 능력 수치는 이 소스에 없다. 당사자 진술.
+
+## 2026-12-22 — 사내에서 처음 썼을 때: *코딩의 끝* 은 며칠이었다 ([[tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews]])
+
+한국어 해설(내레이션 + 영어 원음 발췌 열두 곳이 두 트랙 모두에 영어로 잡힘, 무캡션 구간 없음 — 발췌의 화자는 캡션에 표시되지 않아 내레이션이 이름을 댄 곳만 그 사람으로 적었다). Lex Fridman #507 해설의 발췌 하나(화자 미표시 — Boris Cherny나 Katelyn Lesse 중 하나로 보이나 캡션에 없다).
+
+- 원음: *"Within Entropic, we have this feeling every time that, you know, we have a new internal model Before, you know, before we release it."*(07:51~07:56)[=Anthropic] *"I remember Mythos before, before it came. out"*(07:56~08:00) *"people were like, oh My god, this is this is the the end of coding like this this thing is just amazing it's a superhuman coder."*(08:07~08:12)
+- *"And this was the feeling for a few days. And then people were like oh man it actually lets me do so much more."*(08:13~08:17) *"they thought much bigger they were more ambitious and now uh they're even busier because there's even more problems to solve."*(08:21~08:26)
+- ⚠️ 발췌는 *Mythos* 라고만 한다 — 이 페이지의 모델로 본 것은 위키의 판단이다. *before it came out* 이 무엇의 공개를 뜻하는지(제한 공개 · 일반 공개)는 이 페이지의 *일반 공개 안 함* 기록과 대조하지 않았다.

@@ -7,9 +7,9 @@ aliases: [install as app, 아티팩트 앱, 아티팩트를 앱으로 설치, ar
 links:
   - "https://claude.com/resources/articles/install-as-app"
   - "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app"
-sources: [tech-bridge-nick-saraev-claude-artifacts-install-as-app]
+sources: [tech-bridge-nick-saraev-claude-artifacts-install-as-app, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-22
 ---
 
 # Claude 아티팩트 앱 설치
@@ -62,3 +62,13 @@ updated: 2026-11-28
 ## References
 
 - [[tech-bridge-nick-saraev-claude-artifacts-install-as-app]]
+
+## 2026-12-22 — 취향이 갈린 문제를 아티팩트로: 슬라이더로 고른 값이 다음 주문 ([[tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]])
+
+[[addy-osmani|Addy Osmani]]의 X 글 해설. 한국어 해설(내레이션 전달 — 원본이 X 글이라 원음 발췌는 없다. 무캡션은 예고편 장면 한 곳뿐).
+
+- *"계획서만 봐서는 모르지만 직접 타 보면 5초 만에 압니다."*(05:02~05:06)
+- *"그래서 취향이 갈린 문제는 아티팩트로 봤습니다. 눌러볼 수 있는 작은 웹페이지예요."*(05:07~05:11) *"카메라 셋을 나란히 놓고 슬라이더로 조절하면 고른 값이 버튼 하나로 다음 주문이 됩니다."*(05:11~05:16)
+- 동료의 사례: *"동료 펠릭스 리스버그는 자기 사이트를 고치며 시안을 25개쯤 받습니다."*(05:18~05:23)[=Felix Rieseberg]
+
+아티팩트를 결과물이 아니라 **사람의 취향 입력 장치** 로 쓴 사례다 — 고른 값이 다시 Claude의 다음 지시가 된다. → [[taste-vs-judgment]]

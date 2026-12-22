@@ -5,9 +5,9 @@ category: person
 tags: [openai, ceo, ai-safety, agi, compute]
 links:
   - https://openai.com/
-sources: [tech-bridge-altman-frontier-rl-pause, tech-bridge-altman-agi-superintelligence, tech-bridge-altman-astra-hardware, tech-bridge-altman-g20-economic-boom, tech-bridge-dario-amodei-cbs-interview, tech-bridge-altman-benioff-dreamforce, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-jensen-huang-cbs-interview, tech-bridge-altman-devday-dots, tech-bridge-peter-steinberger-2027-developer, tech-bridge-kokotajlo-diary-of-a-ceo-two-million-signature]
+sources: [tech-bridge-altman-frontier-rl-pause, tech-bridge-altman-agi-superintelligence, tech-bridge-altman-astra-hardware, tech-bridge-altman-g20-economic-boom, tech-bridge-dario-amodei-cbs-interview, tech-bridge-altman-benioff-dreamforce, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-jensen-huang-cbs-interview, tech-bridge-altman-devday-dots, tech-bridge-peter-steinberger-2027-developer, tech-bridge-kokotajlo-diary-of-a-ceo-two-million-signature, tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]
 created: 2026-09-06
-updated: 2026-11-21
+updated: 2026-12-22
 ---
 
 # Sam Altman
@@ -141,3 +141,17 @@ DevDay 키노트 당일 [[dan-shipper|Dan Shipper]](⚠️ 설명란 판독)와�
 [[daniel-kokotajlo|Daniel Kokotajlo]]의 퇴사 서류에 든 비방 금지 조항이 2024년 5월 Vox 보도로 알려진 뒤의 일을 해설이 옮긴다. Altman은 X에 이런 일이 있는 줄 몰랐다며 정말 부끄럽다고 썼다고 한다. 이어서: *"하지만 며칠 뒤 복스는 관련 회사 문소에 올트먼의 서명이 있다고 보도했습니다. 정말 알았는지는 증명되지 않았지만요."*(03:42~03:48)[=Vox · 문서] ⚠️ 위키는 X 게시물도 Vox 보도 두 편도 열지 않았다 — *알았다* 도 *몰랐다* 도 확정하지 않는다.
 
 같은 인터뷰에서 Kokotajlo는 랩 대표들이 서로를 믿지 못해 멈추지 못한다고 본다 — 원음 조각(ko-orig 단일 트랙) *"can't let Dario or Elon get there first"*(09:46~09:48), 해설: *"샘도 다리오도 일론도 서로를 못 믿으니 아무도 멈추지 못합니다."*(10:04~10:06) ⚠️ Altman의 속을 짐작한 남의 말이다.
+
+## 2026-12-22 — a16z 대담: 암호부터 바꾸자 · AI 지능에 상한선을 긋자 ([[tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]])
+
+한국어 해설(내레이션 전달, 대담 원음의 글자는 캡션에 0 — 발췌 자리 열네 곳 약 4분 18초 — 영상의 41%가 무캡션). 진행은 [[ben-horowitz|Ben Horowitz]](원본 `oXqDllZfe5g`, 위키 미열람).
+
+- 직감이 틀렸다: *"올트먼은 회사 안에서 다음 모델을 써보면서 자기 직감이 틀렸다는 걸 느꼈다고 합니다."*(00:42~00:46) ⚠️ 그 장면(00:50~01:08)은 무캡션.
+- 암호: *"실제로 오픈 AI는 구글, 애플, 엔트로피 같은 회사들과 함께 암호를 서둘러 바꾸자는 성명을 냈습니다."*(00:13~00:21)[=Anthropic] *"올트먼의 답은 그럴 수 있고 그래서 지금 바꾸기 시작해야 한다는 겁니다. 당장 큰 일이 난 건 아니지만요."*(09:55~10:02) → [[post-quantum-transition]](신규)
+- 두 시계: *"올트먼 표현으로는 기계는 기계의 시간으로 일하고 사람은 여전히 사람의 시간으로 일합니다."*(03:57~04:01)
+- 상한선: *"그래서 올트먼이 끄는 생각은 AI가 사람보다 얼마나 더 똑똑해져도 되는지 다같이 선을 정하자는 겁니다."*(04:23~04:28) *"그 첫 걸음으로 오픈 AI는 자기 모델의 퍼플렉시티를 공개하기 시작했습니다."*(04:33~04:36) → [[intelligence-cap-agreement]](신규)
+- 자기 규정: *"그는 스스로를 타고난 가속주의자라고 부릅니다."*(05:37~05:40)
+- 규모: *"그가 기대하는 건 1000년치 과학을 1년에 해내는 일입니다."*(08:17~08:19) *"이번 변화는 산업 혁명보다 르네상스에 가까울 거라고 했습니다."*(08:30~08:32)
+- *"AI 업계가 불을 줄 테니 자유를 내놓으라고 말하는 건 틀렸다고요."*(09:12~09:14)
+
+⚠️ 지금 당장 위험하냐는 물음에 대한 본인의 답(02:40~03:08)과 RSI에 대한 말(05:59~06:37)은 무캡션이다.

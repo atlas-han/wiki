@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [developer-experience, dev-loop, ci, prompt-caching, rewrite-economics, platform-engineering, agents]
 aliases: [마찰은 에이전트를 더 세게 막는다, 계산이 바뀌었다, friction compounds for agents]
-related: [codebase-gardening, rust, prompt-caching, hard-vs-soft-enforcement, inference-speed-as-capability, learning-curve-as-feature, structure-sensitive-tests]
+related: [codebase-gardening, rust, prompt-caching, hard-vs-soft-enforcement, inference-speed-as-capability, learning-curve-as-feature, structure-sensitive-tests, agent-friction-log]
 first-seen: tech-bridge-theo-coding-is-gardening
-sources: [tech-bridge-theo-coding-is-gardening]
+sources: [tech-bridge-theo-coding-is-gardening, tech-bridge-kent-c-dodds-closing-the-agentic-loop]
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-22
 ---
 
 # 에이전트에게 곱해지는 마찰
@@ -52,3 +52,12 @@ updated: 2026-11-11
 ## References
 
 - [[tech-bridge-theo-coding-is-gardening]] — 2026-11-10, §6 *계산이 바뀌었다*
+
+## 2026-12-22 — 처방 쪽: 에이전트에게 불평을 시켜라 (Kent C. Dodds · [[tech-bridge-kent-c-dodds-closing-the-agentic-loop]])
+
+한국어 해설(내레이션 전달, 발표 원음의 글자는 캡션에 0 — 발췌 자리 아홉 곳 약 4분 5초 — 영상의 32%가 무캡션).
+
+- *"사람은 일하다 불편하면 투덜대다가 결국 고칩니다."*(08:17~08:19) *"테스트 데이터를 넣는 게 귀찮으면 스크립트를 만들고 상관없는 테스트가 자꾸 깨지면 짜증을 내죠. 에이전트는 시키지 않으면 그러지 않습니다."*(08:19~08:28)
+- *"PR마다 무엇이 발목을 잡았는지 기록하면 에이전트가 그걸 고칩니다."*(09:10~09:12)
+
+마찰이 에이전트에게 곱해진다는 진단에 대해, 마찰을 **에이전트 스스로 보고하게 하고 밤에 다른 에이전트가 고치는** 처방이 붙었다 → [[agent-friction-log]](신규)

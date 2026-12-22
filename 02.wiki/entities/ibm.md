@@ -5,9 +5,9 @@ category: org
 tags: [ibm, enterprise, education, content]
 links:
   - https://www.youtube.com/@IBMTechnology
-sources: [tech-bridge-agent-knowledge-four-ways, tech-bridge-ai-era-code-quality, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-shift-left-security-ai-code, tech-bridge-legacy-code-modernization-ai, tech-bridge-tokenmaxxing-to-valuemaxxing, tech-bridge-agents-as-catalyst, tech-bridge-ai-data-exposure-hidden-risk, tech-bridge-jev-calibrated-decisions, tech-bridge-prompt-to-production, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-context-engineering-four-failure-modes, tech-bridge-sdd-vs-waterfall, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding]
+sources: [tech-bridge-agent-knowledge-four-ways, tech-bridge-ai-era-code-quality, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-shift-left-security-ai-code, tech-bridge-legacy-code-modernization-ai, tech-bridge-tokenmaxxing-to-valuemaxxing, tech-bridge-agents-as-catalyst, tech-bridge-ai-data-exposure-hidden-risk, tech-bridge-jev-calibrated-decisions, tech-bridge-prompt-to-production, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-context-engineering-four-failure-modes, tech-bridge-sdd-vs-waterfall, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding, tech-bridge-ibm-martin-keen-proving-ai-data-provenance, tech-bridge-bri-kopecki-seven-ai-skills-beyond-tools, tech-bridge-tejas-kumar-harness-before-bigger-model]
 created: 2026-09-08
-updated: 2026-11-25
+updated: 2026-12-22
 ---
 
 # IBM
@@ -242,3 +242,30 @@ IBM Technology 영상(`h4tHDFCPmQE`)을 [[tech-bridge|Tech Bridge]]가 한국어
 - 실력 걱정에 대한 글의 답: *"생각을 AI에 너무 많이 넘기면 기본기가 조용히 깎여 나갈 수 있고 그러니 이해를 자동화로 대신하지 말라고요."*(08:21~08:27) → [[cognitive-offloading]]
 
 IBM Technology에서 Red Hat 소속으로 소개된 화자는 [[cedric-clyburn|Cedric Clyburn]]에 이어 두 번째다. 내용은 입문 정리이고 측정은 없다.
+
+## 2026-12-22 — Martin Keen의 두 번째 편: AI가 쓰는 데이터를 증명하기 ([[tech-bridge-ibm-martin-keen-proving-ai-data-provenance]])
+
+[[martin-keen|Martin Keen]]의 라이트보드 영상 *Can You Prove What Data Your AI Is Using?*(`j04HOCQgRrA`, 위키 미열람)의 한국어 해설. 화자의 원음은 캡션에 없다(영상의 32% 무캡션). 이번엔 내레이션이 소속을 직접 말한다: *"IBM의 마틴 키는 그 길을 넷으로 나눕니다."*(00:42~00:44)
+
+- 데이터가 모델에 들어오는 네 갈래(사전 학습 · 파인 튜닝 · RAG · 프롬프트와 도구 호출)마다 출처를 짚을 수 있는 단위가 다르다 — 청크 → 데이터셋 → 제공사 공개분.
+- 우리가 넣는 데이터는 청크에 다섯 가지(가시성 · 계보 · 거주지 · 증거 · 신뢰)를 실어 추적한다 → [[chunk-level-data-provenance]](신규). 같은 채널의 [[lineage-driven-risk-visibility]](Jeff Crume, 10-01)와 이어지는 데이터 거버넌스 주제다.
+- 이 채널의 다른 해설들처럼 개념 정리이고 제품 · 수치는 캡션에 없다.
+
+## 2026-12-05 업로드 — 일곱 가지 습관, 화자는 IBM AI 엔지니어 ([[tech-bridge-bri-kopecki-seven-ai-skills-beyond-tools]])
+
+IBM Technology 영상 *7 AI Skills You Actually Need*(`q90cWKfItQU`, 위키 미열람)를 [[tech-bridge|Tech Bridge]]가 한국어로 해설했다. 화자는 IBM AI 엔지니어로 소개된 [[bri-kopecki|Bri Kopecki]](신규, 직함은 설명란 표기). ⚠️ 화자 원음 발췌 아홉 곳(약 3분 48초 — 영상의 45%)은 무캡션이다.
+
+- 처방: *"IBM의 브리 코페키는 도구부터 내려놓으라고 말합니다. 도구는 금방 낡으니까요."*(00:23~00:27)
+- 일곱 가지: *"리터러시, 날카로운 질문, 협업, 검증, 종합, 판단, 그리고 맡기지 않을 것."*(07:54~07:59)
+- 넷째 기술의 규칙: *"그래서 브리는 무게를 받치는 주장부터 확인하라고 합니다."*(04:43~04:45) → [[load-bearing-claim-verification]](신규)
+
+코딩이 아니라 **사무직의 AI 사용** 을 다룬 IBM 영상이다. 내용은 입문 정리이고 측정은 없다 — 이 페이지의 앞선 소스들과 같은 결이다.
+
+## AI Engineer 워크숍 — 빈 반복문에서 짓는 코딩 에이전트, 그리고 Granite (2026-12-22 · [[tech-bridge-tejas-kumar-harness-before-bigger-model]])
+
+IBM Technology 채널이 아니라 [[ai-engineer|AI Engineer]] 무대의 워크숍이다(설명란 *Build a Coding Agent Harness From an Empty Loop — Tejas Kumar, IBM*). 새 화자 [[tejas-kumar|Tejas Kumar]](신규). 한국어 해설(내레이션 전달, 워크숍 원음의 글자는 캡션에 0 — 발췌 자리 여덟 곳 약 1분 45초, 영상의 21%가 무캡션).
+
+- 소개: *"출발점은 열 줄짜리 반복문입니다. IBM에서 AI를 연구하는 테자스 쿠마르가 워크숍에서 처음 띄운 코드예요."*(00:30~00:37)[=Tejas Kumar]
+- **Granite가 나온 첫 자리**: *"그리고 모델을 IBM이 직접 학습시킨 작은 모델, 그래닛으로 바꿔 노트북에서 돌려요."*(06:04~06:08)[=Granite] *"인터넷 없이 같은 하네스로 파일을 읽고 비욘세에 대한 문서까지 써냈습니다. 모델 안에 든 지식만으로요."*(06:10~06:16)
+
+Granite는 한 장면의 데모라 따로 페이지를 만들지 않았다. ⚠️ Granite의 버전 · 크기는 캡션에 없다.

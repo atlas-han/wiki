@@ -4,11 +4,11 @@ type: entity
 category: person
 tags: [engineer, javascript, bun, founder]
 aliases: [재러드 섬너]
-sources: [anthropic-dynamic-workflows, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]
+sources: [anthropic-dynamic-workflows, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews]
 links:
   - https://github.com/Jarred-Sumner
 created: 2026-05-30
-updated: 2026-12-01
+updated: 2026-12-22
 ---
 
 # Jarred Sumner
@@ -42,3 +42,11 @@ updated: 2026-12-01
 - **교훈 여섯 줄**: *"그가 남긴 교훈은 여섯 줄입니다. 테스트할 수 있게 먼저 설계하라. 그 테스트를 테스트하라. 재지 않는 것은 나빠진다. 테스트는 나쁜 설계를 잡지 못한다. 고쳐쓰기보다 다시 써라. 그리고 야심차게."*(10:43~10:52)
 
 Zig → Rust 포팅에 대해서는 이 편이 *11일* 과 *"건너뛴 테스트도, 지운 테스트도 없었습니다."*(01:40~01:41) 를 전한다 — 위의 *99.8% 통과* 와 나란히 둘 것(통과율은 이 편에 없다). ⚠️ 포팅 시점을 내레이션은 *올 여름* 이라 하나 위키의 첫 기록은 2026-05-30이다.
+
+## 2026-12-22 — Boris Cherny가 든 *좋은 질문* 의 예 ([[tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews]])
+
+한국어 해설(내레이션 + 영어 원음 발췌 열두 곳이 두 트랙 모두에 영어로 잡힘, 무캡션 구간 없음 — 발췌의 화자는 캡션에 표시되지 않아 내레이션이 이름을 댄 곳만 그 사람으로 적었다). Lex Fridman #507의 해설에서 [[boris-cherny|Boris Cherny]]가 좋은 질문을 하는 엔지니어의 예로 그를 든다.
+
+- 원음(Boris Cherny): *"And, you know, like I'm looking. At like an engineer, like Jared that works on []and, he's asking he has Claude do all this completely insane stuff for the runtime that that we run on."*(02:18~02:28) *"So like I I wouldn't be able to ask any of these questions, but but he can."*(02:29~02:33) ⚠️ *works on []and* 의 빈칸은 ASR 그대로 — 문맥상 Bun.
+- 내레이션: *"제레드 서브는 자바스크립트 런타임 번을 만든 사람입니다."*(02:33~02:36)[=Jarred Sumner · Bun] *"좋은 질문은 그 분야 전문 지식이라는 바닥 위에서 나옵니다."*(02:36~02:41)
+- *the runtime that we run on* 은 12-01 소스의 Bun AOT 컴파일러 이야기와 닿는다 — 어떤 *insane stuff* 인지는 발췌에 없다.

@@ -4,11 +4,11 @@ type: concept
 category: theory
 tags: [creativity, ai-art, meaning, craft, effort, human-connection, provenance, value]
 aliases: [human provenance, based on a true story, 인간이 만들었다는 것의 의미, craft and soul, 노력의 지름길]
-related: [ai-slop, taste-vs-judgment, demis-hassabis, peter-steinberger]
+related: [ai-slop, taste-vs-judgment, demis-hassabis, peter-steinberger, universal-high-income]
 first-seen: tech-bridge-hassabis-fry-creativity-future
-sources: [tech-bridge-hassabis-fry-creativity-future, tech-bridge-peter-steinberger-2027-developer]
+sources: [tech-bridge-hassabis-fry-creativity-future, tech-bridge-peter-steinberger-2027-developer, tech-bridge-elon-musk-tim-pool-from-doing-to-directing]
 created: 2026-10-16
-updated: 2026-11-10
+updated: 2026-12-22
 ---
 
 # 인간 출처의 가치
@@ -52,3 +52,12 @@ updated: 2026-11-10
 해설의 맺음: *"코드는 에이전트에게 맡겨도 무엇을 만들지, 그걸 어떻게 들려줄지는 여전히 사람의 몫이라는 거죠."*(05:31~05:37) 그가 받는 메일도 같은 기준으로 고른다 — 서툰 영어여도 *개성이 드러나는* 글을 연다 → [[ai-slop]]
 
 Hassabis의 *"실화를 바탕으로"* 가 감상자가 출처에 두는 가치라면, 이것은 **작성자 스스로 출처를 표시하는 행위**다. 생산물(코드)과 목소리(글)를 나눠 목소리만 사람이 지킨다(위키의 읽기). ⚠️ 블로그는 위키가 열지 않았다.
+
+## 2026-12-22 — "people want to see people": 희소해지는 것은 사람의 상호작용 (Elon Musk, [[tech-bridge-elon-musk-tim-pool-from-doing-to-directing]])
+
+[[elon-musk|Elon Musk]]가 Tim Pool Show 인터뷰(한국어 해설 + 원음 발췌)에서 같은 방향의 답을 한다. 좋은 AI 콘텐츠에 밀린다는 진행자([[tim-pool|Tim Pool]])의 걱정에 대한 답이다.
+
+- *"if what we'll have scarcity in the future is human interaction"*(05:01~05:05) *"So any kind of live entertainment um will still be scarce"*(05:08~05:10)
+- *"It's going to actually have much more value than, uh, than than super intelligence."*(05:52~05:57) *"Even if super intelligence stuff is extremely compelling, cuz people people want to see people."*(05:57~06:02)
+- 해설의 비유: *"공장 빵이 아무리 싸고 맛있어도 사람들은 주인과 인사하는 동네 빵집에 갑니다."*(06:04~06:09)
+- Hassabis가 *실화를 바탕으로* 의 의미(누가 실제로 겪었는가)를 말했다면, Musk는 **수요와 희소성** 으로 말한다(라이브 · 콘서트 · UFC). 진행자 자신의 답은 *관점* 이다: *"They need me to explain my views."*(06:56~06:57) ⚠️ 두 화자를 한 원리로 묶는 것은 위키의 읽기다.

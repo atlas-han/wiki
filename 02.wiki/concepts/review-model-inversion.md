@@ -6,9 +6,9 @@ tags: [automated-code-review, model-diversity, correlated-errors, generator-eval
 aliases: [model inversion, 모델 뒤집기, 모델 교차 리뷰, flip models, cross-model code review, invert the model]
 related: [automated-code-review, cross-model-prior-intersection, generator-evaluator-pattern, three-level-agent-review, model-mixing-economics, cross-lab-peer-review, production-trace-eval-flywheel]
 first-seen: tech-bridge-greptile-daksh-gupta-build-review-agent
-sources: [tech-bridge-greptile-daksh-gupta-build-review-agent]
+sources: [tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-theo-gpt-6-3-astra-openai-is-back]
 created: 2026-11-04
-updated: 2026-11-04
+updated: 2026-12-22
 ---
 
 # 리뷰 모델 뒤집기 (Review Model Inversion)
@@ -60,3 +60,13 @@ updated: 2026-11-04
 
 - [[tech-bridge-greptile-daksh-gupta-build-review-agent]] §5 — first-seen
 - [[daksh-gupta]] · [[greptile]] · [[automated-code-review]] · [[cross-model-prior-intersection]] · [[generator-evaluator-pattern]]
+
+## 2026-12-22 — *다른 모델 하나라도 훑어봤다면*: 가장 믿는 모델에도 붙인 조건 ([[tech-bridge-theo-gpt-6-3-astra-openai-is-back]])
+
+[[theo|Theo]]의 GPT-6.3 Astra 평가 해설. 한국어 해설(내레이션 전달 + Theo 원음 발췌 — 두 트랙 모두 원음을 영어로 잡았고 무캡션 구간이 없다, 공개 전 얼리 액세스 기간의 평가).
+
+- 원음: *"But if it says you're good to go, it is very unlikely you're not, as long as you've had at least one other model take a quick look for some of those bigger, hairier changes."*(07:47~07:54)
+- 반대 방향의 경고: *"그래서 조언은 다른 모델의 작업을 검토하는 역할로는 조심해서 쓰라는 겁니다."*(02:49~02:53) — Astra가 다른 모델의 리뷰어일 때는 그럴듯한 지적이 루프를 망친다.
+- 얼리 액세스의 우회: *"얼리 액세스 동안은 이 모델이 쓴 코드를 배포할 수 없어서 만든 화면을 캡처해 다른 모델에게 참고로 줬다고 합니다."*(03:44~03:50)
+
+가장 믿는 모델에도 **큰 변경은 다른 모델이 한 번 보게** 하는 조건을 붙인다는 점에서 이 페이지의 원칙과 같은 쪽이다. 다만 이 편은 *어느 모델이 리뷰어로 좋은가* 를 따로 묻는다 — Astra는 쓰는 쪽으로 믿고 리뷰하는 쪽으로는 조심한다. → [[plausible-review-findings]]

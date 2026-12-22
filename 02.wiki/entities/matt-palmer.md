@@ -5,9 +5,9 @@ category: person
 tags: [grokbot, xai, ai-teammate, routines, usage-cost]
 aliases: [Matt Palmer, 맷 파머, 맷 파모]
 links: []
-sources: [tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama]
+sources: [tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama, tech-bridge-lauren-tan-restate-in-own-words-skills, tech-bridge-lauren-tan-dont-build-factory-yet]
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-22
 ---
 
 # Matt Palmer
@@ -37,3 +37,24 @@ updated: 2026-11-25
 ## References
 
 - [[tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama]] · [[grokbot]] · [[lauren-tan]]
+
+## 2026-12-22 — Latent Space 대담: 그 분야의 말 · 만 단어짜리 스킬 · 세대마다 걷어낸다 ([[tech-bridge-lauren-tan-restate-in-own-words-skills]])
+
+12-06 업로드. Lauren Tan과 함께한 Latent Space 대담(*Why Bots are Hot*)의 한국어 해설(내레이션 전달, 대담 원음 인용 0 — 발췌 자리 아홉 곳 약 3분 24초 — 영상의 37%가 무캡션. 원본 대담 `wyM8cSv85hk` · pstack 저장소 미열람).
+
+- 소개: *"그록봇 기능 영상을 만드는 매트 파머가 사람들이 자주 묻는 질문으로 답을 이어갑니다."*(02:04~02:08)[=Matt Palmer] — 위의 *직함 미상* 에 *기능 영상을 만든다* 는 역할이 더해진다(내레이션의 표현).
+- 그 분야의 말: *"이징 커브는 움직임이 빨라졌다 느려지는 모양을 말합니다."*(02:47~02:49) *"말을 알면 한 단어로 끝납니다."*(02:56) *"그 분야의 말을 알아야 에이전트에게 제대로 시킬 수 있습니다."*(03:06~03:07) ⚠️ 본인의 답(02:11~02:47)은 무캡션 — 이징 커브 예는 내레이션의 것이다.
+- 초창기 스킬: *"매트 말로는 초창기 스킬 중엔 본문이 만 단어나 되는 것도 있었습니다."*(04:14~04:18) ⚠️ 더빙은 *thousands of words* — 숫자 미정.
+- 버그 목록 질문: *"에이전트가 낸 버그를 스킬에 적어두고 다시는 되풀이하지 말라고 하면 어떨까?"*(04:35~04:39) — 진행자의 답은 과적합이었다.
+- 걷어내기: *"매트도 모델 세대가 바뀔 때마다 스킬을 걷어낸다고 했습니다."*(07:00~07:02) → [[harness-pruning]]
+- 가벼운 스킬: *"매트의 영상 편집 취향을 저장한 스킬처럼 가벼운 건 결과만 확인하면 충분하다고 덧붙입니다."*(06:21~06:24)
+
+## 2026-12-22 — 진행자로: Lauren Tan과의 공장 대담, 그리고 *85%에 내놓기* ([[tech-bridge-lauren-tan-dont-build-factory-yet]])
+
+한국어 해설 — 대담 영어 원음 발췌가 ko-orig에 잡혀 있다(무캡션 구간 없음, 발췌 화자 배정은 위키의 추정).
+
+- 진행자 소개: *"진행자 맷 팔머는 아이폰 앱이 죽으면 그 기록을 에이전트에게 넘겨 고치게 했습니다."*(02:25~02:30)[=Matt Palmer] *"이상한 봇이 민감한 주소를 두드리면 에이전트가 로그부터 뒤지게 해 두기도 했고요."*(02:32~02:36)
+- 자기 규칙: *"맷 팔머는 자기 규칙을 하나 소개합니다. 85%쯤 되면 일단 세상에 내놓는다."*(08:49~08:54)
+- 〔Matt Palmer, 추정〕 *"You haven't shipped anything and you want a software factory."*(08:38~08:40) *"Factory is a trigger and a loop. You heard it here first."*(12:08~12:09)
+
+11-25 X 라이브 Q&A에 이어 두 번째 등장이고, 이번엔 **진행자** 다. ⚠️ 발췌의 화자 이름은 캡션에 없다 — 질문 · 맞장구를 그로 본 것은 위키의 추정이다.

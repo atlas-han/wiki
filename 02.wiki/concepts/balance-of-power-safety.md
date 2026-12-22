@@ -4,11 +4,11 @@ type: concept
 category: theory
 tags: [ai-safety, open-source, policy, diffusion, governance]
 aliases: [견제와 균형이 안전이다, 접근 제한은 안전이 아니다]
-related: [personal-superintelligence, training-time-risk, regulatory-capture, default-legal-regulation, intelligence-abundance, agent-governance-layers]
+related: [personal-superintelligence, training-time-risk, regulatory-capture, default-legal-regulation, intelligence-abundance, agent-governance-layers, intelligence-cap-agreement]
 first-seen: tech-bridge-zuckerberg-muse-personal-agent
-sources: [tech-bridge-zuckerberg-muse-personal-agent, tech-bridge-dario-amodei-cbs-interview, tech-bridge-altman-benioff-dreamforce, tech-bridge-musk-abundance-work-control, tech-bridge-kokotajlo-diary-of-a-ceo-two-million-signature]
+sources: [tech-bridge-zuckerberg-muse-personal-agent, tech-bridge-dario-amodei-cbs-interview, tech-bridge-altman-benioff-dreamforce, tech-bridge-musk-abundance-work-control, tech-bridge-kokotajlo-diary-of-a-ceo-two-million-signature, tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]
 created: 2026-09-14
-updated: 2026-11-21
+updated: 2026-12-22
 ---
 
 # 권력 균형으로서의 안전
@@ -106,3 +106,12 @@ Zuckerberg는 통제 주체를 **없애고**, Amodei는 통제 주체를 **복�
 [[daniel-kokotajlo|Daniel Kokotajlo]]의 AI 2027은 갈림길의 **좋은 쪽** 에도 권력 집중을 둔다(한국어 해설의 전달): *"속도를 늦쳐 정렬 문제를 풀면 유토피아가 오지만 그 모습은 AI를 쥐소가 정합니다."*(05:08~05:13)[=늦춰 · 쥔 소수가] 랩 대표들에 대해서는 — *"다니엘은 이둘 누구에게도 그만한 권력을 맡겨선 안 된다고 말합니다."*(10:08~10:10)[=이들]
 
 처방은 이 페이지의 원래 진술(접근 제한이 아니라 견제와 균형)과 갈린다. 그의 AI 2040 Plan A는 **제한** 쪽이다 — 2029년에 정부가 새 훈련을 멈추고 추론만 허용하며, 감시받는 데이터 센터와 훈련 내용 공개를 조건으로 다시 간다. 다섯 선택지 가운데 고른 것은 *"국내 규제의 국제 합의를 더하는 A"*(10:29~10:32)[=규제에] 다. 같은 공포(소수의 손)에서 Zuckerberg는 확산을, Amodei는 늦춤을, Kokotajlo는 국가 개입과 국제 합의를 말한 셈이다(위키의 읽기). ⚠️ 해설 전달, AI 2040 문서 미열람.
+
+## 2026-12-22 — *힘이 한 모델, 한 회사, 한 사람에게 몰리지 않을 것* — Altman의 상한선 제안 안에서 ([[tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]])
+
+한국어 해설(내레이션 전달, 대담 원음의 글자는 캡션에 0 — 발췌 자리 열네 곳 약 4분 18초 — 영상의 41%가 무캡션).
+
+- *"올트먼이 꼽은 원칙은 두 가지입니다. 미래의 핸들은 사람이 쥐고 있을 것. 그리고 힘이 한 모델, 한 회사, 한 사람에게 몰리지 않을 것."*(05:24~05:31)
+- 반론: *"한 회사만 멈춰서는 소용이 없고 세계의 모든 연구소가 함께 한다는 거죠."*(06:46~06:50)
+
+권력 균형 원칙이 **AI 지능의 절대 상한선** 제안의 한 조건으로 나왔다 → [[intelligence-cap-agreement]](신규). ⚠️ 원칙을 푸는 Altman 본인의 말은 캡션에 없다.

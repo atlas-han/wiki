@@ -6,9 +6,9 @@ tags: [a16z, vc, podcast, interviewer, data-centers, employment]
 aliases: [Ben Horowitz, 벤 호로위츠]
 links:
   - https://x.com/bhorowitz
-sources: [tech-bridge-brockman-agi-era-defender-window]
+sources: [tech-bridge-brockman-agi-era-defender-window, tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]
 created: 2026-09-20
-updated: 2026-09-20
+updated: 2026-12-22
 ---
 
 # Ben Horowitz
@@ -51,3 +51,15 @@ updated: 2026-09-20
 - [[a16z]] · [[greg-brockman]] · [[openai]]
 - 관련: [[ai-jobs-impact]] · [[defenders-window]] · [[power-shortfall]]
 - 외부: <https://x.com/bhorowitz>
+
+## 2026-12-22 — Altman 대담의 진행: 25만 쪽 증명 · 탄광의 카나리아 · *한 회사만 멈춰서는 소용없다* ([[tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]])
+
+한국어 해설(내레이션 전달, 대담 원음의 글자는 캡션에 0 — 발췌 자리 열네 곳 약 4분 18초 — 영상의 41%가 무캡션).
+
+- *"진행자 벤 호로위츠는 이렇게 덧붙입니다. 사람은 25만 쪽 짜리 증명을 쓸 일이 없었다고요."*(01:09~01:15) *"호로위츠는 이걸 우아함의 차이로 설명합니다."*(01:33~01:34)
+- *"호로위츠는 순서가 거꾸로 되면 문제라고 말합니다."*(03:10~03:12) *"호로위츠는 암호를 탄광의 카나리아라고 불렀습니다."*(03:23~03:26)
+- 상한선에 대한 반론: *"호로위츠는 걸리는 점을 짚었습니다. 한 회사만 멈춰서는 소용이 없고 세계의 모든 연구소가 함께 한다는 거죠."*(06:43~06:50)
+- 지루한 위험: *"하지만 호로위츠는 AI의 의지가 없어도 누군가 그걸 나쁜 데 쓰면 충분히 위험하다고 말합니다."*(06:53~06:59)
+- 순서: *"호로위치는 순서를 이렇게 정리합니다. 먼저도 안전한 걸 만들고 깨는 연구는 그 다음에."*(10:03~10:08)
+
+진행자이면서 이 편에서는 **방어 먼저 · 오용 위험** 쪽의 논지를 직접 세운다. ⚠️ 그가 짚었다는 *불편한 사실*(02:02~02:12)은 무캡션.

@@ -4,11 +4,11 @@ type: concept
 category: technique
 tags: [model-priors, silent-data-errors, correlated-errors, model-diversity, verification, ensemble, data-engineering, human-in-the-loop]
 aliases: [cross-model prior intersection, prior intersection, 모델 prior, 모델의 사전 가정, 조용한 데이터 오류, silent data errors, LLMs as a species]
-related: [just-in-time-ontology, generator-evaluator-pattern, cross-lab-peer-review, model-calibration, verification-bottleneck, verification-cost-asymmetry, system-1-model, ai-slop, three-level-agent-review, review-model-inversion, model-swap-acid-test]
+related: [just-in-time-ontology, generator-evaluator-pattern, cross-lab-peer-review, model-calibration, verification-bottleneck, verification-cost-asymmetry, system-1-model, ai-slop, three-level-agent-review, review-model-inversion, model-swap-acid-test, load-bearing-claim-verification]
 first-seen: tech-bridge-just-in-time-ontology
-sources: [tech-bridge-just-in-time-ontology, tech-bridge-three-level-agent-review, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-nadella-pragmatic-engineer-after-code-is-cheap, tech-bridge-zechner-ronacher-verification-is-overrated]
+sources: [tech-bridge-just-in-time-ontology, tech-bridge-three-level-agent-review, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-nadella-pragmatic-engineer-after-code-is-cheap, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-bri-kopecki-seven-ai-skills-beyond-tools]
 created: 2026-10-18
-updated: 2026-11-21
+updated: 2026-12-22
 ---
 
 # 교차 모델 prior 교집합 (Cross-Model Prior Intersection)
@@ -81,3 +81,12 @@ updated: 2026-11-21
 - 이름: *"마리오는 이걸 안전장치가 아니라 보험이라고 부릅니다."*(08:34~08:38)
 
 이 페이지의 원 정식화는 *일치한 답은 믿고 불일치에 검증을 몰아준다* 였다. Zechner의 판본은 일치를 보지 않고 **합집합** 을 쓴다 — 서로 다른 문제를 찾아낸다는 것이 쓸모이고, 그래서 과잉 지적이 늘며 거르는 일이 사람에게 남는다. 어제 Nadella 절(*다른 가문에게 비평을*)에 이은 독립 등장. ⚠️ 어느 모델들인지, 얼마나 잡는지 수치는 없다.
+
+## 2026-12-05 업로드 — 개인의 질문 습관으로: *삼각 측량* ([[tech-bridge-bri-kopecki-seven-ai-skills-beyond-tools]])
+
+[[ibm|IBM]]의 [[bri-kopecki|Bri Kopecki]]가 꼽은 다섯째 기술 *종합* 의 방법이다(한국어 해설 전달, 화자 원음 무캡션).
+
+- *"여러 AI의 답, 여러 사람의 말, 그리고 내 지식을 섞어서 내 이름을 걸 수 있는 답 하나로 만드는 거예요."*(05:14~05:19)
+- *"방법은 삼각 측량입니다."*(05:19) *"서로 다른 모델 두 개에 같은 질문을 하고 같은 모델에도 말을 바꿔 두 번 묻습니다."*(05:22~05:26) *"그리고 그 답들을 내 경험에 대봅니다."*(05:28~05:29)
+
+이 페이지의 앞선 판본들(데이터 작업 · 코드 리뷰 · 제품 원칙)이 **시스템 설계** 였다면 이것은 한 사람이 질문할 때의 습관이다. 계열이 다른 모델에 더해 **같은 모델에 말을 바꿔 묻기** 가 들어 있는 것이 다르다 — 같은 prior 안에서 표현 민감도를 보는 쪽이다. ⚠️ 이 읽기는 위키의 것이다. 답이 갈릴 때 어떻게 하는지는 무캡션 구간(05:32~06:00)에 있을 수 있고 캡션에 없다.

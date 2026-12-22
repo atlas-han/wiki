@@ -6,9 +6,9 @@ tags: [podcast, media, ai-engineering, swyx, ai-engineer, interview]
 aliases: [Latent Space, Latent Space 팟캐스트, 레이턴트 스페이스]
 links:
   - https://www.youtube.com/watch?v=Qe9d9dWyED0
-sources: [tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]
+sources: [tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-lauren-tan-restate-in-own-words-skills, tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app]
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-22
 ---
 
 # Latent Space
@@ -33,3 +33,20 @@ AI 엔지니어링을 다루는 대담 매체. 이 위키에는 [[thariq-shihipa
 ## References
 
 - [[tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]] · [[thariq-shihipar]] · [[ai-engineer]]
+
+## 2026-12-22 — 두 번째 회차: *Why Bots are Hot* (Lauren Tan · Matt Palmer) ([[tech-bridge-lauren-tan-restate-in-own-words-skills]])
+
+12-06 업로드 한국어 해설(내레이션 전달, 대담 원음 인용 0 — 발췌 자리 아홉 곳 약 3분 24초 — 영상의 37%가 무캡션. 원본 대담 `wyM8cSv85hk` · pstack 저장소 미열람). 매체 이름과 회차 제목은 이번에도 **설명란에만** 있다(*원본 영상: Latent Space "Why Bots are Hot"*).
+
+- 진행자는 발화에 *스위스* 로 나온다: *"진행자 스위스도 이걸 코딩 에이전트에 관한 최고의 팁으로 꼽았습니다."*(01:41~01:45)[=swyx] — 위 11-30 소스의 *소익스* 와 같은 사람으로 본다(더빙 둘 다 *Swyx*, 추정).
+- 진행자가 대담에서 한 말로 전해진 것: *"진행자는 100개가 현실적인 최대치라고 봤고 로린도 동의했습니다."*(03:45~03:47) · *"진행자의 대답은 과적화 였습니다."*(04:40)[=과적합] · *"진행자 스위스의 말로는 시스템 프롬프트 도 스킬도 결국 모델이 아직 못 하는 걸 메우는 버그 수정입니다."*(06:50~06:56) · *"이번 주의 토큰을 1,000억 개 썼다면 그래서 뭘 내놨냐고요."*(08:15~08:20)
+
+⚠️ 진행자의 말도 원음으로는 한 마디도 잡히지 않았다. 녹화 장소 · 날짜는 캡션에 없다.
+
+## 2026-12-16 — Latent Space × Syntax: Lovable의 Fabian Hedin ([[tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app]])
+
+한국어 해설(내레이션 + 인터뷰 영어 원음 발췌 열 곳, 무캡션 없음 — 영어 인용은 en-orig의 원음 자리, ko-orig도 같은 영어를 잡았다).
+
+- 설명란 표기 *원본 인터뷰 · Latent Space × Syntax*(`BSh9_j5MtOA`)와 전문 링크(latent.space/p/lovable). 진행자 이름은 캡션에 없다.
+- 진행자의 질문은 내레이션으로만 전해진다 — *"진행자도 바로 이 대목에서 묻습니다. AI를 계속 늘려도 그만큼 효과가 있냐고요."*(03:38~03:45) 답은 [[fabian-hedin|Hedin]]의 *as long as you're able to verify what you're doing, you can start scaling it out*.
+- ⚠️ Syntax는 설명란에만 있어 페이지를 만들지 않았다. 이 편과 11-30 Thariq Shihipar 편 모두 이 페이지에 걸렸다.

@@ -3,11 +3,11 @@ title: "소프트웨어 팩토리 (Software Factory)"
 type: concept
 category: architecture
 tags: [software-factory, autonomy, sdlc, orchestrator-worker-validator, model-routing, verification, continuous-improvement, agent-org, factory-engineering, skill-loop, data-plane, open-source]
-related: [orchestras-not-factories, defense-factory, loop-is-the-product, automatic-model-routing, deferred-tool-context, agent-readiness, generator-evaluator-pattern, sprint-contract, agent-swarm, verifiable-goals, reward-hacking, agent-org-adoption, outcome-engineering, codebase-gardening, model-mixing-economics, verification-bottleneck, factory-engineering, build-in-the-open, skill-self-improvement, spec-driven-development, risk-proportional-human-review, slop-cannon, automated-code-review, inner-outer-meta-loops, agent-trust-curve, back-pressure, expected-pain-planning, agent-platform-layers, model-swap-acid-test, tactical-vs-strategic-programming, no-ai-slop-manifesto, workshop-before-factory, factory-and-renaissance]
+related: [orchestras-not-factories, defense-factory, loop-is-the-product, automatic-model-routing, deferred-tool-context, agent-readiness, generator-evaluator-pattern, sprint-contract, agent-swarm, verifiable-goals, reward-hacking, agent-org-adoption, outcome-engineering, codebase-gardening, model-mixing-economics, verification-bottleneck, factory-engineering, build-in-the-open, skill-self-improvement, spec-driven-development, risk-proportional-human-review, slop-cannon, automated-code-review, inner-outer-meta-loops, agent-trust-curve, back-pressure, expected-pain-planning, agent-platform-layers, model-swap-acid-test, tactical-vs-strategic-programming, no-ai-slop-manifesto, workshop-before-factory, factory-and-renaissance, factory-is-trigger-and-loop]
 first-seen: tech-bridge-factory-software-factory
-sources: [tech-bridge-factory-software-factory, tech-bridge-conductor-orchestras-not-factories, tech-bridge-warp-factory-engineering, tech-bridge-pocock-pr-bottleneck, tech-bridge-kent-beck-craft-augmented-development, tech-bridge-agentcraft-strategy-game, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-tessl-harness-engineering-factory, tech-bridge-cooking-with-codex, tech-bridge-horthy-state-of-software-factory, tech-bridge-factory-bug-report-to-production, tech-bridge-anthropic-30k-merges-verification, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-nadella-pragmatic-engineer-after-code-is-cheap, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-walden-yan-cognition-no-laptop-development, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]
+sources: [tech-bridge-factory-software-factory, tech-bridge-conductor-orchestras-not-factories, tech-bridge-warp-factory-engineering, tech-bridge-pocock-pr-bottleneck, tech-bridge-kent-beck-craft-augmented-development, tech-bridge-agentcraft-strategy-game, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-tessl-harness-engineering-factory, tech-bridge-cooking-with-codex, tech-bridge-horthy-state-of-software-factory, tech-bridge-factory-bug-report-to-production, tech-bridge-anthropic-30k-merges-verification, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-nadella-pragmatic-engineer-after-code-is-cheap, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-walden-yan-cognition-no-laptop-development, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-ishaan-dey-judgement-is-the-last-job, tech-bridge-lauren-tan-dont-build-factory-yet]
 created: 2026-10-02
-updated: 2026-11-30
+updated: 2026-12-22
 ---
 
 # 소프트웨어 팩토리 (Software Factory)
@@ -366,3 +366,25 @@ Lightcone 인터뷰 해설: *"진행자들은 이걸 소프트웨어 공장이�
 - 르네상스 쪽 일: *"진행자도 맞장구쳤습니다. 모델은 기본값을 잘 만듭니다."*(03:36~03:38) *"그 기본값을 넘어서는 게 르네상스 쪽 일이라는 겁니다."*(03:44~03:46)
 
 설명란은 *2026년이 소프트웨어 공장의 해였다면 다음은 사람이 루프에 남아 한 번 더 다듬는 시대* 라고 적는다(캡션에는 없음). 공장을 지을지 말지가 아니라 한 제품 안에서 어디까지를 공장에 맡길지의 문제로 옮긴 것이다 → [[factory-and-renaissance]] · [[human-readable-folder]]. ⚠️ 화자가 틀을 직접 푸는 자리(00:43~01:30)는 무캡션.
+
+## 2026-12-22 — 공장의 꼭대기에는 무엇이 남나 (Ishaan Dey, [[tech-bridge-ishaan-dey-judgement-is-the-last-job]])
+
+한국어 해설 + 발표 원음 영어 발췌 여덟 곳(두 트랙 일치, 무캡션 구간 없음). 원본 발표 `JNcLmpm7Gds` 미열람.
+
+- 내레이션: *"요즘은 소프트웨어 공장이라는 말까지 나옵니다."*(05:08~05:12) *"그럼 맨 꼭대기에는 뭐가 남을까요?"*(05:16~05:18)
+- 원음: *"But if all the parts of what software engineering used to look like get abstracted away, then how do we define what the remaining value in our human judgment is?"*(05:21~05:29) *"I'll argue that human judgment is more important than ever."*(05:31~05:34)
+- 결론(내레이션): *"코드 쓰기부터 리뷰까지 다 넘겨도 꼭대기에는 사람의 판단이 남습니다."*(08:19~08:21)
+
+공장을 짓는 방법이 아니라 공장이 다 지어진 뒤 **사람의 자리** 를 묻는 쪽이다 → [[taste-vs-judgment]].
+
+## 2026-12-22 — 공장은 그냥 자동화다: 트리거 하나와 루프 하나 ([[tech-bridge-lauren-tan-dont-build-factory-yet]])
+
+[[lauren-tan|Lauren Tan]]([[grokbot|Grok Bot]]) × [[matt-palmer|Matt Palmer]] 라이브 대담 해설. 한국어 해설 — 대담 영어 원음 발췌가 ko-orig에 잡혀 있다(무캡션 구간 없음, 발췌 화자 배정은 위키의 추정).
+
+- 말부터: *"the word software factory, I think is very ambiguous and uh it's like so broad that you can really contort it to mean anything."*(00:45~00:53) *"basically you can build one of your own."*(01:09~01:13)
+- 정의: *"정리하면 공장은 트리거 하나와 루프 하나입니다."*(02:36~02:38) → [[factory-is-trigger-and-loop]](신규)
+- 나쁜 루프의 자동화: *"Well, all all you've done is you've created a new problem for yourself where you now have to review like a thousand pull requests that are all crap."*(00:05~00:12)
+- 순서: *"대충 한 번 시켜두고 자리를 떠도 에이전트가 알아서 PR을 머지할 수 있는가? 그게 될 때 비로소 트리거를 붙입니다."*(04:05~04:12)
+- 초보자의 함정: *"They geek out on the factory, right?"*(08:06~08:08) *"just mute that word software factory"*(09:45~09:46)
+
+공장을 늦추는 쪽(공방 먼저 · 쓰레기 산 · 열두 규칙)에 서되, **정의를 줄여서** 늦춘다 — 지을 것은 *트리거 + 루프* 뿐이고 고칠 것은 루프다. 품질 신호를 *자리를 떠도 에이전트가 PR을 머지하는가* 로 둔 것은 같은 화자의 11-14 소스(*에이전트가 자기 PR을 직접 머지한다*)와 이어진다.

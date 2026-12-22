@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [security, permissions, connectors, least-privilege, agents]
 aliases: [읽기 전용으로 시작한다, least privilege]
-related: [secure-tool-evolution, confused-deputy-attack, bound-parameters, credential-injection-outside-sandbox, sentinel-agent, build-time-vs-runtime-tools, agent-sandboxing, claude-artifact-apps]
+related: [secure-tool-evolution, confused-deputy-attack, bound-parameters, credential-injection-outside-sandbox, sentinel-agent, build-time-vs-runtime-tools, agent-sandboxing, claude-artifact-apps, silent-tool-choice, row-level-security, machine-trust-layers, maximizer-genie]
 first-seen: tech-bridge-zuckerberg-muse-personal-agent
-sources: [tech-bridge-zuckerberg-muse-personal-agent, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-alexandr-wang-muse-launch, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-claude-duet-proactive-assistant, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-nick-saraev-claude-artifacts-install-as-app]
+sources: [tech-bridge-zuckerberg-muse-personal-agent, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-alexandr-wang-muse-launch, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-claude-duet-proactive-assistant, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-nick-saraev-claude-artifacts-install-as-app, tech-bridge-utkarsh-shrivastava-netflix-tool-conflicts, tech-bridge-rob-shocks-how-hackers-get-into-your-app, tech-bridge-cj-avilla-machine-trust, tech-bridge-jeff-crume-ai-does-what-you-asked-and-still-breaks-things]
 created: 2026-09-14
-updated: 2026-11-28
+updated: 2026-12-22
 ---
 
 # 최소 권한 커넥터
@@ -117,3 +117,40 @@ Grok Bot 팀의 권한 계단([[agent-trust-curve]])에서 첫 칸이 이 원칙
 - 거두기: 주인이 공유를 멈추면 앱이 실행한 프로그램도 멈추되 *"최대 20분 쯤 걸릴 수 있습니다."*(08:44~08:47)
 
 이 페이지의 앞선 사례들이 *읽기 전용으로 시작한다* 였다면 여기서는 가장 넓은 권한이 한 번의 확인으로 나간다. ⚠️ 설명란 · 챕터 제목은 권한이 *세 단계* 라고 하나 전체 접근보다 좁은 두 단계의 설명은 무캡션(07:12~07:47)이라 적지 못했다 — 최소 권한에 해당하는 칸이 있는지 이 소스로는 알 수 없다.
+
+## 2026-12-22 — Netflix: RBAC는 보안보다 *모호함을 줄이는* 임시 방편 ([[tech-bridge-utkarsh-shrivastava-netflix-tool-conflicts]])
+
+한국어 해설(내레이션 전달, 발표 원음은 끝 문장 하나만 캡션에 있다 — 발췌 자리 다섯 곳 약 2분 31초 — 영상의 25%가 무캡션, 원본 발표 `CPFzXqnxIfk` 미열람).
+
+- *"첫 단계는 역할 기반 접근 제어, 줄여서 알벡입니다. 연결할 수 있다고 전부 열지 않는 겁니다."*(04:13~04:19)[=RBAC] *"마케팅 사람에게는 마케팅 MCP만 보이게 하는 식으로 누구냐에 따라 쓸 도구가 정해집니다."*(04:20~04:24)
+- 한계: *"보이는 도구가 줄어드니 충돌도 일부 사라집니다. 하지만 부서를 넘나드는 질문은 여전히 부딪힙니다."*(04:26~04:29) *"그래서 그는 이걸 목적지가 아니라 더 나은 방법이 생길 때까지 쓰는 임시 방편이라고 부릅니다."*(04:31~04:35)
+- 걸 자리: *"질의가 처음 들어오는 플랫폼 층이라고 답했습니다. 그래야 뒤쪽 라우팅을 건드리지 않고 필요해지면 규칙을 조금씩 풀 수 있어서입니다."*(04:38~04:43)
+
+이 페이지의 다른 사례들은 권한 축소를 사고를 막는 원칙으로 썼다. 여기서는 **보이는 도구를 줄여 에이전트가 고를 후보를 줄이는** 수단이고, 발표자 스스로 목적지가 아니라고 한다. → [[silent-tool-choice]]
+
+## 2026-12-22 — 이슈만 읽으면 되는 에이전트, 모든 권한이 든 키 ([[tech-bridge-rob-shocks-how-hackers-get-into-your-app]])
+
+[[rob-shocks|Rob Shocks]]의 앱 보안 아홉 문에서 *좁은 권한* 이 두 번 처방으로 나온다. 한국어 해설(내레이션 전달, 원본 영상의 소리는 캡션에 0 — 발췌 자리로 보이는 여덟 곳 약 3분 5초 — 영상의 32%가 무캡션).
+
+- 프롬프트 인젝션 문: *"그리고 에이전트 권한은 좁게 줍니다. 뚫리더라도 피해가 작도록요."*(05:44~05:48)
+- 차고 문(다 열린 설정): *"여덟 번째는 착오, 잘못된 설정입니다. 처음 만들 때는 빨리 가려고 권한 체크박스를 다 켜죠."*(06:35~06:39)[=차고] *"안 쓰는 테스트 계정, 필요 이상 권한을 가진 배포 작업, 공개로 둔 저장소, 누구나 메인에 바로 올리는 설정까지요."*(06:42~06:48) *"에이전트는 이슈만 읽으면 되는데 키에는 모든 권한이 들어있으니까요."*(06:52~06:55)
+- 서재 문(백업): *"그래서 백업은 권한이 다른 별도 장소에 두고 실제로 되살려보는 연습까지 합니다."*(07:29~07:33) — 에이전트가 운영 데이터와 백업을 함께 지운 사례 뒤에 나온다(→ [[agentic-misbehavior]]).
+
+*앱은 잘 돌아갑니다. 그게 문제예요* — 넓은 권한은 고장으로 드러나지 않는다는 점이 이 편의 요지다. 데이터 쪽의 같은 원리는 [[row-level-security]](신규)에 적었다.
+
+## 2026-12-22 — 움직이는 최소 권한: 바닥과 천장, 안 쓴 권한 거두기 ([[tech-bridge-cj-avilla-machine-trust]])
+
+[[cj-avilla|CJ Avilla]](Anthropic)의 *Machine Trust* 발표 해설(내레이션 전달)이 최소 권한을 **양방향으로 움직이는 값** 으로 다룬다 → [[machine-trust-layers]]
+
+- 원칙: *"더 큰 신뢰가 아니라 알맞은 신뢰를 설계하라."*(05:19~05:21)
+- 바닥: *"허용할 도메인과 경로, 실행 파일을 YAML 파일 하나에 적습니다."*(06:27~06:29)
+- 거두기: *"깃허브 권한을 줬는데 2주 동안 한 번도 안 썼다면 그 권한을 뺏어서 바닥쪽으로 되돌립니다."*(07:09~07:13) *"이런 일은 상당 부분 자동으로 할 수 있다고 합니다."*(07:15~07:17)
+
+이 페이지의 처방(읽기 전용에서 시작 → 필요할 때 올린다)에 **반대 방향(미사용 → 회수)** 이 더해진다. ⚠️ 두 처방을 잇는 것은 위키의 읽기다.
+
+## 2026-12-22 — 권한이 정렬 실패의 상한을 정한다 ([[tech-bridge-jeff-crume-ai-does-what-you-asked-and-still-breaks-things]])
+
+한국어 해설(내레이션 + 영어 원음 발췌 일곱 곳이 두 트랙 모두에 영어로 잡힘, 무캡션 구간 없음). [[jeff-crume|Jeff Crume]](IBM) 영상의 해설.
+
+- *"둘째, AI가 내 뜻을 잘못 알아들었다면 어디까지 손댈 수 있을까요?"*(07:22~07:27) *"그건 내가 어떤 권한을 줬느냐에 달려 있습니다. 전화 화면에 경고를 띄우는 기능만 주면 AI가 내 번호를 바꾸는 게 최선이라고 판단해도 실행할 수는 없습니다."*(07:29~07:37)
+- 커넥터 얘기는 아니지만 같은 원칙의 소비자 쪽 예다 — 판단이 틀려도 **할 수 있는 일의 목록** 이 피해를 정한다. → [[maximizer-genie]](신규)

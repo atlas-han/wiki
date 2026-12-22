@@ -6,9 +6,9 @@ tags: [ride-hailing, mobile, monorepo, debugging-agent, platform-engineering]
 aliases: [우버, Uber Technologies]
 links:
   - https://www.uber.com
-sources: [tech-bridge-uber-debug-assist, tech-bridge-stigg-ai-companies-building-banks, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-factory-bug-report-to-production, tech-bridge-claude-fable-5-2-announcement]
+sources: [tech-bridge-uber-debug-assist, tech-bridge-stigg-ai-companies-building-banks, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-factory-bug-report-to-production, tech-bridge-claude-fable-5-2-announcement, tech-bridge-owain-lewis-deleted-all-claude-code-skills, tech-bridge-uber-cto-ai-adoption-mandate-failed]
 created: 2026-10-09
-updated: 2026-11-11
+updated: 2026-12-22
 ---
 
 # Uber
@@ -46,3 +46,22 @@ updated: 2026-11-11
 ## Fable 5.2 사전 사용 — 보안 감사에 리뷰 에이전트 170개 (2026-11-11 · [[tech-bridge-claude-fable-5-2-announcement]])
 
 [[fable-5-2|Fable 5.2]] 발표문(해설 전달)에 Uber 엔지니어의 말이 있다. *"10시간 넘는 보안 감사를 맡겼더니 리뷰 에이전트 170개 정도를 내보내고 보고서와 수정 요청까지 들고 돌아왔다고 전합니다."*(04:40~04:47) ⚠️ 엔지니어 이름 · 감사 대상은 해설에 없다.
+
+## 2026-12-22 — 스킬 평가 방식의 출처로 (Owain Lewis · [[tech-bridge-owain-lewis-deleted-all-claude-code-skills]])
+
+한국어 해설(내레이션 + 원음 발췌 네 곳 약 55초가 두 트랙에 영어로 잡힘, 무캡션 구간 없음).
+
+- *"루이스가 우버의 스킬 평가 방식에서 가져온 아이디어가 있습니다."*(07:04~07:06)[=Uber] — 원음: *"So basically run a task once, do it without the skill, and then compare it with running it with the skill and see if there's actually a benefit or see which output you prefer."*(07:08~07:16)
+
+⚠️ Uber의 평가 방식 원문 · 출처는 캡션 · 설명란에 없다. → [[skill-evals]]
+
+## 2026-12-22 — CTO 본인의 인터뷰: 지시는 통하지 않았다, 일 하나를 짝지어 고쳤다 ([[tech-bridge-uber-cto-ai-adoption-mandate-failed]])
+
+12-20 업로드(12-21 07:00 KST). CTO [[praveen-neppalli-naga|Praveen Neppalli Naga]](신규)의 인터뷰 *Running agents across Uber*(진행 [[boris-cherny|Boris Cherny]])의 한국어 해설(내레이션 + 인터뷰 영어 원음 발췌 여덟 곳 약 3분 — 영상의 32%가 영어로 캡션에 잡힘, 무캡션 구간 없음. 원본 인터뷰 `H7RaHot-U7s` 미열람). 위 절들의 Uber 이야기가 벤더 · 엔지니어의 말이었다면 이번엔 **경영진 본인의 원음** 이다.
+
+- 재무 업무: *"What used to be like 15 hours, they were able to automate to get done in a matter of like 30 minutes."*(00:55~01:01) — 해설은 *그 일 하나* 라고 한정한다: *"우버 재무팀의 모든 업무를 이 시간에 끝냈다는 얘기는 아닙니다."*(01:05~01:09)
+- 맥락 그래프(GPS 위치 정보 → 요금 · 배차): *"But then we're starting to realize that graph is becoming our core entity."*(02:14~02:18)
+- **4월 예산 소진 — 네 번째 판본**: *"우버가 4월에 예산을 다 써버렸다는 얘기가 인터뷰에서 나옵니다."*(03:59~04:01) *"맡겨 놓으면 에이전트가 스스로 계획을 세우고 여러 번 작업하죠. 거기에 드는 비용은 애초에 계산에 넣지 않았다는 겁니다."*(04:10~04:16) 위 10-12 · 10-17 절의 제3자 판본과 달리 **Uber 쪽 인터뷰에서 나온 이야기** 로 전해진다. ⚠️ 이 대목은 내레이션이고 원음은 이어지는 *spend tiers* 대목이다: *"we said spend tiers but people have misunderstood as spend caps. Like there's no cap, it's tiers."*(04:24~04:31)
+- 규모(진행자의 숫자): *"일주일에 코드 변경한 65,000건."*(05:22)[=변경안] *"그 중 90%를 AI가 검토한다고 하는데요."*(05:25~05:28) 병목은 배포 쪽: *"it's not going to scale for the volume of agentic diffs that's going to follow."*(05:54~05:58)
+- 지역 버그 재현 에이전트와 사내 코딩 에이전트 **Minion**: *"And then they built a tool called Minion, which is our our agent which does the coding and planning and stuff, which is automatically able to go fix that bug and then send the diff to an engineer."*(08:12~08:23) ⚠️ 재현 에이전트가 위의 [[debug-assist|Debug Assist]]와 같은 것인지는 캡션에 없다.
+- 인도 해커톤에서 나온 사내 비서: *"now that's our biggest AI assistant in the company."*(07:18~07:21)
