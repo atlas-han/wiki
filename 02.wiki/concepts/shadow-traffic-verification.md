@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [verification, migration, rewrite, shadow-traffic, rust, coding-agents, code-review, privacy, fallback, anthropic]
 aliases: [shadow traffic, 그림자 트래픽, 그림자 시스템, shadow comparison, 그림자 검증, dark launch]
-related: [behavior-validated-trust, legacy-code-modernization, layered-verification-every-loop, risk-proportional-human-review, verifiable-goals, verification-cost-asymmetry, automated-code-review]
+related: [behavior-validated-trust, legacy-code-modernization, layered-verification-every-loop, risk-proportional-human-review, verifiable-goals, verification-cost-asymmetry, automated-code-review, zero-cost-language-migration]
 first-seen: tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code
-sources: [tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-anthropic-path-to-ai-native-sdlc-where-to-start]
+sources: [tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-anthropic-path-to-ai-native-sdlc-where-to-start, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero]
 created: 2026-11-28
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # 그림자 트래픽 검증 (Shadow Traffic Verification)
@@ -67,3 +67,11 @@ Anthropic의 AI-native SDLC 도입 가이드 해설. 한국어 해설(Anthropic 
 - 바꿀 때마다: *"검토 규칙을 고치거나 모델을 바꿀 때마다 전에 풀어봤던 문제를 다시 풀게 해서 결과를 비교합니다."*(06:57~07:04)
 
 ⚠️ *믿고 맡길 만하다* 의 기준(일치율 등)은 캡션에 없다.
+
+## 2026-12-23 — 같은 이전의 일치율: 24%에서 99.6%까지 ([[tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- 해설이 원본 영상의 그래프를 읽은 말: *"처음엔 24%만 맞았습니다."*(01:38~01:41) *"몇 달 동안 고친 끝에 99.6%까지 맞춘 거죠."*(01:42~01:45)
+- 이 페이지에 없던 **출발점의 숫자** 다. 첫 이전본의 일치율이 낮아도 차이를 줄여 가는 고리가 있으면 된다는 사례로 읽힌다(위키의 읽기).
+- ⚠️ 이 편은 *그림자 트래픽* 이라는 말을 쓰지 않는다. 11-28 편과 같은 이전으로 보고 여기에 적었다. 무엇을 일치로 셌는지, 남은 0.4%가 무엇인지는 캡션에 없다. → [[zero-cost-language-migration]]

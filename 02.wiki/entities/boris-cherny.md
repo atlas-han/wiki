@@ -5,9 +5,9 @@ category: person
 tags: [anthropic, claude-code]
 aliases: [보리스 체르니, Boris]
 links: []
-sources: [tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-claude-duet-proactive-assistant, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-frank-coyle-ontologies-as-guardrails, tech-bridge-uber-cto-ai-adoption-mandate-failed, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents]
+sources: [tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-claude-duet-proactive-assistant, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-frank-coyle-ontologies-as-guardrails, tech-bridge-uber-cto-ai-adoption-mandate-failed, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]
 created: 2026-10-23
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Boris Cherny
@@ -72,3 +72,19 @@ Karpathy 해설이 *루프에서 손을 떼려면 믿을 수 있어야 한다* �
 - *"I stopped reading the code maybe 6 months ago."*(04:35~04:38)
 - 기준: *"And so the bar for us is does this outperform what a human engineer would have done? And at the point where it does, we just switch to the system as the default."*(05:36~05:45) → [[beats-human-default-switch]](신규)
 - 엔지니어의 자리: *"Like we've gone up another level."*(08:17) *"now we're thinking about what are the properties of the system the agent should build."*(08:23~08:26)
+
+## 2026-12-23 — Lex Fridman #507: Rust 부품을 TypeScript로 옮겨 더 빠르게 · 언어는 도구 ([[tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- 예전 회사의 이전 작업: *"I worked on a migration that took, you know, like hundreds of engineers."*(04:04~04:07) *"years later, it's actually still happening."*(04:08~04:09) ⚠️ 회사 이름은 캡션에 없다.
+- [[claude-code|Claude Code]]에서 직접 한 일: *"I just had Claude rewrite the Rust code in TypeScript and then I told Claude, just like, keep go optimize it, and like keep going until it's faster than the original Rust."*(04:52~05:00) 퍼지 파일 검색이 *"like 80 or 90% faster than Rust code."*(05:15~05:17)
+- 전망: *"I think in the future, Claude is just going to decide this should be this language."*(06:08~06:12) → [[zero-cost-language-migration]](신규)
+
+## 2026-12-23 — Lex Fridman #507: 에이전트를 늘려 얻는 것은 대부분 속도 ([[tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- *"usually it's about latency. There's some intelligence effects, but it's actually quite slight."*(03:20~03:24) 지능 이득은 더 많은 토큰과 분리된 컨텍스트 창에서 온다 → [[agent-topologies]](신규)
+- 하나를 더 시키기: *"you say like keep going, keep going, try harder. It'll be roughly the same result."*(03:29~03:32)
+- 커스텀 서브에이전트에 대해: *"this has just been bitter lessons in in this way."*(07:57~07:59) *"You just want to have Claude set up the agents it needs in the moment."*(08:03~08:06)

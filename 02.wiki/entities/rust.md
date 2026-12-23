@@ -3,9 +3,9 @@ title: Rust
 type: entity
 category: tool
 tags: [language, systems, type-system, borrow-checker, coding-agents]
-sources: [tech-bridge-ambitious-software-agent-era, tech-bridge-theo-coding-is-gardening, tech-bridge-claude-fable-5-2-announcement, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-theo-prompts-should-feel-delusional]
+sources: [tech-bridge-ambitious-software-agent-era, tech-bridge-theo-coding-is-gardening, tech-bridge-claude-fable-5-2-announcement, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero]
 created: 2026-09-14
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Rust
@@ -80,3 +80,12 @@ Rust의 대표적 진입 장벽은 **빌림 검사기(borrow checker)** 와 타�
 ## 2026-12-22 — TypeScript 검사기의 Rust 이전: *기존 Go 버전의 1/3 남짓* ([[tech-bridge-theo-prompts-should-feel-delusional]])
 
 위 11-11 절과 같은 사람([[theo|Theo]])의 같은 작업으로 보이는 대목이 *미친 프롬프트* 의 사례로 다시 나온다(한국어 해설(내레이션 + Theo의 영어 원음 발췌 아홉 곳 약 3분 21초 — 영상의 39%가 영어로 캡션에 잡힘, 무캡션 구간 없음. 원본 영상 `DkNUoPbqdQ4` · PR 원문 미열람)): *"타입스크립트 검사기를 어스로 옮기는 일도 같았습니다."*(03:55~03:59)[=Rust로] *"크기는 절반, 속도는 경쟁자보다 빠르게 될 때까지 멈추지 말라고 했죠."*(03:59~04:03) *"결과물은 기존 고 버전 크기의 1/3 남짓까지 줄었다고 합니다."*(04:03~04:08)[=Go 버전] ⚠️ *기존 Go 버전* 이 무엇인지(공식 TypeScript Go 포트인지)는 캡션에 없고 위키는 정하지 않았다. 11-11 절과 같은 작업인지도 확인하지 않았다.
+
+## 2026-12-23 — 아는 사람 없는 팀의 이전, 그리고 반대 방향의 사례 ([[tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- 11-28 절의 Python → Rust 이전이 [[katelyn-lesse|Katelyn Lesse]]의 원음으로 확인된다: *"we chose Rust despite not having anyone on our team who had"*(00:50~00:54) … *"done any Rust work."*(00:56~00:57)
+- 고른 기준(내레이션): *"먼저 사람이 읽을 수 있는 언어여야 해서 러스트를 골랐다고 말합니다."*(01:49~01:54)
+- 결과(내레이션): CPU 70% · 메모리 80% · 첫 답까지의 시간 20% 감소. 11-28 절의 *평균 1/3 정도* 와 크기가 맞는다.
+- **반대 방향**: [[claude-code|Claude Code]]의 Rust 부품은 TypeScript로 옮긴 뒤 더 빨라졌다. 통념은 *"there's just no way TypeScript will be faster."*(05:22~05:24) 였지만 병목이 언어가 아니라 두 언어의 경계였다. → [[zero-cost-language-migration]](신규)

@@ -6,9 +6,9 @@ tags: [anthropic, claude-platform, infrastructure, developer-platform]
 links:
   - https://x.com/katelyn_lesse
   - https://www.linkedin.com/in/katelynlesse/
-sources: [tech-bridge-claude-platform-agent-era, tech-bridge-tokens-should-have-jobs, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents]
+sources: [tech-bridge-claude-platform-agent-era, tech-bridge-tokens-should-have-jobs, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]
 created: 2026-09-02
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Katelyn Lesse
@@ -81,3 +81,23 @@ updated: 2026-12-22
 - 원음(자기 팀을 *they* 로 부른다): *"They're not spending much time looking at the code."*(07:00~07:01) *"are still very few problems where the implementation detail of the line by line code that's getting written is something that a human needs to deeply look at."*(07:13~07:23) *"And I would say this maybe only happens in some of the places where we're relatively novel problems."*(07:25~07:29)
 - 새 문제의 예(내레이션): *"최근 팀이 함께 만든 에이전트 신원 표준이 그 예입니다."*(07:39~07:42) ⚠️ 표준의 이름은 캡션에 없다.
 - 위의 세 번째 소스(The Pragmatic Engineer)의 *거의 읽지 않는다* 와 같은 방향이고, 이번엔 **어디서는 읽는지** 가 붙었다(새 문제). Boris도 *there are still parts of the system where you need to* 라며 Lesse 팀의 코드를 예로 드는 것으로 보이나 그 대목(*Caitlyn's super odd*)은 판독하지 못했다.
+
+## 2026-12-23 — Lex Fridman #507: 아무도 Rust를 모르는 팀이 API를 멈추지 않고 갈아 끼웠다 ([[tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+세 번째 소스(11-28)에서 내레이션으로만 들어왔던 Rust 이전이 본인의 원음으로 나온다.
+
+- *"we chose Rust despite not having anyone on our team who had"*(00:50~00:54) … *"while the whole world was still being served Claude, we were literally swapping the whole thing out."*(01:06~01:14)
+- 모르는 코드는 *"Claude can explain it to you."*(02:17~02:18)
+- 수치(내레이션): 일치율 24% → 99.6%, *"CPU 사용량은 70%, 메모리는 80% 줄었고 첫 답이 나오기까지 걸리는 시간도 20% 줄었습니다."*(02:28~02:36) 11-28 편에서 무엇의 결과인지 정하지 못한 *CPU 평균 1/3 정도* 와 크기가 맞는다.
+- 다음 층: *"we might go a layer deeper in the abstraction stack and go down to assembly"*(03:32~03:39) — 농담이 아니게 되어 간다는 상상이고 계획 발표가 아니다. → [[one-layer-below]]
+- 좋은 코드(내레이션): *"아름다운 코드는 문제를 푸는 가장 단순한 코드라는 겁니다."*(06:47~06:52) 보안의 예로 데이터베이스 쓰기를 *"one choke point place"*(07:15~07:16) 로 모으라고 한다. 불변식을 지킬 곳이 하나로 줄기 때문이다.
+
+## 2026-12-23 — Lex Fridman #507: 넓은 문제에서는 여럿이 필요하다 · 토큰에게 일을 ([[tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- 여럿이 필요한 때: *"you could never fit all of the context that you would need to end to end solve that problem in one context window up front."*(05:35~05:42) 그 밖에는 *"you're adding complication that you don't really need"*(06:01~06:04) → [[agent-topologies]](신규)
+- [[token-roles]]의 요지를 다시 말한다: *"if you give some of these agents jobs that aren't just brute force executing, you could get much better outcomes within, you know, the same budget or the same number of tokens."*(04:40~04:50)
+- [[dynamic-workflows]]: *"You should be able to just say, I want this thing done. And Claude should get really good at how it designs its workflows."*(06:39~06:46)

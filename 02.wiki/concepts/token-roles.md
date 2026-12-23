@@ -3,11 +3,11 @@ title: Token Roles
 type: concept
 category: pattern
 tags: [agent, token-economics, model-routing, evaluation, memory, anthropic]
-related: [generator-evaluator-pattern, self-harness, managed-agents, agent-harness-design, trusted-throughput, agent-distributed-systems, verifiable-goals, intelligence-as-infrastructure, compute-constrained-growth, fixed-budget-alpha, all-or-nothing-accuracy, true-cost-to-perfect-answer, strategy-primitives, agent-dreaming]
+related: [generator-evaluator-pattern, self-harness, managed-agents, agent-harness-design, trusted-throughput, agent-distributed-systems, verifiable-goals, intelligence-as-infrastructure, compute-constrained-growth, fixed-budget-alpha, all-or-nothing-accuracy, true-cost-to-perfect-answer, strategy-primitives, agent-dreaming, agent-topologies]
 first-seen: tech-bridge-claude-platform-agent-era
-sources: [tech-bridge-claude-platform-agent-era, tech-bridge-altman-g20-economic-boom, tech-bridge-jensen-huang-g20-agi, tech-bridge-mousepower-measuring-agents, tech-bridge-tokens-should-have-jobs, tech-bridge-anthropic-dreaming-memory, tech-bridge-claude-fable-5-2-announcement, tech-bridge-fable-5-2-start-with-opus, tech-bridge-steve-yegge-software-factories-trash-mountain]
+sources: [tech-bridge-claude-platform-agent-era, tech-bridge-altman-g20-economic-boom, tech-bridge-jensen-huang-g20-agi, tech-bridge-mousepower-measuring-agents, tech-bridge-tokens-should-have-jobs, tech-bridge-anthropic-dreaming-memory, tech-bridge-claude-fable-5-2-announcement, tech-bridge-fable-5-2-start-with-opus, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]
 created: 2026-09-02
-updated: 2026-11-27
+updated: 2026-12-23
 ---
 
 # Token Roles
@@ -189,3 +189,11 @@ Angela 본인의 수동 버전도 대담에 나온다 — 마음에 안 드는 �
 - 양과 값: *"토큰은 하루 50억 개쯤 씁니다."*(04:07) *"API 요금으로 치면 1년에 150만 달러, 최대로 돌리면 300만 달러라고 합니다."*(04:09~04:13) 실제로는 구독 계정 스물두 개로 굴린다 — *"그는 200달러짜리 구독을 코스트코 핫도그에 빗댔습니다. 손해 보고 파는 미끼 상품이라는 거죠."*(05:31~05:35)
 
 이 페이지의 틀(토큰에 실행 말고 다른 역할을 준다)에 **관측 · 정리 · 신뢰** 라는 역할이 사용자 쪽에서 더해진다. 벤더의 구성(advisor · 지휘자)이 아니라 공장 운영자가 겪은 지출 항목이다. ⚠️ 수치는 자기 보고이고 비율(*일정 비율*)이 얼마인지는 캡션에 없다. 구독가와 API가의 차이에 기대는 구조라 본인도 *"회사에서는 이렇게 못 한다고도 했습니다."*(05:36~05:38) → [[trash-mountain]]
+
+## 2026-12-23 — 에이전트 수를 늘리지 않고 결과를 올리는 방법으로 ([[tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- 내레이션은 [[katelyn-lesse|Katelyn Lesse]]의 지난여름 발표를 *"토큰에게 일을 줘라."*(04:04) 로 옮기고, 채점 · 조언 · 기억 정리의 세 역할을 든다.
+- 원음: *"if you give some of these agents jobs that aren't just brute force executing, you could get much better outcomes within, you know, the same budget or the same number of tokens."*(04:40~04:50)
+- 새로 붙은 맥락은 개수와의 대비다: *"에이전트 수를 늘린 게 아닙니다."*(04:51) → [[agent-topologies]](신규). ⚠️ 이 편에 수치는 없다.

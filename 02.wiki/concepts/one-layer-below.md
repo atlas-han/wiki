@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [learning, abstraction, fundamentals, career-advice, assembly, python, hiring, katelyn-lesse, lex-fridman]
 aliases: [one layer below, one layer of abstraction lower, 한 층 아래, 한 층 아래를 배워라]
-related: [jagged-capability-frontier, work-recording-hiring, ai-jobs-impact, taste-vs-judgment]
+related: [jagged-capability-frontier, work-recording-hiring, ai-jobs-impact, taste-vs-judgment, zero-cost-language-migration]
 first-seen: tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews
-sources: [tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews]
+sources: [tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero]
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # 한 층 아래 (One Layer Below)
@@ -44,3 +44,10 @@ updated: 2026-12-22
 ## References
 
 - [[tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews]] · [[katelyn-lesse]] · [[lex-fridman]] · [[jagged-capability-frontier]] · [[work-recording-hiring]]
+
+## 2026-12-23 — 같은 사람이 상상한 다음 층: 사람이 읽지 못해도 괜찮은 어셈블리 ([[tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[katelyn-lesse|Katelyn Lesse]]: *"be okay with the idea that our human team members are not going to be able to like stare at that and know exactly what's going on."*(03:41~03:47)
+- 한 층 아래를 이해하라던 조언과 긴장이 있다. 다만 그 조언은 배우는 사람에게 한 말이고, 이쪽은 1~2년 뒤 효율을 더 짜낼 때의 상상이다. ⚠️ 소스는 둘을 잇지 않는다.

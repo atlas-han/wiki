@@ -6,9 +6,9 @@ tags: [podcast, interviewer, ai, mathematics, education]
 aliases: [Lex Fridman, 렉스 프리드먼, 렉스, Lex Fridman Podcast]
 links:
   - https://lexfridman.com/math-ai-crisis-transcript/
-sources: [tech-bridge-lex-fridman-mathematicians-advice-ai-era, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents]
+sources: [tech-bridge-lex-fridman-mathematicians-advice-ai-era, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]
 created: 2026-11-16
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Lex Fridman
@@ -48,3 +48,16 @@ updated: 2026-12-22
 - 질문(원음): *"But in October, uh I saw a statement that Claude writes about 90%of Claude Code's code."*(00:38~00:43) *"Where does it stand today?"*(00:44)
 - 내레이션이 전하는 지적: *"코드를 안 읽는다는 게 보안 같은 걸 신경 쓰지 않는다는 뜻은 아니지 않냐고요."*(05:03~05:07) — 답이 *사람보다 나으면 기본값* 규칙이다([[beats-human-default-switch]]).
 - ⚠️ 같은 회차(#507)의 다른 대목은 이 회차의 다른 해설(`j7A1ng6y8HQ`)이 다룬다. 녹화일은 캡션에 없다.
+
+## 2026-12-23 — #507의 또 다른 대목: 언어 마이그레이션 ([[tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- Rust 이전 이야기를 꺼내고, *Claude도 아름다운 코드를 알아보느냐* 고 묻는다(내레이션 전달): *"클로드도 아름다운 코드를 알아보느냐고요."*(06:42~06:45)
+- 답은 [[katelyn-lesse]] · [[boris-cherny]] 페이지에 있다. → [[zero-cost-language-migration]]
+
+## 2026-12-23 — #507의 또 다른 대목: 여럿이 모이면 더 똑똑해지지 않나 ([[tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- 물음(내레이션 전달): *"사람도 여럿이 모이면 혼자일 때보다 더 똑똑해지지 않느냐고요."*(01:53~01:57) [[boris-cherny]]는 이 시스템을 너무 사람처럼 생각하는 것이라고 답한다. → [[agent-topologies]]

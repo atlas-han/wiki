@@ -3,7 +3,7 @@ title: Overview
 type: overview
 tags: [meta, synthesis]
 created: 2026-05-25
-updated: 2026-12-22
+updated: 2026-12-23
 sources: []
 ---
 
@@ -356,6 +356,9 @@ Clavié 편은 반대쪽에서 온다. [[knowledge-agents-vs-coding-agents]]는 
   - [[tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps|앤트로픽 개발자가 직접 밝힌 클로드 코드로 앱 만드는 법]]은 [[addy-osmani|Addy Osmani]]의 X 글 해설로, 스노보드 게임을 예로 *일을 크게 맡기고 · 스스로 확인할 방법을 주고 · 막히면 빠진 걸 채우라* 는 세 줄을 낸다. 가장 중요한 하나는 *클로드가 직접 쓸 수 있게 앱을 만들어라*([[agent-drivable-app]] 신규) — 시드 · 한 칸씩 시계 · 자동 조정 덕에 화면 없이 36판을 10초에 돌려 키 하나 허점을 찾았고, `/goal` 과 두 번째 모델 · TLA+ 18줄 모형 · 아티팩트로 고르는 취향 · CLAUDE.md에 남기는 이유가 뒤따른다. ⚠️ 원문 X 글은 미열람이다.
   - [[tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews|앤트로픽은 코딩 면접을 없앴다]]는 Lex Fridman #507의 [[katelyn-lesse|Katelyn Lesse]] · [[boris-cherny|Boris Cherny]] 해설로, Anthropic이 코딩 면접 대신 Claude와 시스템을 고치거나 만들고 *왜 그렇게 동작하는지* 설명하게 한다([[work-recording-hiring]])는 것, 모델 능력의 끝자락에서는 지식의 바닥을 가진 엔지니어가 필요하고 그 바닥은 *한 층 아래* 를 이해하는 데서 온다는 것([[one-layer-below]] 신규), 그리고 자동화할수록 일이 늘어난다(Mythos 때의 *코딩의 끝* 은 며칠이었다)는 것을 전한다. 원음 발췌가 캡션에 그대로 남아 Boris Cherny의 첫 원음이 들어왔다.
   - [[tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents|코드는 10배 늘었는데 장애는 줄었다]]는 Lex Fridman Podcast #507 해설로, [[boris-cherny|Boris Cherny]]가 Claude Code의 코드는 1년째 100% Claude가 쓰고 리뷰 · 머지 결정도 자동이며 본인은 6개월째 코드를 읽지 않는다고 말한다. 지키는 것은 과거의 모든 사고에서 배운 탐지 시스템이고, 사람보다 낫다고 확인되면 기본값이 된다([[beats-human-default-switch]] 신규) — 그래서 코드가 약 10배 늘어도 장애는 줄었다는 것. [[katelyn-lesse|Katelyn Lesse]]는 새 문제에서만 깊이 본다고 한다.
+- *2026-12-23*: [[tech-bridge]] **2편** ingest(12-22 업로드, 둘 다 Lex Fridman #507 해설).
+  - [[tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero|언어를 바꾸는 비용이 0이 됐다]]는 Lex Fridman #507 해설로, [[katelyn-lesse|Katelyn Lesse]]의 팀이 Rust를 아는 사람 없이 Claude API를 Python에서 [[rust|Rust]]로 옮긴 일과 [[boris-cherny|Boris Cherny]]가 Claude Code의 Rust 부품을 TypeScript로 옮겨 더 빠르게 만든 일을 나란히 놓는다. 언어는 다시 고를 수 있는 도구가 된다는 주장([[zero-cost-language-migration]] 신규)인데, 결과가 같다는 확인에는 여전히 몇 달이 걸렸다.
+  - [[tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter|에이전트를 늘려도 더 똑똑해지지 않는다]]는 같은 대담의 멀티 에이전트 대목으로, [[boris-cherny|Boris Cherny]]가 여럿의 이득은 대부분 속도이고 지능은 더 많은 토큰과 분리된 컨텍스트 창에서 온다고 말한다([[agent-topologies]] 신규). [[katelyn-lesse|Katelyn Lesse]]는 컨텍스트 하나에 다 담기지 않는 넓은 문제를 예외로 두고, 배치는 Claude가 정하는 쪽으로 간다고 한다([[dynamic-workflows]]).
 
 ---
 

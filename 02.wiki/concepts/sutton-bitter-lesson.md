@@ -4,11 +4,11 @@ type: concept
 category: theory
 tags: [ai-research, scaling, computation, history-of-ai, sutton]
 aliases: [Bitter Lesson]
-related: [agent-harness-design, brain-hands-decoupling, signal-layer, agentic-sites, agent-distributed-systems, verifiable-goals, agent-skills, flutter, transformer, in-context-learning, compute-constrained-growth, agi-definition, agent-collaboration-as-search, privacy-auto-mode, ai-slop, taste-vs-judgment, human-readable-folder]
+related: [agent-harness-design, brain-hands-decoupling, signal-layer, agentic-sites, agent-distributed-systems, verifiable-goals, agent-skills, flutter, transformer, in-context-learning, compute-constrained-growth, agi-definition, agent-collaboration-as-search, privacy-auto-mode, ai-slop, taste-vs-judgment, human-readable-folder, agent-topologies]
 first-seen: anthropic-managed-agents
-sources: [anthropic-managed-agents, tech-bridge-signal-layer, tech-bridge-agents-as-distributed-systems, tech-bridge-flutter-ai-workflow, tech-bridge-karpathy-transformers-stanford, tech-bridge-altman-agi-superintelligence, tech-bridge-jensen-huang-g20-agi, tech-bridge-altman-g20-economic-boom, tech-bridge-agent-to-agent-as-search, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-rlhf-assistance-vs-automation, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-anthropic-founders-secret-making-of-anthropic]
+sources: [anthropic-managed-agents, tech-bridge-signal-layer, tech-bridge-agents-as-distributed-systems, tech-bridge-flutter-ai-workflow, tech-bridge-karpathy-transformers-stanford, tech-bridge-altman-agi-superintelligence, tech-bridge-jensen-huang-g20-agi, tech-bridge-altman-g20-economic-boom, tech-bridge-agent-to-agent-as-search, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-rlhf-assistance-vs-automation, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-anthropic-founders-secret-making-of-anthropic, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]
 created: 2026-05-25
-updated: 2026-11-24
+updated: 2026-12-23
 ---
 
 # The Bitter Lesson
@@ -237,3 +237,10 @@ Huang의 확장은 위 Ghahramani의 조건부(*"판돈이 크면 명시적 확�
 - 두 방향의 결론: 병을 없앨 수 있다는 상상과, *"하지만 같은 선을 따라가면 반대쪽 결론도 나옵니다."*(01:56~01:58) 해설의 맺음: *"비밀을 끝까지 본 사람들은 그래서 위험하다는 것까지 봤습니다."*(10:44~10:46)
 
 [[tech-bridge-altman-g20-economic-boom]]의 *설립 결정으로서의 스케일링 법칙* 과 나란히 놓인다 — 두 회사의 창업 서사가 같은 관찰에서 출발하고, 이 소스는 거기에 **같은 선이 위험의 근거이기도 하다** 는 읽기를 붙인다. ⚠️ Dario의 원음(01:01~01:23)은 무캡션.
+
+## 2026-12-23 — 사람이 역할을 적어 둔 서브에이전트도 ([[tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- 프런트엔드 · 백엔드 · 디자이너 · PM으로 나눈 커스텀 서브에이전트를 두고 [[boris-cherny|Boris Cherny]]가 *"this has just been bitter lessons in in this way."*(07:57~07:59) 라고 한다. 대신 *"You just want to have Claude set up the agents it needs in the moment."*(08:03~08:06)
+- 사람의 조직 지식을 구조로 박아 두는 방식이 모델이 직접 정하는 방식에 밀렸다는 쓰임이다. ⚠️ Sutton의 이름이나 에세이는 캡션에 나오지 않는다. → [[agent-topologies]](신규)

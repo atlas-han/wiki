@@ -3422,3 +3422,20 @@ IBM 편은 **수치·사례·자사 제품이 하나도 없는** 10분 프레이
 ### 운영 메모
 
 42편을 fork 서브에이전트 14개(각 3편, 자막 도착 순으로 교차 배정)로 병렬 처리하고(`.scratch/tb1222/<id>/`, fork당 16~23분), 병합은 본 세션이 `merge_all.py --dry` → `merge_all.py` → `shared.py`로 했다. 인용은 전부 `(@)` 자리표시 → `q.py fill`, 42편 `check` 합계 **4,892건 불일치 0**. 병렬 fork 사이의 신규 페이지 충돌은 `.scratch/tb1222/claims/<slug>.txt`(noclobber) 선점으로 막았다 — 다른 fork가 선점한 페이지에는 `sec/`만 쓰고, `merge_all.py`가 신규 페이지를 먼저 복사한 뒤 절을 붙인다(검증 단계의 `find`가 선점 페이지를 허용). 신규 58개 중 중복 없음(entities · concepts · engineering grep 확인). ⭐ **자막 변화**: `ko-orig`의 `variant`가 `gemini` → **`unified`** 로 바뀌었다. 이 변형에서는 **원음 발췌의 영어가 ko-orig에 그대로 잡히는** 영상이 많다(무캡션 0인 편이 다수) — 이런 편은 `q.py`를 `ko-orig.lines ko-orig.lines`로 돌리거나 `<!--k-->` 표지를 달아 검증했다. 한국어 내레이션 자리의 `en-orig`는 여전히 더빙 ASR이라 인용하지 않았다. ⚠️ 오디오 트랙 구성은 여전히 미확인(info.json `formats` 비어 있음). `related_add` 대상 중 `related:` 필드가 없는 다섯 페이지(fable-5-2 · mcp-toolbox-for-databases · codex · openai · katelyn-lesse)는 링크 추가를 건너뛰었다(절 본문에는 링크 있음).
+
+## [2026-12-23] ingest | Tech Bridge — 12-22 업로드 2편 (Lex Fridman #507 해설 둘)
+
+목록 `--playlist-end 30` → 30줄. vault에 없는 롱폼 5편 중 공개 2편을 ingest. **신규 멤버 전용 `Fhi5Ij1EiuE`**(*AI가 코드를 다 짜는 시대, 개발자에게 남는 능력*, 9:06, `upload_date` 20261222)는 건너뜀. `U56ebMCwhLc` · `tkSzJD2L68c` · `Yhck-x6VuLs`도 단건 조회에서 여전히 `subscriber_only`. **대기 목록은 넷.** 자막 429 없음.
+
+**신규 source 2 · concept 2**, 기존 페이지 보강 13개(+ tech-bridge), index **1212 → 1216**(실측 일치).
+
+- `FAKTeeSMiwA`(8:27, 챕터 9) → [[tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero]]: Lex Fridman Podcast #507(`Ghu6Od2nCuA`, 미열람)의 언어 마이그레이션 대목 한국어 해설. 12-22 19:00 KST 게시.
+  - 신규: [[zero-cost-language-migration]]
+  - 보강: [[katelyn-lesse]] · [[boris-cherny]] · [[lex-fridman]] · [[claude-code]](Rust 부품 → TypeScript) · [[rust]](반대 방향의 사례) · [[shadow-traffic-verification]](24% → 99.6%) · [[legacy-code-modernization]] · [[one-layer-below]](어셈블리) · [[bun]]
+  - 무캡션 0, 인용 67건 기계 대조 불일치 0.
+  - ⚠️ en-orig가 발췌 일부(03:15~03:47 · 03:59~04:25)를 다듬어 적어 영어 인용도 ko-orig에서 가져왔다. 더빙의 *one-tenth the power* 는 CPU 70% 감소와 맞지 않는 값이다.
+- `bHUoALybo4I`(9:37, 챕터 8) → [[tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]]: 같은 대담(#507)의 멀티 에이전트 대목 한국어 해설. 12-23 07:00 KST 게시(`upload_date` 20261222).
+  - 신규: [[agent-topologies]]
+  - 보강: [[boris-cherny]] · [[katelyn-lesse]] · [[lex-fridman]] · [[claude-code]](커스텀 서브에이전트 → agent tool) · [[dynamic-workflows]] · [[token-roles]] · [[agent-swarm]](수학 사례와의 긴장, 미해소) · [[sutton-bitter-lesson]]
+  - 무캡션 0, 인용 63건 기계 대조 불일치 0.
+- [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).

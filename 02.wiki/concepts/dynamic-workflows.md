@@ -3,11 +3,11 @@ title: Dynamic Workflows
 type: concept
 category: pattern
 tags: [agent, multi-agent, orchestration, parallel-agents, claude-code, long-running]
-related: [agent-harness-design, generator-evaluator-pattern, managed-agents, ultracode, verifiable-goals, ralph-wiggum-method, context-resets-and-compaction, three-level-agent-review]
+related: [agent-harness-design, generator-evaluator-pattern, managed-agents, ultracode, verifiable-goals, ralph-wiggum-method, context-resets-and-compaction, three-level-agent-review, agent-topologies]
 first-seen: anthropic-dynamic-workflows
-sources: [anthropic-dynamic-workflows, tech-bridge-claude-code-team-workflow, tech-bridge-three-level-agent-review]
+sources: [anthropic-dynamic-workflows, tech-bridge-claude-code-team-workflow, tech-bridge-three-level-agent-review, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]
 created: 2026-05-30
-updated: 2026-10-20
+updated: 2026-12-23
 ---
 
 # Dynamic Workflows
@@ -118,3 +118,11 @@ updated: 2026-10-20
 ## 2026-10-20 — "Critical work checked twice"의 실무 판본 ([[tech-bridge-three-level-agent-review]])
 
 [[corey-gallon|Corey Gallon]](⚠️ 이름 *추정*)의 검토법은 위 3번(독립 시도 + adversarial agent)을 둘로 가른다. 사실 오류에는 독립 이중 작업 + 원문 대조(Level 2), 추론 오류에는 맥락 없는 persona의 적대적 검토(Level 3)다. 회계 사례에서 *"This fan-out, fan-in pattern of identically tasked agents is highly effective in driving accuracy and reliability."*(08:20~08:27) — 56개 차이를 잡고 1년 치가 *"balanced to the penny"*(08:37~08:45)였다. ⚠️ 효과의 근거는 자기 보고 사례 하나다. → [[three-level-agent-review]]
+
+## 2026-12-23 — Claude가 팀을 짠다, 단 많다고 풀리지는 않는다 ([[tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[katelyn-lesse|Katelyn Lesse]]: *"we've built this concept of dynamic workflows into both Claude code as well as the API"*(06:47~06:52) *"we're talking like hundreds or thousands of agents that might be involved"*(07:01~07:04)
+- 조건(내레이션): *"수많은 에이전트가 목표에서 벗어나지 않는다고 믿을 수 있어야 하고 위험한 일을 막을 울타리도 필요합니다."*(07:21~07:26)
+- [[boris-cherny|Boris Cherny]]는 여럿의 이득을 대부분 속도로 본다. 이 페이지의 *fan-out은 확신을 사는 수단*(09-05)과 견주면, 독립된 컨텍스트에서 오는 지능 효과를 인정하되 *"quite slight"*(03:23~03:24) 라고 크기를 낮춰 잡은 셈이다(위키의 읽기). → [[agent-topologies]](신규)

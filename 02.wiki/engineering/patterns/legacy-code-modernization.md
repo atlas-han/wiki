@@ -4,11 +4,11 @@ type: engineering
 category: pattern
 tags: [legacy, modernization, migration, architecture, cicd, technical-debt, agents]
 aliases: [레거시 현대화, 현대화의 세 축]
-related: [technical-debt, legacy-skills-gap, syntactically-correct-behaviorally-wrong, risk-proportional-human-review, greenfield-vs-brownfield-agent-risk, refactoring, ai-native-sdlc, shadow-traffic-verification]
+related: [technical-debt, legacy-skills-gap, syntactically-correct-behaviorally-wrong, risk-proportional-human-review, greenfield-vs-brownfield-agent-risk, refactoring, ai-native-sdlc, shadow-traffic-verification, zero-cost-language-migration]
 first-seen: tech-bridge-legacy-code-modernization-ai
-sources: [tech-bridge-legacy-code-modernization-ai, tech-bridge-sdd-enterprise-lessons, tech-bridge-sourcegraph-codebase-visibility, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]
+sources: [tech-bridge-legacy-code-modernization-ai, tech-bridge-sdd-enterprise-lessons, tech-bridge-sourcegraph-codebase-visibility, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero]
 created: 2026-09-18
-updated: 2026-12-01
+updated: 2026-12-23
 ---
 
 # 레거시 코드 현대화
@@ -126,3 +126,10 @@ updated: 2026-12-01
 - 세 과제의 비교: *"세 가지를 비교했습니다. 러스트로 옮긴 번은 테스트가 이미 있었고 러스트로 옮긴 클로드 코드는 테스트부터 새로 써야 했습니다."*(03:33~03:39) *"번 컴파일러는 테스트가 이미 있고 비교할 정답인 JIT도 있고 어떤 프로그램이든 퍼징할 수 있습니다."*(03:41~03:45)
 
 **마이그레이션 전에 볼 것은 코드가 아니라 테스트의 꼴** 이라는 기준이 된다 — 테스트가 공개 동작만 보면 구현 언어를 바꿔도 같은 자로 잴 수 있고, 테스트가 소스를 직접 불러오면 자부터 다시 만들어야 한다. 그리고 다시 쓰는 일 자체에 대해서는: *"테스트가 있다고 처음부터 잘 된 건 아닙니다. 46일 동안 컴파일러는 다섯 번 바뀌었습니다."*(05:10~05:13) 교훈의 한 줄: *"테스트는 나쁜 설계를 잡지 못한다. 고쳐쓰기보다 다시 써라."*(10:48~10:52) → [[model-proof-tests]].
+
+## 2026-12-23 — 번역 비용이 0에 가까워졌다는 주장 ([[tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[boris-cherny|Boris Cherny]]: *"the migrations are much lower cost and so you use it as a tool even more often"*(04:22~04:25) 언어 사이의 이전은 *"essentially zero zero cost now"*(05:56~05:57)
+- 이 페이지의 정의(현대화는 새 언어로 번역하는 일이 아니다)와 부딪히지 않는다. 싸졌다는 것은 번역이고, 두 사례 모두 만든 팀이 이해하고 있는 살아 있는 코드였다(위키의 읽기). → [[zero-cost-language-migration]](신규)

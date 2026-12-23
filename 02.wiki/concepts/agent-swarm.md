@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [parallelism, sub-agents, context-window, pstack, aggregation]
 aliases: [swarm, 겁 없는 병렬성, fearless parallelism]
-related: [agent-arena, dynamic-workflows, sweeper-agent, context-engineering, multiplayer-agent-context, files-vs-database-agent-memory, three-level-agent-review, kimi, capability-time-window]
+related: [agent-arena, dynamic-workflows, sweeper-agent, context-engineering, multiplayer-agent-context, files-vs-database-agent-memory, three-level-agent-review, kimi, capability-time-window, agent-topologies]
 first-seen: tech-bridge-pstack-third-party-review
-sources: [tech-bridge-pstack-third-party-review, tech-bridge-brockman-agi-era-defender-window, tech-bridge-oracle-agent-memory-harness, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-factory-software-factory, tech-bridge-altman-devday-dots, tech-bridge-three-level-agent-review, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-ishaan-dey-judgement-is-the-last-job, tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]
+sources: [tech-bridge-pstack-third-party-review, tech-bridge-brockman-agi-era-defender-window, tech-bridge-oracle-agent-memory-harness, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-factory-software-factory, tech-bridge-altman-devday-dots, tech-bridge-three-level-agent-review, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-ishaan-dey-judgement-is-the-last-job, tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]
 created: 2026-09-14
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # 에이전트 스웜
@@ -133,3 +133,10 @@ DevDay 2026 대담에서 진행자가 *"if an agent solves a Navier Stokes in a 
 - *"그런데도 올트먼은 우리가 아직 너무 작게 생각한다고 말합니다."*(08:01~08:03)
 
 ⚠️ *만 개* 는 내레이션 · 챕터 제목(*에이전트 1만 개*)의 표현이고 더빙은 *thousands* 다. 뒤(07:37~08:02)는 무캡션. [[ai-formal-verification]]에 적힌 *1만 개의 에이전트가 푼 결과* 와 같은 사례인지는 캡션으로 정할 수 없다.
+
+## 2026-12-23 — 여럿의 이득은 대부분 속도라는 주장 ([[tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[boris-cherny|Boris Cherny]]: *"usually it's about latency. There's some intelligence effects, but it's actually quite slight."*(03:20~03:24) 나눌 수 있는 문제에서는 *"you can get the problem done much faster."*(00:59~01:01)
+- 쪼갠 문제에 여럿을 붙이는 스웜은 이 구분에서 *빨라지는* 쪽이다. ⚠️ 위의 수학 사례(한 문제에 에이전트 1만 개)와는 강조가 다르다 — 이득이 토큰 양에서 왔는지 병렬 배치에서 왔는지 가를 근거가 없어 미해소로 둔다. → [[agent-topologies]](신규)

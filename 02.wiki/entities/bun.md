@@ -4,12 +4,12 @@ type: entity
 category: tool
 tags: [javascript, runtime, toolkit, rust, zig]
 aliases: [번]
-sources: [anthropic-dynamic-workflows, tech-bridge-death-of-code-review, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code]
+sources: [anthropic-dynamic-workflows, tech-bridge-death-of-code-review, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero]
 links:
   - https://bun.sh
   - https://github.com/oven-sh/bun
 created: 2026-05-30
-updated: 2026-12-01
+updated: 2026-12-23
 ---
 
 # Bun
@@ -66,3 +66,9 @@ JavaScript/TypeScript 런타임·툴킷. [[jarred-sumner|Jarred Sumner]]이 제�
 - **한계**: *"명령줄 도구는 노드보다 최대 6.1배 빨랐지만 어글리파이 JS는 오히려 2.5배 느렸습니다."*(10:27~10:31)[=Node · UglifyJS] *"이발처럼 실행 중에 코드를 만드는 기능을 많이 쓰면 느립니다."*(10:33~10:34)[=eval처럼] *"그리고 오브젝트 프로토타입은 고칠 수 없게 막았습니다. 흔한 보안 공격인 프로토타입 오염을 막으려는 선택입니다."*(10:36~10:41)[=Object prototype]
 
 **Zig → Rust 포팅에 대한 새 진술**: *"실제로 번 팀은 올 여름 번을 지그에서 러스트로 11일 만에 옮겼습니다."*(01:26~01:30)[=Bun · Zig · Rust] *"번의 테스트는 번을 밖에서 실행하고 결과만 봅니다. 그래서 지그 버전에도, 러스트 버전에도 같은 테스트를 그대로 돌렸습니다."*(01:34~01:40) *"건너뛴 테스트도, 지운 테스트도 없었습니다."*(01:40~01:41) — 위의 *99.8% 통과* · *11일* 과 나란히 둔다. *건너뛰거나 지운 테스트가 없었다* 는 통과율과 다른 주장이고, 이 편은 통과율을 말하지 않는다. 위 2026-10-03 절의 Voss 지적(테스트가 보지 못한 unsafe 블록)에 대해 이 편은 답하지 않지만, 화자의 교훈에 *테스트는 나쁜 설계를 잡지 못한다* 가 들어 있다 → [[model-proof-tests]].
+
+## 2026-12-23 — 언어 이전이 흔해졌다는 예로 ([[tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[boris-cherny|Boris Cherny]]가 비용이 거의 들지 않는 이전의 예로 든다: *"Bun went from from Zig to Rust."*(06:01~06:02) → [[zero-cost-language-migration]](신규)

@@ -1550,5 +1550,11 @@
   "02.wiki/entities/praveen-neppalli-naga.md": "LiUser",
   "02.wiki/concepts/agent-drivable-app.md": "LiGamepad2",
   "02.wiki/concepts/one-layer-below.md": "LiLayers",
-  "02.wiki/concepts/beats-human-default-switch.md": "LiShieldCheck"
+  "02.wiki/concepts/beats-human-default-switch.md": "LiShieldCheck",
+  "01.raw/articles/2026-12-22_언어를 바꾸는 비용이 0이 됐다, 개발자가 언어에 매달리지 않아도 되는 이유.md": "LiNewspaper",
+  "01.raw/articles/2026-12-22_에이전트를 늘려도 더 똑똑해지지 않는다, 빨라질 뿐이다.md": "LiNewspaper",
+  "02.wiki/sources/tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero.md": "LiVideo",
+  "02.wiki/sources/tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter.md": "LiVideo",
+  "02.wiki/concepts/zero-cost-language-migration.md": "LiArrowLeftRight",
+  "02.wiki/concepts/agent-topologies.md": "LiNetwork"
 }

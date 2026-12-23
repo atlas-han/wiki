@@ -262,8 +262,10 @@ sources:
   - tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps
   - tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews
   - tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents
+  - tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero
+  - tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter
 created: 2026-06-03
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Tech Bridge
@@ -2500,3 +2502,19 @@ updated: 2026-12-22
 - 2차 전달: 원본(`Ghu6Od2nCuA`) · 공식 전사 미열람. 같은 회차(#507)의 다른 대목은 `j7A1ng6y8HQ` 해설.
 
 **멤버 전용**: 신규 `U56ebMCwhLc` · `tkSzJD2L68c`(둘 다 `upload_date` 20261220, 목록 줄 `subscriber_only`) — 건너뜀. `Yhck-x6VuLs`(단건 조회 `subscriber_only` 줄) 지속. **대기 목록은 셋.** 목록 70편 요청 → **70줄**(stderr ERROR 없음). 자막 `ko-orig` variant가 `gemini` → `unified`로 바뀌었고, 원음 발췌의 영어가 그대로 잡히는 편이 늘었다.
+
+## 2026-12-22 업로드 2편 — Lex Fridman #507 해설 (2026-12-23 ingest)
+
+[[tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero|언어를 바꾸는 비용이 0이 됐다, 개발자가 언어에 매달리지 않아도 되는 이유]](`FAKTeeSMiwA`, 8:27, 공식 챕터 9) — Lex Fridman Podcast #507 해설, 언어 마이그레이션 대목 ([[zero-cost-language-migration]](신규) · [[katelyn-lesse]] · [[boris-cherny]] · [[lex-fridman]] · [[claude-code]] · [[rust]] · [[bun]] · [[shadow-traffic-verification]] · [[legacy-code-modernization]] · [[one-layer-below]])
+
+- 게시: 12-22 19:00 KST. 12-21 업로드 편이 예고한 *API의 Rust 전환* 편이다.
+- 자막: ko-orig에 내레이션과 원음 발췌(45%)가 모두 잡혔고 무캡션 0. ⚠️ en-orig는 발췌 일부를 다듬어 적어 인용에 쓰지 않았다.
+- ⚠️ 화자 표시 없음. 수치 대부분은 내레이션이 옮긴 것이다.
+
+[[tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter|에이전트를 늘려도 더 똑똑해지지 않는다, 빨라질 뿐이다]](`bHUoALybo4I`, 9:37, 공식 챕터 8) — Lex Fridman Podcast #507 해설, 멀티 에이전트 대목 ([[agent-topologies]](신규) · [[boris-cherny]] · [[katelyn-lesse]] · [[lex-fridman]] · [[claude-code]] · [[dynamic-workflows]] · [[token-roles]] · [[agent-swarm]] · [[sutton-bitter-lesson]])
+
+- 게시: `upload_date` 20261222, `timestamp` 기준 12-23 07:00 KST.
+- 자막: ko-orig에 내레이션과 원음 발췌(45%)가 모두 잡혔고 무캡션 0.
+- ⚠️ 화자 표시 없음. 다음 편 예고는 *Claude Code를 만든 사람이 왜 Claude Code를 지우는 걸 목표로 삼는지* 다.
+
+**멤버 전용**: 신규 `Fhi5Ij1EiuE`(`upload_date` 20261222) — 건너뜀. `U56ebMCwhLc` · `tkSzJD2L68c` · `Yhck-x6VuLs` 지속. **대기 목록은 넷.**
