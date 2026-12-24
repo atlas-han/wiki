@@ -3,11 +3,11 @@ title: Agent Visual QA
 type: concept
 category: technique
 tags: [qa, verification, multimodal, completeness, design]
-related: [generator-evaluator-pattern, agent-verification-skill, verification-bottleneck, skill-evals, multimodal-elicitation, design-handoff-friction, watermelon-slicing-review, agent-prepared-evaluation]
+related: [generator-evaluator-pattern, agent-verification-skill, verification-bottleneck, skill-evals, multimodal-elicitation, design-handoff-friction, watermelon-slicing-review, agent-prepared-evaluation, viewpoint-bug-report]
 first-seen: tech-bridge-one-designer-plus-ai
-sources: [tech-bridge-one-designer-plus-ai, tech-bridge-factory-software-factory, tech-bridge-agentcraft-strategy-game, tech-bridge-railway-polished-internal-tools, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-lauren-tan-dont-build-factory-yet, tech-bridge-yk-sugi-google-ai-code-review-watermelon, tech-bridge-lucas-meijer-agent-prepares-your-evaluation]
+sources: [tech-bridge-one-designer-plus-ai, tech-bridge-factory-software-factory, tech-bridge-agentcraft-strategy-game, tech-bridge-railway-polished-internal-tools, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-lauren-tan-dont-build-factory-yet, tech-bridge-yk-sugi-google-ai-code-review-watermelon, tech-bridge-lucas-meijer-agent-prepares-your-evaluation, tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game]
 created: 2026-09-15
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 
 # Agent Visual QA
@@ -92,3 +92,10 @@ updated: 2026-12-22
 - 버그 재현 영상: *"마이어는 AI한테 사용자처럼 직접 주문해 보고 그 과정을 녹화해서 설명까지 붙여달라고 했습니다."*(08:23~08:27) 에이전트가 만든 해설(원음): *"Press plus again, and it's 111 lattes for 388.50."*(08:43~08:46)<!--k-->
 
 이 페이지의 앞선 절이 에이전트의 **자기 검증**(가상 컴퓨터에서 직접 클릭)이었다면, 이 편은 같은 능력을 **사람의 검토를 위한 준비** 에 쓴다 → [[agent-prepared-evaluation]]. ⚠️ 버튼 문제가 사라졌다는 것 말고 효과 수치는 없다.
+
+## 2026-12-24 — 사람이 찾은 자리를 에이전트가 다시 본다 ([[tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game]])
+
+한국어 해설(내레이션, 인용은 ko-orig). ⚠️ 2차 전달 — 바탕인 OpenAI 블로그는 열지 않았다.
+
+- [[afterlight|Afterlight]]의 두 결함에서 [[openai-astra|Astra]]는 보고된 시점으로 카메라를 옮겨 확인했다. 깜빡임은 문턱 앞뒤의 두 장을 비교해 찾았다: *"두 자리의 간격은 10마이크로미터입니다."*(07:58~08:00)
+- 그 비교를 검사로 남겨 나중에 만든 방에서도 비슷한 문제를 찾았다. 이 페이지의 열거 검사와 달리 **두 화면이 같아야 한다** 는 기준이 있는 시각 검증이다. → [[viewpoint-bug-report]](신규)

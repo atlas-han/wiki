@@ -6,9 +6,9 @@ tags: [ai-research, scaling, computation, history-of-ai, sutton]
 aliases: [Bitter Lesson]
 related: [agent-harness-design, brain-hands-decoupling, signal-layer, agentic-sites, agent-distributed-systems, verifiable-goals, agent-skills, flutter, transformer, in-context-learning, compute-constrained-growth, agi-definition, agent-collaboration-as-search, privacy-auto-mode, ai-slop, taste-vs-judgment, human-readable-folder, agent-topologies]
 first-seen: anthropic-managed-agents
-sources: [anthropic-managed-agents, tech-bridge-signal-layer, tech-bridge-agents-as-distributed-systems, tech-bridge-flutter-ai-workflow, tech-bridge-karpathy-transformers-stanford, tech-bridge-altman-agi-superintelligence, tech-bridge-jensen-huang-g20-agi, tech-bridge-altman-g20-economic-boom, tech-bridge-agent-to-agent-as-search, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-rlhf-assistance-vs-automation, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-anthropic-founders-secret-making-of-anthropic, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]
+sources: [anthropic-managed-agents, tech-bridge-signal-layer, tech-bridge-agents-as-distributed-systems, tech-bridge-flutter-ai-workflow, tech-bridge-karpathy-transformers-stanford, tech-bridge-altman-agi-superintelligence, tech-bridge-jensen-huang-g20-agi, tech-bridge-altman-g20-economic-boom, tech-bridge-agent-to-agent-as-search, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-rlhf-assistance-vs-automation, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-anthropic-founders-secret-making-of-anthropic, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter, tech-bridge-boris-cherny-lex-fridman-unship-claude-code]
 created: 2026-05-25
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # The Bitter Lesson
@@ -244,3 +244,11 @@ Huang의 확장은 위 Ghahramani의 조건부(*"판돈이 크면 명시적 확�
 
 - 프런트엔드 · 백엔드 · 디자이너 · PM으로 나눈 커스텀 서브에이전트를 두고 [[boris-cherny|Boris Cherny]]가 *"this has just been bitter lessons in in this way."*(07:57~07:59) 라고 한다. 대신 *"You just want to have Claude set up the agents it needs in the moment."*(08:03~08:06)
 - 사람의 조직 지식을 구조로 박아 두는 방식이 모델이 직접 정하는 방식에 밀렸다는 쓰임이다. ⚠️ Sutton의 이름이나 에세이는 캡션에 나오지 않는다. → [[agent-topologies]](신규)
+
+## 2026-12-24 — Claude Code 팀 자리에 걸린 액자 ([[tech-bridge-boris-cherny-lex-fridman-unship-claude-code]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[boris-cherny|Boris Cherny]]: *"maybe after the scaling papers. or something, this is just the most important thing that anyone that's building on AI Today should be reading."*(00:41~00:47) 이번에는 내레이션이 글의 저자를 밝힌다: *"쓴 교훈은 AI 연구자 리치 서튼이 쓴 다섯 문단짜리 짧은 글입니다."*(00:53~00:58)
+- 적용의 확장(내레이션): *"모델이 좋아지면 모델 둘레에 세운 발판까지 삼켜버린다고요."*(01:08~01:10) Sutton의 원래 대상은 연구 방법이고, 제품의 하네스로 넓힌 것은 Boris다.
+- 어제 절에서 *Sutton의 이름은 캡션에 나오지 않는다* 고 적은 편과 같은 대담이다. → [[harness-pruning]]

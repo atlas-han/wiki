@@ -4,11 +4,11 @@ type: concept
 category: framing
 tags: [code-quality, disposable-software, durable-software, engineering-rigor, change-cost, isolation, vibe-coding]
 aliases: [disposable software, durable software, 일회용 소프트웨어, 오래 쓰는 코드, 네 가지 기준, four factors]
-related: [decision-quality, technical-debt, agent-sandboxing, hard-vs-soft-enforcement, verification-bottleneck, risk-proportional-human-review, action-reversibility, codebase-gardening, shaping-the-build, claude-artifact-apps]
+related: [decision-quality, technical-debt, agent-sandboxing, hard-vs-soft-enforcement, verification-bottleneck, risk-proportional-human-review, action-reversibility, codebase-gardening, shaping-the-build, claude-artifact-apps, non-engineer-software-majority]
 first-seen: tech-bridge-kanat-alexander-disposable-vs-durable
-sources: [tech-bridge-kanat-alexander-disposable-vs-durable, tech-bridge-andrew-ng-ai-engineering-skills-map, tech-bridge-nick-saraev-karpathy-ai-habits, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-jonathan-blow-30-years-zero-progress, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding, tech-bridge-nick-saraev-claude-artifacts-install-as-app]
+sources: [tech-bridge-kanat-alexander-disposable-vs-durable, tech-bridge-andrew-ng-ai-engineering-skills-map, tech-bridge-nick-saraev-karpathy-ai-habits, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-jonathan-blow-30-years-zero-progress, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding, tech-bridge-nick-saraev-claude-artifacts-install-as-app, tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]
 created: 2026-10-25
-updated: 2026-11-28
+updated: 2026-12-24
 ---
 
 # 일회용 vs 오래 쓰는 소프트웨어
@@ -84,3 +84,10 @@ Karpathy의 10월 초 글의 결론으로 해설이 전한다(⚠️ 2차 전달
 - 5번(일회용 지위는 환경으로 지킨다)의 반대 경우이기도 하다. 격리로 피해를 낮추는 대신 허락을 사람에게 묻는다: *"허락은 버전마다 다시 묻지만 설치 전에 앱을 검토해 주는 사람은 없습니다."*(09:25~09:29)
 
 ⚠️ 네 기준에 대어 본 것은 위키의 읽기다. 소스는 이 틀을 쓰지 않는다.
+
+## 2026-12-24 — 한 집만을 위한 앱 ([[tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[boris-cherny|Boris Cherny]]의 전구 앱이 푸는 문제는 이런 것이다: *"no company would ever spend time on this."*(01:12~01:14) 실패의 피해와 의존 관계가 작다는 점에서 이 페이지의 disposable 쪽에 가깝다(위키의 읽기).
+- 같은 대목의 비영리단체 코드는 여럿이 쓰는 시스템이다. 비개발자가 만들었다는 사실이 아니라 네 기준이 엄격함을 정한다. → [[non-engineer-software-majority]](신규)

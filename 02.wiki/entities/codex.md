@@ -3,11 +3,11 @@ title: Codex
 type: entity
 category: product
 tags: [openai, coding-agent, gpt, fast-mode]
-sources: [openai-nextdoor-codex, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-brockman-agi-era-defender-window, tech-bridge-lopopolo-agent-harness, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-death-of-code-review, tech-bridge-altman-devday-dots, tech-bridge-cooking-with-codex, tech-bridge-brockman-start-building-before-ready, tech-bridge-codex-app-server, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-codex-agents-that-dont-quit, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-nate-herk-chatgpt-skydive-games-not-spreadsheets, tech-bridge-vb-junior-hired-irrefutable-proof, tech-bridge-theo-openai-skydive-no-mouse-keyboard]
+sources: [openai-nextdoor-codex, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-brockman-agi-era-defender-window, tech-bridge-lopopolo-agent-harness, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-death-of-code-review, tech-bridge-altman-devday-dots, tech-bridge-cooking-with-codex, tech-bridge-brockman-start-building-before-ready, tech-bridge-codex-app-server, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-codex-agents-that-dont-quit, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-nate-herk-chatgpt-skydive-games-not-spreadsheets, tech-bridge-vb-junior-hired-irrefutable-proof, tech-bridge-theo-openai-skydive-no-mouse-keyboard, tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game]
 links:
   - "https://openai.com/index/nextdoor/"
 created: 2026-06-27
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 
 # Codex
@@ -197,3 +197,10 @@ DevDay 2026 발표 *"What Will You Build With Coding Agents That Don't Quit?"* �
 - *"게다가 이 시간은 챗GPT와 코덱스를 쓰는 한도에서 같이 빠져나갑니다. 용돈 지갑이 하나인 거죠."*(07:22~07:26)[=ChatGPT · Codex]
 
 ⚠️ 해설이 옮긴 OpenAI 안내이고 위키는 대조하지 않았다.
+
+## 2026-12-24 — persistent mode: 일하는 도중에 용도를 바꾼다 ([[tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game]])
+
+한국어 해설(내레이션, 인용은 ko-orig). ⚠️ 2차 전달 — 바탕인 OpenAI 블로그는 열지 않았다.
+
+- [[afterlight|Afterlight]] 제작에서 작업장을 만들던 [[openai-astra|GPT-6.3 Astra]]에게 도중에 수영장으로 바꿔 달라고 했다: *"코덱스의 퍼시스턴트 모드에선 이렇게 중간에 말을 걸 수 있습니다."*(01:42~01:43)
+- 앞서 부탁한 조명 작업은 그대로 이어 가게 했다. 오래 도는 작업이 중간 지시를 받는 예다.

@@ -3,7 +3,7 @@ title: Overview
 type: overview
 tags: [meta, synthesis]
 created: 2026-05-25
-updated: 2026-12-23
+updated: 2026-12-24
 sources: []
 ---
 
@@ -359,6 +359,10 @@ Clavié 편은 반대쪽에서 온다. [[knowledge-agents-vs-coding-agents]]는 
 - *2026-12-23*: [[tech-bridge]] **2편** ingest(12-22 업로드, 둘 다 Lex Fridman #507 해설).
   - [[tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero|언어를 바꾸는 비용이 0이 됐다]]는 Lex Fridman #507 해설로, [[katelyn-lesse|Katelyn Lesse]]의 팀이 Rust를 아는 사람 없이 Claude API를 Python에서 [[rust|Rust]]로 옮긴 일과 [[boris-cherny|Boris Cherny]]가 Claude Code의 Rust 부품을 TypeScript로 옮겨 더 빠르게 만든 일을 나란히 놓는다. 언어는 다시 고를 수 있는 도구가 된다는 주장([[zero-cost-language-migration]] 신규)인데, 결과가 같다는 확인에는 여전히 몇 달이 걸렸다.
   - [[tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter|에이전트를 늘려도 더 똑똑해지지 않는다]]는 같은 대담의 멀티 에이전트 대목으로, [[boris-cherny|Boris Cherny]]가 여럿의 이득은 대부분 속도이고 지능은 더 많은 토큰과 분리된 컨텍스트 창에서 온다고 말한다([[agent-topologies]] 신규). [[katelyn-lesse|Katelyn Lesse]]는 컨텍스트 하나에 다 담기지 않는 넓은 문제를 예외로 두고, 배치는 Claude가 정하는 쪽으로 간다고 한다([[dynamic-workflows]]).
+- *2026-12-24*: [[tech-bridge]] **3편** ingest(12-23 업로드: Afterlight 제작기 · Lex Fridman #507 해설 둘).
+  - [[tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game|GPT-6.3 Astra로 만든 브라우저 게임]]은 [[openai|OpenAI]]가 공개한 [[afterlight|Afterlight]](신규)의 제작기 해설이다. 변하지 않는 재질만 그림에 맡기고 시점에 따라 변하는 반사는 코드로 계산했으며, 결함은 화면과 한마디로 알려 에이전트가 같은 자리에서 재현하고 고치게 했다([[viewpoint-bug-report]] 신규).
+  - [[tech-bridge-boris-cherny-lex-fridman-unship-claude-code|Claude Code를 없애는 것이 목표]]는 Lex Fridman #507 해설로, [[boris-cherny|Boris Cherny]]가 [[sutton-bitter-lesson|쓴 교훈]]을 자기 제품에 적용한다. 모델이 좋아지면 발판을 지우고 새 능력에는 손잡이를 더하는 두 힘을 말하며([[harness-pruning]]), 기억과 코드 검색은 텍스트 파일과 grep으로 단순해졌다.
+  - [[tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers|곧 소프트웨어 대부분은 비개발자가 만든다]]는 같은 대담에서 [[boris-cherny|Boris Cherny]]가 집의 전구 앱과 비개발자 해커톤 우승자를 들어 한 예측이다([[non-engineer-software-majority]] 신규). [[katelyn-lesse|Katelyn Lesse]]는 모델이 이미 풀 수 있는데 안 풀린 문제를 능력 곡선 아래의 틈으로 설명한다.
 
 ---
 

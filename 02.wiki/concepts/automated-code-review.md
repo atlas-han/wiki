@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [code-review, verification, multi-pass, false-positives, human-on-the-loop, prompt-injection, review-harness, agents]
 aliases: [AI 코드 리뷰, 리뷰 하네스, review harness, 기본 의심 리뷰어]
-related: [verification-bottleneck, mergeability-gap, generator-evaluator-pattern, risk-proportional-human-review, named-human-accountability, prompt-injection, test-harness-vs-test-authoring, code-knowledge-graph, production-trace-eval-flywheel, harness-engineering, trusted-throughput, structure-sensitive-tests, deep-modules, agent-plus-program-analysis, review-model-inversion, model-temperament-routing, shadow-traffic-verification, plausible-review-findings, watermelon-slicing-review, beats-human-default-switch]
+related: [verification-bottleneck, mergeability-gap, generator-evaluator-pattern, risk-proportional-human-review, named-human-accountability, prompt-injection, test-harness-vs-test-authoring, code-knowledge-graph, production-trace-eval-flywheel, harness-engineering, trusted-throughput, structure-sensitive-tests, deep-modules, agent-plus-program-analysis, review-model-inversion, model-temperament-routing, shadow-traffic-verification, plausible-review-findings, watermelon-slicing-review, beats-human-default-switch, non-engineer-software-majority]
 first-seen: tech-bridge-death-of-code-review
-sources: [tech-bridge-death-of-code-review, tech-bridge-pocock-pr-bottleneck, tech-bridge-rails-harness-engineering, tech-bridge-gitar-agentic-pr-validation, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-atlassian-build-your-own-sdlc, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-yk-sugi-google-ai-code-review-watermelon, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents]
+sources: [tech-bridge-death-of-code-review, tech-bridge-pocock-pr-bottleneck, tech-bridge-rails-harness-engineering, tech-bridge-gitar-agentic-pr-validation, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-atlassian-build-your-own-sdlc, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-yk-sugi-google-ai-code-review-watermelon, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]
 created: 2026-10-03
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 
 # 자동 코드 리뷰
@@ -202,3 +202,10 @@ Voss가 업계 수준에서 *"리뷰 하네스를 지어라"* 로 끝냈다면, 
 - 리뷰 뒤의 검사들: 보안 · 개인정보 스캔을 각각 다른 Claude가 하고 또 다른 Claude가 승인한다(원음 *another quad* — Claude의 ASR). 해설: *"이 라인 어디에도 사람은 없었습니다."*(04:25~04:26)
 - 전환 기준: *"And so the bar for us is does this outperform what a human engineer would have done?"*(05:36~05:41) → [[beats-human-default-switch]](신규)
 - 이 페이지의 사례 대부분이 사람 리뷰어 옆의 도구였다면, 이 편은 사람이 빠진 판본이다. ⚠️ 본인 진술이고 오탐 · 누락 수치는 캡션에 없다.
+
+## 2026-12-24 — 비개발자의 코드를 받아 주는 문 ([[tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- 비영리단체에서 일하는 [[boris-cherny|Boris Cherny]]의 친구는 엔지니어링 배경 없이 코드를 고친다. 처음엔 개발팀이 말렸지만 *"now I think the code review is automated, and... The code is not breaking everything."*(04:33~04:38)
+- ⚠️ 전해 들은 일화이고 *I think* 가 붙는다. 모델이 좋아진 효과와 리뷰의 효과는 나뉘지 않는다. → [[non-engineer-software-majority]](신규)

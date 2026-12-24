@@ -6,9 +6,9 @@ tags: [retrieval, search, agent-loop, harness, bm25]
 aliases: [agentic search, agentic retrieval, 에이전트 검색, 에이전트 기반 검색]
 related: [retrieval-augmented-generation, agent-collaboration-as-search, agent-knowledge-sourcing, context-engineering, bm25, llm-as-search-user, corpus-as-filesystem-workspace, ir-evaluation-obsolescence]
 first-seen: tech-bridge-bm25-agentic-search
-sources: [tech-bridge-bm25-agentic-search, tech-bridge-knowledge-agents-not-coding-agents, tech-bridge-exa-perfect-search-for-agents, tech-bridge-llamaindex-document-context-layer, tech-bridge-sourcegraph-codebase-visibility, tech-bridge-braintrust-agentic-vs-vector-search-eval, tech-bridge-greptile-daksh-gupta-build-review-agent]
+sources: [tech-bridge-bm25-agentic-search, tech-bridge-knowledge-agents-not-coding-agents, tech-bridge-exa-perfect-search-for-agents, tech-bridge-llamaindex-document-context-layer, tech-bridge-sourcegraph-codebase-visibility, tech-bridge-braintrust-agentic-vs-vector-search-eval, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-boris-cherny-lex-fridman-unship-claude-code]
 created: 2026-09-21
-updated: 2026-11-04
+updated: 2026-12-24
 ---
 
 # 에이전트 검색 (Agentic Search)
@@ -109,3 +109,10 @@ vector search와 같은 하네스에서 비교한 결과는 **정확도 같음, 
 > ⚠️ **Contradiction(약).** 바로 위 10-17 Braintrust 실험은 grep 계열 agentic search가 벡터 검색과 정확도가 같고 비용이 4분의 1이었다고 했다. 비교 상대가 다르다(저쪽은 벡터 검색, 여기는 사전 구축 지식 베이스). 이 발언에는 측정이 없고, 발표자는 인덱스 쪽 제품을 판다. 저쪽 실험은 약 20행 1회 시행이다. 어느 쪽도 결론이 아니다.
 
 ⚠️ GDP를 끌어온 규모 논증(*"a non-trivial percent of GDP growth is GP[=grep], file read, cach[=cache] write."*(09:03~09:06))은 출처 · 수치가 없는 수사다. 토큰 판매자의 *"adverse incentives"*(09:13)도 넌지시 던진 말이고 근거가 없다.
+
+## 2026-12-24 — Claude Code도 벡터 DB에서 grep으로 ([[tech-bridge-boris-cherny-lex-fridman-unship-claude-code]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[boris-cherny|Boris Cherny]]: *"For a while we had RAG, so we had like a vector database"*(08:25~08:27) *"pretty quickly we realize we don't need this. You just have text files and you grep and that's actually enough."*(08:31~08:36)
+- 10-17 Braintrust 실험과 같은 방향이고, 11-04 Greptile의 *grep은 부정확하고 비싸다* 와는 긴장이 있다. ⚠️ 이 편에는 비교 지표가 없어 어느 쪽도 가르지 못한다.

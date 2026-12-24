@@ -5,9 +5,9 @@ category: pattern
 tags: [harness, claude-code, model-capability, deletion, anthropic]
 related: [agent-harness-design, harness-engineering, self-harness, skill-self-improvement, tools-and-context-over-harness, human-readable-folder, capability-time-window, computer-over-toolbox, prompt-debt]
 first-seen: tech-bridge-claude-code-team-workflow
-sources: [tech-bridge-claude-code-team-workflow, tech-bridge-bm25-agentic-search, tech-bridge-lopopolo-agent-harness, tech-bridge-runlayer-self-improving-skills-mcp, tech-bridge-lee-robinson-always-on-agents, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-lauren-tan-restate-in-own-words-skills, tech-bridge-ishaan-dey-judgement-is-the-last-job, tech-bridge-philipp-schmid-deleted-90-percent-harness, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses]
+sources: [tech-bridge-claude-code-team-workflow, tech-bridge-bm25-agentic-search, tech-bridge-lopopolo-agent-harness, tech-bridge-runlayer-self-improving-skills-mcp, tech-bridge-lee-robinson-always-on-agents, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-lauren-tan-restate-in-own-words-skills, tech-bridge-ishaan-dey-judgement-is-the-last-job, tech-bridge-philipp-schmid-deleted-90-percent-harness, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses, tech-bridge-boris-cherny-lex-fridman-unship-claude-code]
 created: 2026-09-05
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 
 # Harness Pruning
@@ -205,3 +205,12 @@ Lauren Tan · Matt Palmer의 Latent Space 대담 한국어 해설(내레이션 �
 - 다시 재라: *"바꾸기 전으로 평가를 돌려 점수와 비용을 비교해 보라고요."*(10:35~10:38)
 
 이 페이지의 *지우기만 하는 것은 아니다 — 균형추* 절에 Anthropic 스스로 **골디락스 존** 이라는 이름을 붙인 셈이다. 지울 것(중간 검토 · 방법 지정 · 강제 위임 · 대문자)과 남길 것(목표와 이유 · 완료 기준 · 진짜 한도)을 한 글에서 나눈다. ⚠️ 이 연결은 위키의 읽기이고, 수치는 내레이션이 옮긴 벤더 실험이다.
+
+## 2026-12-24 — 끝점은 제품 자신, 그리고 반대로 더하는 힘 ([[tech-bridge-boris-cherny-lex-fridman-unship-claude-code]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- 지운 양: Opus 5에서 시스템 프롬프트의 80%, Opus 5.5에서 *"another 20, 30, 50%, something like that"*(01:47~01:50). 끝에는 *"we just delete quad code"*(02:54~02:56)[=Claude Code]
+- ⭐ 두 힘으로 말한다. 지우는 힘: *"the model gets better and so it doesn't need the prompting, it doesn't need all these really special purpose tools."*(04:27~04:31) 더하는 힘: *"there's more capability that's in the model itself, and so we want to expose that to users somehow."*(04:36~04:41)
+- 이 페이지의 *지우기만 하는 것은 아니다* 에 **더하는 이유** 가 붙었다. 결함을 메우는 부품은 지우고, 새 능력을 드러내는 손잡이는 더한다.
+- ⚠️ 언제 지워도 되는지의 절차는 이번에도 없다.

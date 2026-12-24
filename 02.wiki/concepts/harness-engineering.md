@@ -5,9 +5,9 @@ category: pattern
 tags: [agent, harness, ai-layer, coding-agent, orchestration, llm-engineering]
 related: [agent-harness-design, self-harness, context-engineering, ralph-wiggum-method, dynamic-workflows, generator-evaluator-pattern, model-context-protocol, llm-coding-guidelines, brain-hands-decoupling, verifiable-goals, spec-driven-development, agent-org-adoption, frontier-engineering, tools-and-context-over-harness, shift-left-interventions, agent-loop-size, yaml-agent-eval-pipeline, research-production-agent-parity, human-plumbing, feedforward-feedback-steering, domain-specific-scripts, harness-as-platform, deterministic-agent-pipeline, inner-outer-meta-loops, factory-engineering, software-factory, model-scaling-durability, chain-length-reliability]
 first-seen: tech-bridge-harness-engineering
-sources: [tech-bridge-harness-engineering, self-harness-paper, tech-bridge-spec-driven-development, tech-bridge-figma-coding-agents, tech-bridge-frontier-engineering, tech-bridge-ai-native-skills, tech-bridge-cursor-legacy-refactoring, tech-bridge-lopopolo-agent-harness, tech-bridge-skill-engineering-dark-arts, tech-bridge-introspection-loop-is-the-product, tech-bridge-wandb-aria-self-improving-agent, tech-bridge-sdd-enterprise-lessons, tech-bridge-rails-harness-engineering, tech-bridge-uber-debug-assist, tech-bridge-tessl-harness-engineering-factory, tech-bridge-brockman-start-building-before-ready, tech-bridge-lee-robinson-always-on-agents, tech-bridge-tejas-kumar-harness-before-bigger-model, tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness]
+sources: [tech-bridge-harness-engineering, self-harness-paper, tech-bridge-spec-driven-development, tech-bridge-figma-coding-agents, tech-bridge-frontier-engineering, tech-bridge-ai-native-skills, tech-bridge-cursor-legacy-refactoring, tech-bridge-lopopolo-agent-harness, tech-bridge-skill-engineering-dark-arts, tech-bridge-introspection-loop-is-the-product, tech-bridge-wandb-aria-self-improving-agent, tech-bridge-sdd-enterprise-lessons, tech-bridge-rails-harness-engineering, tech-bridge-uber-debug-assist, tech-bridge-tessl-harness-engineering-factory, tech-bridge-brockman-start-building-before-ready, tech-bridge-lee-robinson-always-on-agents, tech-bridge-tejas-kumar-harness-before-bigger-model, tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness, tech-bridge-boris-cherny-lex-fridman-unship-claude-code]
 created: 2026-06-03
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 
 # Harness Engineering
@@ -226,3 +226,11 @@ harness engineering의 핵심은 기술 스킬을 넘어 **태도의 전환**이
 - 긴 일에서 무너지는 세 곳: 맥락이 길어짐(*"80만 토큰을 넘기면 모델이 놓치는 게 두 배에서 서른 배까지 늘어납니다."*(00:53~00:57)) · 너무 오래 걸림 · *"셋째, 하네스가 배우지 않습니다."*(01:06)
 - 현장에서 버틴 방식: *"긴 일은 작은 고정 단계로 쪼갭니다. 단계마다 새 에이전트가 디스크에서 상태를 읽어요."*(08:53~09:00) *"포기는 열린 질문을 없애서 막습니다."*(09:01) *"규칙은 전문가가 하네스 안에 직접 적어 둡니다."*(09:07~09:09)
 - 맺음: *"모델은 계속 좋아집니다. 하지만 내 일의 규칙은 그 일을 아는 사람이 하네스에 적어 넣어야 합니다."*(10:50~10:55) — 하네스가 모델 발전과 함께 줄어든다는 입장([[harness-pruning]])과 다른 쪽이다. 이 편에서 하네스는 **일의 규칙을 담는 그릇** 이다.
+
+## 2026-12-24 — 말과 안장: 하네스는 모델과 만나는 방법 ([[tech-bridge-boris-cherny-lex-fridman-unship-claude-code]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[boris-cherny|Boris Cherny]]의 정의: *"the harness is just the way that you interface with it."*(03:55~03:57) 비중은 *"like 80% model, at least."*(05:24)
+- [[katelyn-lesse|Katelyn Lesse]]는 압축과 기억 같은 문제를 풀어 모델을 *"unhobble"*(06:07) 하는 분야로 설명한다.
+- 모델이 좋아져도 남는 부분의 예는 컴퓨터 사용이다. 지시는 모델이 내고 클릭은 하네스가 한다(내레이션). ⚠️ 80%는 체감이고 재는 방법은 없다.

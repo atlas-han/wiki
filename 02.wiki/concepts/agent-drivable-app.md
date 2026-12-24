@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [verification, deterministic-replay, seed, test-fixtures, autopilot, headless, agent-qa, claude-code, addy-osmani]
 aliases: [클로드가 직접 쓸 수 있게 앱을 만들어라, AI에게 숟가락을 쥐여 줘라, 맛을 볼 수 있는 요리사, agent-usable app]
-related: [agent-verification-skill, verifiable-goals, agent-visual-qa, property-based-testing, ai-formal-verification]
+related: [agent-verification-skill, verifiable-goals, agent-visual-qa, property-based-testing, ai-formal-verification, viewpoint-bug-report]
 first-seen: tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps
-sources: [tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]
+sources: [tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps, tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game]
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 
 # AI가 써 볼 수 있는 앱 (Agent-Drivable App)
@@ -45,3 +45,10 @@ updated: 2026-12-22
 ## References
 
 - [[tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]] · [[addy-osmani]] · [[agent-verification-skill]] · [[verifiable-goals]] · [[ai-formal-verification]] · [[property-based-testing]]
+
+## 2026-12-24 — 카메라를 옮길 수 있어야 재현된다 ([[tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game]])
+
+한국어 해설(내레이션, 인용은 ko-orig). ⚠️ 2차 전달 — 바탕인 OpenAI 블로그는 열지 않았다.
+
+- [[afterlight|Afterlight]] 사례에서 에이전트는 사람이 보낸 화면의 자리로 카메라를 옮겨 결함을 다시 만들었다: *"그래야 AI도 같은 자리에 서서 문제를 보고 고친 뒤에 똑같이 걸어보며 확인할 수 있습니다."*(10:10~10:17)
+- 이 페이지의 시드 · 한 칸씩 시계가 **시간** 의 손잡이라면 이것은 **위치** 의 손잡이다(위키의 읽기). → [[viewpoint-bug-report]](신규)

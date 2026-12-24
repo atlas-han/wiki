@@ -4,11 +4,11 @@ type: entity
 category: product
 tags: [anthropic, agent, cli, coding-agent]
 aliases: [클로드 코드]
-sources: [anthropic-claude-code-auto-mode, anthropic-managed-agents, multica-karpathy-skills-claude-md, anthropic-dynamic-workflows, lum1104-understand-anything, charlychoi-claude-code-best-practices, tech-bridge-impeccable-design-steering, tech-bridge-graft-code-knowledge-graph, tech-bridge-vercel-eve-filesystem-agent, tech-bridge-rlhf-assistance-vs-automation, tech-bridge-lopopolo-agent-harness, tech-bridge-jensen-huang-cbs-interview, tech-bridge-sdd-full-course, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-anthropic-dreaming-memory, tech-bridge-sdd-enterprise-lessons, tech-bridge-conductor-orchestras-not-factories, tech-bridge-codex-app-server, tech-bridge-braintrust-agentic-vs-vector-search-eval, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-anthropic-30k-merges-verification, tech-bridge-mehul-mohan-herdr-app-vs-cmux, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-ai-labs-token-economizer, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-nick-saraev-karpathy-ai-habits, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-addy-osmani-which-claude-model, tech-bridge-fable-5-2-start-with-opus, tech-bridge-nadella-pragmatic-engineer-after-code-is-cheap, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-anthropic-founders-secret-making-of-anthropic, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-mitchell-hashimoto-ghostty-creator-new-terminal-rex, tech-bridge-lydia-hallie-best-practices-blog-login-example, tech-bridge-anthropic-path-to-ai-native-sdlc-where-to-start, tech-bridge-addy-osmani-testing-for-coding-agents, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]
+sources: [anthropic-claude-code-auto-mode, anthropic-managed-agents, multica-karpathy-skills-claude-md, anthropic-dynamic-workflows, lum1104-understand-anything, charlychoi-claude-code-best-practices, tech-bridge-impeccable-design-steering, tech-bridge-graft-code-knowledge-graph, tech-bridge-vercel-eve-filesystem-agent, tech-bridge-rlhf-assistance-vs-automation, tech-bridge-lopopolo-agent-harness, tech-bridge-jensen-huang-cbs-interview, tech-bridge-sdd-full-course, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-anthropic-dreaming-memory, tech-bridge-sdd-enterprise-lessons, tech-bridge-conductor-orchestras-not-factories, tech-bridge-codex-app-server, tech-bridge-braintrust-agentic-vs-vector-search-eval, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-anthropic-30k-merges-verification, tech-bridge-mehul-mohan-herdr-app-vs-cmux, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-ai-labs-token-economizer, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-nick-saraev-karpathy-ai-habits, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-addy-osmani-which-claude-model, tech-bridge-fable-5-2-start-with-opus, tech-bridge-nadella-pragmatic-engineer-after-code-is-cheap, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-anthropic-founders-secret-making-of-anthropic, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-mitchell-hashimoto-ghostty-creator-new-terminal-rex, tech-bridge-lydia-hallie-best-practices-blog-login-example, tech-bridge-anthropic-path-to-ai-native-sdlc-where-to-start, tech-bridge-addy-osmani-testing-for-coding-agents, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter, tech-bridge-boris-cherny-lex-fridman-unship-claude-code, tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]
 links:
   - "https://code.claude.com/docs"
 created: 2026-05-25
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Claude Code
@@ -425,3 +425,23 @@ Anthropic의 AI-native SDLC 도입 가이드 해설. 한국어 해설(Anthropic 
 - 약 1년 전 유행한 방식은 `.claude/agents`에 역할을 적은 마크다운을 두는 것이었다: *"front end engineer agents and back end engineer and designer, PM."*(07:47~07:50) 지금은 *"this is not the best way to do stuff."*(08:01~08:03) ⚠️ 기능을 없앴다는 말은 아니다.
 - 대신: *"We made a new tool called the agent tool that Claude can call to create a sub agent for itself."*(08:26~08:31) 이어서 모델 · effort 수준 · 생애주기를 Claude가 정할 수 있게 넓혔다(08:32~08:47).
 - → [[agent-topologies]](신규) · [[dynamic-workflows]]
+
+## 2026-12-24 — 시스템 프롬프트 · 플랜 모드 · 벡터 DB를 걷어 냈다 ([[tech-bridge-boris-cherny-lex-fridman-unship-claude-code]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+| 걷어 낸 것 | 원음 |
+|---|---|
+| 시스템 프롬프트 | *"when we shipped uh Opus 5, we deleted like 80% of the system prompt."*(01:40~01:44) Opus 5.5에서 다시 *"another 20, 30, 50%, something like that"*(01:47~01:50) |
+| 코드 검색용 벡터 DB | *"You just have text files and you grep and that's actually enough."*(08:33~08:36) |
+| 메모리 전용 도구 | *"It's just text files."*(07:38) |
+
+- 끝점은 제품 자신이다: *"You just need some very, very, very simple harness."*(02:59~03:00)
+- 더한 것도 있다. 에이전트끼리 파일에 쪽지를 남기는 것을 보고 메시지 도구를 만들었다(내레이션). ⚠️ 플랜 모드는 [[boris-cherny|Boris Cherny]] 본인이 안 쓴다는 말이고, 기능을 없앴다는 말은 캡션에 없다.
+
+## 2026-12-24 — 한 집만을 위한 앱과 기능 요청 양식 ([[tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[boris-cherny|Boris Cherny]]가 Claude로 만든 스마트 전구 앱: TestFlight 설정까지 *"it used computer used to set this up."*(01:59)[=computer use]
+- 가족의 요청 고리: *"Claude built this form and she puts stuff into the form that goes to Claude"*(02:29~02:32) 구현과 새 빌드까지 약 30분이다. ⚠️ 원음은 *Claude* 라고만 하고 어느 제품인지는 밝히지 않는다.

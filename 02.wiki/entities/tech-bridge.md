@@ -264,8 +264,11 @@ sources:
   - tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents
   - tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero
   - tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter
+  - tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game
+  - tech-bridge-boris-cherny-lex-fridman-unship-claude-code
+  - tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers
 created: 2026-06-03
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Tech Bridge
@@ -2518,3 +2521,25 @@ updated: 2026-12-23
 - ⚠️ 화자 표시 없음. 다음 편 예고는 *Claude Code를 만든 사람이 왜 Claude Code를 지우는 걸 목표로 삼는지* 다.
 
 **멤버 전용**: 신규 `Fhi5Ij1EiuE`(`upload_date` 20261222) — 건너뜀. `U56ebMCwhLc` · `tkSzJD2L68c` · `Yhck-x6VuLs` 지속. **대기 목록은 넷.**
+
+## 2026-12-23 업로드 3편 — Afterlight 제작기 · Lex Fridman #507 해설 둘 (2026-12-24 ingest)
+
+[[tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game|OpenAI가 공개한 GPT-6.3 Astra로 미친 퀄리티의 브라우저 게임 만드는 방법]](`tkSzJD2L68c`, 10:32, 공식 챕터 9) — OpenAI 브라우저 게임 Afterlight 제작기 해설 ([[afterlight]](신규) · [[viewpoint-bug-report]](신규) · [[openai-astra]] · [[codex]] · [[openai]] · [[agent-visual-qa]] · [[agent-drivable-app]])
+
+- 게시: 12-23 18:00 KST. ✅ 멤버 전용(12-22 · 12-23 회차에서 건너뜀)에서 공개로 바뀌었다. `upload_date`도 20261220 → 20261223.
+- 자막: ko-orig 내레이션, 무캡션 0. en-orig는 영어 더빙이라 인용하지 않았다.
+- ⚠️ 만든 사람 이름은 캡션의 *토마 리코아르* 뿐이라 로마자 표기를 확인하지 못했고 페이지를 만들지 않았다.
+
+[[tech-bridge-boris-cherny-lex-fridman-unship-claude-code|클로드 코드를 만든 사람의 목표는 클로드 코드를 없애는 것이다]](`6PAzehX6HgI`, 9:49, 공식 챕터 9) — Lex Fridman Podcast #507 해설, 쓴 교훈과 하네스 대목 ([[boris-cherny]] · [[katelyn-lesse]] · [[lex-fridman]] · [[claude-code]] · [[sutton-bitter-lesson]] · [[harness-pruning]] · [[harness-engineering]] · [[agent-memory]] · [[agentic-search]] · [[retrieval-augmented-generation]])
+
+- 게시: 12-23 21:00 KST. 12-22 업로드 편이 예고한 대목이다.
+- 자막: ko-orig에 내레이션과 원음 발췌(45%)가 모두 잡혔고 무캡션 0. Claude는 대부분 *quad* 로 적혔다.
+- ⚠️ 화자 표시 없음.
+
+[[tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers|곧 소프트웨어 대부분은 개발자가 아닌 사람이 만든다]](`R0mW1iMyT9A`, 8:59, 공식 챕터 8) — Lex Fridman Podcast #507 해설, 비개발자의 소프트웨어 대목 ([[non-engineer-software-majority]](신규) · [[boris-cherny]] · [[katelyn-lesse]] · [[lex-fridman]] · [[claude-code]] · [[disposable-vs-durable-software]] · [[automated-code-review]])
+
+- 게시: `upload_date` 20261223, `timestamp` 기준 12-24 07:00 KST.
+- 자막: ko-orig에 내레이션과 원음 발췌(47%)가 모두 잡혔고 무캡션 0.
+- ⚠️ 화자 표시 없음. 다음 편 예고는 *Anthropic 엔지니어 한 명이 열 명, 백 명 몫을 하는 하루* 다.
+
+**멤버 전용**: 신규 없음. ✅ `tkSzJD2L68c` 공개 전환. `U56ebMCwhLc` · `Fhi5Ij1EiuE` · `Yhck-x6VuLs` 지속(단건 조회 `subscriber_only`). **대기 목록은 셋.**

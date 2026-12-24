@@ -1556,5 +1556,14 @@
   "02.wiki/sources/tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero.md": "LiVideo",
   "02.wiki/sources/tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter.md": "LiVideo",
   "02.wiki/concepts/zero-cost-language-migration.md": "LiArrowLeftRight",
-  "02.wiki/concepts/agent-topologies.md": "LiNetwork"
+  "02.wiki/concepts/agent-topologies.md": "LiNetwork",
+  "01.raw/articles/2026-12-23_OpenAI가 공개한 GPT-6.3 Astra로 미친 퀄리티의 브라우저 게임 만드는 방법.md": "LiNewspaper",
+  "01.raw/articles/2026-12-23_클로드 코드를 만든 사람의 목표는 클로드 코드를 없애는 것이다.md": "LiNewspaper",
+  "01.raw/articles/2026-12-23_곧 소프트웨어 대부분은 개발자가 아닌 사람이 만든다.md": "LiNewspaper",
+  "02.wiki/sources/tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game.md": "LiVideo",
+  "02.wiki/sources/tech-bridge-boris-cherny-lex-fridman-unship-claude-code.md": "LiVideo",
+  "02.wiki/sources/tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers.md": "LiVideo",
+  "02.wiki/entities/afterlight.md": "LiBoxes",
+  "02.wiki/concepts/viewpoint-bug-report.md": "LiSearch",
+  "02.wiki/concepts/non-engineer-software-majority.md": "LiUsers"
 }

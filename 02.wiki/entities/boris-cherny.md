@@ -5,9 +5,9 @@ category: person
 tags: [anthropic, claude-code]
 aliases: [보리스 체르니, Boris]
 links: []
-sources: [tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-claude-duet-proactive-assistant, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-frank-coyle-ontologies-as-guardrails, tech-bridge-uber-cto-ai-adoption-mandate-failed, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]
+sources: [tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-claude-duet-proactive-assistant, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-frank-coyle-ontologies-as-guardrails, tech-bridge-uber-cto-ai-adoption-mandate-failed, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter, tech-bridge-boris-cherny-lex-fridman-unship-claude-code, tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]
 created: 2026-10-23
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Boris Cherny
@@ -88,3 +88,19 @@ Karpathy 해설이 *루프에서 손을 떼려면 믿을 수 있어야 한다* �
 - *"usually it's about latency. There's some intelligence effects, but it's actually quite slight."*(03:20~03:24) 지능 이득은 더 많은 토큰과 분리된 컨텍스트 창에서 온다 → [[agent-topologies]](신규)
 - 하나를 더 시키기: *"you say like keep going, keep going, try harder. It'll be roughly the same result."*(03:29~03:32)
 - 커스텀 서브에이전트에 대해: *"this has just been bitter lessons in in this way."*(07:57~07:59) *"You just want to have Claude set up the agents it needs in the moment."*(08:03~08:06)
+
+## 2026-12-24 — Lex Fridman #507: 목표는 Claude Code를 없애는 것 ([[tech-bridge-boris-cherny-lex-fridman-unship-claude-code]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- *"maybe in a few years The place it goes is we just delete quad code, cuz you can just talk to the model over the API."*(02:52~02:57)[=Claude Code] 다만 *"today there's still added value."*(03:04~03:05)
+- 플랜 모드를 안 쓴 지 오래다: *"I haven't used plan mode in a really, really long time"*(02:05~02:08)
+- 설계 취향: *"if I do this stupid dumb thing that's really simple, it almost always tends to work better."*(08:45~08:50) → [[harness-pruning]] · [[sutton-bitter-lesson]]
+
+## 2026-12-24 — Lex Fridman #507: 소프트웨어 대부분은 비개발자가 ([[tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- *"I think the people that will write the most software very soon are not going to be engineers."*(00:08~00:13) → [[non-engineer-software-majority]](신규)
+- 집의 전구 앱: 아내가 양식에 적으면 Claude가 만들어 TestFlight로 보내고 *"30 minutes later it's updated on her phone."*(02:37~02:39)
+- 비유는 1400년의 필경사와 인쇄기다. 다음에 올 것은 *"I don't know the answer."*(08:20~08:22)

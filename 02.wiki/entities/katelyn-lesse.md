@@ -6,9 +6,9 @@ tags: [anthropic, claude-platform, infrastructure, developer-platform]
 links:
   - https://x.com/katelyn_lesse
   - https://www.linkedin.com/in/katelynlesse/
-sources: [tech-bridge-claude-platform-agent-era, tech-bridge-tokens-should-have-jobs, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]
+sources: [tech-bridge-claude-platform-agent-era, tech-bridge-tokens-should-have-jobs, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter, tech-bridge-boris-cherny-lex-fridman-unship-claude-code, tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]
 created: 2026-09-02
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Katelyn Lesse
@@ -101,3 +101,17 @@ updated: 2026-12-23
 - 여럿이 필요한 때: *"you could never fit all of the context that you would need to end to end solve that problem in one context window up front."*(05:35~05:42) 그 밖에는 *"you're adding complication that you don't really need"*(06:01~06:04) → [[agent-topologies]](신규)
 - [[token-roles]]의 요지를 다시 말한다: *"if you give some of these agents jobs that aren't just brute force executing, you could get much better outcomes within, you know, the same budget or the same number of tokens."*(04:40~04:50)
 - [[dynamic-workflows]]: *"You should be able to just say, I want this thing done. And Claude should get really good at how it designs its workflows."*(06:39~06:46)
+
+## 2026-12-24 — Lex Fridman #507: 하네스 엔지니어링이라는 분야 ([[tech-bridge-boris-cherny-lex-fridman-unship-claude-code]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- *"there's actually just been a creation of this whole field of harness engineering."*(05:43~05:46) 2년 전이라면 무슨 말인지 몰랐을 것이라고 한다.
+- 하는 일: *"in order to just like unhobble the model and get the best out of the model for the space that you're in."*(06:04~06:10) 그래도 대부분은 모델에서 나온다고 본다(내레이션). → [[harness-engineering]]
+
+## 2026-12-24 — Lex Fridman #507: 능력 곡선 아래의 낮은 선 ([[tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- *"we sometimes draw the exponential curve of model capabilities"*(05:05~05:08) 대부분의 사람과 회사는 그 아래 선에 있다: *"the problem you have the models could solve."*(05:24~05:27)
+- 까닭은 세상 · 사람 · 조직의 복잡함이라고 한다(내레이션). → [[non-engineer-software-majority]](신규)

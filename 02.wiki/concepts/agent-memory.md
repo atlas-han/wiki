@@ -6,9 +6,9 @@ tags: [memory, agent, experience, retrieval, cache]
 aliases: [에이전트 메모리, Memory]
 related: [retrieval-augmented-generation, agent-knowledge-sourcing, context-engineering, agent-distributed-systems, skill-self-improvement, no-silent-write, company-brain, sweeper-agent, files-vs-database-agent-memory, context-rot, agent-dreaming, production-memory-guardrails, trace-to-memory-loop, langsmith]
 first-seen: tech-bridge-agent-knowledge-four-ways
-sources: [tech-bridge-agent-knowledge-four-ways, tech-bridge-agents-as-distributed-systems, anthropic-managed-agents, tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-cursor-legacy-refactoring, tech-bridge-company-brain-security, tech-bridge-agent-to-agent-as-search, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-tokens-should-have-jobs, tech-bridge-oracle-agent-memory-harness, tech-bridge-anthropic-dreaming-memory, tech-bridge-cooking-with-codex, tech-bridge-langchain-learning-agent-memory, tech-bridge-lee-robinson-always-on-agents, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-context-engineering-four-failure-modes, tech-bridge-zuckerberg-wang-muse-wonder-cheeky-pint, tech-bridge-annie-wang-harness-four-designs, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-steve-yegge-software-factories-trash-mountain]
+sources: [tech-bridge-agent-knowledge-four-ways, tech-bridge-agents-as-distributed-systems, anthropic-managed-agents, tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-cursor-legacy-refactoring, tech-bridge-company-brain-security, tech-bridge-agent-to-agent-as-search, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-tokens-should-have-jobs, tech-bridge-oracle-agent-memory-harness, tech-bridge-anthropic-dreaming-memory, tech-bridge-cooking-with-codex, tech-bridge-langchain-learning-agent-memory, tech-bridge-lee-robinson-always-on-agents, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-context-engineering-four-failure-modes, tech-bridge-zuckerberg-wang-muse-wonder-cheeky-pint, tech-bridge-annie-wang-harness-four-designs, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-boris-cherny-lex-fridman-unship-claude-code]
 created: 2026-09-08
-updated: 2026-11-27
+updated: 2026-12-24
 ---
 
 # Agent Memory
@@ -259,3 +259,12 @@ updated: 2026-11-27
 - 일 쪽의 기록은 따로 둔다 — 요건은 *"기록이 오래 남고 어떤 모델이 할 일인지 등급을 나누고 무엇을 읽고 쓸지 권한을 정하는 것입니다."*(04:47~04:53)(자기 도구 Beads)
 
 [[nightly-memory-consolidation]] 쪽이 쌓인 기억을 주기적으로 추리는 장치라면, 여기서는 **쓰기 자체에 예산을 건다**(더하기 전에 지우기). 여러 에이전트가 같은 말을 각자 받아 적어 서로에게 퍼뜨린다는 점이 단일 에이전트 메모리 논의와 다르다. ⚠️ 한 사람의 공장에서 본 일이고, 책임 회피라는 풀이는 화자의 해석이다. → [[trash-mountain]]
+
+## 2026-12-24 — *버튼은 항상 빨강*: 무엇을 일반화할 것인가 ([[tech-bridge-boris-cherny-lex-fridman-unship-claude-code]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[claude-code|Claude Code]]의 첫 메모리는 읽기 도구와 쓰기 도구였다. 버튼 하나를 빨갛게 바꿔 달라는 말을 Claude는 *"The button should always be red."*(06:55~06:56) 로 외웠다.
+- 어려운 문제: *"How do you explain like this thing generalizes, this thing does not generalize?"*(07:05~07:08)
+- 해법의 비중: *"there was a lot of model training that went into this. There was a little bit of tool design that went into it."*(07:30~07:34) 저장은 텍스트 파일과 검색으로 단순해졌다.
+- 11-27 절의 *사장의 한마디가 판결로 적힌다* 와 같은 실패다. 저장 방식이 아니라 **쓰는 순간의 판단** 이 문제라는 점이 겹친다.

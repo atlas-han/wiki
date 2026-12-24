@@ -3439,3 +3439,23 @@ IBM 편은 **수치·사례·자사 제품이 하나도 없는** 10분 프레이
   - 보강: [[boris-cherny]] · [[katelyn-lesse]] · [[lex-fridman]] · [[claude-code]](커스텀 서브에이전트 → agent tool) · [[dynamic-workflows]] · [[token-roles]] · [[agent-swarm]](수학 사례와의 긴장, 미해소) · [[sutton-bitter-lesson]]
   - 무캡션 0, 인용 63건 기계 대조 불일치 0.
 - [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).
+
+## [2026-12-24] ingest | Tech Bridge — 12-23 업로드 3편 (Afterlight 제작기 · Lex Fridman #507 해설 둘)
+
+목록 `--playlist-end 25` → 25줄. vault에 없는 롱폼 5편 중 공개 3편을 ingest. ✅ **`tkSzJD2L68c` 멤버 전용 → `public` 전환**(`upload_date` 20261220 → 20261223). 신규 멤버 전용 없음. `U56ebMCwhLc` · `Fhi5Ij1EiuE` · `Yhck-x6VuLs`는 단건 조회에서 여전히 `subscriber_only`. **대기 목록은 셋.** 자막 429 없음.
+
+**신규 source 3 · entity 1 · concept 2**, 기존 페이지 보강 17개(+ tech-bridge), index **1216 → 1222**(실측 일치).
+
+- `tkSzJD2L68c`(10:32, 챕터 9) → [[tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game]]: OpenAI 개발 블로그(미열람) 바탕의 Afterlight 제작기 해설. 12-23 18:00 KST 공개(멤버 전용 → `public`).
+  - 신규: [[afterlight]](entity) · [[viewpoint-bug-report]](concept)
+  - 보강: [[openai-astra]] · [[codex]](persistent mode) · [[openai]] · [[agent-visual-qa]] · [[agent-drivable-app]]
+  - 무캡션 0, 인용 24건 기계 대조 불일치 0. en-orig는 영어 더빙이라 인용하지 않음.
+- `6PAzehX6HgI`(9:49, 챕터 9) → [[tech-bridge-boris-cherny-lex-fridman-unship-claude-code]]: Lex Fridman Podcast #507(`Ghu6Od2nCuA`, 미열람)의 쓴 교훈 · 하네스 대목 한국어 해설. 12-23 21:00 KST 게시.
+  - 신규 페이지 없음
+  - 보강: [[boris-cherny]] · [[katelyn-lesse]] · [[lex-fridman]] · [[claude-code]] · [[sutton-bitter-lesson]] · [[harness-pruning]](두 힘) · [[harness-engineering]] · [[agent-memory]](*항상 빨강*) · [[agentic-search]](Greptile과의 긴장, 미해소) · [[retrieval-augmented-generation]]
+  - 무캡션 0, 인용 57건 기계 대조 불일치 0.
+- `R0mW1iMyT9A`(8:59, 챕터 8) → [[tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]]: 같은 대담(#507)의 비개발자 소프트웨어 대목 한국어 해설. 12-24 07:00 KST 게시(`upload_date` 20261223).
+  - 신규: [[non-engineer-software-majority]](concept)
+  - 보강: [[boris-cherny]] · [[katelyn-lesse]] · [[lex-fridman]] · [[claude-code]] · [[disposable-vs-durable-software]] · [[automated-code-review]]
+  - 무캡션 0, 인용 38건 기계 대조 불일치 0.
+- [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).

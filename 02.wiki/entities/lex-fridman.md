@@ -6,9 +6,9 @@ tags: [podcast, interviewer, ai, mathematics, education]
 aliases: [Lex Fridman, 렉스 프리드먼, 렉스, Lex Fridman Podcast]
 links:
   - https://lexfridman.com/math-ai-crisis-transcript/
-sources: [tech-bridge-lex-fridman-mathematicians-advice-ai-era, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]
+sources: [tech-bridge-lex-fridman-mathematicians-advice-ai-era, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter, tech-bridge-boris-cherny-lex-fridman-unship-claude-code, tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]
 created: 2026-11-16
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Lex Fridman
@@ -61,3 +61,15 @@ updated: 2026-12-23
 한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
 
 - 물음(내레이션 전달): *"사람도 여럿이 모이면 혼자일 때보다 더 똑똑해지지 않느냐고요."*(01:53~01:57) [[boris-cherny]]는 이 시스템을 너무 사람처럼 생각하는 것이라고 답한다. → [[agent-topologies]]
+
+## 2026-12-24 — #507의 또 다른 대목: 만든 것을 없애는 목표 ([[tech-bridge-boris-cherny-lex-fridman-unship-claude-code]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- *"So your goal as the creator and lead of Claude code is to unship it?"*(00:10~00:15) 이어서 프로그래밍 경험의 얼마가 하네스이고 얼마가 모델인지 묻는다. 답은 *"80% model, at least."*(05:24)
+
+## 2026-12-24 — #507의 또 다른 대목: 비개발자의 소프트웨어 ([[tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[boris-cherny|Boris Cherny]]의 전구 앱과 필경사 비유, [[katelyn-lesse|Katelyn Lesse]]의 능력 곡선이 나오는 대목이다. 발췌에 Lex의 질문은 잡히지 않는다. → [[non-engineer-software-majority]](신규)

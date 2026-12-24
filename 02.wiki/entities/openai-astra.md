@@ -4,10 +4,10 @@ type: entity
 category: model
 tags: [openai, frontier-model, computer-use, model-family]
 aliases: [Astra, 아스트라]
-sources: [tech-bridge-altman-frontier-rl-pause, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-company-brain-security, tech-bridge-brockman-agi-era-defender-window, tech-bridge-altman-benioff-dreamforce, tech-bridge-jensen-huang-cbs-interview, tech-bridge-nadella-copilot-autopilot, tech-bridge-altman-devday-dots, tech-bridge-brockman-start-building-before-ready, tech-bridge-horthy-state-of-software-factory, tech-bridge-just-in-time-ontology, tech-bridge-gpt-6-1-terra-first-look, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-theo-gpt-6-3-astra-openai-is-back, tech-bridge-nick-saraev-gpt-6-3-astra-switch-now]
+sources: [tech-bridge-altman-frontier-rl-pause, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-company-brain-security, tech-bridge-brockman-agi-era-defender-window, tech-bridge-altman-benioff-dreamforce, tech-bridge-jensen-huang-cbs-interview, tech-bridge-nadella-copilot-autopilot, tech-bridge-altman-devday-dots, tech-bridge-brockman-start-building-before-ready, tech-bridge-horthy-state-of-software-factory, tech-bridge-just-in-time-ontology, tech-bridge-gpt-6-1-terra-first-look, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-theo-gpt-6-3-astra-openai-is-back, tech-bridge-nick-saraev-gpt-6-3-astra-switch-now, tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game]
 links: []
 created: 2026-09-06
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 
 # Astra (OpenAI)
@@ -232,3 +232,12 @@ updated: 2026-12-22
 - 11-19의 *감정 없는 자동 기계* 류 비판에 원음이 답한다: *"One of the major criticisms of GPT 6.2 Astra when it dropped was that it was basically like an unfeeling automaton."*(07:59~08:07) — 한 리뷰어의 평가다.
 - 3D가 강점이라는 서술(10-11 Brockman · 11-19 Mollick 등)이 *가장 큰 발전* 으로 되풀이된다.
 - ⚠️ 법률 시험 비교 상대가 내레이션에서 *클로드 오퍼스* 다 — 성적표의 다른 줄은 Fable 5.2와 비교한다. 6.2와 6.3의 가격(토큰당)은 캡션에 없다.
+
+## 2026-12-24 — GPT-6.3 Astra로 만든 브라우저 게임 Afterlight ([[tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game]])
+
+한국어 해설(내레이션, 인용은 ko-orig). ⚠️ 2차 전달 — 바탕인 OpenAI 블로그는 열지 않았다.
+
+- [[openai|OpenAI]]가 공개한 [[afterlight|Afterlight]](신규)에서 Astra는 전역 조명 계산, 재질, 반사를 직접 코드로 짰다. *"첫 요청을 보내고 28분 뒤 아스트라가 링크를 보냈습니다."*(01:17~01:21)
+- 타일 그림을 주문하면서 광택과 그림자를 빼 달라고 했다. 시점에 따라 변하는 것은 코드에 맡기려는 것이다.
+- 화면 한 장과 한마디로 받은 결함을 같은 자리에서 재현해 고쳤다 → [[viewpoint-bug-report]](신규)
+- 12-13 절의 *3D가 가장 큰 발전* 에 붙는 구체 사례다. ⚠️ 벤더의 시연이고 전체 시간 · 비용은 없다.

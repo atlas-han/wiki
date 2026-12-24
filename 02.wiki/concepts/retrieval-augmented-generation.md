@@ -6,9 +6,9 @@ tags: [rag, retrieval, vector-db, semantic-search, context]
 aliases: [RAG, 검색 증강 생성]
 related: [agent-memory, agent-knowledge-sourcing, context-engineering, agentic-sites, llm-wiki-pattern, code-knowledge-graph, agent-collaboration-as-search, ai-data-exposure, lineage-driven-risk-visibility, chunk-level-data-provenance]
 first-seen: tech-bridge-agent-knowledge-four-ways
-sources: [tech-bridge-agent-knowledge-four-ways, tech-bridge-agentic-sites, karpathy-llm-wiki-gist, tech-bridge-agent-to-agent-as-search, tech-bridge-graft-code-knowledge-graph, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-bm25-agentic-search, tech-bridge-oracle-agent-memory-harness, tech-bridge-llamaindex-document-context-layer, tech-bridge-ai-data-exposure-hidden-risk, tech-bridge-unblocked-context-engine-structured-queries, tech-bridge-ibm-martin-keen-proving-ai-data-provenance]
+sources: [tech-bridge-agent-knowledge-four-ways, tech-bridge-agentic-sites, karpathy-llm-wiki-gist, tech-bridge-agent-to-agent-as-search, tech-bridge-graft-code-knowledge-graph, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-bm25-agentic-search, tech-bridge-oracle-agent-memory-harness, tech-bridge-llamaindex-document-context-layer, tech-bridge-ai-data-exposure-hidden-risk, tech-bridge-unblocked-context-engine-structured-queries, tech-bridge-ibm-martin-keen-proving-ai-data-provenance, tech-bridge-boris-cherny-lex-fridman-unship-claude-code]
 created: 2026-09-08
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 
 # Retrieval-Augmented Generation (RAG)
@@ -153,3 +153,10 @@ updated: 2026-12-22
 - 추적 가능성: *"정리하면 이렇습니다. 프롬프트와 RAG는 컨텍스트 창에서 청크까지 짚을 수 있습니다. 파인 튜닝은 데이터셋 단위까지입니다."*(03:44~03:51)
 - 정황 단서: *"그래도 답에 나온 숫자가 RAG로 찾아온 청크에 그대로 있다면 거기서 왔을 가능성이 꽤 높다고 볼 수 있죠."*(02:17~02:23)
 - 청크에 실을 메타데이터 다섯 가지 → [[chunk-level-data-provenance]](신규). 분할 · 임베딩이 계보를 지운다는 경고: *"문서를 자르고 임베딩하는 사이에 계보는 쉽게 사라집니다. 그래서 청크 17번에는 출처가 자동으로 붙습니다."*(05:11~05:17)
+
+## 2026-12-24 — 코드 검색에서 걷어 낸 사례 (Claude Code) ([[tech-bridge-boris-cherny-lex-fridman-unship-claude-code]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[claude-code|Claude Code]]는 코드 파일 검색에 벡터 DB를 쓰다가 텍스트 파일과 grep으로 바꿨다: *"pretty quickly we realize we don't need this."*(08:31~08:33)
+- ⚠️ 코드 검색에 한정된 말이다. 문서 · 대규모 코퍼스에 대한 판단은 캡션에 없다. → [[agentic-search]]
