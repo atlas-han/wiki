@@ -5,9 +5,9 @@ category: pattern
 tags: [delegation, abstraction, slack-agent, claude-code, trust]
 related: [harness-pruning, dynamic-workflows, persistent-agent-teams, token-roles, intent-alignment, openai-astra, flaky-tests, software-factory, bare-model-baseline]
 first-seen: tech-bridge-claude-code-team-workflow
-sources: [tech-bridge-claude-code-team-workflow, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-one-designer-plus-ai, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-knowledge-agents-not-coding-agents, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-codex-agents-that-dont-quit, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-walden-yan-cognition-no-laptop-development, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-owain-lewis-deleted-all-claude-code-skills, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]
+sources: [tech-bridge-claude-code-team-workflow, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-one-designer-plus-ai, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-knowledge-agents-not-coding-agents, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-codex-agents-that-dont-quit, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-walden-yan-cognition-no-laptop-development, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-owain-lewis-deleted-all-claude-code-skills, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps, tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]
 created: 2026-09-05
-updated: 2026-12-22
+updated: 2026-12-25
 ---
 
 # Goal-Level Delegation
@@ -180,3 +180,10 @@ Karpathy 해설(⚠️ 2차 전달). 목표 수준 위임의 가장 짧은 형�
 - 맡길 때의 기준: *"결과를 보며 자꾸 바꾸고 싶으면 옆에 있고 무엇이 끝인지 말할 수 있으면 넘깁니다."*(07:10~07:16)
 
 목표를 *느낌* 으로 적고 구현 결정은 모델이 채우게 한다 — *"이런 자잘한 결정을 클로드가 알아서 채운 겁니다."*(01:01~01:06) 단, 끝을 말할 수 있어야 넘긴다는 단서가 붙는다.
+
+## 2026-12-25 — *영원히 건강하게*: 끝이 없는 목표 ([[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[boris-cherny|Boris Cherny]]: *"now my prompts are things like keep the codebase healthy and keep doing it forever."*(01:47~01:51) 계획도 함께 세우지 않는다: *"I just tell it broadly to do stuff."*(02:28~02:29)
+- 이 페이지의 목표는 대개 닿으면 끝난다. 이것은 **유지** 하는 목표라 완료 조건이 없다. ⚠️ 무엇을 건강으로 보는지, 누가 확인하는지는 캡션에 없다.

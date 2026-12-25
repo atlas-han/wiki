@@ -6,9 +6,9 @@ tags: [anthropic, claude-platform, infrastructure, developer-platform]
 links:
   - https://x.com/katelyn_lesse
   - https://www.linkedin.com/in/katelynlesse/
-sources: [tech-bridge-claude-platform-agent-era, tech-bridge-tokens-should-have-jobs, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter, tech-bridge-boris-cherny-lex-fridman-unship-claude-code, tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]
+sources: [tech-bridge-claude-platform-agent-era, tech-bridge-tokens-should-have-jobs, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter, tech-bridge-boris-cherny-lex-fridman-unship-claude-code, tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers, tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]
 created: 2026-09-02
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # Katelyn Lesse
@@ -115,3 +115,10 @@ updated: 2026-12-24
 
 - *"we sometimes draw the exponential curve of model capabilities"*(05:05~05:08) 대부분의 사람과 회사는 그 아래 선에 있다: *"the problem you have the models could solve."*(05:24~05:27)
 - 까닭은 세상 · 사람 · 조직의 복잡함이라고 한다(내레이션). → [[non-engineer-software-majority]](신규)
+
+## 2026-12-25 — Lex Fridman #507: 남의 Claude가 나를 찾아온다 ([[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- *"It might be Boris's Claude that's trying to get something done and is blocked on me needing to answer something or approve."*(03:17~03:25)
+- Claude와 이야기하는 시간은 *"Not actually that many, I would say."*(04:26~04:27) 줄어든 구현 시간은 다른 팀과의 조율로 간다. → [[agent-attention-management]]

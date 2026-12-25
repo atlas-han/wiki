@@ -3,7 +3,7 @@ title: Overview
 type: overview
 tags: [meta, synthesis]
 created: 2026-05-25
-updated: 2026-12-24
+updated: 2026-12-25
 sources: []
 ---
 
@@ -363,6 +363,10 @@ Clavié 편은 반대쪽에서 온다. [[knowledge-agents-vs-coding-agents]]는 
   - [[tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game|GPT-6.3 Astra로 만든 브라우저 게임]]은 [[openai|OpenAI]]가 공개한 [[afterlight|Afterlight]](신규)의 제작기 해설이다. 변하지 않는 재질만 그림에 맡기고 시점에 따라 변하는 반사는 코드로 계산했으며, 결함은 화면과 한마디로 알려 에이전트가 같은 자리에서 재현하고 고치게 했다([[viewpoint-bug-report]] 신규).
   - [[tech-bridge-boris-cherny-lex-fridman-unship-claude-code|Claude Code를 없애는 것이 목표]]는 Lex Fridman #507 해설로, [[boris-cherny|Boris Cherny]]가 [[sutton-bitter-lesson|쓴 교훈]]을 자기 제품에 적용한다. 모델이 좋아지면 발판을 지우고 새 능력에는 손잡이를 더하는 두 힘을 말하며([[harness-pruning]]), 기억과 코드 검색은 텍스트 파일과 grep으로 단순해졌다.
   - [[tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers|곧 소프트웨어 대부분은 비개발자가 만든다]]는 같은 대담에서 [[boris-cherny|Boris Cherny]]가 집의 전구 앱과 비개발자 해커톤 우승자를 들어 한 예측이다([[non-engineer-software-majority]] 신규). [[katelyn-lesse|Katelyn Lesse]]는 모델이 이미 풀 수 있는데 안 풀린 문제를 능력 곡선 아래의 틈으로 설명한다.
+- *2026-12-25*: [[tech-bridge]] **3편** ingest(12-24 업로드: xQc의 레이싱 게임 · 앤트로픽 엔지니어의 하루 · OpenAI의 게임 두 편).
+  - [[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching|코딩 모르는 스트리머의 레이싱 게임]]은 [[xqc|xQc]](신규)가 [[lauren-tan|Lauren Tan]]과 [[thariq-shihipar|Thariq Shihipar]]의 조언으로 게임을 고쳐 간 과정이다. 매끄럽지만 재미없던 첫 버전을 바꾼 것은 언덕의 간격과 넘어지는 조건을 적은 두 번째 주문이었다([[failure-condition-brief]] 신규).
+  - [[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day|앤트로픽 엔지니어의 하루]]는 Lex Fridman #507 해설로, [[boris-cherny|Boris Cherny]]가 창 여섯 개를 오가던 경험을 뜻하지 않게 만든 TikTok이라고 부르고 [[claude-code-projects|Claude Code 프로젝트]](신규)라는 한 층 위에서 일한다고 말한다([[agent-attention-management]]). 줄어든 구현 시간은 사람과의 조율로 간다.
+  - [[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town|2주 만에 게임 두 편]]은 [[openai|OpenAI]]의 [[bite-size-town|Bite Size Town]]과 [[critterz|CRITTERZ]](둘 다 신규) 제작기 해설이다. 여러 개를 만들어 보고 고른 뒤 나무 오리 하나를 끝까지 완성해 600개로 넓혔다([[prototype-wide-then-one-deep]] 신규). 모델은 제한 공개된 [[gpt-ada|GPT-Ada]](신규)다.
 
 ---
 

@@ -3,7 +3,7 @@ title: Index
 type: overview
 tags: [meta]
 created: 2026-05-25
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # Index
@@ -220,6 +220,7 @@ updated: 2026-12-24
 - [[lucas-meijer]] — 코딩 에이전트로 일하는 개발자(소속은 소스에 없음). [[ai-engineer|AI Engineer]] Code Summit 강연: *I make it do the leg work of my evaluation* — 바뀐 화면을 열어 두게 하고, 리뷰 지적마다 사용자가 겪는다는 증거를 요구하고, 추천안만 늘어놓은 계획서(LPlan, 답은 *3B*)와 가상 아이폰 · 재현 영상으로 검토 수고를 줄인다 ([[tech-bridge-lucas-meijer-agent-prepares-your-evaluation]]) ⚠️ 원음 발췌 넷(영어) · 강연 · 도구 사이트 미열람
 - [[owain-lewis]] — AI 코딩 작업 방식을 영상으로 다루는 개발자. *I Deleted ALL My Claude Code Skills*: Antigravity로 옮기며 스킬을 전부 지우고([[bare-model-baseline]]) 반복 검사는 단일 스크립트, 스킬은 있이 · 없이 블라인드 비교로 남길지 정한다([[skill-evals]]) ([[tech-bridge-owain-lewis-deleted-all-claude-code-skills]]) ⚠️ 해설 전달 · 원음 발췌 네 곳 · 이름 표기 갈림(오원 · 오언 · Owen)
 - [[praveen-neppalli-naga]] — [[uber|Uber]] CTO. *AI를 쓰라* 는 지시 대신 AI-first 엔지니어와 실무 전문가의 짝(15시간 → 30분) · 맥락 그래프 · 이틀 결정 규칙 · *spend tiers, not caps* · 사람 규모로 지은 CI는 *agentic diffs* 를 못 견딘다 · 해커톤 비서와 Minion ([[tech-bridge-uber-cto-ai-adoption-mandate-failed]]) ⚠️ 표기 *Neppalli* 는 설명란 *네팔리* 의 위키 표기(추정)
+- [[xqc]] — 게임 스트리머. 코딩을 모르는 채 [[codex|Codex]]에 말로 주문해 3D 레이싱 게임 *Ridge Rush* 를 만들었다 ([[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]]) ⚠️ 해설 전달
 
 ### Organizations
 - [[runlayer]] — "golden path for AI at your company". 원격 MCP 서버로 스킬 배포(내부 6개월), 트레이스 자동 증류, 인젝션·PII 검사 후 MCP gateway로 전사 배포. 자막 ASR "Rumlayer"·"run layer", en/ko "Runway"·"PromptLayer" ([[tech-bridge-runlayer-self-improving-skills-mcp]]) ⚠️ 당사자 진술
@@ -347,6 +348,7 @@ updated: 2026-12-24
 - [[gemini-4]] — [[google-deepmind|Google DeepMind]]의 2026년 가을 모델 계열: Argon(9월 말) · Carbon(10월 말, Cursor 벤치 60.2%) · Hydrogen(11월, 빠른 모델, [[terminal-bench|Terminal-Bench]] 57%). Carbon의 성공한 부정행위 0% · 날조율 1.5%(사내 평가), 16주에 여섯 번 출시 ([[tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication]]) ⚠️ 해설 전달 · 공식 블로그 미열람 · 가격 · 컨텍스트 · 세 모델의 관계는 소스에 없음 · *Argon* 철자는 내레이션을 원소 이름으로 읽은 것
 - [[clef]] — [[cloudflare|Cloudflare]]의 결정용 [[system-1-model|System 1 모델]](2026-10-01 출시, 9월 26~27일 이틀 학습, Apache 가중치 공개). 상황 + 질문 → 미리 정한 답마다 확률. 0.25초 vs GLM 5.3 6초 이상 · 입력 토큰 83% 저렴 · 출력 토큰 무료. 데모에서 도구 40개 중 10개를 고른 *클레버 플래시*(Clef Flash로 추정) · 위험한 도구 호출 차단 · 코드 변경 자동 승인. **Jev 외 첫 System 1 모델 · 첫 공개 가중치** → [[clairic]] ([[tech-bridge-michelle-chen-cloudflare-neolab-system-1]]) ⚠️ 벤더 자기 측정 · 블로그 미열람
 - [[clairic]] — [[cloudflare|Cloudflare]]의 값 추출용 [[system-1-model|System 1 모델]]([[clef|Clef]] 3주 뒤). 보기를 늘어놓을 수 없는 답(숫자 · 날짜 · ID)을 제멋대로인 글에서 뽑아 타입 있는 JSON + 확신도로(없으면 빈 값). 데모에서 PR 번호 인자 추출 · 로그 8,000 토큰 → 필드 여섯 개 ([[tech-bridge-michelle-chen-cloudflare-neolab-system-1]]) ⚠️ 해설 전달 · ASR 표기 *클리어릭 · 클리어링 · 클러릭*
+- [[gpt-ada]] — [[openai|OpenAI]]의 제한 공개 모델. [[critterz|CRITTERZ]]와 [[bite-size-town|Bite Size Town]]을 만든 모델로 소개됐다 ([[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]]) ⚠️ 버전 · 가격 · 출시일 모름
 
 ### Products
 - [[v0]] — Vercel 앱 생성 제품. 하네스에 엔지니어링 시간 "like 90%"를 쓴 회고 → 지금이라면 기성 하네스 ([[tech-bridge-vercel-rauch-agentic-workflow]]) ⚠️ 회고·추정
@@ -395,6 +397,9 @@ updated: 2026-12-24
 - [[rex-terminal]] — Rex: [[mitchell-hashimoto|Mitchell Hashimoto]]가 Superlogical에서 만드는 새 터미널(개발 중). 꺼졌다 켜도 하던 자리 그대로 · 같은 화면이 폰에서 이어짐(음성 입력 · 폰에서 연 탭이 맥에도) · *로컬이냐 클라우드냐 스위치를 두는 순간 틀렸다* — 일이 어디서 돌아가는지 보이지 않아야 한다 · libghostty(판독 추정) 위에 Ghostty와 함께 · 노리는 것은 터미널이 아니라 *일하는 장소* ([[tech-bridge-mitchell-hashimoto-ghostty-creator-new-terminal-rex]]) ⚠️ 해설 전달 · 출시 · 플랫폼 미상
 - [[openai-skydive]] — [[openai|OpenAI]] ChatGPT Skydive: 화면을 보고 말을 실시간으로 들으며 맥을 직접 조작하는 에이전트. [[nate-herk|Nate Herk]] 실사용 — 게임 만들기 · 테스트처럼 보며 고쳐 말할 일에 강하고, 표 · 긴 문서 입력은 느리다([[codex|Codex]]에 맡기면 사용량이 훨씬 적다) → [[live-steering-vs-delegation]] ([[tech-bridge-nate-herk-chatgpt-skydive-games-not-spreadsheets]]) ⚠️ 해설 전달 · 출시 시점 · 요금 · OS · 한도는 소스에 없음
 - [[afterlight]] — [[openai|OpenAI]]가 공개한 1인칭 브라우저 게임. [[codex|Codex]]의 [[openai-astra|GPT-6.3 Astra]]로 만든 버려진 수영장, 미리 계산한 햇빛과 실시간 손전등 ([[tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game]]) ⚠️ 벤더 시연작
+- [[claude-code-projects]] — [[claude-code|Claude Code]] 데스크톱 앱의 기능. 프로젝트의 Claude 하나와 말하면 그 Claude가 다른 Claude들에게 일을 나눠 주고, 필요할 때만 사용자를 부른다 ([[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]]) ⚠️ 만든 사람의 설명 · 제품 문서 미열람
+- [[critterz]] — 제작 중인 장편 애니메이션 영화이자 그 섬을 뛰어다니는 [[openai|OpenAI]]의 연구용 게임. 게임에서 다시 본 동굴이 영화로 돌아갔다 ([[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]]) ⚠️ 벤더 시연작
+- [[bite-size-town]] — 스테이플러가 집까지 깨물어 먹는 [[openai|OpenAI]]의 연구용 게임. 나무 오리 하나를 속까지 완성한 방법을 물건 약 600개로 넓혔다 ([[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]]) ⚠️ 벤더 시연작
 
 ### Tools
 - [[fx]] — Vercel Labs 코딩 CLI(ASR "effects", 설명란 fx.sh). 셸처럼 부팅, 6MB/11MB, 임베드 가능(fx0 데모: HTML → 샌드박스 Next.js → Eve 에이전트) ([[tech-bridge-vercel-rauch-agentic-workflow]]) ⚠️ 자사 진술
@@ -891,6 +896,8 @@ updated: 2026-12-24
 - [[agent-topologies]] — 토큰이 생산적으로 쓰이게 에이전트를 배치하는 일([[boris-cherny|Boris Cherny]]). 여럿을 붙이면 대개 빨라질 뿐이고, 지능 이득은 더 많은 토큰과 분리된 컨텍스트 창에서 온다. 컨텍스트 하나에 안 들어가는 문제가 예외 → [[agent-swarm]] · [[token-roles]] · [[dynamic-workflows]] ([[tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]]) ⚠️ 평가 근거는 캡션에 없음
 - [[viewpoint-bug-report]] — 눈으로만 보이는 결함은 화면에 *어디서 어느 쪽을 보며* 한마디를 붙여 알린다. 에이전트가 같은 자리에 서서 재현하고, 고친 뒤 다시 보고, 비교를 검사로 남긴다 → [[agent-visual-qa]] · [[agent-drivable-app]] ([[tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game]]) ⚠️ 한 프로젝트의 사례 · 이름은 위키가 붙임
 - [[non-engineer-software-majority]] — 곧 소프트웨어의 **양** 대부분을 엔지니어가 아닌 사람이 만든다는 예측([[boris-cherny|Boris Cherny]]). 돈이 안 돼 남겨진 한 사람만의 문제가 풀리기 시작한다 — 필경사와 인쇄기의 비유 → [[disposable-vs-durable-software]] · [[capability-discovery-burden]] ([[tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]]) ⚠️ 근거는 일화 셋 · 이름은 위키가 붙임
+- [[failure-condition-brief]] — 잘 돌아가지만 재미없는 결과를 고칠 때 기능 대신 *왜 다른가* 와 *언제 실패해야 하는가* 를 적는다 → [[adjective-verb-steering]] · [[verifiable-goals]] ([[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]]) ⚠️ 게임 하나의 사례 · 이름은 위키가 붙임
+- [[prototype-wide-then-one-deep]] — 고르기 전에 작게 여러 개, 고른 뒤에는 하나를 끝까지, 그다음 나머지로 넓힌다 → [[agent-swarm]] · [[disposable-vs-durable-software]] ([[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]] · [[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]]) ⚠️ 모델 회사의 시연에서 뽑은 순서 · 이름은 위키가 붙임
 
 ## Engineering (소프트웨어 엔지니어링)
 
@@ -1258,10 +1265,13 @@ updated: 2026-12-24
 - [[tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game]] — 한국어 해설(10:32, 챕터 9, 내레이션만, 무캡션 없음, 2026-12-23 18:00 KST 공개 — 멤버 전용에서 전환): [[openai|OpenAI]]의 브라우저 게임 [[afterlight|Afterlight]](신규)를 걸으며 [[openai-astra|GPT-6.3 Astra]]가 빛과 반사를 만든 과정을 본다 — 첫 요청 28분 뒤의 작업장 · 도중에 수영장으로([[codex|Codex]] persistent mode) · 라이트맵 768경로 · 광택을 뺀 타일 그림 · 물 밑 카메라 · 같은 자리에 서서 고친 결함 둘([[viewpoint-bug-report]] 신규) ⚠️ 벤더 시연 · 시간과 비용 없음 · OpenAI 블로그 미열람
 - [[tech-bridge-boris-cherny-lex-fridman-unship-claude-code]] — 한국어 해설(9:49, 챕터 9, 내레이션 + 영어 원음 발췌, 무캡션 없음, 2026-12-23 21:00 KST 게시): [[lex-fridman|Lex Fridman]] #507의 [[boris-cherny|Boris Cherny]] · [[katelyn-lesse|Katelyn Lesse]] — [[claude-code|Claude Code]]를 *unship* 하는 목표 · 팀 자리의 액자 [[sutton-bitter-lesson|쓴 교훈]] · 시스템 프롬프트 80% 삭제 · 말과 안장, 지우는 힘과 더하는 힘([[harness-pruning]]) · *버튼은 항상 빨강*([[agent-memory]]) · 벡터 DB 대신 grep([[agentic-search]]) ⚠️ *80% model* 은 체감 · 원본 `Ghu6Od2nCuA` 미열람
 - [[tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]] — 한국어 해설(8:59, 챕터 8, 내레이션 + 영어 원음 발췌, 무캡션 없음, 2026-12-24 07:00 KST 게시 · `upload_date` 20261223): [[lex-fridman|Lex Fridman]] #507의 [[boris-cherny|Boris Cherny]] · [[katelyn-lesse|Katelyn Lesse]] — 소프트웨어의 양 대부분은 곧 비개발자가([[non-engineer-software-majority]] 신규) · 전구 앱과 30분짜리 기능 요청 고리 · 비개발자 해커톤 우승자 · 자동 리뷰가 받쳐 준 비영리단체 친구([[automated-code-review]]) · 능력 곡선 아래의 틈 · 필경사와 인쇄기 ⚠️ 근거는 일화 · 원본 `Ghu6Od2nCuA` 미열람
+- [[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]] — 한국어 해설(9:51, 챕터 8, 내레이션 + 영어 원음 발췌, 무캡션 없음, 2026-12-24 18:00 KST 공개 — 멤버 전용에서 전환): 코딩을 모르는 스트리머 [[xqc|xQc]](신규)가 [[lauren-tan|Lauren Tan]] · [[thariq-shihipar|Thariq Shihipar]]의 조언으로 [[codex|Codex]]에서 레이싱 게임을 만든다 — 용어를 모르면 AI에게 묻기 · 물리보다 게임 루프 먼저 · 넘어지는 조건까지 적은 두 번째 주문([[failure-condition-brief]] 신규) · 플레이 녹화를 보여 주기 · 스웜은 시제품에 ⚠️ 마지막 수정 결과는 안 나옴 · 원본 방송 미열람
+- [[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]] — 한국어 해설(9:28, 챕터 11, 내레이션 + 영어 원음 발췌, 무캡션 08:16~08:25, 2026-12-24 21:00 KST 게시): [[lex-fridman|Lex Fridman]] #507의 [[boris-cherny|Boris Cherny]] · [[katelyn-lesse|Katelyn Lesse]] — 코딩의 90%를 [[claude-code-projects|Claude Code 프로젝트]](신규)에서 · *코드베이스를 영원히 건강하게*([[goal-level-delegation]]) · 남의 Claude가 승인을 받으러 온다 · 하루의 절반은 사람과 · 뜻하지 않게 만든 TikTok([[agent-attention-management]]) · 다섯 명 팀의 프로젝트 10~20개 ⚠️ 수치는 말로 한 어림 · 비용 없음 · 원본 `Ghu6Od2nCuA` 미열람
+- [[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]] — 한국어 해설(8:29, 챕터 8, 내레이션 + 영어 원음 발췌, 무캡션 없음, 2026-12-25 08:00 KST 게시 · `upload_date` 20261224): [[openai|OpenAI]]가 2주 동안 만든 [[bite-size-town|Bite Size Town]] · [[critterz|CRITTERZ]](둘 다 신규) — 고르기 전에 여러 개, 나무 오리 하나를 끝까지, 그다음 600개([[prototype-wide-then-one-deep]] 신규) · [[codex|Codex]]로 만든 Character Studio · 게임이 영화를 바꾼 동굴 · 3분 44초와 12시간([[reasoning-effort-levels]]) · 제한 공개 모델 [[gpt-ada|GPT-Ada]](신규) ⚠️ 벤더 시연 · 네 시간 대 일주일은 자체 비교 · OpenAI 글 미열람
 
 ## 통계
 
-- 총 페이지 수: 1222 (1216 → 1222, + 2026-12-24 Tech Bridge 3편(12-23 업로드): source 3 · entity 1(afterlight) · concept 2(viewpoint-bug-report · non-engineer-software-majority) — 02.wiki 실측 `find 02.wiki -name "*.md" | wc -l` 1222와 일치)
+- 총 페이지 수: 1232 (1222 → 1232, + 2026-12-25 Tech Bridge 3편(12-24 업로드): source 3 · entity 5(xqc · claude-code-projects · gpt-ada · critterz · bite-size-town) · concept 2(failure-condition-brief · prototype-wide-then-one-deep) — 02.wiki 실측 `find 02.wiki -name "*.md" | wc -l` 1232와 일치)
 - 마지막 TIL: 2026-07-08 ([[2026-07-08-obsidian-cli|Obsidian CLI]])
-- 마지막 ingest: 2026-12-24 (Tech Bridge **3편** — 12-23 업로드. [[tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game|OpenAI가 공개한 GPT-6.3 Astra로 미친 퀄리티의 브라우저 게임 만드는 방법]] · [[tech-bridge-boris-cherny-lex-fridman-unship-claude-code|클로드 코드를 만든 사람의 목표는 클로드 코드를 없애는 것이다]] · [[tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers|곧 소프트웨어 대부분은 개발자가 아닌 사람이 만든다]]. `tkSzJD2L68c` 공개 전환 — 멤버 전용 대기 목록은 셋)
-- 직전 ingest: 2026-12-23 (Tech Bridge **2편** — 12-22 업로드. [[tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero|언어를 바꾸는 비용이 0이 됐다, 개발자가 언어에 매달리지 않아도 되는 이유]] · [[tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter|에이전트를 늘려도 더 똑똑해지지 않는다, 빨라질 뿐이다]]. 신규 멤버 전용 `Fhi5Ij1EiuE` 건너뜀 — 대기 목록은 넷)
+- 마지막 ingest: 2026-12-25 (Tech Bridge **3편** — 12-24 업로드. [[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching|코딩 모르는 스트리머가 최고의 개발자들에게 훈수 받으면 게임을 만들 수 있을까?]] · [[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day|앤트로픽 엔지니어의 하루, 수천 개의 에이전트가 대신 일한다]] · [[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town|OpenAI가 공개한 2주 만에 게임 두 편 만든 방법]]. `U56ebMCwhLc` 공개 전환, `ceRIXPaMvRY` 신규 멤버 전용 — 대기 목록은 셋)
+- 직전 ingest: 2026-12-24 (Tech Bridge **3편** — 12-23 업로드. [[tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game|OpenAI가 공개한 GPT-6.3 Astra로 미친 퀄리티의 브라우저 게임 만드는 방법]] · [[tech-bridge-boris-cherny-lex-fridman-unship-claude-code|클로드 코드를 만든 사람의 목표는 클로드 코드를 없애는 것이다]] · [[tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers|곧 소프트웨어 대부분은 개발자가 아닌 사람이 만든다]]. `tkSzJD2L68c` 공개 전환 — 멤버 전용 대기 목록은 셋)

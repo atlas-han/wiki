@@ -5,9 +5,9 @@ category: person
 tags: [cursor, grokbot, agents, refactoring]
 links:
   - https://x.com/poteto
-sources: [tech-bridge-grokbot-agent-teams, tech-bridge-lauren-tan-trusting-agents, tech-bridge-pstack-third-party-review, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-theo-coding-is-gardening, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama, tech-bridge-lauren-tan-restate-in-own-words-skills, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-lauren-tan-dont-build-factory-yet]
+sources: [tech-bridge-grokbot-agent-teams, tech-bridge-lauren-tan-trusting-agents, tech-bridge-pstack-third-party-review, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-theo-coding-is-gardening, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama, tech-bridge-lauren-tan-restate-in-own-words-skills, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-lauren-tan-dont-build-factory-yet, tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]
 created: 2026-09-01
-updated: 2026-12-22
+updated: 2026-12-25
 ---
 
 # Lauren Tan
@@ -205,3 +205,11 @@ Y Combinator Lightcone에 제품 매니저 [[roman-ugarte|Roman Ugarte]]와 함�
 - 배우는 법: *"if you want to learn anything you should build it a thousand times."*(10:18~10:22) — 그리고 Ira Glass의 *The Gap* 을 소개했다.
 
 ⚠️ 화자 배정은 내레이션 문맥에 따른 위키의 추정이다. 원본 대담(`7_kbBlaCQ9k`) 미열람. 원음 ASR의 *Grokbuild, formerly known as Crusor*(Cursor)는 그대로 두었다.
+
+## 2026-12-25 — 열두 번째 소스: 스트리머 xQc의 게임 훈수 ([[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]])
+
+한국어 해설(내레이션 + 방송 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- 용어를 모르면 AI에게 묻는다: *"hey, I don't know the terminology for graphics. Tell me, and then it will tell you what they mean."*(00:55~01:00)
+- 무엇을 만들지 모르면 몇 가지를 만들게 하고 써 본 뒤 고른다. 게임 안에 설정창을 두고 중력 같은 값을 그 자리에서 바꿔 본다(둘 다 내레이션). → [[prototype-wide-then-one-deep]](신규)
+- [[xqc|xQc]](신규)가 붙여넣은 *로렌이 보내준 자료* 의 내용은 캡션에 나오지 않는다. ⚠️ *Is it fun?* 을 말한 사람은 특정되지 않는다.

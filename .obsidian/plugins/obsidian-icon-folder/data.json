@@ -1565,5 +1565,18 @@
   "02.wiki/sources/tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers.md": "LiVideo",
   "02.wiki/entities/afterlight.md": "LiBoxes",
   "02.wiki/concepts/viewpoint-bug-report.md": "LiSearch",
-  "02.wiki/concepts/non-engineer-software-majority.md": "LiUsers"
+  "02.wiki/concepts/non-engineer-software-majority.md": "LiUsers",
+  "01.raw/articles/2026-12-24_코딩 모르는 스트리머가 최고의 개발자들에게 훈수 받으면 게임을 만들 수 있을까?.md": "LiNewspaper",
+  "01.raw/articles/2026-12-24_앤트로픽 엔지니어의 하루, 수천 개의 에이전트가 대신 일한다.md": "LiNewspaper",
+  "01.raw/articles/2026-12-24_OpenAI가 공개한 2주 만에 게임 두 편 만든 방법.md": "LiNewspaper",
+  "02.wiki/sources/tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching.md": "LiVideo",
+  "02.wiki/sources/tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day.md": "LiVideo",
+  "02.wiki/sources/tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town.md": "LiVideo",
+  "02.wiki/entities/xqc.md": "LiUser",
+  "02.wiki/concepts/failure-condition-brief.md": "LiTarget",
+  "02.wiki/entities/claude-code-projects.md": "LiBoxes",
+  "02.wiki/entities/gpt-ada.md": "LiBot",
+  "02.wiki/entities/critterz.md": "LiBoxes",
+  "02.wiki/entities/bite-size-town.md": "LiBoxes",
+  "02.wiki/concepts/prototype-wide-then-one-deep.md": "LiLayers"
 }

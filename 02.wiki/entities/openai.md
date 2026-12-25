@@ -3,11 +3,11 @@ title: OpenAI
 type: entity
 category: org
 tags: [ai-lab, gpt, codex, frontier-lab]
-sources: [openai-nextdoor-codex, tech-bridge-altman-frontier-rl-pause, tech-bridge-altman-agi-superintelligence, tech-bridge-altman-astra-hardware, tech-bridge-altman-g20-economic-boom, tech-bridge-dario-amodei-cbs-interview, tech-bridge-brockman-agi-era-defender-window, tech-bridge-rlhf-assistance-vs-automation, tech-bridge-altman-benioff-dreamforce, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-nadella-copilot-autopilot, tech-bridge-death-of-code-review, tech-bridge-altman-devday-dots, tech-bridge-brockman-start-building-before-ready, tech-bridge-cooking-with-codex, tech-bridge-stigg-ai-companies-building-banks, tech-bridge-codex-app-server, tech-bridge-chieng-lee-ai-video-production, tech-bridge-gpt-6-1-terra-first-look, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-peter-steinberger-2027-developer, tech-bridge-openai-gpt-6-cyber-keynote, tech-bridge-codex-agents-that-dont-quit, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-kokotajlo-diary-of-a-ceo-two-million-signature, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-nate-herk-chatgpt-skydive-games-not-spreadsheets, tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game]
+sources: [openai-nextdoor-codex, tech-bridge-altman-frontier-rl-pause, tech-bridge-altman-agi-superintelligence, tech-bridge-altman-astra-hardware, tech-bridge-altman-g20-economic-boom, tech-bridge-dario-amodei-cbs-interview, tech-bridge-brockman-agi-era-defender-window, tech-bridge-rlhf-assistance-vs-automation, tech-bridge-altman-benioff-dreamforce, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-nadella-copilot-autopilot, tech-bridge-death-of-code-review, tech-bridge-altman-devday-dots, tech-bridge-brockman-start-building-before-ready, tech-bridge-cooking-with-codex, tech-bridge-stigg-ai-companies-building-banks, tech-bridge-codex-app-server, tech-bridge-chieng-lee-ai-video-production, tech-bridge-gpt-6-1-terra-first-look, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-peter-steinberger-2027-developer, tech-bridge-openai-gpt-6-cyber-keynote, tech-bridge-codex-agents-that-dont-quit, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-kokotajlo-diary-of-a-ceo-two-million-signature, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-nate-herk-chatgpt-skydive-games-not-spreadsheets, tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game, tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]
 links:
   - "https://openai.com/"
 created: 2026-06-27
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # OpenAI
@@ -293,3 +293,11 @@ GPT 모델 패밀리와 ChatGPT·[[codex|Codex]]를 만드는 AI 연구·제품 
 한국어 해설(내레이션, 인용은 ko-orig). ⚠️ 2차 전달 — 바탕인 OpenAI 블로그는 열지 않았다.
 
 - [[openai-astra|GPT-6.3 Astra]]와 [[codex|Codex]]로 만든 브라우저 게임 [[afterlight|Afterlight]](신규)와 개발 블로그를 냈다. 해설은 첫 요청, 참고 이미지, 고친 결함 둘을 차례로 짚는다.
+
+## 2026-12-25 — 2주 만에 게임 두 편 ([[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]])
+
+한국어 해설(내레이션 + OpenAI 영상 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 2차 전달 — OpenAI 글과 영상은 열지 않았다.
+
+- [[critterz|CRITTERZ]] · [[bite-size-town|Bite Size Town]](둘 다 신규)을 만든 과정을 글과 영상으로 공개했다. 모델은 일부 기업과 연구 기관에만 열린 [[gpt-ada|GPT-Ada]](신규)다.
+- 어제 절의 [[afterlight|Afterlight]]에 이어 자기 모델로 만든 게임을 보인 사례다. 이번에는 Epic Games 전문가의 도움이 있었다(내레이션).
+- ⚠️ 네 시간 대 일주일은 *"오픈 AI가 스스로 비교한 숫자예요."*(03:25~03:27)

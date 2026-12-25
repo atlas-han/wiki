@@ -5,9 +5,9 @@ category: technique
 tags: [education, llm, learning]
 related: [regulatory-capture, retrieval-practice, ai-assisted-learning, ai-flipped-classroom, ai-engineering-skills-map, ai-learning-polarization]
 first-seen: tech-bridge-andrew-ng-ai-opportunity
-sources: [tech-bridge-andrew-ng-ai-opportunity, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-learn-anything-with-ai, tech-bridge-hassabis-fry-creativity-future, tech-bridge-andrew-ng-ai-engineering-skills-map, tech-bridge-lex-fridman-mathematicians-advice-ai-era, tech-bridge-lombrozo-learning-by-thinking-ai-tutor, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-scott-tolinski-more-productive-never-so-tired]
+sources: [tech-bridge-andrew-ng-ai-opportunity, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-learn-anything-with-ai, tech-bridge-hassabis-fry-creativity-future, tech-bridge-andrew-ng-ai-engineering-skills-map, tech-bridge-lex-fridman-mathematicians-advice-ai-era, tech-bridge-lombrozo-learning-by-thinking-ai-tutor, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-scott-tolinski-more-productive-never-so-tired, tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]
 created: 2026-08-31
-updated: 2026-12-22
+updated: 2026-12-25
 ---
 
 # Cognitive Offloading
@@ -83,3 +83,10 @@ IBM Technology 영상([[grace-ableidinger|Grace Ableidinger]])의 한국어 해�
 - 반론: *"그런데 그는 이게 꼭 나쁜 일만은 아니라고 말합니다."*(05:32~05:33) *"대신 새로운 방식으로 일하면서 새 길이 생긴다는 게 그의 생각입니다."*(06:18~06:20)
 
 이 페이지의 앞선 절들이 *어디까지 오프로드해도 되는가* 를 물었다면, 이 편은 **자기 보고 수치**(63%)와 함께 *잃는 것을 받아들이는* 쪽에 선다. ⚠️ 화자가 그 까닭을 설명하는 자리(05:36~06:16)는 무캡션이라 *새 길* 이 무엇인지는 알 수 없다. 63%는 측정이 아니라 응답자의 자기 평가다.
+
+## 2026-12-25 — 계산기와 전화번호: 그래도 좋은 쪽 ([[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[boris-cherny|Boris Cherny]]의 답(내레이션): *"어릴적 친구 전화번호는 다 외우는데 지금은 아내 번호도 기억하지 못한다고요."*(04:02~04:06) 그 시간에 하고 싶은 일을 하니 결국 좋다고 본다.
+- ⚠️ 전화번호는 잃어도 되는 기억이다. 맡긴 결과를 판단하는 데 쓰는 실력은 이 비유로 답이 되지 않는다(위키의 읽기).

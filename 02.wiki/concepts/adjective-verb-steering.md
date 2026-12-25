@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [design, steering, vocabulary, agent-skills, language, control]
 aliases: [Leitwort, designing at the speed of adjectives, 형용사 조향]
-related: [steering-altitude, no-one-shot-design, agent-skills, generator-evaluator-pattern, context-engineering, structured-brand-context, intentional-out-of-distribution, multimodal-elicitation, impeccable, generator-discriminator-gap]
+related: [steering-altitude, no-one-shot-design, agent-skills, generator-evaluator-pattern, context-engineering, structured-brand-context, intentional-out-of-distribution, multimodal-elicitation, impeccable, generator-discriminator-gap, failure-condition-brief]
 first-seen: tech-bridge-impeccable-design-steering
-sources: [tech-bridge-impeccable-design-steering, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]
+sources: [tech-bridge-impeccable-design-steering, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]
 created: 2026-09-12
-updated: 2026-11-29
+updated: 2026-12-25
 ---
 
 # 형용사·동사 조향
@@ -79,3 +79,10 @@ updated: 2026-11-29
 - 디자인 밖의 예: *"스티브 루이지가 X에 올린 프롬프트. 내 앱의 암묵적인 상태 기계를 전부 찾아줘."*(05:34~05:39)[=Steve Ruiz(더빙 표기, 미확인)] *"제이슨도 그게 뭔지 검색해 봤답니다."*(05:41) *"그런데 댓글에는 앱이 20% 빨라졌다는 이야기가 이어졌다고 그는 전했습니다."*(05:43~05:46) ⚠️ 20%는 전해 들은 댓글 이야기다.
 
 이 페이지가 스킬 쪽에서 어휘를 정의하는 방법을 다뤘다면, 여기서는 **사람이 어휘를 익히는** 쪽이다. 왜 어휘가 결과의 높이를 정하는지는 → [[generator-discriminator-gap]].
+
+## 2026-12-25 — 어휘가 없으면 어휘부터 묻는다 ([[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]])
+
+한국어 해설(내레이션 + 방송 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[lauren-tan|Lauren Tan]]이 코딩을 모르는 [[xqc|xQc]]에게: *"I don't know the terminology for graphics. Tell me"*(00:55~00:58) 배운 낱말로 다시 원하는 것을 말한다.
+- 이 페이지는 어휘를 아는 사람의 조향을 다뤘다. 이 소스는 어휘를 **에이전트에게서 빌리는** 앞 단계를 더한다. 어휘로도 안 되는 느낌은 조건으로 옮긴다 → [[failure-condition-brief]](신규)

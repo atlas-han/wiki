@@ -3,9 +3,9 @@ title: Thariq Shihipar
 type: entity
 category: person
 tags: [anthropic, claude-code, agent-engineering]
-sources: [tech-bridge-claude-code-team-workflow, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]
+sources: [tech-bridge-claude-code-team-workflow, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]
 created: 2026-09-05
-updated: 2026-11-30
+updated: 2026-12-25
 ---
 
 # Thariq Shihipar
@@ -65,3 +65,11 @@ Latent Space 대담의 한국어 해설(2026-11-29 공개, 사흘 멤버 전용 
 - **연구의 자동화에 대해.** *"생물학 실험실의 손일 같은 어려운 기술 작업은 자동화되고 남는 건 어떤 실험을 할지, 대표를 어떻게 설득할지 같은 지식 노동입니다."*(11:16~11:22) *"그는 누구에게나 컴퓨터 예산은 정해져 있다고 말합니다. 그걸 어디에 쓰고 쉬면 되죠."*(11:30~11:33)[=컴퓨트 예산으로 보인다]
 
 ⚠️ ASR은 이름을 *타리크 시파르* · *타리크* 로, 영어 더빙 ASR은 *Tariq Shifa* 로 적는다(11-23 편과 또 다르다) — 철자는 제목과 설명란을 따랐다.
+
+## 2026-12-25 — 물리보다 게임 루프 먼저, 말보다 플레이 녹화 ([[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]])
+
+한국어 해설(내레이션 + 방송 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- 물리 효과를 넣기 전에: *"we have to figure out how to make physics part of the the game loop, right?"*(01:51~01:54) 게임에 필요 없으면 시간을 쓰지 않는다.
+- 말로 답답하면 녹화한다: *"record yourself playing the game and point at things"*(07:35~07:39) → [[viewpoint-bug-report]]
+- [[codex|Codex]]의 추론 강도는 Ultra 대신 한 단계 낮은 Extra High를 권했다(내레이션). 해설은 그를 *오픈 AI의 타리크* 로 소개한다.

@@ -6,9 +6,9 @@ tags: [podcast, interviewer, ai, mathematics, education]
 aliases: [Lex Fridman, 렉스 프리드먼, 렉스, Lex Fridman Podcast]
 links:
   - https://lexfridman.com/math-ai-crisis-transcript/
-sources: [tech-bridge-lex-fridman-mathematicians-advice-ai-era, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter, tech-bridge-boris-cherny-lex-fridman-unship-claude-code, tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]
+sources: [tech-bridge-lex-fridman-mathematicians-advice-ai-era, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter, tech-bridge-boris-cherny-lex-fridman-unship-claude-code, tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers, tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]
 created: 2026-11-16
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # Lex Fridman
@@ -73,3 +73,9 @@ updated: 2026-12-24
 한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
 
 - [[boris-cherny|Boris Cherny]]의 전구 앱과 필경사 비유, [[katelyn-lesse|Katelyn Lesse]]의 능력 곡선이 나오는 대목이다. 발췌에 Lex의 질문은 잡히지 않는다. → [[non-engineer-software-majority]](신규)
+
+## 2026-12-25 — #507의 또 다른 대목: 엔지니어의 하루 ([[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- 다 맡기면 할 줄 알던 일을 잊지 않겠느냐고 묻는다(내레이션). 자신은 오토바이 헬멧 속 녹음기에 생각을 남기고, 인터넷이 닿으면 Claude에게 넘긴다(내레이션). → [[cognitive-offloading]]

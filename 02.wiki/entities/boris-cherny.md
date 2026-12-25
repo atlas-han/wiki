@@ -5,9 +5,9 @@ category: person
 tags: [anthropic, claude-code]
 aliases: [보리스 체르니, Boris]
 links: []
-sources: [tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-claude-duet-proactive-assistant, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-frank-coyle-ontologies-as-guardrails, tech-bridge-uber-cto-ai-adoption-mandate-failed, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter, tech-bridge-boris-cherny-lex-fridman-unship-claude-code, tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]
+sources: [tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-claude-duet-proactive-assistant, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-frank-coyle-ontologies-as-guardrails, tech-bridge-uber-cto-ai-adoption-mandate-failed, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter, tech-bridge-boris-cherny-lex-fridman-unship-claude-code, tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers, tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]
 created: 2026-10-23
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # Boris Cherny
@@ -104,3 +104,11 @@ Karpathy 해설이 *루프에서 손을 떼려면 믿을 수 있어야 한다* �
 - *"I think the people that will write the most software very soon are not going to be engineers."*(00:08~00:13) → [[non-engineer-software-majority]](신규)
 - 집의 전구 앱: 아내가 양식에 적으면 Claude가 만들어 TestFlight로 보내고 *"30 minutes later it's updated on her phone."*(02:37~02:39)
 - 비유는 1400년의 필경사와 인쇄기다. 다음에 올 것은 *"I don't know the answer."*(08:20~08:22)
+
+## 2026-12-25 — Lex Fridman #507: 수천 개가 늘 돌고, 하루의 반은 사람과 ([[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- *"At any moment of the day, I have hundreds, thousands of agents that are out and doing stuff"*(00:06~00:09) 코딩의 약 90%는 [[claude-code-projects|Claude Code 프로젝트]](신규)에서 한다.
+- 프롬프트의 변화: *"fix this test."*(01:46) → *"keep the codebase healthy and keep doing it forever."*(01:48~01:51)
+- 여러 세션을 오가는 화면에 대한 자기 비판: *"I think we Accidentally designed this product experience where it feels like TikTok or something."*(06:56~07:02) → [[agent-attention-management]]

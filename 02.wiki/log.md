@@ -3459,3 +3459,23 @@ IBM 편은 **수치·사례·자사 제품이 하나도 없는** 10분 프레이
   - 보강: [[boris-cherny]] · [[katelyn-lesse]] · [[lex-fridman]] · [[claude-code]] · [[disposable-vs-durable-software]] · [[automated-code-review]]
   - 무캡션 0, 인용 38건 기계 대조 불일치 0.
 - [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).
+
+## [2026-12-25] ingest | Tech Bridge — 12-24 업로드 3편 (xQc의 레이싱 게임 · 앤트로픽 엔지니어의 하루 · OpenAI의 게임 두 편)
+
+목록 `--playlist-end 30` → 30줄. vault에 없는 롱폼 5편 중 공개 3편을 ingest. ✅ **`U56ebMCwhLc` 멤버 전용 → `public` 전환**(`upload_date` 20261220 → 20261224). **신규 멤버 전용 `ceRIXPaMvRY`**(*클로드 코드 만든 사람이 직접 공개한 요즘 사용법 12가지*, 9:13, `upload_date` 20261223)는 건너뜀. `Fhi5Ij1EiuE` · `Yhck-x6VuLs`는 단건 조회에서 여전히 `subscriber_only`. **대기 목록은 셋.** 자막 429 없음.
+
+**신규 source 3 · entity 5 · concept 2**, 기존 페이지 보강 18개(+ tech-bridge), index **1222 → 1232**(실측 일치).
+
+- `U56ebMCwhLc`(9:51, 챕터 8) → [[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]]: xQc 방송 통화(`a-r0b7G6d6I`, 미열람)의 한국어 해설. 12-24 18:00 KST 공개(멤버 전용 → `public`).
+  - 신규: [[xqc]](entity) · [[failure-condition-brief]](concept)
+  - 보강: [[lauren-tan]] · [[thariq-shihipar]] · [[codex]] · [[agent-swarm]](갈래에는 스웜, 전부에는 아니다) · [[adjective-verb-steering]] · [[reasoning-effort-levels]] · [[viewpoint-bug-report]](녹화)
+  - 무캡션 0, 인용 39건 기계 대조 불일치 0.
+- `UYMCpV0qRbk`(9:28, 챕터 11) → [[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]]: Lex Fridman Podcast #507(`Ghu6Od2nCuA`, 미열람)의 엔지니어의 하루 대목 한국어 해설. 12-24 21:00 KST 게시.
+  - 신규: [[claude-code-projects]](entity)
+  - 보강: [[boris-cherny]] · [[katelyn-lesse]] · [[lex-fridman]] · [[claude-code]] · [[agent-attention-management]](TikTok) · [[goal-level-delegation]](끝이 없는 목표) · [[cognitive-offloading]] · [[always-on-agent-architecture]] · [[agent-topologies]]
+  - ⚠️ 무캡션 한 곳(08:16~08:25, 두 트랙 모두). 인용 47건 기계 대조 불일치 0.
+- `1N6N2eBncek`(8:29, 챕터 8) → [[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]]: OpenAI 공식 글과 영상(`Fe1KhJWR-UI`, 미열람) 바탕의 게임 두 편 제작기 해설. 12-25 08:00 KST 게시(`upload_date` 20261224).
+  - 신규: [[critterz]] · [[bite-size-town]] · [[gpt-ada]](entity) · [[prototype-wide-then-one-deep]](concept)
+  - 보강: [[openai]] · [[codex]](Character Studio) · [[reasoning-effort-levels]](3분 44초와 12시간) · [[agent-visual-qa]]
+  - 무캡션 0, 인용 40건 기계 대조 불일치 0.
+- [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).

@@ -5,9 +5,9 @@ category: technique
 tags: [qa, verification, multimodal, completeness, design]
 related: [generator-evaluator-pattern, agent-verification-skill, verification-bottleneck, skill-evals, multimodal-elicitation, design-handoff-friction, watermelon-slicing-review, agent-prepared-evaluation, viewpoint-bug-report]
 first-seen: tech-bridge-one-designer-plus-ai
-sources: [tech-bridge-one-designer-plus-ai, tech-bridge-factory-software-factory, tech-bridge-agentcraft-strategy-game, tech-bridge-railway-polished-internal-tools, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-lauren-tan-dont-build-factory-yet, tech-bridge-yk-sugi-google-ai-code-review-watermelon, tech-bridge-lucas-meijer-agent-prepares-your-evaluation, tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game]
+sources: [tech-bridge-one-designer-plus-ai, tech-bridge-factory-software-factory, tech-bridge-agentcraft-strategy-game, tech-bridge-railway-polished-internal-tools, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-lauren-tan-dont-build-factory-yet, tech-bridge-yk-sugi-google-ai-code-review-watermelon, tech-bridge-lucas-meijer-agent-prepares-your-evaluation, tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game, tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]
 created: 2026-09-15
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # Agent Visual QA
@@ -99,3 +99,10 @@ updated: 2026-12-24
 
 - [[afterlight|Afterlight]]의 두 결함에서 [[openai-astra|Astra]]는 보고된 시점으로 카메라를 옮겨 확인했다. 깜빡임은 문턱 앞뒤의 두 장을 비교해 찾았다: *"두 자리의 간격은 10마이크로미터입니다."*(07:58~08:00)
 - 그 비교를 검사로 남겨 나중에 만든 방에서도 비슷한 문제를 찾았다. 이 페이지의 열거 검사와 달리 **두 화면이 같아야 한다** 는 기준이 있는 시각 검증이다. → [[viewpoint-bug-report]](신규)
+
+## 2026-12-25 — 가장 크게 어긋난 것부터 고친다 ([[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]])
+
+한국어 해설(내레이션 + OpenAI 영상 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 2차 전달 — OpenAI 글과 영상은 열지 않았다.
+
+- [[openai|OpenAI]]가 공개한 프롬프트(내레이션 전달): *"참고 그림과 결과를 비교해서 가장 크게 어긋난 것부터 고치라고 시켰거든요."*(07:06~07:10)
+- 비교할 기준 그림과 **고치는 순서** 를 함께 준 시각 검증이다. 긴 작업이 작은 흠에 시간을 쓰는 것을 막는 지시로 읽힌다(위키의 읽기). 원문 프롬프트는 확인하지 않았다.

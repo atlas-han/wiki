@@ -6,9 +6,9 @@ tags: [human-attention, multi-agent, orchestration-ui, supervision, burnout, vis
 aliases: [주의 관리, 사람 주의가 병목, we are the bottleneck, raise the ceiling lower the floor, 천장 높이기 바닥 낮추기, 게임식 에이전트 감독]
 related: [verification-bottleneck, agent-manager-analogy, orchestras-not-factories, steering-altitude, agent-visual-qa, multiplayer-agent-context, software-factory, loop-is-the-product, capability-discovery-burden, minimizing-reader-load, persistent-agent-teams, goal-level-delegation, manager-bot-coding-agent-split, workshop-before-factory, ai-mania]
 first-seen: tech-bridge-agentcraft-strategy-game
-sources: [tech-bridge-agentcraft-strategy-game, tech-bridge-lee-robinson-always-on-agents, tech-bridge-claude-duet-proactive-assistant, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-mehul-mohan-herdr-app-vs-cmux, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-garry-tan-agents-two-years, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-scott-tolinski-more-productive-never-so-tired]
+sources: [tech-bridge-agentcraft-strategy-game, tech-bridge-lee-robinson-always-on-agents, tech-bridge-claude-duet-proactive-assistant, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-mehul-mohan-herdr-app-vs-cmux, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-garry-tan-agents-two-years, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-scott-tolinski-more-productive-never-so-tired, tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]
 created: 2026-10-09
-updated: 2026-12-22
+updated: 2026-12-25
 ---
 
 # 에이전트 주의 관리 (Agent Attention Management)
@@ -142,3 +142,11 @@ updated: 2026-12-22
 - 처방: *"다른 일을 같이 하기보다 에이전트 하나가 일하는 걸 지켜보는 편이 훨씬 편하다는 답입니다."*(07:03~07:07) 그리고 Scott 자신의 원음(영어, Q&A): *"AI coding has made that worse because now if I have any idea that just pops up at any given point, I can go prompt and investigate that now I got two more threads open."*(08:19~08:27)<!--k-->
 
 이 페이지가 모아 온 처방은 대개 **인터페이스**(상태 표시 · 알림 고르기 · 질문 하나)다. 이 편은 사람 쪽에서 답한다 — 동시에 돌리는 수를 줄이고, 떨어져 있을 시간을 장치로 지킨다. ⚠️ 80% / 40%는 상관관계이고 인과 방향은 캡션에 없다. 그래프 부분(03:58~04:21)은 무캡션.
+
+## 2026-12-25 — 만든 사람의 고백: 뜻하지 않게 TikTok을 만들었다 ([[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[boris-cherny|Boris Cherny]]: *"Your attention is fragmented. It's like scrolling through a feed."*(07:03~07:05) *"it honestly feels bad."*(07:16~07:17)
+- 처방은 층 하나를 더하는 것이다. [[claude-code-projects|프로젝트]](신규)의 Claude가 거르고 *"only when it needs your attention will it surface stuff."*(07:44~07:46)
+- ⚠️ 두 부담이 남는다. 팀은 동시에 *"10, 20 like projects"*(08:30) 를 돌리고, [[katelyn-lesse|Katelyn Lesse]]에게는 **남의** Claude가 승인을 받으러 온다. 이 페이지가 주로 다룬 것은 내 에이전트의 알림이었다.

@@ -4,11 +4,11 @@ type: concept
 category: technique
 tags: [visual-debugging, bug-report, screenshot, reproduction, regression-test, agent-feedback, ai-game-development, codex]
 aliases: [viewpoint bug report, 같은 자리에 서서 보게 하기, 화면과 한마디]
-related: [agent-visual-qa, agent-verification-skill, agent-drivable-app, verifiable-goals]
+related: [agent-visual-qa, agent-verification-skill, agent-drivable-app, verifiable-goals, failure-condition-brief]
 first-seen: tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game
-sources: [tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game]
+sources: [tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game, tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # 시점 붙은 버그 보고 (Viewpoint Bug Report)
@@ -48,3 +48,10 @@ updated: 2026-12-24
 ## References
 
 - [[tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game]] · [[afterlight]] · [[openai-astra]] · [[codex]]
+
+## 2026-12-25 — 화면 한 장에서 플레이 녹화로 ([[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]])
+
+한국어 해설(내레이션 + 방송 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[thariq-shihipar|Thariq]]: *"record yourself playing the game and point at things and be like, Hey, this is what I like. this is what I don't like"*(07:35~07:41)
+- 이 페이지의 둘째 사례(깜빡임)는 화면 한 장으로 모자라 말을 보탰다. 녹화는 **자리와 동작을 함께** 준다. 대신 에이전트가 영상을 읽을 수 있어야 하고, 어느 순간인지는 여전히 사람이 가리킨다. ⚠️ 권한 방법이고, xQc가 실제로 써 본 결과는 영상에 없다.

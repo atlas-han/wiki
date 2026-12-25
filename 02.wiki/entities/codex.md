@@ -3,11 +3,11 @@ title: Codex
 type: entity
 category: product
 tags: [openai, coding-agent, gpt, fast-mode]
-sources: [openai-nextdoor-codex, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-brockman-agi-era-defender-window, tech-bridge-lopopolo-agent-harness, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-death-of-code-review, tech-bridge-altman-devday-dots, tech-bridge-cooking-with-codex, tech-bridge-brockman-start-building-before-ready, tech-bridge-codex-app-server, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-codex-agents-that-dont-quit, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-nate-herk-chatgpt-skydive-games-not-spreadsheets, tech-bridge-vb-junior-hired-irrefutable-proof, tech-bridge-theo-openai-skydive-no-mouse-keyboard, tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game]
+sources: [openai-nextdoor-codex, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-brockman-agi-era-defender-window, tech-bridge-lopopolo-agent-harness, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-death-of-code-review, tech-bridge-altman-devday-dots, tech-bridge-cooking-with-codex, tech-bridge-brockman-start-building-before-ready, tech-bridge-codex-app-server, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-codex-agents-that-dont-quit, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-nate-herk-chatgpt-skydive-games-not-spreadsheets, tech-bridge-vb-junior-hired-irrefutable-proof, tech-bridge-theo-openai-skydive-no-mouse-keyboard, tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game, tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching, tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]
 links:
   - "https://openai.com/index/nextdoor/"
 created: 2026-06-27
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # Codex
@@ -204,3 +204,17 @@ DevDay 2026 발표 *"What Will You Build With Coding Agents That Don't Quit?"* �
 
 - [[afterlight|Afterlight]] 제작에서 작업장을 만들던 [[openai-astra|GPT-6.3 Astra]]에게 도중에 수영장으로 바꿔 달라고 했다: *"코덱스의 퍼시스턴트 모드에선 이렇게 중간에 말을 걸 수 있습니다."*(01:42~01:43)
 - 앞서 부탁한 조명 작업은 그대로 이어 가게 했다. 오래 도는 작업이 중간 지시를 받는 예다.
+
+## 2026-12-25 — 코딩을 모르는 스트리머의 Unreal 게임 ([[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]])
+
+한국어 해설(내레이션 + 방송 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[xqc|xQc]](신규)가 말로 주문해 Unreal Engine 5 레이싱 게임을 만들었다. 서브에이전트 셋이 차의 움직임 · 트럭의 생김새 · 협곡을 나눠 맡고, 지시한 쪽이 합쳐 돌려 봤다.
+- 첫 버전은 매끄럽게 돌았지만 원하던 게임이 아니었다: *"I thought this would be like a jank fest."*(04:22) → [[failure-condition-brief]](신규)
+
+## 2026-12-25 — 게임보다 먼저 만든 도구, Character Studio ([[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]])
+
+한국어 해설(내레이션 + OpenAI 영상 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 2차 전달 — OpenAI 글과 영상은 열지 않았다.
+
+- [[critterz|CRITTERZ]] 팀은 캐릭터의 표정과 털을 시험하는 도구부터 만들었다: *"we built this tool from scratch in Codex."*(05:05~05:07)
+- [[bite-size-town|Bite Size Town]]에서는 단계별로 커지는 게임의 거친 시제품을 곁에서 만들게 했다: *"I had Codex create just like very loosely some type of game that had tiers."*(01:57~02:01)

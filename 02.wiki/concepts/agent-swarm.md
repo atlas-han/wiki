@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [parallelism, sub-agents, context-window, pstack, aggregation]
 aliases: [swarm, 겁 없는 병렬성, fearless parallelism]
-related: [agent-arena, dynamic-workflows, sweeper-agent, context-engineering, multiplayer-agent-context, files-vs-database-agent-memory, three-level-agent-review, kimi, capability-time-window, agent-topologies]
+related: [agent-arena, dynamic-workflows, sweeper-agent, context-engineering, multiplayer-agent-context, files-vs-database-agent-memory, three-level-agent-review, kimi, capability-time-window, agent-topologies, prototype-wide-then-one-deep]
 first-seen: tech-bridge-pstack-third-party-review
-sources: [tech-bridge-pstack-third-party-review, tech-bridge-brockman-agi-era-defender-window, tech-bridge-oracle-agent-memory-harness, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-factory-software-factory, tech-bridge-altman-devday-dots, tech-bridge-three-level-agent-review, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-ishaan-dey-judgement-is-the-last-job, tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]
+sources: [tech-bridge-pstack-third-party-review, tech-bridge-brockman-agi-era-defender-window, tech-bridge-oracle-agent-memory-harness, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-factory-software-factory, tech-bridge-altman-devday-dots, tech-bridge-three-level-agent-review, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-ishaan-dey-judgement-is-the-last-job, tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter, tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]
 created: 2026-09-14
-updated: 2026-12-23
+updated: 2026-12-25
 ---
 
 # 에이전트 스웜
@@ -140,3 +140,11 @@ DevDay 2026 대담에서 진행자가 *"if an agent solves a Navier Stokes in a 
 
 - [[boris-cherny|Boris Cherny]]: *"usually it's about latency. There's some intelligence effects, but it's actually quite slight."*(03:20~03:24) 나눌 수 있는 문제에서는 *"you can get the problem done much faster."*(00:59~01:01)
 - 쪼갠 문제에 여럿을 붙이는 스웜은 이 구분에서 *빨라지는* 쪽이다. ⚠️ 위의 수학 사례(한 문제에 에이전트 1만 개)와는 강조가 다르다 — 이득이 토큰 양에서 왔는지 병렬 배치에서 왔는지 가를 근거가 없어 미해소로 둔다. → [[agent-topologies]](신규)
+
+## 2026-12-25 — 갈래에는 스웜, 전부에는 아니다 ([[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]])
+
+한국어 해설(내레이션 + 방송 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- 서브에이전트를 늘 최대로 부르려는 [[xqc|xQc]]에게 한 말(화자 미특정): *"Some stuff is not, so actually if you swarm everything that can actually slow you down."*(08:21~08:25)
+- 알맞은 자리는 서로 다른 시제품이다: *"swarmed a few different prototypes"*(08:31) 부품을 나눈 첫 버전과 달리 **결과를 비교해 고르는** 병렬이다. → [[prototype-wide-then-one-deep]](신규)
+- 12-23 절의 *여럿의 이득은 대부분 속도* 에 조건이 붙는다. 나눌 수 없는 일에서는 속도도 잃는다.

@@ -6,9 +6,9 @@ tags: [multi-agent, agent-topologies, parallelism, latency, context-window, toke
 aliases: [agent topologies, agent topology, 에이전트 배치도, 멀티 에이전트는 속도다, 에이전트 몇 개]
 related: [agent-swarm, dynamic-workflows, token-roles, subagent-folding, fork-subagent, context-engineering, sutton-bitter-lesson]
 first-seen: tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter
-sources: [tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]
+sources: [tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter, tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-25
 ---
 
 # 에이전트 토폴로지 (Agent Topologies)
@@ -59,3 +59,10 @@ updated: 2026-12-23
 ## References
 
 - [[tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter]] · [[boris-cherny]] · [[katelyn-lesse]] · [[claude-code]]
+
+## 2026-12-25 — 프로젝트: 한 층 위의 Claude 하나 ([[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]])
+
+한국어 해설(내레이션 + 팟캐스트 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- [[claude-code-projects|Claude Code 프로젝트]](신규)의 모양: *"quad will start other quads that will do this work. The other quads will talk to each other. They'll talk to the project"*(07:35~07:42)
+- 같은 대담에서 여럿의 이득을 대부분 속도라고 한 [[boris-cherny|Boris Cherny]]가 여기서 얻는 것은 셋째 이득, **사람이 창을 덜 바꾸는 것** 이다(위키의 읽기).

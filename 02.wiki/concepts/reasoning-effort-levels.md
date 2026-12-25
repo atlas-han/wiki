@@ -6,9 +6,9 @@ tags: [reasoning-effort, effort-level, cost, benchmark, fable-5-2, claude-code, 
 aliases: [effort level, reasoning effort, 추론 강도, effort setting, low/medium/high/xhigh/max, extra high, xhigh]
 related: [prompt-debt, ultracode, model-mixing-economics, token-roles, fable-5-2, claude-opus-5-5, model-temperament-routing]
 first-seen: tech-bridge-chase-ai-fable-5-2-prompting-rules
-sources: [tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-addy-osmani-which-claude-model, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-fable-5-2-start-with-opus, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses]
+sources: [tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-addy-osmani-which-claude-model, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-fable-5-2-start-with-opus, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses, tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching, tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]
 created: 2026-11-12
-updated: 2026-12-22
+updated: 2026-12-25
 ---
 
 # 추론 강도 (Reasoning Effort Levels)
@@ -96,3 +96,17 @@ updated: 2026-12-22
 - 사용자의 습관(Nate Herk 원음): *"I would then add more instructions to that skill. That would be my default go to rather than my default being, Okay, let's just try this task on high."*(09:04~09:11)<!--k-->
 
 11-13 Addy Osmani 편의 *모델보다 effort 먼저* 가 벤더 가이드였다면, 이 편은 **지시보다 effort 먼저** 를 Anthropic 글의 권고로 전한다. ⚠️ effort를 올렸을 때의 비용 · 품질 수치는 캡션에 없다 — Nate Herk도 *둘 다 몇 번 돌려 비교해 볼 만하다* 고만 한다.
+
+## 2026-12-25 — 게임 제작에서도 한 단계 낮게 ([[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]])
+
+한국어 해설(내레이션 + 방송 영어 원음 발췌, 인용은 모두 ko-orig. 화자 표시가 없어 내레이션의 소개로 정했다. 원본 미열람).
+
+- 무조건 가장 높은 설정이냐는 [[xqc|xQc]]의 물음에 [[thariq-shihipar|Thariq]]의 답(내레이션): *"타릭은 울트라까지는 과하다며 한 단계 낮은 엑스트라 하이를 권합니다."*(03:35~03:39) ⚠️ 당시 [[codex|Codex]] 기준이고 까닭은 캡션에 없다.
+
+## 2026-12-25 — 3분 44초 · 한 시간 · 12시간 ([[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]])
+
+한국어 해설(내레이션 + OpenAI 영상 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 2차 전달 — OpenAI 글과 영상은 열지 않았다.
+
+- [[openai|OpenAI]]가 같은 캐릭터를 두고 생각하는 시간만 바꿨다: *"왼쪽은 3분 44초, 오른쪽은 12시간 걸린 결과예요."*(06:40~06:42) 움직이는 장면에서 차이가 컸다.
+- 수확은 줄어든다: *"한 시간짜리와 12시간짜리는 얼핏 보면 꽤 비슷하거든요."*(06:57~07:02)
+- ⚠️ 눈으로 본 비교이고 한 과제다. 시간이 effort 단계와 어떻게 이어지는지, 비용이 얼마인지는 캡션에 없다.

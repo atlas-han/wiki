@@ -267,8 +267,11 @@ sources:
   - tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game
   - tech-bridge-boris-cherny-lex-fridman-unship-claude-code
   - tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers
+  - tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching
+  - tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day
+  - tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town
 created: 2026-06-03
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 
 # Tech Bridge
@@ -2543,3 +2546,25 @@ updated: 2026-12-24
 - ⚠️ 화자 표시 없음. 다음 편 예고는 *Anthropic 엔지니어 한 명이 열 명, 백 명 몫을 하는 하루* 다.
 
 **멤버 전용**: 신규 없음. ✅ `tkSzJD2L68c` 공개 전환. `U56ebMCwhLc` · `Fhi5Ij1EiuE` · `Yhck-x6VuLs` 지속(단건 조회 `subscriber_only`). **대기 목록은 셋.**
+
+## 2026-12-24 업로드 3편 — xQc의 레이싱 게임 · 앤트로픽 엔지니어의 하루(Lex Fridman #507) · OpenAI의 게임 두 편 (2026-12-25 ingest)
+
+[[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching|코딩 모르는 스트리머가 최고의 개발자들에게 훈수 받으면 게임을 만들 수 있을까?]](`U56ebMCwhLc`, 9:51, 공식 챕터 8) — xQc가 Codex로 레이싱 게임을 만든 방송의 해설 ([[xqc]](신규) · [[failure-condition-brief]](신규) · [[lauren-tan]] · [[thariq-shihipar]] · [[codex]] · [[agent-swarm]] · [[adjective-verb-steering]] · [[reasoning-effort-levels]] · [[viewpoint-bug-report]])
+
+- 게시: 12-24 18:00 KST. ✅ 멤버 전용(12-22 ~ 12-24 회차에서 건너뜀)에서 공개로 바뀌었다. `upload_date`도 20261220 → 20261224.
+- 자막: ko-orig에 내레이션과 원음 발췌(31%)가 모두 잡혔고 무캡션 0.
+- ⚠️ 화자 표시 없음. *Is it fun?* 과 스웜 조언의 화자는 특정하지 못했다.
+
+[[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day|앤트로픽 엔지니어의 하루, 수천 개의 에이전트가 대신 일한다]](`UYMCpV0qRbk`, 9:28, 공식 챕터 11) — Lex Fridman Podcast #507 해설, 엔지니어의 하루 대목 ([[claude-code-projects]](신규) · [[boris-cherny]] · [[katelyn-lesse]] · [[lex-fridman]] · [[claude-code]] · [[agent-attention-management]] · [[goal-level-delegation]] · [[cognitive-offloading]] · [[always-on-agent-architecture]] · [[agent-topologies]])
+
+- 게시: 12-24 21:00 KST. 어제 편이 예고한 대목이다.
+- 자막: ko-orig에 내레이션과 원음 발췌(46%)가 모두 잡혔다. ⚠️ 08:16~08:25 무캡션(두 트랙 모두).
+- ⚠️ 화자 표시 없음. *10, 20 projects* 의 화자는 소개되지 않는다.
+
+[[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town|OpenAI가 공개한 2주 만에 게임 두 편 만든 방법]](`1N6N2eBncek`, 8:29, 공식 챕터 8) — OpenAI의 게임 두 편 제작기 해설 ([[critterz]] · [[bite-size-town]] · [[gpt-ada]] · [[prototype-wide-then-one-deep]](모두 신규) · [[openai]] · [[codex]] · [[reasoning-effort-levels]] · [[agent-visual-qa]])
+
+- 게시: `upload_date` 20261224, `timestamp` 기준 12-25 08:00 KST.
+- 자막: ko-orig에 내레이션과 원음 발췌(27%)가 모두 잡혔고 무캡션 0.
+- ⚠️ *조지 추루가* · *닉 클레벨로프* 는 로마자 표기를 확인하지 못해 페이지를 만들지 않았다.
+
+**멤버 전용**: 신규 `ceRIXPaMvRY`(*클로드 코드 만든 사람이 직접 공개한 요즘 사용법 12가지*, 9:13). ✅ `U56ebMCwhLc` 공개 전환. `Fhi5Ij1EiuE` · `Yhck-x6VuLs` 지속(단건 조회 `subscriber_only`). **대기 목록은 셋.**
