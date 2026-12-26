@@ -4,11 +4,11 @@ type: concept
 category: framing
 tags: [trust, parallelism, adoption, management, agents]
 aliases: [trust curve, 신뢰 사다리, 병렬성은 신뢰의 함수]
-related: [agent-manager-analogy, agent-verification-skill, behavior-validated-trust, persistent-agent-teams, cloud-agent-delegation, hard-vs-soft-enforcement, taste-vs-judgment, deep-modules, machine-trust-layers]
+related: [agent-manager-analogy, agent-verification-skill, behavior-validated-trust, persistent-agent-teams, cloud-agent-delegation, hard-vs-soft-enforcement, taste-vs-judgment, deep-modules, machine-trust-layers, agent-identity-separation]
 first-seen: tech-bridge-lauren-tan-trusting-agents
-sources: [tech-bridge-lauren-tan-trusting-agents, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-tessl-harness-engineering-factory, tech-bridge-gitar-agentic-pr-validation, tech-bridge-alexandr-wang-muse-launch, tech-bridge-factory-bug-report-to-production, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-kent-c-dodds-closing-the-agentic-loop, tech-bridge-cj-avilla-machine-trust, tech-bridge-theo-gpt-6-3-astra-openai-is-back]
+sources: [tech-bridge-lauren-tan-trusting-agents, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-tessl-harness-engineering-factory, tech-bridge-gitar-agentic-pr-validation, tech-bridge-alexandr-wang-muse-launch, tech-bridge-factory-bug-report-to-production, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-kent-c-dodds-closing-the-agentic-loop, tech-bridge-cj-avilla-machine-trust, tech-bridge-theo-gpt-6-3-astra-openai-is-back, tech-bridge-ibm-eight-ai-predictions-2027]
 created: 2026-09-13
-updated: 2026-12-22
+updated: 2026-12-26
 ---
 
 # 신뢰 곡선
@@ -178,3 +178,10 @@ Lauren Tan의 곡선이 병렬 수로 신뢰를 그렸다면, 여기서는 **일
 - 결과: *"실제로 지난 며칠 동안 아스트라가 괜찮다고 해서 그대로 머지한 코드가 셀 수 없이 많다고 합니다."*(07:55~07:59)
 
 믿음의 근거가 벤치마크가 아니라 **사용 기간** 이다(*오래 쓰다 보면*). 같은 편에서 벤치마크 전승을 보여 주면서도 *믿는 이유* 는 따로 든다. ⚠️ 얼리 액세스 기간(*지난 며칠*)의 경험이고, 기준선이 무엇으로 정해지는지는 말하지 않는다.
+
+## 2026-12-26 — 실적으로 주는 자격증 ([[tech-bridge-ibm-eight-ai-predictions-2027]])
+
+한국어 해설(내레이션 + IBM 영상 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 예측이고, 원본 영상은 열지 않았다.
+
+- [[aaron-baughman|Aaron Baughman]](신규)의 예측(내레이션 전달): *"실제 업무를 잘 해낸 기록으로 기술 자격증을 줍니다."*(08:04~08:07) *"믿을 만한 기록이 쌓이면 그때 더 큰 일을 맡깁니다."*(08:10~08:12)
+- 이 페이지의 신뢰는 한 사람이 겪으며 쌓는 것이다. 자격증은 그것을 **남에게 넘길 수 있는 증명** 으로 바꾸자는 제안으로 읽힌다(위키의 읽기). → [[machine-trust-layers]]

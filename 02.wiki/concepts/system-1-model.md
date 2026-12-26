@@ -6,9 +6,9 @@ tags: [system-1-model, classifier, typed-output, structured-decisions, agent-har
 aliases: [System 1 model, 시스템 1 모델, typed decision model, 분류형 결정 모델]
 related: [jev, typesafe-ai, agent-harness-design, harness-engineering, model-mixing-economics, transcript-classifier, generator-evaluator-pattern, slop-probes, post-training-northstars, privacy-auto-mode, model-calibration, risk-proportional-human-review, prompt-injection, agent-state-machine, inference-speed-as-capability, cross-model-prior-intersection, pareto-surfing, clef]
 first-seen: tech-bridge-jev-agent-harness
-sources: [tech-bridge-jev-agent-harness, tech-bridge-jev-calibrated-decisions, tech-bridge-altman-devday-dots, tech-bridge-goodbye-slop-state-machines, tech-bridge-just-in-time-ontology, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-michelle-chen-cloudflare-neolab-system-1]
+sources: [tech-bridge-jev-agent-harness, tech-bridge-jev-calibrated-decisions, tech-bridge-altman-devday-dots, tech-bridge-goodbye-slop-state-machines, tech-bridge-just-in-time-ontology, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-michelle-chen-cloudflare-neolab-system-1, tech-bridge-ibm-eight-ai-predictions-2027]
 created: 2026-09-26
-updated: 2026-12-22
+updated: 2026-12-26
 ---
 
 # System 1 모델
@@ -128,3 +128,11 @@ updated: 2026-12-22
 - 버리자는 게 아니다: *"다만 LLM을 버리자는 얘기는 아닙니다. 시스템 원과 시스템 2가 같이 일합니다."*(08:08~08:11)
 
 이 편으로 범주가 바뀌는 곳이 셋이다 — ① 공급자가 둘이 됐다(TypeSafe · Cloudflare), ② **가중치가 공개된** 모델이 생겼다(Apache), ③ 인터페이스에 **타입 있는 추출**(숫자 · 날짜 · ID, 빈 값 허용)이 더해졌다. 위 *하네스 안의 세 자리*(라우팅 · 안전 게이트 · 채점)에 데모는 **도구 고르기 · 인자 뽑기 · 로그 압축** 을 더한다. ⚠️ 벤더 발표의 해설이다. *재비 · 잽* 을 Jev로 읽은 것과 *클레버 플래시* 를 Clef Flash로 읽은 것은 위키의 판독이다.
+
+## 2026-12-26 — 2027년 예측으로: 스위치가 아니라 연속 ([[tech-bridge-ibm-eight-ai-predictions-2027]])
+
+한국어 해설(내레이션 + IBM 영상 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 예측이고, 원본 영상은 열지 않았다.
+
+- [[aaron-baughman|Aaron Baughman]](신규)은 뇌의 전력 효율에서 출발한다: *"쉬운 판단은 한 번에 점수를 매기는 가벼운 모델이 맞습니다."*(03:46~03:48)
+- *"둘 사이가 스위치처럼 딱 끊긴 것도 아닙니다."*(03:54~03:56) 문제에 따라 중간 어디든 쓸 수 있다고 한다. 이 페이지의 설계는 대개 둘을 다른 모델로 가른다.
+- ⚠️ 중간을 무엇으로 채우는지, 절감이 얼마인지는 나오지 않는다. 제품 이름도 없다.

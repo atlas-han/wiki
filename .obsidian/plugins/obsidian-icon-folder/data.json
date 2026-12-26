@@ -1578,5 +1578,11 @@
   "02.wiki/entities/gpt-ada.md": "LiBot",
   "02.wiki/entities/critterz.md": "LiBoxes",
   "02.wiki/entities/bite-size-town.md": "LiBoxes",
-  "02.wiki/concepts/prototype-wide-then-one-deep.md": "LiLayers"
+  "02.wiki/concepts/prototype-wide-then-one-deep.md": "LiLayers",
+  "01.raw/articles/2026-12-25_앤트로픽이 공개한 Opus 5.6 사용법, 순서 대신 채점 기준을 줘라.md": "LiNewspaper",
+  "01.raw/articles/2026-12-25_IBM이 직접 공개한 2027년 AI 변화 8가지.md": "LiNewspaper",
+  "02.wiki/sources/tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6.md": "LiVideo",
+  "02.wiki/sources/tech-bridge-ibm-eight-ai-predictions-2027.md": "LiVideo",
+  "02.wiki/entities/claude-opus-5-6.md": "LiBot",
+  "02.wiki/entities/aaron-baughman.md": "LiUser"
 }

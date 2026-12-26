@@ -4,11 +4,11 @@ type: concept
 category: technique
 tags: [reasoning-effort, effort-level, cost, benchmark, fable-5-2, claude-code, api, prompt-engineering]
 aliases: [effort level, reasoning effort, 추론 강도, effort setting, low/medium/high/xhigh/max, extra high, xhigh]
-related: [prompt-debt, ultracode, model-mixing-economics, token-roles, fable-5-2, claude-opus-5-5, model-temperament-routing]
+related: [prompt-debt, ultracode, model-mixing-economics, token-roles, fable-5-2, claude-opus-5-5, model-temperament-routing, claude-opus-5-6]
 first-seen: tech-bridge-chase-ai-fable-5-2-prompting-rules
-sources: [tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-addy-osmani-which-claude-model, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-fable-5-2-start-with-opus, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses, tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching, tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]
+sources: [tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-addy-osmani-which-claude-model, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-fable-5-2-start-with-opus, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses, tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching, tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town, tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]
 created: 2026-11-12
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 추론 강도 (Reasoning Effort Levels)
@@ -110,3 +110,11 @@ updated: 2026-12-25
 - [[openai|OpenAI]]가 같은 캐릭터를 두고 생각하는 시간만 바꿨다: *"왼쪽은 3분 44초, 오른쪽은 12시간 걸린 결과예요."*(06:40~06:42) 움직이는 장면에서 차이가 컸다.
 - 수확은 줄어든다: *"한 시간짜리와 12시간짜리는 얼핏 보면 꽤 비슷하거든요."*(06:57~07:02)
 - ⚠️ 눈으로 본 비교이고 한 과제다. 시간이 effort 단계와 어떻게 이어지는지, 비용이 얼마인지는 캡션에 없다.
+
+## 2026-12-26 — Opus 5.6도 medium에서, 단계는 모델마다 다시 ([[tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[addy-osmani|Addy Osmani]]의 claude.dev 글(2026-12-21)이고, 숫자는 원문을 열어 대조했다. ⚠️ 벤더의 자기 비교다.
+
+- 기본값인 중간에서 시작한다. *"금방 확인할 수 있는 일이면 낮음도 써볼 만합니다."*(07:10~07:12)
+- 원문은 단계가 모델 사이에 대응하지 않는다고 적는다: *"The levels don't map across models"*. [[claude-opus-5-5|Opus 5.5]]에서 고른 값을 [[claude-opus-5-6|Opus 5.6]]에 그대로 옮기지 말라는 뜻이다.
+- effort와 별개인 손잡이로 **목표 시간** 이 나온다. 60분쯤으로 잡으라고 하면 빨라지지만 *"다만 몇 개는 다 못 끝내고 멈췄습니다."*(06:54~06:56)

@@ -270,8 +270,10 @@ sources:
   - tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching
   - tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day
   - tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town
+  - tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6
+  - tech-bridge-ibm-eight-ai-predictions-2027
 created: 2026-06-03
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # Tech Bridge
@@ -2568,3 +2570,19 @@ updated: 2026-12-25
 - ⚠️ *조지 추루가* · *닉 클레벨로프* 는 로마자 표기를 확인하지 못해 페이지를 만들지 않았다.
 
 **멤버 전용**: 신규 `ceRIXPaMvRY`(*클로드 코드 만든 사람이 직접 공개한 요즘 사용법 12가지*, 9:13). ✅ `U56ebMCwhLc` 공개 전환. `Fhi5Ij1EiuE` · `Yhck-x6VuLs` 지속(단건 조회 `subscriber_only`). **대기 목록은 셋.**
+
+## 2026-12-25 업로드 2편 — Opus 5.6 사용법(Addy Osmani) · IBM의 2027년 예측 여덟 가지 (2026-12-26 ingest)
+
+[[tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6|앤트로픽이 공개한 Opus 5.6 사용법, 순서 대신 채점 기준을 줘라]](`HiD5X_BkZH8`, 8:15, 공식 챕터 11) — Addy Osmani의 *Getting the most out of Opus 5.6* 해설 ([[claude-opus-5-6]](신규) · [[addy-osmani]] · [[claude-opus-5-5]] · [[fable-5-2]] · [[anthropic]] · [[verifiable-goals]] · [[reasoning-effort-levels]] · [[generator-evaluator-pattern]] · [[layered-verification-every-loop]])
+
+- 게시: 12-25 18:00 KST.
+- 자막: ko-orig 내레이션, 원음 발췌 없음, 무캡션 0.
+- ⚠️ 자막의 숫자 넷(48 · 43 · *엿업 아홉* · *잃은 가지*)은 원문(claude.dev)을 열어 98 · 93 · 89 · 70으로 읽었다.
+
+[[tech-bridge-ibm-eight-ai-predictions-2027|IBM이 직접 공개한 2027년 AI 변화 8가지]](`NTIkfN7UErM`, 9:42, 공식 챕터 10) — IBM의 2027년 예측 영상 해설 ([[aaron-baughman]](신규) · [[martin-keen]] · [[ibm]] · [[chain-length-reliability]] · [[continual-learning]] · [[agent-identity-separation]] · [[agent-native-interface]] · [[system-1-model]] · [[agent-trust-curve]])
+
+- 게시: `upload_date` 20261225, `timestamp` 기준 12-26 07:00 KST.
+- 자막: ko-orig에 내레이션과 원음 발췌(24%)가 모두 잡혔고 무캡션 0.
+- ⚠️ 화자 표시 없음. 비유가 원본의 것인지 해설의 것인지 가르지 못한다.
+
+**멤버 전용**: 신규 없음. `ceRIXPaMvRY` · `Fhi5Ij1EiuE` · `Yhck-x6VuLs` 지속(단건 조회 `subscriber_only`). **대기 목록은 셋.**

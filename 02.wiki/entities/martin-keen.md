@@ -6,9 +6,9 @@ tags: [ibm, explainer, context-engineering, context-failure-modes]
 aliases: [Martin Keen]
 links:
   - "https://www.youtube.com/@IBMTechnology"
-sources: [tech-bridge-context-engineering-four-failure-modes, tech-bridge-ibm-martin-keen-proving-ai-data-provenance]
+sources: [tech-bridge-context-engineering-four-failure-modes, tech-bridge-ibm-martin-keen-proving-ai-data-provenance, tech-bridge-ibm-eight-ai-predictions-2027]
 created: 2026-10-20
-updated: 2026-12-22
+updated: 2026-12-26
 ---
 
 # Martin Keen
@@ -41,3 +41,12 @@ updated: 2026-12-22
 - 갈래마다 다른 추적 단위 — 프롬프트 · RAG는 청크까지, 파인 튜닝은 데이터셋까지: *"어떤 데이터셋을 썼는지까지는 말할 수 있지만 마틴 킴 말대로 거기까지가 최선입니다."*(03:05~03:10)
 - 다섯 가지: *"마틴 키는 다섯 가지로 답합니다. 가시성, 계보, 거주지, 증거, 그리고 신뢰입니다."*(04:12~04:16) → [[chunk-level-data-provenance]](신규)
 - 앞 편([[context-failure-modes]] — 창이 망가지는 방식)에 이어 다시 **컨텍스트 창에 무엇이 들어갔는가** 를 축으로 삼는다. ⚠️ 이 연결은 위키의 읽기다.
+
+## 2026-12-26 — 세 번째 편: 이번엔 예측, 그리고 빗나간 예측 ([[tech-bridge-ibm-eight-ai-predictions-2027]])
+
+한국어 해설(내레이션 + IBM 영상 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 예측이고, 원본 영상은 열지 않았다.
+
+- 맡은 예측은 AI 전용 창구, 일하면서 배우는 AI, 오래 일하는 AI다. 짝꿍 예측의 영상 편집 예도 그의 것으로 소개된다(ASR *라틴이든 얘는*).
+- 스스로 매긴 확신이 다르다. 배우는 AI는 *"마틴도 맞을 가능성이 낮다고 인정한 예측입니다."*(04:04~04:07) 오래 일하는 AI는 더 자신 있게 말한다.
+- 전에 낸 *무한 메모리* 예측을 두고: *"it was a bit early on that one."*(05:17~05:18)
+- 앞의 두 편이 컨텍스트 창 **안** 을 다뤘다면 이번에는 창에 기대지 않는 쪽을 말한다: *"Agents will stop relying on things like memory alone."*(05:09~05:11) → [[continual-learning]]

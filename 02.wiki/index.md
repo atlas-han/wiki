@@ -3,7 +3,7 @@ title: Index
 type: overview
 tags: [meta]
 created: 2026-05-25
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # Index
@@ -19,6 +19,7 @@ updated: 2026-12-25
 ---
 
 ## Entities
+- [[aaron-baughman]] — [[ibm|IBM]] 펠로. AI 네이티브 소프트웨어, 시스템 1과 2의 분담, AI 신분증과 자격증을 2027년 예측으로 냈다 ([[tech-bridge-ibm-eight-ai-predictions-2027]]) ⚠️ 해설 전달
 
 ### Persons
 - [[guillermo-rauch]] — [[vercel|Vercel]] CEO(이름·직함은 제목·설명란에만). fx 터미널 습관 · [[agentic-inquiry]] 조어 · v0 하네스 "90%" → 기성 하네스 · 클라우드 에이전트는 이미 왔지만 로컬 토글은 남겨라 ([[tech-bridge-vercel-rauch-agentic-workflow]]) ⚠️ CEO 자사 시연
@@ -317,6 +318,7 @@ updated: 2026-12-25
 - [[latent-space]] — AI 엔지니어링 대담 매체(이름은 설명란에만). [[thariq-shihipar|Thariq Shihipar]] 대담이 [[ai-engineer|AI Engineer]] CODE 행사장에서 녹화됐다. 진행자 swyx는 플레이어가 AI 연구소가 되는 카드 게임을 만들었다고 전해진다 ([[tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]]) ⚠️ 해설 전달 · 진행자 원음 0 · 매체의 운영 · 다른 회차는 소스에 없음
 - [[fivetran]] — 업무 시스템 데이터를 웨어하우스로 옮기는 데이터 회사(올해 dbt Labs와 *한 식구*). 사내 데이터 봇 · 지원 에이전트가 한 MCP 서버 → BigQuery, 데이터베이스판 AGENTS.md *AGENTS 스키마* ([[tech-bridge-george-fraser-dont-connect-everything-warehouse-context]]) ⚠️ CEO 발표 해설
 - [[lovable]] — 말로 앱을 만드는 AI 앱 빌더. 서비스(배포 · 메일 · 결제)를 제품 안으로 들이고, 에이전트와 컴퓨터를 함께 포크해 후보를 병렬로 만들고, 클릭 보기 · 버전 나눠 보이기로 고르게 한다. 디자인 팀 eval로 정한 기본값 · 자체 라우팅 모델(작은 일은 파인튜닝한 오픈 모델) ([[tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app]]) ⚠️ 회사 규모 · 위치는 캡션에 없음
+- [[claude-opus-5-6]] — [[claude-opus-5-5|Opus 5.5]]의 다음 판. 도면 · 화면 · 마우스 작업과 점수를 매길 수 있는 문제에 강하고, 확인을 더 많이 해서 더 오래 걸린다 ([[tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]]) ⚠️ 벤더 자료뿐 · 출시일 · 가격 미기재
 
 ### Models
 - [[muse-wonder]] — [[meta|Meta]] 2026-10-12 발표 모델(해설 — Meta 자료 요약). 개인 에이전트 + 코딩 지원, Meta model API·Muse Code, Wonder Full ([[tech-bridge-alexandr-wang-muse-launch]]) ⚠️ 벤치마크 없음, [[muse-spark]]와의 관계 미상
@@ -1268,10 +1270,12 @@ updated: 2026-12-25
 - [[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]] — 한국어 해설(9:51, 챕터 8, 내레이션 + 영어 원음 발췌, 무캡션 없음, 2026-12-24 18:00 KST 공개 — 멤버 전용에서 전환): 코딩을 모르는 스트리머 [[xqc|xQc]](신규)가 [[lauren-tan|Lauren Tan]] · [[thariq-shihipar|Thariq Shihipar]]의 조언으로 [[codex|Codex]]에서 레이싱 게임을 만든다 — 용어를 모르면 AI에게 묻기 · 물리보다 게임 루프 먼저 · 넘어지는 조건까지 적은 두 번째 주문([[failure-condition-brief]] 신규) · 플레이 녹화를 보여 주기 · 스웜은 시제품에 ⚠️ 마지막 수정 결과는 안 나옴 · 원본 방송 미열람
 - [[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]] — 한국어 해설(9:28, 챕터 11, 내레이션 + 영어 원음 발췌, 무캡션 08:16~08:25, 2026-12-24 21:00 KST 게시): [[lex-fridman|Lex Fridman]] #507의 [[boris-cherny|Boris Cherny]] · [[katelyn-lesse|Katelyn Lesse]] — 코딩의 90%를 [[claude-code-projects|Claude Code 프로젝트]](신규)에서 · *코드베이스를 영원히 건강하게*([[goal-level-delegation]]) · 남의 Claude가 승인을 받으러 온다 · 하루의 절반은 사람과 · 뜻하지 않게 만든 TikTok([[agent-attention-management]]) · 다섯 명 팀의 프로젝트 10~20개 ⚠️ 수치는 말로 한 어림 · 비용 없음 · 원본 `Ghu6Od2nCuA` 미열람
 - [[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]] — 한국어 해설(8:29, 챕터 8, 내레이션 + 영어 원음 발췌, 무캡션 없음, 2026-12-25 08:00 KST 게시 · `upload_date` 20261224): [[openai|OpenAI]]가 2주 동안 만든 [[bite-size-town|Bite Size Town]] · [[critterz|CRITTERZ]](둘 다 신규) — 고르기 전에 여러 개, 나무 오리 하나를 끝까지, 그다음 600개([[prototype-wide-then-one-deep]] 신규) · [[codex|Codex]]로 만든 Character Studio · 게임이 영화를 바꾼 동굴 · 3분 44초와 12시간([[reasoning-effort-levels]]) · 제한 공개 모델 [[gpt-ada|GPT-Ada]](신규) ⚠️ 벤더 시연 · 네 시간 대 일주일은 자체 비교 · OpenAI 글 미열람
+- [[tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]] — 한국어 해설(8:15, 챕터 11, 내레이션, 무캡션 없음, 2026-12-25 18:00 KST 게시): [[addy-osmani|Addy Osmani]]의 claude.dev 글로 본 [[claude-opus-5-6|Opus 5.6]](신규) 사용법 — 순서 대신 합격 기준과 점수([[verifiable-goals]]) · 도면과 그림으로 지시 · 새 비평가와 눈가림 비교([[generator-evaluator-pattern]]) · 확인을 줄이는 CLAUDE.md 문장([[layered-verification-every-loop]]) · 지휘와 며칠짜리 일은 여전히 [[fable-5-2|Fable 5.2]] ⚠️ 벤더 자기 비교 · 숫자는 원문 대조(자막의 48판 · 43판은 98 · 93)
+- [[tech-bridge-ibm-eight-ai-predictions-2027]] — 한국어 해설(9:42, 챕터 10, 내레이션 + 영어 원음 발췌, 무캡션 없음, 2026-12-26 07:00 KST 게시 · `upload_date` 20261225): [[ibm|IBM]]의 [[martin-keen|Martin Keen]] · [[aaron-baughman|Aaron Baughman]](신규)이 뽑은 2027년 예측 여덟 — AI 네이티브 · AI 전용 창구([[agent-native-interface]]) · 시스템 1과 2([[system-1-model]]) · 일하며 배우기([[continual-learning]]) · 100단계 37%([[chain-length-reliability]]) · AI 과학자 · 신분증과 자격증([[agent-identity-separation]]) · 코딩 밖의 짝꿍 ⚠️ 예측 · 측정 없음 · 원본 `2esNdX4-djY` 미열람
 
 ## 통계
 
-- 총 페이지 수: 1232 (1222 → 1232, + 2026-12-25 Tech Bridge 3편(12-24 업로드): source 3 · entity 5(xqc · claude-code-projects · gpt-ada · critterz · bite-size-town) · concept 2(failure-condition-brief · prototype-wide-then-one-deep) — 02.wiki 실측 `find 02.wiki -name "*.md" | wc -l` 1232와 일치)
+- 총 페이지 수: 1236 (1232 → 1236, + 2026-12-26 Tech Bridge 2편(12-25 업로드): source 2 · entity 2(claude-opus-5-6 · aaron-baughman) — 02.wiki 실측 `find 02.wiki -name "*.md" | wc -l` 1236와 일치)
 - 마지막 TIL: 2026-07-08 ([[2026-07-08-obsidian-cli|Obsidian CLI]])
-- 마지막 ingest: 2026-12-25 (Tech Bridge **3편** — 12-24 업로드. [[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching|코딩 모르는 스트리머가 최고의 개발자들에게 훈수 받으면 게임을 만들 수 있을까?]] · [[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day|앤트로픽 엔지니어의 하루, 수천 개의 에이전트가 대신 일한다]] · [[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town|OpenAI가 공개한 2주 만에 게임 두 편 만든 방법]]. `U56ebMCwhLc` 공개 전환, `ceRIXPaMvRY` 신규 멤버 전용 — 대기 목록은 셋)
-- 직전 ingest: 2026-12-24 (Tech Bridge **3편** — 12-23 업로드. [[tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game|OpenAI가 공개한 GPT-6.3 Astra로 미친 퀄리티의 브라우저 게임 만드는 방법]] · [[tech-bridge-boris-cherny-lex-fridman-unship-claude-code|클로드 코드를 만든 사람의 목표는 클로드 코드를 없애는 것이다]] · [[tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers|곧 소프트웨어 대부분은 개발자가 아닌 사람이 만든다]]. `tkSzJD2L68c` 공개 전환 — 멤버 전용 대기 목록은 셋)
+- 마지막 ingest: 2026-12-26 (Tech Bridge **2편** — 12-25 업로드. [[tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6|앤트로픽이 공개한 Opus 5.6 사용법, 순서 대신 채점 기준을 줘라]] · [[tech-bridge-ibm-eight-ai-predictions-2027|IBM이 직접 공개한 2027년 AI 변화 8가지]]. 멤버 전용 대기 목록은 셋)
+- 직전 ingest: 2026-12-25 (Tech Bridge **3편** — 12-24 업로드. [[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching|코딩 모르는 스트리머가 최고의 개발자들에게 훈수 받으면 게임을 만들 수 있을까?]] · [[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day|앤트로픽 엔지니어의 하루, 수천 개의 에이전트가 대신 일한다]] · [[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town|OpenAI가 공개한 2주 만에 게임 두 편 만든 방법]]. `U56ebMCwhLc` 공개 전환, `ceRIXPaMvRY` 신규 멤버 전용 — 대기 목록은 셋)

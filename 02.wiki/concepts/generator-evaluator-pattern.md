@@ -3,11 +3,11 @@ title: Generator–Evaluator Pattern
 type: concept
 category: pattern
 tags: [agent, multi-agent, gan, evaluation, feedback-loop, llm-as-judge, online-evals]
-related: [agent-harness-design, sprint-contract, dynamic-workflows, self-harness, token-roles, trusted-throughput, managed-agents, verifiable-goals, agent-skills, slop-probes, ai-slop, adjective-verb-steering, no-one-shot-design, system-1-model, jev, automated-ai-research, yaml-agent-eval-pipeline, cross-model-prior-intersection, three-level-agent-review, flaky-tests, generator-discriminator-gap]
+related: [agent-harness-design, sprint-contract, dynamic-workflows, self-harness, token-roles, trusted-throughput, managed-agents, verifiable-goals, agent-skills, slop-probes, ai-slop, adjective-verb-steering, no-one-shot-design, system-1-model, jev, automated-ai-research, yaml-agent-eval-pipeline, cross-model-prior-intersection, three-level-agent-review, flaky-tests, generator-discriminator-gap, review-loop-termination]
 first-seen: anthropic-harness-design-long-running-apps
-sources: [anthropic-harness-design-long-running-apps, tech-bridge-claude-platform-agent-era, tech-bridge-trusted-throughput, tech-bridge-flutter-ai-workflow, tech-bridge-multimodal-commerce-agent, tech-bridge-claude-code-team-workflow, tech-bridge-ai-native-sdlc, tech-bridge-cursor-legacy-refactoring, tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-one-designer-plus-ai, tech-bridge-tokens-should-have-jobs, tech-bridge-jev-agent-harness, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-introspection-loop-is-the-product, tech-bridge-wandb-aria-self-improving-agent, tech-bridge-factory-software-factory, tech-bridge-pocock-pr-bottleneck, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-just-in-time-ontology, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-three-level-agent-review, tech-bridge-annie-wang-harness-four-designs, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-codex-agents-that-dont-quit, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead]
+sources: [anthropic-harness-design-long-running-apps, tech-bridge-claude-platform-agent-era, tech-bridge-trusted-throughput, tech-bridge-flutter-ai-workflow, tech-bridge-multimodal-commerce-agent, tech-bridge-claude-code-team-workflow, tech-bridge-ai-native-sdlc, tech-bridge-cursor-legacy-refactoring, tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-one-designer-plus-ai, tech-bridge-tokens-should-have-jobs, tech-bridge-jev-agent-harness, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-introspection-loop-is-the-product, tech-bridge-wandb-aria-self-improving-agent, tech-bridge-factory-software-factory, tech-bridge-pocock-pr-bottleneck, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-just-in-time-ontology, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-three-level-agent-review, tech-bridge-annie-wang-harness-four-designs, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-codex-agents-that-dont-quit, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]
 created: 2026-05-25
-updated: 2026-11-29
+updated: 2026-12-26
 ---
 
 # Generator–Evaluator Pattern
@@ -352,3 +352,11 @@ generator–evaluator가 아니라 **evaluator–evaluator**다. 회의적 평�
 - *"우리가 쥔 것은 판별자, 곧 내 눈과 판단뿐입니다."*(06:31~06:33)
 
 이 페이지의 패턴은 평가자를 에이전트로 세운다. 이 소스는 맨 바깥 고리의 평가자가 사람이고 그 눈이 결과의 천장이라고 말한다 → [[generator-discriminator-gap]](신규). ⚠️ 화자의 설명(06:01~06:23)은 무캡션이다.
+
+## 2026-12-26 — 새 비평가와 눈가림 비교 ([[tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[addy-osmani|Addy Osmani]]의 claude.dev 글(2026-12-21)이고, 숫자는 원문을 열어 대조했다. ⚠️ 벤더의 자기 비교다.
+
+- 공룡 영상에서 *"만드는 일에 참여하지 않은 새 AI를 불러서 어디가 가짜 같은지 찾게 했어요."*(05:54~05:58) 가장 어색한 곳을 고친 뒤 어느 쪽이 새것인지 가리고 비교해 *"새 것이 이겼을 때만 남겼어요."*(06:04~06:06)
+- 평가자를 새로 부르는 것에 더해, **고친 것이 정말 나아졌는지** 를 눈가림으로 확인하는 단계가 있다. 고칠수록 나빠지는 것을 막는 장치로 읽힌다(위키의 읽기).
+- 횟수는 정한다: *"웹페이지나 차트라면 최대 두 번까지 하고"*(06:18~06:21) → [[review-loop-termination]]

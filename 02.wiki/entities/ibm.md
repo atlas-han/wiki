@@ -5,9 +5,9 @@ category: org
 tags: [ibm, enterprise, education, content]
 links:
   - https://www.youtube.com/@IBMTechnology
-sources: [tech-bridge-agent-knowledge-four-ways, tech-bridge-ai-era-code-quality, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-shift-left-security-ai-code, tech-bridge-legacy-code-modernization-ai, tech-bridge-tokenmaxxing-to-valuemaxxing, tech-bridge-agents-as-catalyst, tech-bridge-ai-data-exposure-hidden-risk, tech-bridge-jev-calibrated-decisions, tech-bridge-prompt-to-production, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-context-engineering-four-failure-modes, tech-bridge-sdd-vs-waterfall, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding, tech-bridge-ibm-martin-keen-proving-ai-data-provenance, tech-bridge-bri-kopecki-seven-ai-skills-beyond-tools, tech-bridge-tejas-kumar-harness-before-bigger-model]
+sources: [tech-bridge-agent-knowledge-four-ways, tech-bridge-ai-era-code-quality, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-shift-left-security-ai-code, tech-bridge-legacy-code-modernization-ai, tech-bridge-tokenmaxxing-to-valuemaxxing, tech-bridge-agents-as-catalyst, tech-bridge-ai-data-exposure-hidden-risk, tech-bridge-jev-calibrated-decisions, tech-bridge-prompt-to-production, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-context-engineering-four-failure-modes, tech-bridge-sdd-vs-waterfall, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding, tech-bridge-ibm-martin-keen-proving-ai-data-provenance, tech-bridge-bri-kopecki-seven-ai-skills-beyond-tools, tech-bridge-tejas-kumar-harness-before-bigger-model, tech-bridge-ibm-eight-ai-predictions-2027]
 created: 2026-09-08
-updated: 2026-12-22
+updated: 2026-12-26
 ---
 
 # IBM
@@ -269,3 +269,10 @@ IBM Technology 채널이 아니라 [[ai-engineer|AI Engineer]] 무대의 워크�
 - **Granite가 나온 첫 자리**: *"그리고 모델을 IBM이 직접 학습시킨 작은 모델, 그래닛으로 바꿔 노트북에서 돌려요."*(06:04~06:08)[=Granite] *"인터넷 없이 같은 하네스로 파일을 읽고 비욘세에 대한 문서까지 써냈습니다. 모델 안에 든 지식만으로요."*(06:10~06:16)
 
 Granite는 한 장면의 데모라 따로 페이지를 만들지 않았다. ⚠️ Granite의 버전 · 크기는 캡션에 없다.
+
+## 2026-12-26 — 2027년 예측 여덟 가지: Keen과 Baughman ([[tech-bridge-ibm-eight-ai-predictions-2027]])
+
+한국어 해설(내레이션 + IBM 영상 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 예측이고, 원본 영상은 열지 않았다.
+
+- [[martin-keen|Martin Keen]]과 새 화자 [[aaron-baughman|Aaron Baughman]](신규, IBM 펠로)이 예측을 나눠 말한다. AI 네이티브 소프트웨어 · AI 전용 창구 · 시스템 1과 2 · 일하며 배우기 · 오래 일하기 · AI 과학자 · 신분증과 자격증 · 코딩 밖의 짝꿍이다.
+- 여기서도 자사 제품은 나오지 않는다. ⚠️ 다만 AI 신분 관리와 전용 창구는 기업용 벤더의 사업 영역과 겹친다(위키의 읽기).

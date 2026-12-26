@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [agent-native-interface, mcp, tool-design, dashboards, agents-as-users, context-engineering, saas]
 aliases: [에이전트용 인터페이스, interface designed for agents, 에이전트를 위한 인터페이스, new species of user]
-related: [model-context-protocol, agent-tool-design-practices, deferred-tool-context, toolbox-pattern, knowledge-work-agent-gap, llm-as-search-user, model-rendered-interface, agentic-sites, retrieval-side-context-compression, push-vs-pull-context-retrieval, file-system-agent, eval-platform-maturity-stages]
+related: [model-context-protocol, agent-tool-design-practices, deferred-tool-context, toolbox-pattern, knowledge-work-agent-gap, llm-as-search-user, model-rendered-interface, agentic-sites, retrieval-side-context-compression, push-vs-pull-context-retrieval, file-system-agent, eval-platform-maturity-stages, agent-identity-separation]
 first-seen: tech-bridge-composio-dashboard-is-dead
-sources: [tech-bridge-composio-dashboard-is-dead, tech-bridge-cooking-with-codex, tech-bridge-braintrust-eval-platform-systems-problem, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to]
+sources: [tech-bridge-composio-dashboard-is-dead, tech-bridge-cooking-with-codex, tech-bridge-braintrust-eval-platform-systems-problem, tech-bridge-rob-shocks-skills-over-mcp-tools-and-how-to, tech-bridge-ibm-eight-ai-predictions-2027]
 created: 2026-10-10
-updated: 2026-12-01
+updated: 2026-12-26
 ---
 
 # 에이전트 네이티브 인터페이스 (Agent-Native Interface)
@@ -81,3 +81,11 @@ updated: 2026-12-01
 - 설명란이 Rob의 말로 적은 문장: *"앱마다 AI 챗봇을 붙이지 말고, 사용자의 AI가 쓸 MCP 서버와 스킬을 만들라"* ⚠️ **뒤 절반은 캡션에 없다** — 조언의 본문(06:07~06:29)이 무캡션이다.
 
 이 페이지의 주장(에이전트를 1차 사용자로 놓는다)을 **제품 전략의 말** 로 옮긴 자리다. 위 Composio 편은 *프로토콜은 채널일 뿐* 이고 그 위의 설계 층(도구 노출량 · 사용 순서)이 필요하다고 했는데, 서버가 스킬을 함께 보내게 되면 *사용 순서* 를 서버 제공자가 직접 실을 수 있다 — *"회사가 원하는 순서를 그대로 실어 보낸 겁니다."*(02:01~02:02) ⚠️ 이 연결은 위키의 읽기이고 두 소스는 서로를 언급하지 않는다. 자기 앱의 챗봇을 버리고 사용자의 AI에 얹히는 쪽이 회사에 이득인지(고객 접점 · 과금)는 캡션에 없다.
+
+## 2026-12-26 — 같은 서비스에 문을 하나 더 ([[tech-bridge-ibm-eight-ai-predictions-2027]])
+
+한국어 해설(내레이션 + IBM 영상 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 예측이고, 원본 영상은 열지 않았다.
+
+- [[martin-keen|Martin Keen]]: *"more and more website traffic and app traffic today comes from a second type of user, which is not human."*(02:03~02:09)
+- 창구의 할 일 넷은 설명 · 연결 · 신원 확인 · 권한 제한이다. 앞의 둘은 [[model-context-protocol|MCP]]가 맡을 수 있다고 한다. 뒤의 둘은 [[agent-identity-separation]]의 문제다.
+- 이 페이지의 첫 소스가 대시보드가 끝났다고 한 것과 달리, 여기서는 사람용 화면을 두고 *"같은 서비스에 문을 하나 더 냅니다."*(02:27~02:29)

@@ -5,9 +5,9 @@ category: theory
 tags: [learning, memory, catastrophic-forgetting, bayesian, agi]
 related: [bayesian-inference, context-resets-and-compaction, in-context-learning, memex, skill-self-improvement, agent-dreaming, trace-to-memory-loop, open-model-customization-loop]
 first-seen: tech-bridge-uncertainty-mathematics
-sources: [tech-bridge-uncertainty-mathematics, tech-bridge-cursor-legacy-refactoring, tech-bridge-oracle-agent-memory-harness, tech-bridge-anthropic-dreaming-memory, tech-bridge-langchain-learning-agent-memory, tech-bridge-fireworks-train-to-deploy-open-models, tech-bridge-harrison-chase-agent-improvement-loop]
+sources: [tech-bridge-uncertainty-mathematics, tech-bridge-cursor-legacy-refactoring, tech-bridge-oracle-agent-memory-harness, tech-bridge-anthropic-dreaming-memory, tech-bridge-langchain-learning-agent-memory, tech-bridge-fireworks-train-to-deploy-open-models, tech-bridge-harrison-chase-agent-improvement-loop, tech-bridge-ibm-eight-ai-predictions-2027]
 created: 2026-09-05
-updated: 2026-10-30
+updated: 2026-12-26
 ---
 
 # Continual Learning
@@ -118,3 +118,12 @@ Ghahramani가 continual learning과 나란히 놓는 것이 둘 더 있다.
 ## LangChain의 두 번째 목소리 — 가운데 층은 하네스 코드 (2026-10-30 · [[tech-bridge-harrison-chase-agent-improvement-loop]])
 
 위 "세 층(가중치 · 표현 · 컨텍스트)"과 달리 [[harrison-chase]](추정)는 개선 대상을 **모델 가중치 · 하네스 코드 · 컨텍스트**로 나눈다(06:26~06:30). 가중치는 SFT(잘된 트레이스만 걸러 학습, 01:13~01:27), 하네스는 사람이 검토하는 코드 변경, 컨텍스트는 *"user or org level"* 메모리(02:23~02:30). 같은 회사 Labs 편([[tech-bridge-langchain-learning-agent-memory]])이 컨텍스트 층만 팠다면 이 편은 세 층을 나란히 놓는다. *무엇을 기억할지* 는 *"very domain specific"*(03:10~03:17)이라 도구로 풀지 못한다는 인정이 붙는다.
+
+## 2026-12-26 — 수첩이 아니라 머리가 바뀌는 쪽, 가능성은 낮다고 ([[tech-bridge-ibm-eight-ai-predictions-2027]])
+
+한국어 해설(내레이션 + IBM 영상 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 예측이고, 원본 영상은 열지 않았다.
+
+- [[martin-keen|Martin Keen]]의 2027년 예측이다. 지금의 메모리는 *"수첩만 두꺼워질 뿐 머리는 그대로입니다."*(04:22~04:24)
+- 그리는 방식: 일한 과정을 단계마다 기록하고, 채점하고, *"잘한 기록만 골라 모델을 조금 더 훈련합니다."*(04:37~04:40) 위 10-30 절에서 [[harrison-chase|Harrison Chase]]가 말한 *잘된 트레이스만 걸러 학습* 과 같은 구조다.
+- 위험으로 파국적 망각을 든다. 며칠마다 사용자 반응으로 다시 훈련하는 도구가 이미 있다고 하지만 이름은 나오지 않는다.
+- ⚠️ 본인도 맞을 가능성을 낮게 본다.

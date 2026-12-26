@@ -6,9 +6,9 @@ tags: [anthropic, frontier-model, coding, multi-agent, capability-limitation, my
 aliases: [Fable 5.2, 페이블 5.2, Claude Fable 5.2, Mythos 5.2, 미토스 5.2, Claude Mythos 5.2]
 links:
   - https://www.anthropic.com/claude-fable-and-mythos-5-2
-sources: [tech-bridge-claude-fable-5-2-announcement, tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-addy-osmani-which-claude-model, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-fable-5-2-start-with-opus, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-better-stack-claude-sabotage-drama-timeout, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-nick-saraev-gpt-6-3-astra-switch-now, tech-bridge-theo-prompts-should-feel-delusional]
+sources: [tech-bridge-claude-fable-5-2-announcement, tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-addy-osmani-which-claude-model, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-fable-5-2-start-with-opus, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-better-stack-claude-sabotage-drama-timeout, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-nick-saraev-gpt-6-3-astra-switch-now, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]
 created: 2026-11-11
-updated: 2026-12-22
+updated: 2026-12-26
 ---
 
 # Claude Fable 5.2
@@ -188,3 +188,10 @@ GPT-6.2 [[openai-astra|Astra]] 반응 모음 해설(⚠️ 2차 전달)에서 Fa
 
 - *"페이블은 30%에서 더는 불가능하다고 했고요."*(04:17~04:20) 왜냐고 묻자: *"나는 앱을 처음 켤 때만 잰다."*(04:35~04:38) *"당신이 불평한 건 잠들었다 다시 열 때였는데 그건 젤 장치조차 안 만들었다."*(04:39~04:43)[=잴 장치] — 모델의 한계가 아니라 **측정 장치가 과제와 어긋나** 멈춘 사례로 전해진다. → [[verifiable-goals]]
 - 다시 뽑기: Gemini 계열 모델의 36,000줄 탐색 PR을 받아 *"Can we get the biggest wins into simpler, smaller PRs somehow?"*(05:32~05:35) → *"한 시간 뒤 페이블이 내놓은 PR은 300줄 남짓."*(05:36~05:38) *"크기는 100분 1인데 안드로이드에서 4초 넘던 로딩이 1.5초 아래로 줄었습니다."*(05:38~05:42)[=100분의 1] → [[delusional-prompts]]
+
+## 2026-12-26 — Opus 5.6에 맞대결은 졌지만 지휘와 며칠짜리 일은 그대로 ([[tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[addy-osmani|Addy Osmani]]의 claude.dev 글(2026-12-21)이고, 숫자는 원문을 열어 대조했다. ⚠️ 벤더의 자기 비교다.
+
+- [[claude-opus-5-6|Opus 5.6]](신규)과의 체스 엔진 100판에서 1승 6무 93패, 로봇 축구 144경기에서 5.6이 112번 이겼다.
+- 그런데도 *"여러 AI를 지휘하거나 며칠씩 혼자 돌아가야 하는 일이라면"*(07:26~07:29) Anthropic은 Fable 5.2를 고른다. 원문 표현은 *"Still the one we'd choose to lead other agents"* 이다. ⚠️ 이 선택을 받치는 측정은 글에 없다.

@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [identity, access-control, least-privilege, security, agent-safety, parameters]
 aliases: [3대 Identity 분리, 에이전트 신원, 에이전트 파라미터 vs 애플리케이션 파라미터]
-related: [confused-deputy-attack, lethal-trifecta, bound-parameters, credential-injection-outside-sandbox, agent-governance-layers, multiplayer-agent-context, agent-distributed-systems, secure-tool-evolution]
+related: [confused-deputy-attack, lethal-trifecta, bound-parameters, credential-injection-outside-sandbox, agent-governance-layers, multiplayer-agent-context, agent-distributed-systems, secure-tool-evolution, agent-trust-curve]
 first-seen: tech-bridge-build-time-vs-runtime-tools
-sources: [tech-bridge-build-time-vs-runtime-tools, tech-bridge-tailscale-aperture-ai-without-lock-in]
+sources: [tech-bridge-build-time-vs-runtime-tools, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-ibm-eight-ai-predictions-2027]
 created: 2026-09-11
-updated: 2026-10-17
+updated: 2026-12-26
 ---
 
 # 세 신원의 분리
@@ -70,3 +70,12 @@ updated: 2026-10-17
 [[remy-guercio|Remy Guercio]]([[tailscale|Tailscale]]): *"every connection that's now made over that tailnet uh comes with the identity of the machine or the user on the other side."*(09:58~10:05) 신원은 두 종류다. 하나는 기기 태그와 그 아래 인스턴스다: *"Hey, this is a machine ID. This is a PR review bot. (…) a separate node ID underneath that says the instantiation of that PR review bot."*(10:07~10:15) 다른 하나는 사용자다: *"it's just me using Cloud Code[=Claude Code] on my laptop"*(10:17~10:20).
 
 이 페이지의 세 신원(사용자·애플리케이션·에이전트)을 **네트워크 연결 층에서** 붙이는 판본이다. 에이전트 신원이 *인스턴스* 단위까지 내려간다는 점이 새롭다. [[ai-gateway]]가 이 신원으로 모델 접근·예산·커넥터 권한을 정한다. ⚠️ 벤더 진술이고 위협 모델(신원 위조, 사용자 대리 실행 시의 confused deputy)은 다루지 않는다.
+
+## 2026-12-26 — 신분증에 더해 자격증 ([[tech-bridge-ibm-eight-ai-predictions-2027]])
+
+한국어 해설(내레이션 + IBM 영상 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 예측이고, 원본 영상은 열지 않았다.
+
+- [[aaron-baughman|Aaron Baughman]](신규)의 예측(내레이션 전달). 회사 한 곳의 AI 신분이 수만 개 규모로 는다. 지금은 *"문이 열려도 누가 열었는지 가려내기 어렵죠."*(07:49~07:51)
+- 신분증이 답하는 것: *"주인이 누구인지, 어떤 도구를 만질 수 있는지, 무슨 일까지 되는지가 확인됩니다."*(07:55~08:00)
+- 새로운 것은 신원과 **실력** 을 가르는 층이다: *"그런데 신분증만 봐서는 실력을 알 수 없습니다."*(08:00~08:03) 업무 기록으로 자격증을 주고, 기록이 쌓이면 더 큰 일을 맡긴다. → [[agent-trust-curve]]
+- ⚠️ 누가 발급하고 무엇을 기준으로 삼는지, 모델이 바뀌면 자격이 이어지는지는 나오지 않는다.

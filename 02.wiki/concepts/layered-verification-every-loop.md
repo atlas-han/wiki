@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [verification, zero-trust, defense-in-depth, deterministic-checks, agentic-review, supply-chain-security, ci, software-factory]
 aliases: [zero trust multi-layered verification, 다층 검증, 루프마다 검증, layered verification]
-related: [swiss-cheese-defense-in-depth, automated-code-review, verification-bottleneck, software-factory, agent-verification-skill, three-level-agent-review, generator-evaluator-pattern, agent-plus-program-analysis]
+related: [swiss-cheese-defense-in-depth, automated-code-review, verification-bottleneck, software-factory, agent-verification-skill, three-level-agent-review, generator-evaluator-pattern, agent-plus-program-analysis, risk-proportional-human-review]
 first-seen: tech-bridge-anthropic-30k-merges-verification
-sources: [tech-bridge-anthropic-30k-merges-verification, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses]
+sources: [tech-bridge-anthropic-30k-merges-verification, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses, tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]
 created: 2026-10-31
-updated: 2026-12-22
+updated: 2026-12-26
 ---
 
 # 루프마다 다층 검증
@@ -66,3 +66,11 @@ updated: 2026-12-22
 - Nate Herk(원음): *"What they're saying to remove is the intermediate steps."*(02:42~02:44)<!--k--> *"You just kind of run verification at the very, very end before it gets back to the human for the final handoff."*(02:50~02:55)<!--k-->
 
 이 페이지의 *루프마다 다층 검증* 과 같은 회사에서 나온 반대 방향의 수치다. 다만 단위가 다르다 — 이 페이지의 층은 **머지 단위의 결과물**(사람에게 넘기기 전)을 검사하고, 이 편이 빼라는 것은 **한 작업 안의 중간 단계**(도구 호출마다)다. 끝에서의 검증은 이 편도 남기라고 한다. ⚠️ 이 구분은 위키의 읽기다. 두 소스 모두 벤더 자기 보고이고 벤치마크의 성격(고객 상담 vs 코드 머지)이 다르다.
+
+## 2026-12-26 — 확인이 지나칠 때 적어 둘 문장 ([[tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[addy-osmani|Addy Osmani]]의 claude.dev 글(2026-12-21)이고, 숫자는 원문을 열어 대조했다. ⚠️ 벤더의 자기 비교다.
+
+- [[claude-opus-5-6|Opus 5.6]](신규)은 확인을 더 많이 해서 오래 걸린다. 데이터를 옮기는 작업에는 맞지만 *"그런데 문구 한 줄 고치는데 이러면 곤란합니다."*(06:31~06:33)
+- CLAUDE.md에 적는 상한: *"바꾼 부분만 한 번 테스트하고 끝에 전체를 한 번 돌려라."*(06:40~06:42) 원문은 재현이 어려운 버그와 마이그레이션 같은 위험한 변경을 예외로 두고 필요한 만큼 확인하게 한다.
+- 위 12-22 절의 *도구 호출마다 검토하면 비용만 는다* 와 같은 방향이다. 층의 수보다 **변경의 위험도에 맞춘 양** 이 문제다. → [[risk-proportional-human-review]]

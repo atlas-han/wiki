@@ -3479,3 +3479,19 @@ IBM 편은 **수치·사례·자사 제품이 하나도 없는** 10분 프레이
   - 보강: [[openai]] · [[codex]](Character Studio) · [[reasoning-effort-levels]](3분 44초와 12시간) · [[agent-visual-qa]]
   - 무캡션 0, 인용 40건 기계 대조 불일치 0.
 - [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).
+
+## [2026-12-26] ingest | Tech Bridge — 12-25 업로드 2편 (Opus 5.6 사용법 · IBM의 2027년 예측 여덟 가지)
+
+목록 `--playlist-end 30` → 30줄. vault에 없는 롱폼 중 공개 2편을 ingest. 신규 멤버 전용 없음. `ceRIXPaMvRY` · `Fhi5Ij1EiuE` · `Yhck-x6VuLs`는 단건 조회에서 여전히 `subscriber_only`. **대기 목록은 셋.** 자막 429 없음.
+
+**신규 source 2 · entity 2**, 기존 페이지 보강 16개(+ tech-bridge), index **1232 → 1236**(실측 일치).
+
+- `HiD5X_BkZH8`(8:15, 챕터 11) → [[tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]]: Addy Osmani의 claude.dev 글(2026-12-21) 한국어 해설. 12-25 18:00 KST 게시.
+  - 신규: [[claude-opus-5-6]](entity)
+  - 보강: [[addy-osmani]] · [[claude-opus-5-5]] · [[fable-5-2]] · [[anthropic]] · [[verifiable-goals]](순서를 뺀다) · [[reasoning-effort-levels]] · [[generator-evaluator-pattern]](눈가림 비교) · [[layered-verification-every-loop]](확인의 상한)
+  - 무캡션 0, 인용 44건 기계 대조 불일치 0. ⚠️ ASR 숫자 넷이 틀려 원문을 열어 바로잡았다(48 → 98판, 43 → 93판, 89개, 70가지).
+- `NTIkfN7UErM`(9:42, 챕터 10) → [[tech-bridge-ibm-eight-ai-predictions-2027]]: IBM 영상(`2esNdX4-djY`, 미열람)의 2027년 예측 한국어 해설. 12-26 07:00 KST 게시(`upload_date` 20261225).
+  - 신규: [[aaron-baughman]](entity)
+  - 보강: [[ibm]] · [[martin-keen]] · [[chain-length-reliability]](단계 성공률) · [[continual-learning]] · [[agent-identity-separation]](자격증) · [[agent-native-interface]] · [[system-1-model]] · [[agent-trust-curve]]
+  - 무캡션 0, 인용 42건 기계 대조 불일치 0.
+- [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).

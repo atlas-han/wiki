@@ -6,9 +6,9 @@ tags: [agent-reliability, task-decomposition, long-horizon, retries, harness, co
 aliases: [사슬을 줄여라, shorten the chain, 0.99의 120제곱, 단계로 끊기]
 related: [agent-loop-size, harness-engineering, fork-subagent, context-resets-and-compaction]
 first-seen: tech-bridge-tejas-kumar-harness-before-bigger-model
-sources: [tech-bridge-tejas-kumar-harness-before-bigger-model]
+sources: [tech-bridge-tejas-kumar-harness-before-bigger-model, tech-bridge-ibm-eight-ai-predictions-2027]
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-26
 ---
 
 # 사슬 길이와 성공률 (Chain Length Reliability)
@@ -40,3 +40,12 @@ updated: 2026-12-22
 ## References
 
 - [[tech-bridge-tejas-kumar-harness-before-bigger-model]] · [[tejas-kumar]] · [[agent-loop-size]] · [[harness-engineering]] · [[fork-subagent]]
+
+## 2026-12-26 — 같은 곱셈, 다른 손잡이: 단계 성공률을 올린다 ([[tech-bridge-ibm-eight-ai-predictions-2027]])
+
+한국어 해설(내레이션 + IBM 영상 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 예측이고, 원본 영상은 열지 않았다.
+
+- [[martin-keen|Martin Keen]]의 숫자는 100단계 37%다: *"that whole task is probably only going to succeed statistically around 37% of the time."*(05:57~06:03)
+- 여기서 당기는 것은 사슬 길이가 아니라 **단계 성공률** 이다: *"한 단계 성공률을 99.9%로 올리면 100단계 성공률은 90%로 뜁니다."*(06:16~06:22) 이어 *"1%도 안 되는 차이가 결과를 완전히 뒤집습니다."*(06:22~06:24)
+- 같은 [[ibm|IBM]]의 [[tejas-kumar|Tejas Kumar]]는 사슬을 끊으라고 했다. 두 처방은 충돌하지 않는다. 끊고 다시 시도하는 것도 단계 성공률을 올리는 한 방법이고, Keen 쪽 해설도 하네스의 중간 저장을 함께 든다.
+- 0.99¹⁰⁰ ≈ 0.366, 0.999¹⁰⁰ ≈ 0.905로 산수는 맞는다(위키 계산). 실패가 독립이라는 가정은 여기서도 그대로다.

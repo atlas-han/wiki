@@ -5,9 +5,9 @@ category: person
 tags: [anthropic, claude-code, software-factory, verification, code-review, accountability]
 aliases: [Addy Osmani, 애디 오스마니, Addy]
 links: []
-sources: [tech-bridge-anthropic-30k-merges-verification, tech-bridge-addy-osmani-which-claude-model, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-fable-5-2-start-with-opus, tech-bridge-addy-osmani-testing-for-coding-agents, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]
+sources: [tech-bridge-anthropic-30k-merges-verification, tech-bridge-addy-osmani-which-claude-model, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-fable-5-2-start-with-opus, tech-bridge-addy-osmani-testing-for-coding-agents, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps, tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]
 created: 2026-10-31
-updated: 2026-12-22
+updated: 2026-12-26
 ---
 
 # Addy Osmani
@@ -67,3 +67,10 @@ Tech Bridge가 그의 X 글 하나를 100달러 쇼핑몰 예시로 풀어 쓴 �
 - 끼어들 때의 질문: *"클로드에게 뭐가 부족했지? 그리고 다음번엔 그걸 먼저 줍니다."*(08:19~08:22)
 
 11-13 소스가 *어느 모델을 쓸지* 였다면 이번은 *모델에게 무엇을 줄지* 다. ⚠️ 원문 X 글은 위키 미열람.
+
+## 2026-12-26 — *Getting the most out of Opus 5.6*: 순서 대신 합격 기준 ([[tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[addy-osmani|Addy Osmani]]의 claude.dev 글(2026-12-21)이고, 숫자는 원문을 열어 대조했다. ⚠️ 벤더의 자기 비교다.
+
+- 이번 글은 [[claude-opus-5-6|Opus 5.6]](신규)을 쓰는 법이다. 핵심 해석은 *"순서를 정해줬다면 이런 일이 없었을 거라고 봅니다."*(01:07~01:11) — 사람이 떠올린 순서 안에 갇혔을 것이라는 뜻이다.
+- 12-22 편의 *스스로 확인할 방법을 주기* 와 같은 조언에, 이번에는 **확인을 멈추게 하는 법** 이 붙었다. → [[layered-verification-every-loop]]

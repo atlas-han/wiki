@@ -3,7 +3,7 @@ title: Overview
 type: overview
 tags: [meta, synthesis]
 created: 2026-05-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: []
 ---
 
@@ -367,6 +367,9 @@ Clavié 편은 반대쪽에서 온다. [[knowledge-agents-vs-coding-agents]]는 
   - [[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching|코딩 모르는 스트리머의 레이싱 게임]]은 [[xqc|xQc]](신규)가 [[lauren-tan|Lauren Tan]]과 [[thariq-shihipar|Thariq Shihipar]]의 조언으로 게임을 고쳐 간 과정이다. 매끄럽지만 재미없던 첫 버전을 바꾼 것은 언덕의 간격과 넘어지는 조건을 적은 두 번째 주문이었다([[failure-condition-brief]] 신규).
   - [[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day|앤트로픽 엔지니어의 하루]]는 Lex Fridman #507 해설로, [[boris-cherny|Boris Cherny]]가 창 여섯 개를 오가던 경험을 뜻하지 않게 만든 TikTok이라고 부르고 [[claude-code-projects|Claude Code 프로젝트]](신규)라는 한 층 위에서 일한다고 말한다([[agent-attention-management]]). 줄어든 구현 시간은 사람과의 조율로 간다.
   - [[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town|2주 만에 게임 두 편]]은 [[openai|OpenAI]]의 [[bite-size-town|Bite Size Town]]과 [[critterz|CRITTERZ]](둘 다 신규) 제작기 해설이다. 여러 개를 만들어 보고 고른 뒤 나무 오리 하나를 끝까지 완성해 600개로 넓혔다([[prototype-wide-then-one-deep]] 신규). 모델은 제한 공개된 [[gpt-ada|GPT-Ada]](신규)다.
+- *2026-12-26*: [[tech-bridge]] **2편** ingest(12-25 업로드: Opus 5.6 사용법 · IBM의 2027년 예측 여덟 가지).
+  - [[tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6|Opus 5.6 사용법]]은 [[addy-osmani|Addy Osmani]]의 글을 옮긴 해설이다. 순서 대신 합격 기준과 점수를 잴 방법을 주면 [[claude-opus-5-6|Opus 5.6]](신규)이 시키지 않은 방법까지 찾았다고 한다([[verifiable-goals]]). 대신 확인이 길어져, 얼마나 확인할지도 적어 주라고 한다.
+  - [[tech-bridge-ibm-eight-ai-predictions-2027|IBM의 2027년 예측 여덟]]은 [[martin-keen|Martin Keen]]과 [[aaron-baughman|Aaron Baughman]](신규)의 목록이다. 단계마다 99%여도 100단계면 37%라는 곱셈([[chain-length-reliability]])을 넘으면 AI가 오래 혼자 일하고, 그래서 신분증([[agent-identity-separation]])과 전용 창구([[agent-native-interface]])가 필요해진다고 본다. 측정은 없다.
 
 ---
 
