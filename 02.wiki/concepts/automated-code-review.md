@@ -6,9 +6,9 @@ tags: [code-review, verification, multi-pass, false-positives, human-on-the-loop
 aliases: [AI 코드 리뷰, 리뷰 하네스, review harness, 기본 의심 리뷰어]
 related: [verification-bottleneck, mergeability-gap, generator-evaluator-pattern, risk-proportional-human-review, named-human-accountability, prompt-injection, test-harness-vs-test-authoring, code-knowledge-graph, production-trace-eval-flywheel, harness-engineering, trusted-throughput, structure-sensitive-tests, deep-modules, agent-plus-program-analysis, review-model-inversion, model-temperament-routing, shadow-traffic-verification, plausible-review-findings, watermelon-slicing-review, beats-human-default-switch, non-engineer-software-majority]
 first-seen: tech-bridge-death-of-code-review
-sources: [tech-bridge-death-of-code-review, tech-bridge-pocock-pr-bottleneck, tech-bridge-rails-harness-engineering, tech-bridge-gitar-agentic-pr-validation, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-atlassian-build-your-own-sdlc, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-yk-sugi-google-ai-code-review-watermelon, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]
+sources: [tech-bridge-death-of-code-review, tech-bridge-pocock-pr-bottleneck, tech-bridge-rails-harness-engineering, tech-bridge-gitar-agentic-pr-validation, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-atlassian-build-your-own-sdlc, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-yk-sugi-google-ai-code-review-watermelon, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers, tech-bridge-google-cloud-five-developer-predictions-2027]
 created: 2026-10-03
-updated: 2026-12-24
+updated: 2026-12-27
 ---
 
 # 자동 코드 리뷰
@@ -209,3 +209,10 @@ Voss가 업계 수준에서 *"리뷰 하네스를 지어라"* 로 끝냈다면, 
 
 - 비영리단체에서 일하는 [[boris-cherny|Boris Cherny]]의 친구는 엔지니어링 배경 없이 코드를 고친다. 처음엔 개발팀이 말렸지만 *"now I think the code review is automated, and... The code is not breaking everything."*(04:33~04:38)
 - ⚠️ 전해 들은 일화이고 *I think* 가 붙는다. 모델이 좋아진 효과와 리뷰의 효과는 나뉘지 않는다. → [[non-engineer-software-majority]](신규)
+
+## 2026-12-27 — 뒤집힌 방향: 모델이 사람의 코드를 훑는다 ([[tech-bridge-google-cloud-five-developer-predictions-2027]])
+
+한국어 해설(내레이션 + Google Cloud Tech 영상의 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 원본 영상은 열지 않았다.
+
+- 원음(화자 이름 없음): 전에는 모델이 낸 미묘한 버그를 사람이 찾아야 했다. *"Now the Models are being used to comb through the entire history of human written software"*(03:55~04:01) 운영체제와 네트워크 코드의 취약점을 찾아 고친다.
+- 이 페이지는 주로 에이전트가 쓴 PR을 다룬다. 여기서 리뷰 대상은 **사람이 오래전에 쓴 기반 코드** 다. ⚠️ 사례의 이름과 수는 나오지 않는다.

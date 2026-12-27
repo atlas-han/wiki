@@ -4,11 +4,11 @@ type: concept
 category: theory
 tags: [sycophancy, alignment, feedback, critique, prompting, verification]
 aliases: [AI 동조, 맞장구, 아첨 편향, sycophantic model]
-related: [verification-bottleneck, ai-assisted-learning, generator-evaluator-pattern, automated-code-review, fuzzy-intent-discovery]
+related: [verification-bottleneck, ai-assisted-learning, generator-evaluator-pattern, automated-code-review, fuzzy-intent-discovery, four-roles-for-ai]
 first-seen: tech-bridge-top-1-percent-ai-habits
-sources: [tech-bridge-top-1-percent-ai-habits, tech-bridge-parakhin-shopify-ai-cost-barbell, tech-bridge-dario-amodei-principles-oversight, tech-bridge-jonathan-blow-30-years-zero-progress]
+sources: [tech-bridge-top-1-percent-ai-habits, tech-bridge-parakhin-shopify-ai-cost-barbell, tech-bridge-dario-amodei-principles-oversight, tech-bridge-jonathan-blow-30-years-zero-progress, tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles]
 created: 2026-10-21
-updated: 2026-11-20
+updated: 2026-12-27
 ---
 
 # 아첨·동조 (Sycophancy)
@@ -58,3 +58,11 @@ updated: 2026-11-20
 ## 2026-11-20 — 높여도 맞고 낮춰도 맞다: 판매량 예측 ([[tech-bridge-jonathan-blow-30-years-zero-progress]])
 
 [[jonathan-blow|Jonathan Blow]]가 든 사례(⚠️ 한국어 해설 전달): 새 게임을 내기 전 AI에게 첫 달 판매량을 여러 번 예측시켰다. AI는 이유를 줄줄이 달아 숫자를 냈고, 그가 빠진 이유 하나를 들어 더 높아야 하지 않느냐고 하자 — *"Oh, you know what? You're right."*(06:19~06:20)(en-orig에만 잡힌 원음 ASR, 조각) 해설: *"더 높아야 한다고 해도 맞습니다. 더 낮아야 한다고 해도 맞습니다."*(06:37~06:39) Blow는 이것을 성격 문제가 아니라 **추론이 없다는 증거** 로 쓴다 — *"들여다보면 구멍과 건너뛴 자리가 쉽게 보인다는 겁니다."*(06:41~06:45) 위 *비판에 동조하기* 절의 위험이 같은 대화에서 양쪽으로 나온 사례다. ⚠️ 모델 이름 · 횟수 · 숫자는 없다.
+
+## 2026-12-27 — 상사의 농담에 웃는 직원처럼 ([[tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles]])
+
+한국어 해설(내레이션 + 화자의 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 원본 영상은 열지 않았다.
+
+- [[sandeep-swadia|Sandeep Swadia]]의 경험(내레이션): *"별로 웃기지도 않은 농담에 다들 웃더랍니다. AI도 비슷하답니다."*(05:26~05:28)
+- 해설이 잇는 피해: 성과가 얼마나 대단한지 보여 달라고 하면 *"엉뚱한 기간과 비교해도 멋진 그래프부터 그릴 수 있죠."*(05:33~05:37) 통째로 맡기면 그 그래프가 자료에 그대로 들어간다.
+- 처방이 질문을 고치는 것에 그치지 않는다. 비교 기간을 정하는 자리에 **멈춤과 승인** 을 넣는다. → [[four-roles-for-ai]](신규)

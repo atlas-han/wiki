@@ -5,9 +5,9 @@ category: pattern
 tags: [llm-coding, planning, verification, success-criteria]
 related: [llm-coding-guidelines, surgical-edits, sprint-contract, ralph-wiggum-method, generator-evaluator-pattern, outcome-engineering, claude-code, spec-driven-development, agent-org-adoption, frontier-engineering, signal-layer, trusted-throughput, agent-distributed-systems, slop-probes, ai-slop, steering-altitude, automated-ai-research, model-calibration, intent-alignment, pareto-surfing, primitives-before-features, reward-hacking, delusional-prompts, agent-drivable-app]
 first-seen: multica-karpathy-skills-claude-md
-sources: [multica-karpathy-skills-claude-md, charlychoi-claude-code-best-practices, tech-bridge-figma-coding-agents, tech-bridge-spec-driven-development, tech-bridge-frontier-engineering, tech-bridge-signal-layer, tech-bridge-trusted-throughput, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-introspection-loop-is-the-product, tech-bridge-factory-software-factory, tech-bridge-jev-calibrated-decisions, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-cooking-with-codex, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-just-in-time-ontology, tech-bridge-tlc-ai-job-anxiety, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps, tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]
+sources: [multica-karpathy-skills-claude-md, charlychoi-claude-code-best-practices, tech-bridge-figma-coding-agents, tech-bridge-spec-driven-development, tech-bridge-frontier-engineering, tech-bridge-signal-layer, tech-bridge-trusted-throughput, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-introspection-loop-is-the-product, tech-bridge-factory-software-factory, tech-bridge-jev-calibrated-decisions, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-cooking-with-codex, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-just-in-time-ontology, tech-bridge-tlc-ai-job-anxiety, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps, tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6, tech-bridge-boris-cherny-software-singularity-what-is-left]
 created: 2026-05-25
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # Verifiable Goals
@@ -241,3 +241,11 @@ LLM은 **자기 평가 편향**(self-evaluation bias)이 있어 *"되었다"* �
 - *"좋은 결과가 어떤 모습인지 말해주고 점수를 잴 방법을 주세요."*(02:22~02:27) 체스 과제의 지시는 만들 것과 채점 시점뿐이었고, 모델은 자기 대국으로 신경망을 훈련하는 방법을 스스로 찾았다.
 - 매일 쓰는 코드용 틀: *"뭐가 느린지, 어떻게 재는지, 뭐가 그대로여야 하는지를 적어주세요."*(03:18~03:21) 마지막 항목은 12-22 절의 *불변 조건* 과 같은 자리다.
 - 이 페이지에 더하는 것은 **빼는 쪽** 이다. 기준이 분명하면 절차를 적는 것이 도리어 해가 될 수 있다. ⚠️ 절차를 적어 준 대조군은 돌리지 않았으므로 글쓴이의 추정이다.
+
+## 2026-12-27 — 틀린 숫자를 세면 나쁜 앱이 좋아 보인다 ([[tech-bridge-boris-cherny-software-singularity-what-is-left]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 Cherny의 개인 블로그 글(2026-12-21)이고 원문을 열어 숫자를 대조했다. ⚠️ 자기 보고다.
+
+- 해설이 만든 예(원문에는 없다): 회의실 예약 앱이 노쇼 예약을 자동으로 푼다. 성공을 자동 취소 건수로 재면 회의 중인 팀을 쫓아내도 숫자가 오른다. *"버튼을 누를 시간을 짧게 줄일수록 좋은 앱처럼 보일 겁니다."*(07:10~07:12)
+- 고른 잣대는 처음의 불편으로 돌아간다: *"방을 찾기 시작한 뒤 실제로 회의를 시작할 때까지 얼마나 걸렸는지"*(07:18~07:23) 여기에 예약이 잘못 풀린 적이 없는지를 **따로** 센다.
+- 이 페이지에 더하는 것은 고르는 순서다. 기능이 만드는 숫자가 아니라 사용자가 겪은 어려움에서 잣대를 꺼내고, 그 잣대를 채우려다 생길 피해를 두 번째 숫자로 둔다. → [[reward-hacking]]

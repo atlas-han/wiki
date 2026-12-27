@@ -6,9 +6,9 @@ tags: [google, cloud, database, mcp, platform, security]
 aliases: [GCP, Google Cloud 데이터베이스]
 links:
   - https://cloud.google.com/
-sources: [tech-bridge-build-time-vs-runtime-tools, tech-bridge-lopopolo-agent-harness, tech-bridge-human-is-async-api, tech-bridge-yk-sugi-google-ai-code-review-watermelon]
+sources: [tech-bridge-build-time-vs-runtime-tools, tech-bridge-lopopolo-agent-harness, tech-bridge-human-is-async-api, tech-bridge-yk-sugi-google-ai-code-review-watermelon, tech-bridge-google-cloud-five-developer-predictions-2027]
 created: 2026-09-11
-updated: 2026-12-22
+updated: 2026-12-27
 ---
 
 # Google Cloud
@@ -62,3 +62,11 @@ Google Cloud Tech 채널의 *How to review AI-generated code (6-Step Guide)*(`ot
 - 단서: *"구글 내부 앱 기준이고 결과는 달라질 수 있다는 단서가 붙어 있습니다."*(06:19~06:22)
 
 위의 데이터베이스 · MCP 쪽 소스에 **개발자 워크플로(코드 리뷰) 안내** 가 더해진다. 시연은 전부 Google 도구다.
+
+## 2026-12-27 — 공식 영상: 2027년 예측 다섯 가지 ([[tech-bridge-google-cloud-five-developer-predictions-2027]])
+
+한국어 해설(내레이션 + Google Cloud Tech 영상의 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 원본 영상은 열지 않았다.
+
+- 본업은 판단, 새 모델보다 도구와 맥락, 일을 통째로 맡기기, 휴대폰 안의 작은 AI, 비개발자가 더 많은 코드를 낸다. 마지막은 *"구글의 공식 전망이 아니라 루크 개인의 예측입니다."*(08:18~08:19)
+- 원음: 일상 작업의 절반 넘게가 *"finished PRs just waiting for review."*(06:14~06:16) 로 올 것이라고 한다. ⚠️ 근거는 나오지 않는다.
+- 손님은 [[no-ai-slop-manifesto|안티 슬롭 선언]]을 편집한 [[philip-kiely|Philip Kiely]](신규)다.

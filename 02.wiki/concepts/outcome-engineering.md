@@ -5,9 +5,9 @@ category: pattern
 tags: [agent, workflow, llm-coding, productivity, codex]
 related: [verifiable-goals, sprint-contract, harness-engineering, agent-harness-design, context-engineering, spec-driven-development, agent-org-adoption, curiosity-maxing]
 first-seen: openai-nextdoor-codex
-sources: [openai-nextdoor-codex, tech-bridge-figma-coding-agents, tech-bridge-spec-driven-development, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app, tech-bridge-vb-junior-hired-irrefutable-proof]
+sources: [openai-nextdoor-codex, tech-bridge-figma-coding-agents, tech-bridge-spec-driven-development, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app, tech-bridge-vb-junior-hired-irrefutable-proof, tech-bridge-boris-cherny-software-singularity-what-is-left]
 created: 2026-06-27
-updated: 2026-12-22
+updated: 2026-12-27
 ---
 
 # Outcome Engineering
@@ -80,3 +80,11 @@ updated: 2026-12-22
 - 내레이션의 정리: *"결과를 정하고 도구를 쥐어주고 맡긴다. 이 세 가지예요."*(04:16~04:20)
 
 커스텀 지시와 스킬을 적게 두고 **플러그인(도구)과 결과 정의** 만 남긴다는 고백이 이 페이지의 *단계가 아니라 결과를* 에 하네스 쪽 근거를 더한다.
+
+## 2026-12-27 — 앱은 완성됐는데 방은 여전히 없다 ([[tech-bridge-boris-cherny-software-singularity-what-is-left]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 Cherny의 개인 블로그 글(2026-12-21)이고 원문을 열어 숫자를 대조했다. ⚠️ 자기 보고다.
+
+- 해설의 예: 달력도 초대장도 잘 되는 예약 앱이 나왔지만 월요일 아침 빈방은 없다. 부탁을 바꾼다: *"예약한 사람이 오지 않으면 다른 사람이 그 방을 쓸 수 있게 해주세요."*(05:40~05:43)
+- 문제를 이렇게 적고 나면 버튼을 키우는 일이 소용없다는 것이 보인다. 결과를 정의하는 일이 할 일 목록을 줄인다.
+- [[boris-cherny|Boris Cherny]]의 원문은 소프트웨어를 만드는 일의 대부분이 이제 *무엇을 만들지 또렷이 말하는 것* 이라고 적는다. → [[software-singularity]](신규)

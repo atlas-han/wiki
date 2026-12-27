@@ -5,9 +5,9 @@ category: person
 tags: [anthropic, claude-code]
 aliases: [보리스 체르니, Boris]
 links: []
-sources: [tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-claude-duet-proactive-assistant, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-frank-coyle-ontologies-as-guardrails, tech-bridge-uber-cto-ai-adoption-mandate-failed, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter, tech-bridge-boris-cherny-lex-fridman-unship-claude-code, tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers, tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]
+sources: [tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-claude-duet-proactive-assistant, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-frank-coyle-ontologies-as-guardrails, tech-bridge-uber-cto-ai-adoption-mandate-failed, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter, tech-bridge-boris-cherny-lex-fridman-unship-claude-code, tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers, tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day, tech-bridge-boris-cherny-software-singularity-what-is-left]
 created: 2026-10-23
-updated: 2026-12-25
+updated: 2026-12-27
 ---
 
 # Boris Cherny
@@ -112,3 +112,12 @@ Karpathy 해설이 *루프에서 손을 떼려면 믿을 수 있어야 한다* �
 - *"At any moment of the day, I have hundreds, thousands of agents that are out and doing stuff"*(00:06~00:09) 코딩의 약 90%는 [[claude-code-projects|Claude Code 프로젝트]](신규)에서 한다.
 - 프롬프트의 변화: *"fix this test."*(01:46) → *"keep the codebase healthy and keep doing it forever."*(01:48~01:51)
 - 여러 세션을 오가는 화면에 대한 자기 비판: *"I think we Accidentally designed this product experience where it feels like TikTok or something."*(06:56~07:02) → [[agent-attention-management]]
+
+## 2026-12-27 — 블로그 글 *소프트웨어 특이점*: 계획보다 만들기가 빠르다 ([[tech-bridge-boris-cherny-software-singularity-what-is-left]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 Cherny의 개인 블로그 글(2026-12-21)이고 원문을 열어 숫자를 대조했다. ⚠️ 자기 보고다.
+
+- 만드는 속도가 다음 일을 정하는 속도를 앞지른 시점에 이름을 붙였다. → [[software-singularity]](신규)
+- 본인의 실수도 적었다. 3월에 내보낸 코드 때문에 Claude가 2주 동안 자꾸 잊어버렸는데 사람의 검토도 자동 검사도 통과한 코드였다. 이런 실패를 *"다음 검사에 쓸 문제로 남긴다고 합니다."*(04:37~04:39)
+- 여전히 어려운 것: 여러 팀이 얽힌 변경, 그리고 모델이 만든 코드를 쓸 만한 제품으로 이끄는 일이다.
+- 원문이 꼽는 자기 한계는 코드가 아니라 상상력이다: *"it is my own ability to imagine what's next."*

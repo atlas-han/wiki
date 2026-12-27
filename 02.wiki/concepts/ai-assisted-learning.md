@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [learning, ai-tutor, cognitive-offloading, prompting, verification, education]
 aliases: [AI로 공부하기, AI 학습 역할, AI tutor roles, 도움받기 vs 생각 맡기기]
-related: [sycophancy, retrieval-practice, cognitive-offloading, read-fluency-for-agent-output, generator-evaluator-pattern, verification-bottleneck, agent-memory, ai-flipped-classroom, ai-learning-polarization]
+related: [sycophancy, retrieval-practice, cognitive-offloading, read-fluency-for-agent-output, generator-evaluator-pattern, verification-bottleneck, agent-memory, ai-flipped-classroom, ai-learning-polarization, four-roles-for-ai]
 first-seen: tech-bridge-learn-anything-with-ai
-sources: [tech-bridge-learn-anything-with-ai, tech-bridge-hassabis-fry-creativity-future, tech-bridge-top-1-percent-ai-habits, tech-bridge-lex-fridman-mathematicians-advice-ai-era, tech-bridge-lombrozo-learning-by-thinking-ai-tutor, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code]
+sources: [tech-bridge-learn-anything-with-ai, tech-bridge-hassabis-fry-creativity-future, tech-bridge-top-1-percent-ai-habits, tech-bridge-lex-fridman-mathematicians-advice-ai-era, tech-bridge-lombrozo-learning-by-thinking-ai-tutor, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles]
 created: 2026-10-09
-updated: 2026-11-28
+updated: 2026-12-27
 ---
 
 # AI 보조 학습 — 역할 분담
@@ -101,3 +101,11 @@ updated: 2026-11-28
 - 온보딩도 같은 식: *"화이트보드 앞에 선배를 붙잡는 대신 클라우드에게 이 시스템이 어떻게 도는지 묻습니다. 그러면 클릭해 가며 볼 수 있는 인터랙티브 앱을 만들어 주기도 합니다."*(07:07~07:17)
 
 이 페이지의 기준선은 *떠올리고 푸는 일은 직접* 이다. 여기서는 75를 **몰라도 되는 부분** 으로 떼어 놓고 궁금한 25만 묻는다 — 학습 목표가 숙달이 아니라 일에 필요한 만큼의 이해다. ⚠️ 그 25가 충분했는지를 가릴 근거는 캡션에 없다. 같은 소스가 코드 리뷰를 결과 비교로 대신했다고 하므로([[shadow-traffic-verification]]) 문법 숙달이 덜 필요했던 사정은 있다.
+
+## 2026-12-27 — 코치: 다섯 번뿐인 대화를 백 번 연습한다 ([[tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles]])
+
+한국어 해설(내레이션 + 화자의 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 원본 영상은 열지 않았다.
+
+- [[sandeep-swadia|Sandeep Swadia]]: 큰 협상은 한 해에 다섯 번쯤이지만 *"today with AI, you can rehearse them a hundred times."*(07:16~07:20)
+- 주문: *"you're a tough manager and I want to get a raise and a promotion. Ask me one question at a time, push back on my answers, and score me at the end."*(07:21~07:30)
+- 이 페이지의 *시험* 역할과 조건이 같다(한 번에 하나, 내 답을 기다림). 다른 것은 정답이 없는 대화라는 점이다. 해설은 막힌 질문만 되풀이하고, 다음에는 상대를 팀장의 상사로 바꿔 보라고 한다. → [[four-roles-for-ai]](신규)

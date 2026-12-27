@@ -3,7 +3,7 @@ title: Overview
 type: overview
 tags: [meta, synthesis]
 created: 2026-05-25
-updated: 2026-12-26
+updated: 2026-12-27
 sources: []
 ---
 
@@ -370,6 +370,10 @@ Clavié 편은 반대쪽에서 온다. [[knowledge-agents-vs-coding-agents]]는 
 - *2026-12-26*: [[tech-bridge]] **2편** ingest(12-25 업로드: Opus 5.6 사용법 · IBM의 2027년 예측 여덟 가지).
   - [[tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6|Opus 5.6 사용법]]은 [[addy-osmani|Addy Osmani]]의 글을 옮긴 해설이다. 순서 대신 합격 기준과 점수를 잴 방법을 주면 [[claude-opus-5-6|Opus 5.6]](신규)이 시키지 않은 방법까지 찾았다고 한다([[verifiable-goals]]). 대신 확인이 길어져, 얼마나 확인할지도 적어 주라고 한다.
   - [[tech-bridge-ibm-eight-ai-predictions-2027|IBM의 2027년 예측 여덟]]은 [[martin-keen|Martin Keen]]과 [[aaron-baughman|Aaron Baughman]](신규)의 목록이다. 단계마다 99%여도 100단계면 37%라는 곱셈([[chain-length-reliability]])을 넘으면 AI가 오래 혼자 일하고, 그래서 신분증([[agent-identity-separation]])과 전용 창구([[agent-native-interface]])가 필요해진다고 본다. 측정은 없다.
+- *2026-12-27*: [[tech-bridge]] **3편** ingest(12-26 업로드: 소프트웨어 특이점 · 구글의 2027년 예측 다섯 · AI의 네 역할).
+  - [[tech-bridge-boris-cherny-software-singularity-what-is-left|개발자에게 남는 능력]]은 [[boris-cherny|Boris Cherny]]의 글 *소프트웨어 특이점*([[software-singularity]] 신규)을 옮긴 해설이다. 만드는 속도가 계획하는 속도를 앞질러 로드맵을 접었고, 남는 일은 무슨 문제를 풀지와 풀렸는지 확인할 잣대를 정하는 것이라고 본다([[verifiable-goals]]).
+  - [[tech-bridge-google-cloud-five-developer-predictions-2027|구글의 2027년 예측 다섯]]은 개발자의 본업이 판단으로 옮겨 간다고 본다. [[philip-kiely|Philip Kiely]](신규)는 얼마나 꼼꼼히 볼지를 틀렸을 때의 피해로 정하라고 하고([[risk-proportional-human-review]]), 구글은 같은 모델이 하네스에 따라 12.8%와 39%를 냈다고 한다([[harness-engineering]], 자사 측정).
+  - [[tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles|AI 따라잡으려 애쓰지 마세요]]는 [[sandeep-swadia|Sandeep Swadia]]의 두 번째 편이다. 새 모델을 좇는 대신 자문가 · 동료 · 외주 담당자 · 코치 네 역할을 맡기고([[four-roles-for-ai]] 신규), 깊이 생각하는 일은 먼저 직접 한 뒤 비평만 받으라고 한다([[cognitive-offloading]]).
 
 ---
 

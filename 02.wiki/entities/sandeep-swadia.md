@@ -5,9 +5,9 @@ category: person
 tags: [executive, personal-agent, productivity, non-developer]
 aliases: [Sandeep Swadia, 샌딥 스와디아]
 links: []
-sources: [tech-bridge-sandeep-swadia-personal-ai-agent]
+sources: [tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles]
 created: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-27
 ---
 
 # Sandeep Swadia
@@ -29,3 +29,12 @@ updated: 2026-11-06
 ## References
 
 - [[tech-bridge-sandeep-swadia-personal-ai-agent]] · [[personal-agent-four-forces]] · [[openai-dots]] · [[agent-persona-naming]]
+
+## 2026-12-27 — 두 번째 편: 새 모델을 좇지 말고 네 역할을 맡겨라 ([[tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles]])
+
+한국어 해설(내레이션 + 화자의 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 원본 영상은 열지 않았다.
+
+- 원음: *"stop trying to keep up with it. You'll lose the race."*(00:06~00:09) 대신 지금 쓰는 AI에 자문가 · 동료 · 외주 담당자 · 코치를 맡긴다. → [[four-roles-for-ai]](신규)
+- 이번에는 원본 링크가 설명란에 있다(*I'm Begging You: Fall Behind on AI*, `d0b2sxvGz88`). 설명란은 그를 *AI 보안 기업을 이끌었던* 사람으로 소개한다. 회사 이름은 여기에도 없다.
+- [[openai-skydive|Skydive]]로 이사회 자료를 고쳐 보이고, 비싸고 오류도 있었다고 한다(내레이션).
+- 지난 편이 맡길 일을 넓혔다면 이번에는 맡기지 않을 일을 긋는다: *"Protect them so your brain doesn't atrophy."*(08:53~08:55) → [[cognitive-offloading]]

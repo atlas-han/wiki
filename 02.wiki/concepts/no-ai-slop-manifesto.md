@@ -4,20 +4,20 @@ type: concept
 category: theory
 tags: [ai-slop, manifesto, code-review, accountability, disclosure, software-factory, ai-engineer-code-summit, dex-horthy]
 aliases: [No AI Slop Manifesto, No AI Slop, anti-slop manifesto, 안티 슬롭 선언, 슬롭 선언, slop manifesto]
-related: [ai-slop, software-factory, verification-bottleneck, cognitive-offloading, human-provenance-value, slopcodebench, review-wip-limit, disposable-vs-durable-software]
+related: [ai-slop, software-factory, verification-bottleneck, cognitive-offloading, human-provenance-value, slopcodebench, review-wip-limit, disposable-vs-durable-software, risk-proportional-human-review]
 first-seen: tech-bridge-dex-horthy-twelve-rules-no-slop-factory
-sources: [tech-bridge-dex-horthy-twelve-rules-no-slop-factory]
+sources: [tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-google-cloud-five-developer-predictions-2027]
 links:
   - https://slopmanifesto.com
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-27
 ---
 
 # 안티 슬롭 선언 (No AI Slop: A Manifesto)
 
 **AI 슬롭에 맞서 일하는 방식을 다섯 가치와 서명자의 다짐으로 적은 글.** [[dex-horthy|Dex Horthy]]가 [[ai-engineer|AI Engineer]] Code Summit 무대에서 공개했다고 전해진다 — 이 위키에는 그 발표의 한국어 해설 [[tech-bridge-dex-horthy-twelve-rules-no-slop-factory]](2026-11-25 업로드)로 처음 들어왔다: *"이 무대에서 덱스는 안티 슬롭 선언을 공개했습니다. 코드 서밋의 연사와 참가자들이 함께 쓴 글입니다."*(09:03~09:07)
 
-> ⚠️ **전부 2차 전달이다.** 아래 문구는 한국어 내레이션이 옮긴 것이고, 위키는 선언문 원문(설명란 링크 slopmanifesto.com — 표기 *No AI Slop: A Manifesto*)을 열지 않았다. 영어 원문의 낱말 · 항목 수 · 순서 · 서명자는 확인하지 않았다. *안티 슬롭 선언* 은 내레이션의 이름이다.
+> ⚠️ **전부 2차 전달이다.** 아래 문구는 한국어 내레이션이 옮긴 것이고, 위키는 선언문 원문(설명란 링크 slopmanifesto.com — 표기 *No AI Slop: A Manifesto*)을 열지 않았다. 영어 원문의 낱말 · 항목 수 · 순서 · 서명자는 확인하지 않았다. (12-27에 원문을 대조했다 → 아래 *2026-12-27* 절.) *안티 슬롭 선언* 은 내레이션의 이름이다.
 
 ## 본보기
 
@@ -64,7 +64,7 @@ updated: 2026-11-26
 - 재는 것: *"중요한 건 코드 줄수나 머지한 PR 수, 동시에 돌리는 에이전트 수가 아니라 무엇을 내보냈고 누가 쓰고 그게 어떻게 돕는가입니다."*(11:20~11:26)
 - 마지막 문장: *"우리 중 누구도 이걸 다 알아내지 못했다. 각자 무엇을 받아들이고 무엇을 거절할지 다시 배우는 중이다."*(11:44~11:48)
 
-⚠️ 위 네 줄 가운데 어디까지가 선언의 문구이고 어디부터가 발표자나 해설의 말인지는 캡션으로 가를 수 없다 — 내레이션이 선언이라고 밝힌 것은 마지막 문장뿐이다.
+⚠️ 위 네 줄 가운데 어디까지가 선언의 문구이고 어디부터가 발표자나 해설의 말인지는 캡션으로 가를 수 없다 — 내레이션이 선언이라고 밝힌 것은 마지막 문장뿐이다. (12-27에 원문을 대조했다 → 아래 *2026-12-27* 절: 네 줄 모두 선언의 내용이다.)
 
 ## 위키에서의 자리
 
@@ -74,10 +74,28 @@ updated: 2026-11-26
 
 ## 미해결
 
-- 원문의 문구 · 서명자 · 서명 수 · 공개 날짜. *연사와 참가자들이 함께 쓴 글* 이라는 한 줄 말고는 작성 과정이 소스에 없다.
+- 원문의 문구 · 서명자 · 서명 수 · 공개 날짜(12-27에 원문을 대조했다 → 아래 *2026-12-27* 절. 공개 날짜만 남았다). *연사와 참가자들이 함께 쓴 글* 이라는 한 줄 말고는 작성 과정이 소스에 없다.
 - 다짐이 조직의 규칙(PR 템플릿 · 리뷰 정책)으로 옮겨진 사례는 소스에 없다.
 
 ## References
 
 - [[tech-bridge-dex-horthy-twelve-rules-no-slop-factory]] · [[ai-slop]] · [[dex-horthy]] · [[software-factory]]
 - 설명란 링크(위키 미열람): *No AI Slop: A Manifesto* https://slopmanifesto.com
+
+## 2026-12-27 — 원문 대조, 그리고 편집자의 말 ([[tech-bridge-google-cloud-five-developer-predictions-2027]])
+
+한국어 해설(내레이션 + Google Cloud Tech 영상의 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 원본 영상은 열지 않았다.
+
+**원문을 열었다**(https://www.slopmanifesto.com/, 2026-12-27). 이 절이 위 본문의 미확인 표시를 갱신한다.
+
+- 다섯 가치의 원문: *Outcomes over output · Understanding over speed · Our own thinking over a model's first draft · Better work over easier work · Improving the system over patching the output.* 내레이션의 번역과 순서가 맞다.
+- 정의의 원문: *"Slop is when we put less effort into producing something than we ask the consumer to spend understanding it."*
+- 본문이 발표자의 덧붙임으로 적은 두 줄(비대칭 · 판단의 증폭)은 **선언문에 있는 문장** 이다: *"Slop is asymmetric."* · *"it can only amplify our judgement (or lack thereof)."*
+- 본문이 가르지 못한 네 줄(검토 안 한 출력 · 결과를 망칠 때 · 재는 것 · 마지막 문장)도 **모두 선언문의 내용** 이다.
+- 작성: *"Written by the speakers and attendees of AIE Code Summit 2026"*. 감사 명단에는 [[philip-kiely|Philip Kiely]](신규), Swyx, Tejas Kumar, Kent C. Dodds, Lauren Tan 등이 있다. 서명은 열람 시점에 1,869건으로 표시됐다. 공개 날짜는 적혀 있지 않다.
+- 위 본문에 없던 다짐: *"There will always be alpha in reviewing something."* 에이전트 리뷰와 린터는 유용하지만 충분하지 않고, 적어도 일부는 사람이 본다. 어느 일부인지는 걸린 것에 따라 다르다. → [[risk-proportional-human-review]]
+
+**편집자의 말**(Google Cloud 영상의 해설):
+
+- 초안은 AI가 썼다고 전한다: *"he did admit to me that the first draft was written by Claude"*(01:36~01:39) ⚠️ *he* 가 누구인지는 나오지 않는다. 다섯 가치 가운데 하나가 *모델의 첫 초안보다 내 생각* 이라 농담으로 한 일이라고 한다(원음 *as a sort of gimmick*, 가치와의 연결은 위키의 읽기).
+- 해설: *"마지막 문장은 사람이 다듬었습니다."*(01:52)

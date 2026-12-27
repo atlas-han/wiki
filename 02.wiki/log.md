@@ -3495,3 +3495,25 @@ IBM 편은 **수치·사례·자사 제품이 하나도 없는** 10분 프레이
   - 보강: [[ibm]] · [[martin-keen]] · [[chain-length-reliability]](단계 성공률) · [[continual-learning]] · [[agent-identity-separation]](자격증) · [[agent-native-interface]] · [[system-1-model]] · [[agent-trust-curve]]
   - 무캡션 0, 인용 42건 기계 대조 불일치 0.
 - [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).
+
+## [2026-12-27] ingest | Tech Bridge — 12-26 업로드 3편 (소프트웨어 특이점 · 구글의 2027년 예측 다섯 · AI의 네 역할)
+
+목록 `--playlist-end 20` → 20줄. vault에 없는 롱폼 4편 중 공개 3편을 ingest. ✅ **`Fhi5Ij1EiuE` 멤버 전용 → `public` 전환**(`upload_date` 20261222 → 20261226). 신규 멤버 전용 없음. `ceRIXPaMvRY` · `Yhck-x6VuLs`는 단건 조회에서 여전히 `subscriber_only`. **대기 목록은 둘.** 자막 429 없음.
+
+**신규 source 3 · concept 2 · entity 1**, 기존 페이지 보강 20개(+ tech-bridge), index **1236 → 1242**(실측 일치).
+
+- `Fhi5Ij1EiuE`(9:06, 챕터 9) → [[tech-bridge-boris-cherny-software-singularity-what-is-left]]: Boris Cherny의 블로그 글(2026-12-21) 한국어 해설. 12-26 15:00 KST 공개(멤버 전용 → `public`).
+  - 신규: [[software-singularity]](concept)
+  - 보강: [[boris-cherny]] · [[claude-code]](로드맵을 접음) · [[verifiable-goals]](틀린 숫자) · [[outcome-engineering]] · [[production-trace-eval-flywheel]](새 모델의 시험지)
+  - 무캡션 0, 인용 26건 기계 대조 불일치 0. 원문을 열어 숫자를 대조했고 어긋난 곳 없음.
+- `89kS_KIToiM`(9:00, 챕터 10) → [[tech-bridge-google-cloud-five-developer-predictions-2027]]: Google Cloud Tech 영상(`osjUnYNjDwE`, 미열람)의 2027년 예측 한국어 해설. 12-26 19:00 KST 게시.
+  - 신규: [[philip-kiely]](entity)
+  - 보강: [[google-cloud]] · [[antigravity]] · [[gemini-4]] · [[no-ai-slop-manifesto]](원문 대조) · [[risk-proportional-human-review]] · [[harness-engineering]](12.8% 대 39%) · [[automated-code-review]] · [[model-mixing-economics]](기기 안의 모델) · [[non-engineer-software-majority]](2027년)
+  - 무캡션 0, 인용 35건 기계 대조 불일치 0. ⚠️ 벤치마크 이름 판독 불가.
+- `4lT_UB7JGwc`(9:46, 챕터 8) → [[tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles]]: Sandeep Swadia 영상(`d0b2sxvGz88`, 미열람)의 한국어 해설. 12-27 07:00 KST 게시(`upload_date` 20261226).
+  - 신규: [[four-roles-for-ai]](concept)
+  - 보강: [[sandeep-swadia]] · [[openai-skydive]] · [[cognitive-offloading]](일부러 넣는 마찰) · [[ai-assisted-learning]](코치) · [[sycophancy]] · [[learning-by-thinking]]
+  - 무캡션 0, 인용 31건 기계 대조 불일치 0.
+- [[no-ai-slop-manifesto]] 본문의 *원문 미열람* 표시 세 곳을 원문 대조 절로 이었다.
+- index 정정: 12-26에 분류 제목 바로 위로 잘못 들어간 두 줄([[aaron-baughman]] → Persons, [[claude-opus-5-6]] → Models)을 제자리로 옮겼다.
+- [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).

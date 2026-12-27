@@ -272,8 +272,11 @@ sources:
   - tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town
   - tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6
   - tech-bridge-ibm-eight-ai-predictions-2027
+  - tech-bridge-boris-cherny-software-singularity-what-is-left
+  - tech-bridge-google-cloud-five-developer-predictions-2027
+  - tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles
 created: 2026-06-03
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # Tech Bridge
@@ -2586,3 +2589,26 @@ updated: 2026-12-26
 - ⚠️ 화자 표시 없음. 비유가 원본의 것인지 해설의 것인지 가르지 못한다.
 
 **멤버 전용**: 신규 없음. `ceRIXPaMvRY` · `Fhi5Ij1EiuE` · `Yhck-x6VuLs` 지속(단건 조회 `subscriber_only`). **대기 목록은 셋.**
+
+## 2026-12-26 업로드 3편 — 소프트웨어 특이점(Boris Cherny) · 구글의 2027년 예측 다섯 가지 · AI의 네 역할(Sandeep Swadia) (2026-12-27 ingest)
+
+[[tech-bridge-boris-cherny-software-singularity-what-is-left|AI가 코드를 다 짜는 시대, 개발자에게 남는 능력]](`Fhi5Ij1EiuE`, 9:06, 공식 챕터 9) — Boris Cherny의 *We are entering the software singularity* 해설 ([[software-singularity]](신규) · [[boris-cherny]] · [[claude-code]] · [[verifiable-goals]] · [[outcome-engineering]] · [[production-trace-eval-flywheel]])
+
+- 게시: 12-26 15:00 KST(멤버 전용 → `public`, `upload_date` 20261222 → 20261226).
+- 자막: ko-orig 내레이션, 원음 발췌 없음, 무캡션 0. 숫자는 원문과 모두 맞았다.
+- ⚠️ 회의실 예약 앱 이야기(세 챕터)는 원문에 없는 해설의 예다.
+
+[[tech-bridge-google-cloud-five-developer-predictions-2027|구글이 직접 밝힌 2027년 개발자의 본업, 코딩이 아니라 판단이다]](`89kS_KIToiM`, 9:00, 공식 챕터 10) — Google Cloud Tech의 2027년 예측 영상 해설 ([[philip-kiely]](신규) · [[google-cloud]] · [[antigravity]] · [[gemini-4]] · [[no-ai-slop-manifesto]] · [[risk-proportional-human-review]] · [[harness-engineering]] · [[automated-code-review]] · [[model-mixing-economics]] · [[non-engineer-software-majority]])
+
+- 게시: 12-26 19:00 KST.
+- 자막: ko-orig에 내레이션과 원음 발췌(39%)가 모두 잡혔고 무캡션 0.
+- 설명란의 선언문 원문을 열어 [[no-ai-slop-manifesto]]의 미확인 표시를 갱신했다.
+- ⚠️ 화자 표시 없음. 12.8%와 39%를 잰 벤치마크의 이름은 자막에서 판독되지 않는다.
+
+[[tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles|제발, AI 따라잡으려 애쓰지 마세요]](`4lT_UB7JGwc`, 9:46, 공식 챕터 8) — Sandeep Swadia의 *I'm Begging You: Fall Behind on AI* 해설 ([[four-roles-for-ai]](신규) · [[sandeep-swadia]] · [[openai-skydive]] · [[cognitive-offloading]] · [[ai-assisted-learning]] · [[sycophancy]] · [[learning-by-thinking]])
+
+- 게시: `upload_date` 20261226, `timestamp` 기준 12-27 07:00 KST.
+- 자막: ko-orig에 내레이션과 원음 발췌(24%)가 모두 잡혔고 무캡션 0.
+- ⚠️ 응답 시간 비교 · 월요일 보고서 · 팀장과의 문답은 해설이 이어 간 장면으로 보인다.
+
+**멤버 전용**: 신규 없음. ✅ `Fhi5Ij1EiuE` 공개 전환. `ceRIXPaMvRY` · `Yhck-x6VuLs` 지속(단건 조회 `subscriber_only`). **대기 목록은 둘.**

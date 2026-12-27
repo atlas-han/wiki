@@ -6,9 +6,9 @@ tags: [evals, production-traces, regression-tasks, hill-climbing, observability,
 aliases: [eval flywheel, eval 플라이휠, 평가 플라이휠, production traces to eval tasks, 프로덕션 트레이스를 평가 태스크로]
 related: [research-production-agent-parity, yaml-agent-eval-pipeline, self-harness, skill-evals, generator-evaluator-pattern, verifiable-goals, automated-ai-research, field-level-unit-test-evals, agent-state-machine, eval-platform-maturity-stages, taste-encoded-evals, trace-to-memory-loop, open-model-customization-loop, post-training-northstars]
 first-seen: tech-bridge-wandb-aria-self-improving-agent
-sources: [tech-bridge-wandb-aria-self-improving-agent, tech-bridge-goodbye-slop-state-machines, tech-bridge-braintrust-eval-platform-systems-problem, tech-bridge-langchain-learning-agent-memory, tech-bridge-braintrust-agentic-vs-vector-search-eval, tech-bridge-fireworks-train-to-deploy-open-models, tech-bridge-lee-robinson-always-on-agents, tech-bridge-harrison-chase-agent-improvement-loop, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-anthropic-hill-climbing-five-traps]
+sources: [tech-bridge-wandb-aria-self-improving-agent, tech-bridge-goodbye-slop-state-machines, tech-bridge-braintrust-eval-platform-systems-problem, tech-bridge-langchain-learning-agent-memory, tech-bridge-braintrust-agentic-vs-vector-search-eval, tech-bridge-fireworks-train-to-deploy-open-models, tech-bridge-lee-robinson-always-on-agents, tech-bridge-harrison-chase-agent-improvement-loop, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-anthropic-hill-climbing-five-traps, tech-bridge-boris-cherny-software-singularity-what-is-left]
 created: 2026-09-30
-updated: 2026-12-22
+updated: 2026-12-27
 ---
 
 # 프로덕션 트레이스 → eval 태스크 플라이휠
@@ -146,3 +146,11 @@ updated: 2026-12-22
 - 반대쪽 경고: *"지금 모델이 틀리는 문제만 골라 담으면 시험이 그 모델의 약점만 찌게 된다고 합니다."*(04:14~04:19)
 
 운영 기록 → eval 입력이라는 이 페이지의 흐름에 **우선순위 사다리** 와 **개인 정보 제거** 를 더한다.
+
+## 2026-12-27 — 놓친 버그를 새 모델의 시험지로 ([[tech-bridge-boris-cherny-software-singularity-what-is-left]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 Cherny의 개인 블로그 글(2026-12-21)이고 원문을 열어 숫자를 대조했다. ⚠️ 자기 보고다.
+
+- [[boris-cherny|Boris Cherny]]의 사례: 사람과 자동 검사를 모두 통과해 2주 동안 문제를 일으킨 코드를 나중에 다시 검토시켰다. 관련 코드를 다 보여 줘도 Opus 4.6은 놓쳤고 *"열 주 뒤에 나온 오퍼스 4.7은 같은 문제를 잡아냈습니다."*(04:21~04:23)
+- 조건(해설): *"그때 어떤 코드를 보여줬고 뭘 놓쳤는지 다시 꺼내 볼 수 있어야 합니다."*(04:30~04:34)
+- 이 페이지의 고리에 **모델 교체** 가 들어간다. 남겨 둔 실패는 회귀 방지뿐 아니라 새 모델이 무엇을 더 잡는지 재는 데도 쓰인다. ⚠️ 버그 하나의 이야기다.

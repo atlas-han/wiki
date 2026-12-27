@@ -6,9 +6,9 @@ tags: [google, coding-agent, harness, ide, orchestration, subagents]
 aliases: [Antigravity, 안티그래비티, Antigravity Boost, "/boost", Antigravity CLI]
 links:
   - https://g.dev/cloud/antigravity-homepage
-sources: [tech-bridge-lopopolo-agent-harness, tech-bridge-flutter-ai-workflow, tech-bridge-build-time-vs-runtime-tools, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-ishaan-dey-judgement-is-the-last-job, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-yk-sugi-google-ai-code-review-watermelon, tech-bridge-owain-lewis-deleted-all-claude-code-skills]
+sources: [tech-bridge-lopopolo-agent-harness, tech-bridge-flutter-ai-workflow, tech-bridge-build-time-vs-runtime-tools, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-ishaan-dey-judgement-is-the-last-job, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-yk-sugi-google-ai-code-review-watermelon, tech-bridge-owain-lewis-deleted-all-claude-code-skills, tech-bridge-google-cloud-five-developer-predictions-2027]
 created: 2026-09-23
-updated: 2026-12-22
+updated: 2026-12-27
 ---
 
 # Google Antigravity
@@ -105,3 +105,11 @@ updated: 2026-12-22
 - *"이 사람은 안티 그래비티로 갈아타면서 예전 스킬을 그대로 옮겨가지 않았습니다."*(03:53~03:59)
 
 [[owain-lewis|Owain Lewis]](신규)의 경우다 → [[bare-model-baseline]](신규). ⚠️ 영상 제목은 *클로드 코드 스킬* 이라 두 도구의 관계는 캡션으로 정할 수 없다.
+
+## 2026-12-27 — 점수를 세 배로, 에이전트를 함께 돌리는 다섯 방법 ([[tech-bridge-google-cloud-five-developer-predictions-2027]])
+
+한국어 해설(내레이션 + Google Cloud Tech 영상의 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 원본 영상은 열지 않았다.
+
+- [[google-cloud|Google Cloud]]는 [[gemini-4|Gemini 4]] Neon의 점수가 최소 래퍼에서 12.8%, Antigravity에서 39%라고 발표했다. ⚠️ 자사 하네스를 자사가 쟀다.
+- 해설: *"에이전트 여럿을 함께 돌리는 방법이 벌써 다섯 가지나 있습니다."*(06:43~06:45) 다섯이 무엇인지는 나오지 않는다.
+- Neon이 계획하고 Hydrogen이 실행하는 분담을 지원한다. → [[model-mixing-economics]]

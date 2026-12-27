@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [human-in-the-loop, review, risk, automation, force-multiplier, migration, agents]
 aliases: [승수로서의 AI, 가장 위험한 결정 곁의 사람, force multiplier]
-related: [agent-trust-curve, named-human-accountability, verification-bottleneck, legacy-code-modernization, syntactically-correct-behaviorally-wrong, task-entropy-matrix, decision-quality, goal-level-delegation, model-calibration, system-1-model, action-reversibility, human-as-async-api, three-level-agent-review, human-loop-roles-relocation, shadow-traffic-verification, longest-wait-first]
+related: [agent-trust-curve, named-human-accountability, verification-bottleneck, legacy-code-modernization, syntactically-correct-behaviorally-wrong, task-entropy-matrix, decision-quality, goal-level-delegation, model-calibration, system-1-model, action-reversibility, human-as-async-api, three-level-agent-review, human-loop-roles-relocation, shadow-traffic-verification, longest-wait-first, no-ai-slop-manifesto]
 first-seen: tech-bridge-legacy-code-modernization-ai
-sources: [tech-bridge-legacy-code-modernization-ai, tech-bridge-sdd-enterprise-lessons, tech-bridge-conductor-orchestras-not-factories, tech-bridge-warp-factory-engineering, tech-bridge-death-of-code-review, tech-bridge-jev-calibrated-decisions, tech-bridge-pocock-pr-bottleneck, tech-bridge-human-is-async-api, tech-bridge-gitar-agentic-pr-validation, tech-bridge-dental-clinic-ax-transformation, tech-bridge-three-level-agent-review, tech-bridge-pocock-skills-implement-spec-pr-retro, tech-bridge-laurie-voss-product-engineer, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-pocock-21k-lines-questions-before-code, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-utkarsh-shrivastava-netflix-tool-conflicts, tech-bridge-kent-c-dodds-closing-the-agentic-loop, tech-bridge-anthropic-path-to-ai-native-sdlc-where-to-start]
+sources: [tech-bridge-legacy-code-modernization-ai, tech-bridge-sdd-enterprise-lessons, tech-bridge-conductor-orchestras-not-factories, tech-bridge-warp-factory-engineering, tech-bridge-death-of-code-review, tech-bridge-jev-calibrated-decisions, tech-bridge-pocock-pr-bottleneck, tech-bridge-human-is-async-api, tech-bridge-gitar-agentic-pr-validation, tech-bridge-dental-clinic-ax-transformation, tech-bridge-three-level-agent-review, tech-bridge-pocock-skills-implement-spec-pr-retro, tech-bridge-laurie-voss-product-engineer, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-pocock-21k-lines-questions-before-code, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding, tech-bridge-katelyn-lesse-anthropic-engineers-barely-read-code, tech-bridge-utkarsh-shrivastava-netflix-tool-conflicts, tech-bridge-kent-c-dodds-closing-the-agentic-loop, tech-bridge-anthropic-path-to-ai-native-sdlc-where-to-start, tech-bridge-google-cloud-five-developer-predictions-2027]
 created: 2026-09-18
-updated: 2026-12-22
+updated: 2026-12-27
 ---
 
 # 위험 비례 사람 검토
@@ -206,3 +206,11 @@ Anthropic의 AI-native SDLC 도입 가이드 해설. 한국어 해설(Anthropic 
 - 그 위에 AI 승인: *"사람이 미리 정한 위험 등급과 규칙을 바탕으로 누가 승인할지, 어떤 경우에 클로드가 승인해도 될지 가립니다."*(06:26~06:31)
 
 검토 시간을 늘리지 않고 **배분** 을 바꾸는 처방이다 — *"잘못됐을 때 피해가 큰 일에 더 오래 집중할 수 있겠죠."*(04:57~05:00) 등급마다 사람이 보는 대상이 다르다(결과물 · 테스트 결과 · 문서부터 출시까지 전 단계)는 점이 이 페이지에 더해진다.
+
+## 2026-12-27 — 라면과 급식: 틀렸을 때 얼마나 큰일인가 ([[tech-bridge-google-cloud-five-developer-predictions-2027]])
+
+한국어 해설(내레이션 + Google Cloud Tech 영상의 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 원본 영상은 열지 않았다.
+
+- [[philip-kiely|Philip Kiely]](신규)는 간단한 웹사이트라면 *"I don't need to look at anything."*(02:09~02:11) 라고 하고, 성능이나 안정성이 치명적이면 훨씬 깊이 이해해야 한다고 한다.
+- 해설의 정리: *"얼마나 꼼꼼히 볼지는 누가 썼느냐가 아니라 틀렸을 때 얼마나 큰일이 나느냐로 정하는 겁니다."*(02:44~02:48)
+- 이 페이지의 원칙을 **작성자와 무관하게** 적은 문장이다. AI가 썼다는 사실은 등급을 올리는 이유가 되지 않는다. [[no-ai-slop-manifesto|선언문]]도 무엇을 볼지는 걸린 것에 달렸다고 적는다(원문 *What subset depends on the stakes*).

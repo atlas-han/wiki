@@ -6,9 +6,9 @@ tags: [learning, cognitive-science, education, self-explanation, illusion-of-exp
 aliases: [learning by thinking, 생각으로 배우기, 자기 설명 효과, self-explanation effect, 설명 깊이의 착각, illusion of explanatory depth, 고무 오리 디버깅, rubber duck debugging]
 related: [cognitive-offloading, ai-assisted-learning, retrieval-practice, ai-learning-polarization, cognitive-debt]
 first-seen: tech-bridge-lombrozo-learning-by-thinking-ai-tutor
-sources: [tech-bridge-lombrozo-learning-by-thinking-ai-tutor, tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama]
+sources: [tech-bridge-lombrozo-learning-by-thinking-ai-tutor, tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama, tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles]
 created: 2026-11-19
-updated: 2026-11-25
+updated: 2026-12-27
 ---
 
 # 생각으로 배우기 — 자기 설명 효과 · 설명 깊이의 착각 · 고무 오리 디버깅
@@ -61,3 +61,11 @@ Lombrozo의 비유는 요리다. 레시피의 초콜릿 칩과 가염 버터가 
 - 해설의 맺음: *"지금 여러분이 직접 하고 있는 일 중에 봇에게 맡길 수 있는 건 뭔가요? 단, 글은 직접 쓰는 겁니다."*(09:58~10:03)
 
 위 본문의 원리(입력이 아니라 **생산** 이 생각을 만든다)를 일의 자리로 옮긴 경험칙이다 — 모으기는 넘기고 쓰기는 남긴다. ⚠️ 근거는 두 사람의 습관이고 연구를 들지 않는다. 이 페이지의 실험들과 잇는 것은 위키의 읽기다.
+
+## 2026-12-27 — 내 생각을 먼저, AI는 그다음 ([[tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles]])
+
+한국어 해설(내레이션 + 화자의 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 원본 영상은 열지 않았다.
+
+- [[sandeep-swadia|Sandeep Swadia]]: *"If you lead with your ideas and Then ask AI to expand and challenge and improve it; it takes a bit more time. in the short run, but it will help you way more in the long run."*(04:25~04:36)
+- 해설의 까닭: *"내 생각을 먼저 적어두면 AI가 어디에 왜 반대하는지 짚어볼 수 있습니다."*(05:10~05:14)
+- 11-25 절의 *글은 직접 쓴다* 와 같은 순서다. ⚠️ 경험칙이고 이 페이지의 연구를 들지는 않는다.

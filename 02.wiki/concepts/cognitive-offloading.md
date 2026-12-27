@@ -3,11 +3,11 @@ title: Cognitive Offloading
 type: concept
 category: technique
 tags: [education, llm, learning]
-related: [regulatory-capture, retrieval-practice, ai-assisted-learning, ai-flipped-classroom, ai-engineering-skills-map, ai-learning-polarization]
+related: [regulatory-capture, retrieval-practice, ai-assisted-learning, ai-flipped-classroom, ai-engineering-skills-map, ai-learning-polarization, four-roles-for-ai]
 first-seen: tech-bridge-andrew-ng-ai-opportunity
-sources: [tech-bridge-andrew-ng-ai-opportunity, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-learn-anything-with-ai, tech-bridge-hassabis-fry-creativity-future, tech-bridge-andrew-ng-ai-engineering-skills-map, tech-bridge-lex-fridman-mathematicians-advice-ai-era, tech-bridge-lombrozo-learning-by-thinking-ai-tutor, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-scott-tolinski-more-productive-never-so-tired, tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]
+sources: [tech-bridge-andrew-ng-ai-opportunity, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-learn-anything-with-ai, tech-bridge-hassabis-fry-creativity-future, tech-bridge-andrew-ng-ai-engineering-skills-map, tech-bridge-lex-fridman-mathematicians-advice-ai-era, tech-bridge-lombrozo-learning-by-thinking-ai-tutor, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-scott-tolinski-more-productive-never-so-tired, tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day, tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles]
 created: 2026-08-31
-updated: 2026-12-25
+updated: 2026-12-27
 ---
 
 # Cognitive Offloading
@@ -90,3 +90,11 @@ IBM Technology 영상([[grace-ableidinger|Grace Ableidinger]])의 한국어 해�
 
 - [[boris-cherny|Boris Cherny]]의 답(내레이션): *"어릴적 친구 전화번호는 다 외우는데 지금은 아내 번호도 기억하지 못한다고요."*(04:02~04:06) 그 시간에 하고 싶은 일을 하니 결국 좋다고 본다.
 - ⚠️ 전화번호는 잃어도 되는 기억이다. 맡긴 결과를 판단하는 데 쓰는 실력은 이 비유로 답이 되지 않는다(위키의 읽기).
+
+## 2026-12-27 — 일부러 마찰을 넣는다 ([[tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles]])
+
+한국어 해설(내레이션 + 화자의 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 원본 영상은 열지 않았다.
+
+- [[sandeep-swadia|Sandeep Swadia]]: 깊은 일과 분석, 전략적 사고는 *"those you should slow down."*(08:50~08:51) *"Do the work first and then ask AI to critique it. That friction is where you get better."*(08:59~09:04)
+- 해설의 구분은 같은 발표 자료 안에서 갈린다. 숫자 옮기기와 글꼴은 맡기고, 어느 기간과 비교할지와 고객에게 무엇이 좋아졌는지는 먼저 직접 답한다.
+- 위 12-25 절의 전화번호 비유가 남긴 물음(판단하는 실력은 어떻게 하나)에 대한 답 하나다. ⚠️ 뇌의 위축은 비유로 읽는다. 근거는 대지 않는다.

@@ -1584,5 +1584,14 @@
   "02.wiki/sources/tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6.md": "LiVideo",
   "02.wiki/sources/tech-bridge-ibm-eight-ai-predictions-2027.md": "LiVideo",
   "02.wiki/entities/claude-opus-5-6.md": "LiBot",
-  "02.wiki/entities/aaron-baughman.md": "LiUser"
+  "02.wiki/entities/aaron-baughman.md": "LiUser",
+  "01.raw/articles/2026-12-26_AI가 코드를 다 짜는 시대, 개발자에게 남는 능력.md": "LiNewspaper",
+  "01.raw/articles/2026-12-26_구글이 직접 밝힌 2027년 개발자의 본업, 코딩이 아니라 판단이다.md": "LiNewspaper",
+  "01.raw/articles/2026-12-26_제발, AI 따라잡으려 애쓰지 마세요.md": "LiNewspaper",
+  "02.wiki/sources/tech-bridge-boris-cherny-software-singularity-what-is-left.md": "LiVideo",
+  "02.wiki/sources/tech-bridge-google-cloud-five-developer-predictions-2027.md": "LiVideo",
+  "02.wiki/sources/tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles.md": "LiVideo",
+  "02.wiki/concepts/software-singularity.md": "LiBookText",
+  "02.wiki/entities/philip-kiely.md": "LiUser",
+  "02.wiki/concepts/four-roles-for-ai.md": "LiPuzzle"
 }

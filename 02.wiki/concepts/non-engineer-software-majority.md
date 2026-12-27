@@ -6,9 +6,9 @@ tags: [non-engineers, personal-software, future-of-software, vibe-coding, capabi
 aliases: [non-engineer software, 나만을 위한 소프트웨어, 필경사와 인쇄기, scribes and the printing press, 한 집만을 위한 앱]
 related: [disposable-vs-durable-software, vibe-vs-agentic-coding, automated-code-review, capability-discovery-burden, claude-artifact-apps]
 first-seen: tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers
-sources: [tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]
+sources: [tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers, tech-bridge-google-cloud-five-developer-predictions-2027]
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-27
 ---
 
 # 비개발자가 만드는 소프트웨어의 다수화
@@ -56,3 +56,11 @@ updated: 2026-12-24
 ## References
 
 - [[tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]] · [[boris-cherny]] · [[katelyn-lesse]] · [[lex-fridman]]
+
+## 2026-12-27 — 두 번째 목소리: 시점이 붙었다 ([[tech-bridge-google-cloud-five-developer-predictions-2027]])
+
+한국어 해설(내레이션 + Google Cloud Tech 영상의 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 원본 영상은 열지 않았다.
+
+- [[google-cloud|Google Cloud]] 영상의 진행자 루크: *"I think 2027 will be the year where more code is shipped by non-developers than developers."*(08:00~08:06)
+- [[boris-cherny|Boris Cherny]]의 예측에는 시점이 없었다. 여기에는 2027년이 붙고, 단위는 소프트웨어의 양이 아니라 **내보낸 코드** 다. ⚠️ 개인 예측이고 세는 방법은 없다.
+- 해설의 결론은 개발자 쪽이다: *"코드를 쓸 줄 안다는 것만으로는 돋보이기 어렵습니다."*(08:12~08:16)

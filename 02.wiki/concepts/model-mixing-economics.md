@@ -6,9 +6,9 @@ tags: [model-selection, cost, planning-vs-execution, agent-swarm, budget]
 aliases: [모델 혼합, 계획 모델과 실행 모델, 모델 라우팅]
 related: [cloud-agent-delegation, grok-4-6, plan-to-ticket-pipeline, compute-constrained-growth, harness-engineering, model-harness-knowledge-stack, value-maxing, system-1-model, jev, open-model-customization-loop, speculative-decoding, pareto-surfing]
 first-seen: tech-bridge-cursor-legacy-refactoring
-sources: [tech-bridge-cursor-legacy-refactoring, tech-bridge-grokbot-agent-teams, tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-voice-agent-failure-modes, tech-bridge-lopopolo-agent-harness, tech-bridge-tokenmaxxing-to-valuemaxxing, tech-bridge-oracle-agent-memory-harness, tech-bridge-jev-agent-harness, tech-bridge-nadella-copilot-autopilot, tech-bridge-factory-software-factory, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-factory-bug-report-to-production, tech-bridge-fireworks-train-to-deploy-open-models, tech-bridge-just-in-time-ontology, tech-bridge-parakhin-shopify-ai-cost-barbell, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-nick-saraev-karpathy-ai-habits, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-addy-osmani-which-claude-model]
+sources: [tech-bridge-cursor-legacy-refactoring, tech-bridge-grokbot-agent-teams, tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-voice-agent-failure-modes, tech-bridge-lopopolo-agent-harness, tech-bridge-tokenmaxxing-to-valuemaxxing, tech-bridge-oracle-agent-memory-harness, tech-bridge-jev-agent-harness, tech-bridge-nadella-copilot-autopilot, tech-bridge-factory-software-factory, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-factory-bug-report-to-production, tech-bridge-fireworks-train-to-deploy-open-models, tech-bridge-just-in-time-ontology, tech-bridge-parakhin-shopify-ai-cost-barbell, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-salesforce-claude-code-agentic-shift, tech-bridge-nick-saraev-karpathy-ai-habits, tech-bridge-lance-martin-old-prompts-make-claude-worse, tech-bridge-addy-osmani-which-claude-model, tech-bridge-google-cloud-five-developer-predictions-2027]
 created: 2026-09-09
-updated: 2026-11-13
+updated: 2026-12-27
 ---
 
 # 모델 혼합의 경제학
@@ -217,3 +217,11 @@ updated: 2026-11-13
 - 서브에이전트는 *틀리면 금방 드러나는 일*(파일 찾기 · 테스트 실행 · 로그 읽기)에 Haiku · Sonnet, 코드 수정 · 판단은 메인에. ⚠️ 작은 모델이 검색 결과를 잘못 읽으면 메인이 엉뚱한 파일을 열어 토큰을 낭비한다 → [[orchestrator-searcher-split]].
 - 여러 모델을 함께 쓰려면 가장 엄격한 모델에 맞춰 요청을 구성한다(덧붙이기만 · 도구 선택 자동 · 응답 블록은 타입으로).
 - 같은 날 [[tech-bridge-lydia-hallie-rethinking-claude-code-best-practices]]: [[lydia-hallie|Lydia Hallie]]의 구성은 *판단하는 메인 세션 Fable · 작업 스레드 Opus 5.5* — 이 가이드의 *상위 모델이 쪼개고 판단* 과 같은 모양.
+
+## 2026-12-27 — 기기 안의 작은 모델까지: 하이브리드 ([[tech-bridge-google-cloud-five-developer-predictions-2027]])
+
+한국어 해설(내레이션 + Google Cloud Tech 영상의 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 원본 영상은 열지 않았다.
+
+- 원음: *"on-device and small models will handle the simple, frequent stuff like sorting, routing, and yes or no checks"*(07:02~07:10) 추론이 필요할 때만 큰 모델을 부른다. 해설은 이를 *하이브리드 AI* 라고 부른다.
+- 혼합의 이유에 비용 말고 둘이 더 붙는다: *"Which means faster apps, more privacy, and a smaller bill."*(07:16~07:18) → [[system-1-model]]
+- 큰 모델끼리는 [[gemini-4|Gemini 4]] Neon이 계획, Hydrogen이 실행이다. ⚠️ 2027년 예측이고 절감 수치는 없다.

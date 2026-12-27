@@ -6,9 +6,9 @@ tags: [google, google-deepmind, gemini, frontier-model, coding-agent, post-train
 aliases: [Gemini 4, 제미나이 4, Gemini 4 Carbon, Gemini 4 Hydrogen, Gemini 4 Argon, 카본, 하이드로젠, 아르곤]
 links:
   - https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/
-sources: [tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-philipp-schmid-deleted-90-percent-harness, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-theo-gpt-6-3-astra-openai-is-back, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-yk-sugi-google-ai-code-review-watermelon]
+sources: [tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-philipp-schmid-deleted-90-percent-harness, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-theo-gpt-6-3-astra-openai-is-back, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-yk-sugi-google-ai-code-review-watermelon, tech-bridge-google-cloud-five-developer-predictions-2027]
 created: 2026-11-23
-updated: 2026-12-22
+updated: 2026-12-27
 ---
 
 # Gemini 4 (Argon · Carbon · Hydrogen)
@@ -98,3 +98,10 @@ updated: 2026-12-22
 - *"실제 UI 버그 서른세 개 중에 하이드로젠은 스물여섯 개를, 제미나이 3.8 플래시는 스물세 개를 찾았습니다."*(06:12~06:17) *"구글 내부 앱 기준이고 결과는 달라질 수 있다는 단서가 붙어 있습니다."*(06:19~06:22)
 
 위 소스들이 Gemini 4의 사후 학습 · 능력 대 일관성을 다뤘다면, 이 편은 **Google 자신이 두 변형을 역할로 나눠 쓰는 모습**(Hydrogen = 멀티모달 비평가, Carbon = 취합)을 보인다. ⚠️ 왜 그렇게 나눴는지는 캡션에 없다.
+
+## 2026-12-27 — Neon의 두 점수와 Hydrogen의 자리 ([[tech-bridge-google-cloud-five-developer-predictions-2027]])
+
+한국어 해설(내레이션 + Google Cloud Tech 영상의 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 원본 영상은 열지 않았다.
+
+- Neon: 최소한의 래퍼에서 *"it scores 12.8%."*(04:44) [[antigravity|Antigravity]]에서는 39%다. 자사 측정이고 벤치마크 이름은 자막에서 판독되지 않는다. → [[harness-engineering]]
+- 역할 분담: *"안티그래비티에서는 네온이 계획을 세우고 더 빠른 하이드로젠이 실행을 맡을 수 있어요."*(07:42~07:46) 위 12-22 절의 리뷰 시연에서는 Hydrogen이 화면을 보고 Carbon이 모았다. 작업마다 짝이 다르다.

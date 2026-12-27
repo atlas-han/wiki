@@ -3,7 +3,7 @@ title: Index
 type: overview
 tags: [meta]
 created: 2026-05-25
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 # Index
@@ -19,7 +19,6 @@ updated: 2026-12-26
 ---
 
 ## Entities
-- [[aaron-baughman]] — [[ibm|IBM]] 펠로. AI 네이티브 소프트웨어, 시스템 1과 2의 분담, AI 신분증과 자격증을 2027년 예측으로 냈다 ([[tech-bridge-ibm-eight-ai-predictions-2027]]) ⚠️ 해설 전달
 
 ### Persons
 - [[guillermo-rauch]] — [[vercel|Vercel]] CEO(이름·직함은 제목·설명란에만). fx 터미널 습관 · [[agentic-inquiry]] 조어 · v0 하네스 "90%" → 기성 하네스 · 클라우드 에이전트는 이미 왔지만 로컬 토글은 남겨라 ([[tech-bridge-vercel-rauch-agentic-workflow]]) ⚠️ CEO 자사 시연
@@ -222,6 +221,8 @@ updated: 2026-12-26
 - [[owain-lewis]] — AI 코딩 작업 방식을 영상으로 다루는 개발자. *I Deleted ALL My Claude Code Skills*: Antigravity로 옮기며 스킬을 전부 지우고([[bare-model-baseline]]) 반복 검사는 단일 스크립트, 스킬은 있이 · 없이 블라인드 비교로 남길지 정한다([[skill-evals]]) ([[tech-bridge-owain-lewis-deleted-all-claude-code-skills]]) ⚠️ 해설 전달 · 원음 발췌 네 곳 · 이름 표기 갈림(오원 · 오언 · Owen)
 - [[praveen-neppalli-naga]] — [[uber|Uber]] CTO. *AI를 쓰라* 는 지시 대신 AI-first 엔지니어와 실무 전문가의 짝(15시간 → 30분) · 맥락 그래프 · 이틀 결정 규칙 · *spend tiers, not caps* · 사람 규모로 지은 CI는 *agentic diffs* 를 못 견딘다 · 해커톤 비서와 Minion ([[tech-bridge-uber-cto-ai-adoption-mandate-failed]]) ⚠️ 표기 *Neppalli* 는 설명란 *네팔리* 의 위키 표기(추정)
 - [[xqc]] — 게임 스트리머. 코딩을 모르는 채 [[codex|Codex]]에 말로 주문해 3D 레이싱 게임 *Ridge Rush* 를 만들었다 ([[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]]) ⚠️ 해설 전달
+- [[aaron-baughman]] — [[ibm|IBM]] 펠로. AI 네이티브 소프트웨어, 시스템 1과 2의 분담, AI 신분증과 자격증을 2027년 예측으로 냈다 ([[tech-bridge-ibm-eight-ai-predictions-2027]]) ⚠️ 해설 전달
+- [[philip-kiely]] — [[no-ai-slop-manifesto|안티 슬롭 선언]]의 편집자. 검토의 깊이는 틀렸을 때의 피해로 정하고, 과정이 아니라 결과를 보라고 한다 ([[tech-bridge-google-cloud-five-developer-predictions-2027]]) ⚠️ 소속 미기재
 
 ### Organizations
 - [[runlayer]] — "golden path for AI at your company". 원격 MCP 서버로 스킬 배포(내부 6개월), 트레이스 자동 증류, 인젝션·PII 검사 후 MCP gateway로 전사 배포. 자막 ASR "Rumlayer"·"run layer", en/ko "Runway"·"PromptLayer" ([[tech-bridge-runlayer-self-improving-skills-mcp]]) ⚠️ 당사자 진술
@@ -318,7 +319,6 @@ updated: 2026-12-26
 - [[latent-space]] — AI 엔지니어링 대담 매체(이름은 설명란에만). [[thariq-shihipar|Thariq Shihipar]] 대담이 [[ai-engineer|AI Engineer]] CODE 행사장에서 녹화됐다. 진행자 swyx는 플레이어가 AI 연구소가 되는 카드 게임을 만들었다고 전해진다 ([[tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens]]) ⚠️ 해설 전달 · 진행자 원음 0 · 매체의 운영 · 다른 회차는 소스에 없음
 - [[fivetran]] — 업무 시스템 데이터를 웨어하우스로 옮기는 데이터 회사(올해 dbt Labs와 *한 식구*). 사내 데이터 봇 · 지원 에이전트가 한 MCP 서버 → BigQuery, 데이터베이스판 AGENTS.md *AGENTS 스키마* ([[tech-bridge-george-fraser-dont-connect-everything-warehouse-context]]) ⚠️ CEO 발표 해설
 - [[lovable]] — 말로 앱을 만드는 AI 앱 빌더. 서비스(배포 · 메일 · 결제)를 제품 안으로 들이고, 에이전트와 컴퓨터를 함께 포크해 후보를 병렬로 만들고, 클릭 보기 · 버전 나눠 보이기로 고르게 한다. 디자인 팀 eval로 정한 기본값 · 자체 라우팅 모델(작은 일은 파인튜닝한 오픈 모델) ([[tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app]]) ⚠️ 회사 규모 · 위치는 캡션에 없음
-- [[claude-opus-5-6]] — [[claude-opus-5-5|Opus 5.5]]의 다음 판. 도면 · 화면 · 마우스 작업과 점수를 매길 수 있는 문제에 강하고, 확인을 더 많이 해서 더 오래 걸린다 ([[tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]]) ⚠️ 벤더 자료뿐 · 출시일 · 가격 미기재
 
 ### Models
 - [[muse-wonder]] — [[meta|Meta]] 2026-10-12 발표 모델(해설 — Meta 자료 요약). 개인 에이전트 + 코딩 지원, Meta model API·Muse Code, Wonder Full ([[tech-bridge-alexandr-wang-muse-launch]]) ⚠️ 벤치마크 없음, [[muse-spark]]와의 관계 미상
@@ -351,6 +351,7 @@ updated: 2026-12-26
 - [[clef]] — [[cloudflare|Cloudflare]]의 결정용 [[system-1-model|System 1 모델]](2026-10-01 출시, 9월 26~27일 이틀 학습, Apache 가중치 공개). 상황 + 질문 → 미리 정한 답마다 확률. 0.25초 vs GLM 5.3 6초 이상 · 입력 토큰 83% 저렴 · 출력 토큰 무료. 데모에서 도구 40개 중 10개를 고른 *클레버 플래시*(Clef Flash로 추정) · 위험한 도구 호출 차단 · 코드 변경 자동 승인. **Jev 외 첫 System 1 모델 · 첫 공개 가중치** → [[clairic]] ([[tech-bridge-michelle-chen-cloudflare-neolab-system-1]]) ⚠️ 벤더 자기 측정 · 블로그 미열람
 - [[clairic]] — [[cloudflare|Cloudflare]]의 값 추출용 [[system-1-model|System 1 모델]]([[clef|Clef]] 3주 뒤). 보기를 늘어놓을 수 없는 답(숫자 · 날짜 · ID)을 제멋대로인 글에서 뽑아 타입 있는 JSON + 확신도로(없으면 빈 값). 데모에서 PR 번호 인자 추출 · 로그 8,000 토큰 → 필드 여섯 개 ([[tech-bridge-michelle-chen-cloudflare-neolab-system-1]]) ⚠️ 해설 전달 · ASR 표기 *클리어릭 · 클리어링 · 클러릭*
 - [[gpt-ada]] — [[openai|OpenAI]]의 제한 공개 모델. [[critterz|CRITTERZ]]와 [[bite-size-town|Bite Size Town]]을 만든 모델로 소개됐다 ([[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]]) ⚠️ 버전 · 가격 · 출시일 모름
+- [[claude-opus-5-6]] — [[claude-opus-5-5|Opus 5.5]]의 다음 판. 도면 · 화면 · 마우스 작업과 점수를 매길 수 있는 문제에 강하고, 확인을 더 많이 해서 더 오래 걸린다 ([[tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]]) ⚠️ 벤더 자료뿐 · 출시일 · 가격 미기재
 
 ### Products
 - [[v0]] — Vercel 앱 생성 제품. 하네스에 엔지니어링 시간 "like 90%"를 쓴 회고 → 지금이라면 기성 하네스 ([[tech-bridge-vercel-rauch-agentic-workflow]]) ⚠️ 회고·추정
@@ -627,6 +628,7 @@ updated: 2026-12-26
 - [[universal-high-income]] — [[elon-musk|Elon Musk]]의 전망: 기본소득이 아니라 상상 이상의 고소득(→ *Universal Epic Income*, 5년 · 길어야 10년). 길은 분배가 아니라 소유 · 운영 — 봇 여럿의 1인 회사 · 자율주행차 20대(리스) · Optimus 20대. 화폐는 에너지와 질량 → [[intelligence-abundance]] · [[agent-manager-analogy]] ([[tech-bridge-elon-musk-tim-pool-from-doing-to-directing]]) ⚠️ 근거 없는 전망 · 도구가 모두 화자 회사 제품
 - [[intelligence-cap-agreement]] — AI 지능 상한선 합의: AI가 사람보다 얼마나 더 똑똑해져도 되는지 연구소들이 함께 선을 긋자([[sam-altman|Sam Altman]], *타고난 가속주의자* 의 브레이크). 첫걸음은 퍼플렉시티 공개, 선은 움직일 수 있다. 원칙은 핸들은 사람이 · 힘이 한 곳에 몰리지 않게. 반론: 한 회사만 멈춰서는 소용없다(Horowitz) → [[balance-of-power-safety]] · [[automated-ai-research]] ([[tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]]) ⚠️ 해설 전달 · 이름은 위키가 붙임 · 수준 · 측정 미상
 - [[maximizer-genie]] — 맥시마이저 지니: 악의도 오해도 없이 시킨 대로 하고도 망치는 에이전트([[jeff-crume|Jeff Crume]], IBM). 두 모양 — 말한 그대로(미다스 왕, *어디까지* 가 빠짐) · 끝없이 매달림(클립 공장 · 빗자루, *언제까지* 가 빠짐) — 과 맡기기 전 세 질문(이해 · 권한 · 감지): 정렬이 틀려도 권한이 상한을, 감지가 경보를 맡는다 → [[intent-alignment]] · [[reward-hacking]] ([[tech-bridge-jeff-crume-ai-does-what-you-asked-and-still-breaks-things]]) ⚠️ 사고 실험 중심 · 세 질문은 해설의 틀
+- [[software-singularity]] — 소프트웨어를 만드는 속도가 다음에 무엇을 만들지 정하는 속도를 앞지르는 시점([[boris-cherny|Boris Cherny]]). 남는 일은 문제를 또렷이 말하고 풀렸는지 확인하는 법을 정하는 것 ([[tech-bridge-boris-cherny-software-singularity-what-is-left]]) ⚠️ 한 팀의 자기 보고
 
 ### Patterns
 - [[agentic-inquiry]] — 모든 줄을 읽지 말고 에이전트에게 "방금 무슨 일이"를 묻는다(호출 스택 다이어그램, API 형태 변경 Slack 알림). 같은 화자가 "자사 제품을 에이전트에게 깨 보게 하기"로도 씀 — 두 용법 ([[tech-bridge-vercel-rauch-agentic-workflow]], Rauch 자칭 조어)
@@ -900,6 +902,7 @@ updated: 2026-12-26
 - [[non-engineer-software-majority]] — 곧 소프트웨어의 **양** 대부분을 엔지니어가 아닌 사람이 만든다는 예측([[boris-cherny|Boris Cherny]]). 돈이 안 돼 남겨진 한 사람만의 문제가 풀리기 시작한다 — 필경사와 인쇄기의 비유 → [[disposable-vs-durable-software]] · [[capability-discovery-burden]] ([[tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers]]) ⚠️ 근거는 일화 셋 · 이름은 위키가 붙임
 - [[failure-condition-brief]] — 잘 돌아가지만 재미없는 결과를 고칠 때 기능 대신 *왜 다른가* 와 *언제 실패해야 하는가* 를 적는다 → [[adjective-verb-steering]] · [[verifiable-goals]] ([[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]]) ⚠️ 게임 하나의 사례 · 이름은 위키가 붙임
 - [[prototype-wide-then-one-deep]] — 고르기 전에 작게 여러 개, 고른 뒤에는 하나를 끝까지, 그다음 나머지로 넓힌다 → [[agent-swarm]] · [[disposable-vs-durable-software]] ([[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]] · [[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]]) ⚠️ 모델 회사의 시연에서 뽑은 순서 · 이름은 위키가 붙임
+- [[four-roles-for-ai]] — 지금 쓰는 AI에 자문가 · 동료 · 외주 담당자 · 코치를 차례로 맡긴다. 역할마다 내가 줄 것과 결정을 쥐는 자리가 다르다 → [[ai-assisted-learning]] · [[personal-agent-four-forces]] ([[tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles]]) ⚠️ 경험칙
 
 ## Engineering (소프트웨어 엔지니어링)
 
@@ -1272,10 +1275,13 @@ updated: 2026-12-26
 - [[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]] — 한국어 해설(8:29, 챕터 8, 내레이션 + 영어 원음 발췌, 무캡션 없음, 2026-12-25 08:00 KST 게시 · `upload_date` 20261224): [[openai|OpenAI]]가 2주 동안 만든 [[bite-size-town|Bite Size Town]] · [[critterz|CRITTERZ]](둘 다 신규) — 고르기 전에 여러 개, 나무 오리 하나를 끝까지, 그다음 600개([[prototype-wide-then-one-deep]] 신규) · [[codex|Codex]]로 만든 Character Studio · 게임이 영화를 바꾼 동굴 · 3분 44초와 12시간([[reasoning-effort-levels]]) · 제한 공개 모델 [[gpt-ada|GPT-Ada]](신규) ⚠️ 벤더 시연 · 네 시간 대 일주일은 자체 비교 · OpenAI 글 미열람
 - [[tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]] — 한국어 해설(8:15, 챕터 11, 내레이션, 무캡션 없음, 2026-12-25 18:00 KST 게시): [[addy-osmani|Addy Osmani]]의 claude.dev 글로 본 [[claude-opus-5-6|Opus 5.6]](신규) 사용법 — 순서 대신 합격 기준과 점수([[verifiable-goals]]) · 도면과 그림으로 지시 · 새 비평가와 눈가림 비교([[generator-evaluator-pattern]]) · 확인을 줄이는 CLAUDE.md 문장([[layered-verification-every-loop]]) · 지휘와 며칠짜리 일은 여전히 [[fable-5-2|Fable 5.2]] ⚠️ 벤더 자기 비교 · 숫자는 원문 대조(자막의 48판 · 43판은 98 · 93)
 - [[tech-bridge-ibm-eight-ai-predictions-2027]] — 한국어 해설(9:42, 챕터 10, 내레이션 + 영어 원음 발췌, 무캡션 없음, 2026-12-26 07:00 KST 게시 · `upload_date` 20261225): [[ibm|IBM]]의 [[martin-keen|Martin Keen]] · [[aaron-baughman|Aaron Baughman]](신규)이 뽑은 2027년 예측 여덟 — AI 네이티브 · AI 전용 창구([[agent-native-interface]]) · 시스템 1과 2([[system-1-model]]) · 일하며 배우기([[continual-learning]]) · 100단계 37%([[chain-length-reliability]]) · AI 과학자 · 신분증과 자격증([[agent-identity-separation]]) · 코딩 밖의 짝꿍 ⚠️ 예측 · 측정 없음 · 원본 `2esNdX4-djY` 미열람
+- [[tech-bridge-boris-cherny-software-singularity-what-is-left]] — 한국어 해설(9:06, 챕터 9, 내레이션, 무캡션 없음, 2026-12-26 15:00 KST 공개 — 멤버 전용에서 전환): [[boris-cherny|Boris Cherny]]의 블로그 글 *소프트웨어 특이점*([[software-singularity]] 신규) — 반년치 로드맵이 한 달에 끝나 장기 계획을 접었다 · 모든 검사를 통과한 버그를 다음 모델의 시험지로([[production-trace-eval-flywheel]]) · 회의실 예약 앱으로 본 틀린 잣대([[verifiable-goals]]) ⚠️ 회의실 예는 해설이 만든 것 · 생산성 10~100배는 본인 추산 · 숫자는 원문 대조
+- [[tech-bridge-google-cloud-five-developer-predictions-2027]] — 한국어 해설(9:00, 챕터 10, 내레이션 + 영어 원음 발췌, 무캡션 없음, 2026-12-26 19:00 KST 게시): [[google-cloud|Google Cloud]] 공식 영상의 2027년 예측 다섯 — 본업은 판단([[no-ai-slop-manifesto|안티 슬롭 선언]]의 편집자 [[philip-kiely|Philip Kiely]] 신규) · 같은 모델이 12.8%와 39%([[harness-engineering]]) · 일을 통째로 맡기기 · 휴대폰 안의 작은 AI([[model-mixing-economics]]) · 비개발자가 더 많은 코드를 낸다([[non-engineer-software-majority]]) ⚠️ 자사 측정 · 벤치마크 이름 판독 불가 · 원본 `osjUnYNjDwE` 미열람
+- [[tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles]] — 한국어 해설(9:46, 챕터 8, 내레이션 + 영어 원음 발췌, 무캡션 없음, 2026-12-27 07:00 KST 게시 · `upload_date` 20261226): [[sandeep-swadia|Sandeep Swadia]] — 새 모델을 좇지 말고 지금 쓰는 AI에 자문가 · 동료 · 외주 담당자 · 코치를 맡겨라([[four-roles-for-ai]] 신규) · 멈추고 물어볼 자리 정하기 · 연봉 협상 백 번 연습([[ai-assisted-learning]]) · 내 값이 되는 일은 일부러 천천히([[cognitive-offloading]]) ⚠️ 측정 없음 · 해설이 보탠 예가 많음 · 원본 `d0b2sxvGz88` 미열람
 
 ## 통계
 
-- 총 페이지 수: 1236 (1232 → 1236, + 2026-12-26 Tech Bridge 2편(12-25 업로드): source 2 · entity 2(claude-opus-5-6 · aaron-baughman) — 02.wiki 실측 `find 02.wiki -name "*.md" | wc -l` 1236와 일치)
+- 총 페이지 수: 1242 (1236 → 1242, + 2026-12-27 Tech Bridge 3편(12-26 업로드): source 3 · concept 2(software-singularity · four-roles-for-ai) · entity 1(philip-kiely) — 02.wiki 실측 `find 02.wiki -name "*.md" | wc -l` 1242와 일치)
 - 마지막 TIL: 2026-07-08 ([[2026-07-08-obsidian-cli|Obsidian CLI]])
-- 마지막 ingest: 2026-12-26 (Tech Bridge **2편** — 12-25 업로드. [[tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6|앤트로픽이 공개한 Opus 5.6 사용법, 순서 대신 채점 기준을 줘라]] · [[tech-bridge-ibm-eight-ai-predictions-2027|IBM이 직접 공개한 2027년 AI 변화 8가지]]. 멤버 전용 대기 목록은 셋)
-- 직전 ingest: 2026-12-25 (Tech Bridge **3편** — 12-24 업로드. [[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching|코딩 모르는 스트리머가 최고의 개발자들에게 훈수 받으면 게임을 만들 수 있을까?]] · [[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day|앤트로픽 엔지니어의 하루, 수천 개의 에이전트가 대신 일한다]] · [[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town|OpenAI가 공개한 2주 만에 게임 두 편 만든 방법]]. `U56ebMCwhLc` 공개 전환, `ceRIXPaMvRY` 신규 멤버 전용 — 대기 목록은 셋)
+- 마지막 ingest: 2026-12-27 (Tech Bridge **3편** — 12-26 업로드. [[tech-bridge-boris-cherny-software-singularity-what-is-left|AI가 코드를 다 짜는 시대, 개발자에게 남는 능력]] · [[tech-bridge-google-cloud-five-developer-predictions-2027|구글이 직접 밝힌 2027년 개발자의 본업, 코딩이 아니라 판단이다]] · [[tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles|제발, AI 따라잡으려 애쓰지 마세요]]. `Fhi5Ij1EiuE` 공개 전환 — 멤버 전용 대기 목록은 둘)
+- 직전 ingest: 2026-12-26 (Tech Bridge **2편** — 12-25 업로드. [[tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6|앤트로픽이 공개한 Opus 5.6 사용법, 순서 대신 채점 기준을 줘라]] · [[tech-bridge-ibm-eight-ai-predictions-2027|IBM이 직접 공개한 2027년 AI 변화 8가지]]. 멤버 전용 대기 목록은 셋)

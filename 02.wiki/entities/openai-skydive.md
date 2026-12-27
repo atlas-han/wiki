@@ -4,9 +4,9 @@ type: entity
 category: product
 tags: [openai, chatgpt, computer-use, voice-control, mac, agent]
 aliases: [Skydive, ChatGPT Skydive, 스카이다이브, 챗GPT 스카이다이브]
-sources: [tech-bridge-nate-herk-chatgpt-skydive-games-not-spreadsheets, tech-bridge-theo-openai-skydive-no-mouse-keyboard]
+sources: [tech-bridge-nate-herk-chatgpt-skydive-games-not-spreadsheets, tech-bridge-theo-openai-skydive-no-mouse-keyboard, tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles]
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-27
 ---
 
 # OpenAI Skydive (ChatGPT Skydive)
@@ -40,3 +40,11 @@ updated: 2026-12-22
 - **Theo의 평가**(원음): *"or somebody who doesn't have use of their hands being able to do real work on a computer again, this is the future."*(08:19~08:25)
 
 ⚠️ 생방송 한 번의 시연이고 한도 · 요금제 조건은 해설이 옮긴 OpenAI 안내다. 반복으로 풀리는 일은 되고 전체 구조를 한 번에 봐야 하는 일은 막혔다는 정리는 위키의 읽기다.
+
+## 2026-12-27 — 발표 자료 한 장: 모양은 고쳤고 질문에는 답이 없다 ([[tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles]])
+
+한국어 해설(내레이션 + 화자의 영어 원음 발췌, 인용은 모두 ko-orig). ⚠️ 원본 영상은 열지 않았다.
+
+- [[sandeep-swadia|Sandeep Swadia]]의 주문(원음): *"Find the most important insight, get rid of all the clutter, and redesign it so someone else can understand this story in 5 seconds."*(00:41~00:49)
+- 빼곡한 글이 큰 숫자로 바뀌었다. 해설은 이사가 만족도도 올랐느냐고 물으면 다른 자료가 필요하다고 짚는다.
+- 평가: *"스와디아는 당시 스카이다이브를 직접 써보니 값도 비싸고 오류도 있었다고 합니다."*(01:17~01:21) 어떤 오류인지는 나오지 않는다.
