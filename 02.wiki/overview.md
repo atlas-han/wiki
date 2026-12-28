@@ -3,7 +3,7 @@ title: Overview
 type: overview
 tags: [meta, synthesis]
 created: 2026-05-25
-updated: 2026-12-27
+updated: 2026-12-28
 sources: []
 ---
 
@@ -374,6 +374,10 @@ Clavié 편은 반대쪽에서 온다. [[knowledge-agents-vs-coding-agents]]는 
   - [[tech-bridge-boris-cherny-software-singularity-what-is-left|개발자에게 남는 능력]]은 [[boris-cherny|Boris Cherny]]의 글 *소프트웨어 특이점*([[software-singularity]] 신규)을 옮긴 해설이다. 만드는 속도가 계획하는 속도를 앞질러 로드맵을 접었고, 남는 일은 무슨 문제를 풀지와 풀렸는지 확인할 잣대를 정하는 것이라고 본다([[verifiable-goals]]).
   - [[tech-bridge-google-cloud-five-developer-predictions-2027|구글의 2027년 예측 다섯]]은 개발자의 본업이 판단으로 옮겨 간다고 본다. [[philip-kiely|Philip Kiely]](신규)는 얼마나 꼼꼼히 볼지를 틀렸을 때의 피해로 정하라고 하고([[risk-proportional-human-review]]), 구글은 같은 모델이 하네스에 따라 12.8%와 39%를 냈다고 한다([[harness-engineering]], 자사 측정).
   - [[tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles|AI 따라잡으려 애쓰지 마세요]]는 [[sandeep-swadia|Sandeep Swadia]]의 두 번째 편이다. 새 모델을 좇는 대신 자문가 · 동료 · 외주 담당자 · 코치 네 역할을 맡기고([[four-roles-for-ai]] 신규), 깊이 생각하는 일은 먼저 직접 한 뒤 비평만 받으라고 한다([[cognitive-offloading]]).
+- *2026-12-28*: [[tech-bridge]] **3편** ingest(12-27 업로드: 요즘 사용법 12가지 · 일을 통째로 맡기기 · 불가능해 보이는 목표).
+  - [[tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now|요즘 사용법 12가지]]는 [[boris-cherny|Boris Cherny]]의 X 글 해설이다. 일의 95%를 [[claude-code-projects|프로젝트]]에서, 거의 모든 일을 클라우드에서 돌린다. 1년이 지나도 똑같이 중요한 것으로 스스로 확인할 방법을 꼽고([[agent-verification-skill]]), 사람들이 가장 많이 틀리는 것은 너무 작은 일만 시키는 것이라고 한다.
+  - [[tech-bridge-addy-osmani-hand-claude-code-bigger-work|일을 통째로 맡기는 방법]]은 [[addy-osmani|Addy Osmani]]의 X 글 해설이다. 일이 끝나면 다음엔 내가 없어도 되려면 무엇이 더 필요한지 묻는다. 파일 생성을 약 40밀리초로 줄인 데모에서는 결과를 그대로 두라는 조건이 원래 있던 버그까지 지켰다([[verifiable-goals]]). 그래서 사람은 되돌리기 힘든 것부터 읽는다([[action-reversibility]]).
+  - [[tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious|불가능해 보이는 목표]]는 [[felix-rieseberg|Felix Rieseberg]](신규)의 인터뷰와 블로그 글 해설이다. 10초를 0.2초로 줄이라고 해야 방식을 처음부터 다시 본다고 하고([[directions-of-ambition]] 신규), 오류 하나 대신 앱이 꺼지지 않게 하는 일을 맡기자 자기 일이 Claude에게 능력을 갖춰 주는 쪽으로 바뀌었다고 한다([[goal-level-delegation]]).
 
 ---
 

@@ -5,9 +5,9 @@ category: pattern
 tags: [agent-safety, classifier, claude-code, llm-as-judge, latency, auto-mode]
 related: [agentic-misbehavior, prompt-injection, agent-harness-design, deny-and-continue, privacy-auto-mode, slop-probes, system-1-model, jev, human-loop-roles-relocation]
 first-seen: anthropic-claude-code-auto-mode
-sources: [anthropic-claude-code-auto-mode, tech-bridge-agent-to-agent-as-search, tech-bridge-taste-labs-measuring-slop, tech-bridge-jev-agent-harness, tech-bridge-lee-robinson-always-on-agents, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices]
+sources: [anthropic-claude-code-auto-mode, tech-bridge-agent-to-agent-as-search, tech-bridge-taste-labs-measuring-slop, tech-bridge-jev-agent-harness, tech-bridge-lee-robinson-always-on-agents, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now]
 created: 2026-05-25
-updated: 2026-11-13
+updated: 2026-12-28
 ---
 
 # Transcript Classifier
@@ -119,3 +119,15 @@ Stage 2는 stage 1과 거의 동일한 prompt를 받으므로 **prompt cache hit
 - auto mode는 프로젝트 안 파일 읽기 · 고치기 말고는 거의 모든 동작을 분류기에 보낸다. 8월부터 세션의 **기본 권한 모드** 가 되기 시작했다(해설).
 - 신뢰 범위 설정: 기본값은 지금 폴더와 저장소만 믿어 스테이징 배포 같은 일이 막힌다. 믿는 저장소 · 버킷 · 도메인을 평문으로 적으면 *"그 문장이 분류 기획에 전달됩니다."*(03:17~03:18)[=분류기에]
 - ⭐ 그래도 *"열개 중 한 개는 여전히 통과했습니다."*(00:27~00:30) 그래서 분류기 앞에 거절 규칙이 선다 — *"규칙에 걸린 도구출은 분류기에 아예 도착하지도 않습니다."*(03:50~03:52)[=도구 호출] 분류기는 *대부분*, 규칙 · 환경은 *보장* → [[human-loop-roles-relocation]] · [[hard-vs-soft-enforcement]].
+
+## 2026-12-28 — 원문에서 확인한 수치: 17%에서 5%로 ([[tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[boris-cherny|Boris Cherny]]의 X 글이고 위키는 열지 않았다.
+
+위 11-13 절에서 *원 글 미열람* 이던 Anthropic 글(https://claude.com/resources/articles/auto-mode-default-in-claude-code, 2026-08-07)을 2026-12-28에 열어 대조했다.
+
+- 사람은 1,053건 중 143건(13.6%), auto mode는 937건(89%)을 막았다. 위 절의 숫자와 같다. 엇갈린 경우는 사람이 승인한 것을 auto mode가 막은 것이 800건, 반대가 6건이다.
+- ⭐ 새로 더하는 것은 **피로** 다: *"처음에는 17%를 잡다가 나중에는 5%로 떨어졌어요."*(02:43~02:45) 원문은 요청을 50개 이상 본 뒤의 값이라고 적고, auto mode의 차단율은 세션 길이와 무관하게 평평했다고 한다.
+- 허락 요청의 승인율은 97%다. 같은 사람들이 계획 승인 화면에서는 39%를 거절했다(원문).
+- 공격 시험에서 분류기가 놓친 비율은 보강 뒤 12%에서 7%로 줄었다. 원문은 이 값을 실제 사용의 누락률로 읽지 말라고 한다.
+- ⚠️ 벤더의 자체 연구다. 시험 환경에서 했고 참가자의 코드가 아니었다.

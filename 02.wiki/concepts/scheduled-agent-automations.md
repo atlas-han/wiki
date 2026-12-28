@@ -6,9 +6,9 @@ tags: [automations, scheduling, webhooks, maintenance, proactive, memory]
 aliases: [automations, 예약 에이전트, 트리거 에이전트]
 related: [cloud-agent-delegation, persistent-agent-teams, agent-memory, skill-self-improvement, executable-standards, grokbot, sweeper-agent, always-on-agent-architecture, flaky-tests]
 first-seen: tech-bridge-cursor-legacy-refactoring
-sources: [tech-bridge-cursor-legacy-refactoring, tech-bridge-agent-to-agent-as-search, tech-bridge-lauren-tan-2000-prs, tech-bridge-tessl-harness-engineering-factory, tech-bridge-cooking-with-codex, tech-bridge-brockman-start-building-before-ready, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-lee-robinson-always-on-agents, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-codex-agents-that-dont-quit, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama]
+sources: [tech-bridge-cursor-legacy-refactoring, tech-bridge-agent-to-agent-as-search, tech-bridge-lauren-tan-2000-prs, tech-bridge-tessl-harness-engineering-factory, tech-bridge-cooking-with-codex, tech-bridge-brockman-start-building-before-ready, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-lee-robinson-always-on-agents, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-codex-agents-that-dont-quit, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama, tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now, tech-bridge-addy-osmani-hand-claude-code-bigger-work]
 created: 2026-09-09
-updated: 2026-11-25
+updated: 2026-12-28
 ---
 
 # 예약형 에이전트 자동화
@@ -146,3 +146,19 @@ heartbeat는 위 Cursor 정의(*"예약되거나 트리거되는 cloud agent"*)�
 - 하네스 쪽 개선: *"플랜 전체로는 7%, 루틴 실행은 최대 15% 더 쓸 수 있다는 내용이었습니다."*(06:25~06:30) ⚠️ 기준 미상 · 동료의 글 미열람.
 
 위 11-15 절(heartbeat 30분) · 11-17 절(15분마다 확인)은 주기를 **짧게 거는** 사례였다. 이 절은 같은 장치의 반대쪽 — 주기가 곧 비용이라는 것 — 이다. 주기와 비용의 관계를 잰 숫자는 이 소스에 없다.
+
+## 2026-12-28 — 루틴에 맡기는 집안일 ([[tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[boris-cherny|Boris Cherny]]의 X 글이고 위키는 열지 않았다.
+
+- 목록: 쓰지 않는 코드 지우기, 앱을 마구 건드려 고장 찾기, 들쭉날쭉한 테스트 고치기, 끝난 실험 정리, 앱 용량 줄이기, 자동 검사 빠르게 하기, 문서 맞추기.
+- 공통점을 해설은 이렇게 묶는다: *"하나같이 미뤄두기 쉬운 집안일이에요."*(04:20)
+- 만들 때는 말로 부탁한다. ⚠️ 비용과 실패율은 이 편에 없다(같은 사람의 반영률은 아래 절).
+
+## 2026-12-28 — 손을 뗄 조건까지 적은 예약, 그리고 반영률 46% ([[tech-bridge-addy-osmani-hand-claude-code-bigger-work]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[addy-osmani|Addy Osmani]]의 X 글이고 위키는 열지 않았다. 데모 프로젝트의 결과다.
+
+- 월요일 9시의 주문은 가장 들쭉날쭉한 테스트 하나를 고르고, 이미 수정안이 있는 것은 빼고, 증거를 요구한다: *"고치기 전엔 실패했고 고친 뒤엔 스무 번 연속 통과했다는 걸 보여줘."*(07:32~07:36)
+- 할 일이 없거나 실패를 재현하지 못하면 고치지 않고 살펴본 것만 알린다.
+- ⭐ 성적이 붙은 사례: [[boris-cherny|Boris Cherny]]가 몇 주 동안 매일 돌린 작업에서 *"수정안이 388건 올라왔고 그중 180건이 실제로 반영됐습니다."*(07:52~07:56) 약 46%다(위키 계산). ⚠️ 나머지가 왜 빠졌는지와 검토에 든 시간은 나오지 않는다.

@@ -3,11 +3,11 @@ title: Verifiable Goals
 type: concept
 category: pattern
 tags: [llm-coding, planning, verification, success-criteria]
-related: [llm-coding-guidelines, surgical-edits, sprint-contract, ralph-wiggum-method, generator-evaluator-pattern, outcome-engineering, claude-code, spec-driven-development, agent-org-adoption, frontier-engineering, signal-layer, trusted-throughput, agent-distributed-systems, slop-probes, ai-slop, steering-altitude, automated-ai-research, model-calibration, intent-alignment, pareto-surfing, primitives-before-features, reward-hacking, delusional-prompts, agent-drivable-app]
+related: [llm-coding-guidelines, surgical-edits, sprint-contract, ralph-wiggum-method, generator-evaluator-pattern, outcome-engineering, claude-code, spec-driven-development, agent-org-adoption, frontier-engineering, signal-layer, trusted-throughput, agent-distributed-systems, slop-probes, ai-slop, steering-altitude, automated-ai-research, model-calibration, intent-alignment, pareto-surfing, primitives-before-features, reward-hacking, delusional-prompts, agent-drivable-app, action-reversibility]
 first-seen: multica-karpathy-skills-claude-md
-sources: [multica-karpathy-skills-claude-md, charlychoi-claude-code-best-practices, tech-bridge-figma-coding-agents, tech-bridge-spec-driven-development, tech-bridge-frontier-engineering, tech-bridge-signal-layer, tech-bridge-trusted-throughput, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-introspection-loop-is-the-product, tech-bridge-factory-software-factory, tech-bridge-jev-calibrated-decisions, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-cooking-with-codex, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-just-in-time-ontology, tech-bridge-tlc-ai-job-anxiety, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps, tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6, tech-bridge-boris-cherny-software-singularity-what-is-left]
+sources: [multica-karpathy-skills-claude-md, charlychoi-claude-code-best-practices, tech-bridge-figma-coding-agents, tech-bridge-spec-driven-development, tech-bridge-frontier-engineering, tech-bridge-signal-layer, tech-bridge-trusted-throughput, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-introspection-loop-is-the-product, tech-bridge-factory-software-factory, tech-bridge-jev-calibrated-decisions, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-cooking-with-codex, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-just-in-time-ontology, tech-bridge-tlc-ai-job-anxiety, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps, tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6, tech-bridge-boris-cherny-software-singularity-what-is-left, tech-bridge-addy-osmani-hand-claude-code-bigger-work]
 created: 2026-05-25
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 
 # Verifiable Goals
@@ -249,3 +249,11 @@ LLM은 **자기 평가 편향**(self-evaluation bias)이 있어 *"되었다"* �
 - 해설이 만든 예(원문에는 없다): 회의실 예약 앱이 노쇼 예약을 자동으로 푼다. 성공을 자동 취소 건수로 재면 회의 중인 팀을 쫓아내도 숫자가 오른다. *"버튼을 누를 시간을 짧게 줄일수록 좋은 앱처럼 보일 겁니다."*(07:10~07:12)
 - 고른 잣대는 처음의 불편으로 돌아간다: *"방을 찾기 시작한 뒤 실제로 회의를 시작할 때까지 얼마나 걸렸는지"*(07:18~07:23) 여기에 예약이 잘못 풀린 적이 없는지를 **따로** 센다.
 - 이 페이지에 더하는 것은 고르는 순서다. 기능이 만드는 숫자가 아니라 사용자가 겪은 어려움에서 잣대를 꺼내고, 그 잣대를 채우려다 생길 피해를 두 번째 숫자로 둔다. → [[reward-hacking]]
+
+## 2026-12-28 — 불변 조건은 있던 버그도 지킨다 ([[tech-bridge-addy-osmani-hand-claude-code-bigger-work]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[addy-osmani|Addy Osmani]]의 X 글이고 위키는 열지 않았다. 데모 프로젝트의 결과다.
+
+- 부탁: *"측정값 2만 건을 100밀리초, 그러니까 10분의 1초 안에 파일로 만들어 줘."*(03:10~03:15) 내용은 똑같아야 하고 테스트도 통과해야 한다. 어디가 느린지는 적지 않는다. 결과는 약 40밀리초였다.
+- ⭐ 나중에 드러난 것: 같다고 확인한 자료는 한 묶음뿐이었고, 이름이 같은 관측소 두 곳의 측정값이 한 줄로 합쳐지고 있었다. *"원래부터 그랬고 사람이 결과를 그대로 유지하라고 했으니 클로드도 그대로 뒀습니다."*(08:44~08:48)
+- 12-22 절과 12-26 절의 *무엇이 그대로여야 하는지* 에 단서가 붙는다. 불변 조건은 꼼수를 막지만, 기준이 된 옛 동작이 옳은지는 따로 물어야 한다. 비교한 자료의 범위도 묻는다.

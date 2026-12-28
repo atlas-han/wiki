@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [design, steering, vocabulary, agent-skills, language, control]
 aliases: [Leitwort, designing at the speed of adjectives, 형용사 조향]
-related: [steering-altitude, no-one-shot-design, agent-skills, generator-evaluator-pattern, context-engineering, structured-brand-context, intentional-out-of-distribution, multimodal-elicitation, impeccable, generator-discriminator-gap, failure-condition-brief]
+related: [steering-altitude, no-one-shot-design, agent-skills, generator-evaluator-pattern, context-engineering, structured-brand-context, intentional-out-of-distribution, multimodal-elicitation, impeccable, generator-discriminator-gap, failure-condition-brief, directions-of-ambition]
 first-seen: tech-bridge-impeccable-design-steering
-sources: [tech-bridge-impeccable-design-steering, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]
+sources: [tech-bridge-impeccable-design-steering, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching, tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]
 created: 2026-09-12
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # 형용사·동사 조향
@@ -86,3 +86,12 @@ updated: 2026-12-25
 
 - [[lauren-tan|Lauren Tan]]이 코딩을 모르는 [[xqc|xQc]]에게: *"I don't know the terminology for graphics. Tell me"*(00:55~00:58) 배운 낱말로 다시 원하는 것을 말한다.
 - 이 페이지는 어휘를 아는 사람의 조향을 다뤘다. 이 소스는 어휘를 **에이전트에게서 빌리는** 앞 단계를 더한다. 어휘로도 안 되는 느낌은 조건으로 옮긴다 → [[failure-condition-brief]](신규)
+
+## 2026-12-28 — 명사를 동사로, 역할 대신 행동을 ([[tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]])
+
+한국어 해설(내레이션 + 인터뷰의 영어 원음 발췌, 인용은 모두 ko-orig). 인터뷰는 열지 않았고 [[felix-rieseberg|Felix Rieseberg]]의 블로그 글(2026-10-13)은 원문을 열었다.
+
+- Felix: *"you're an expert programmer."*(06:58~06:59) 같은 역할 부여는 *"that's fully over."*(07:02~07:04) *"best case scenario, it doesn't improve the output, but it's pretty likely to actually make it worse."*(07:08~07:13) ⚠️ 논문이 여럿 있다고 하지만 이름은 대지 않는다.
+- 사람 이름을 쓰고 싶으면 그 사람의 어떤 행동을 높이 사는지 골라 그것을 부탁한다.
+- 산출물의 이름도 바꾼다: *"바쁜 사람들이 30분 안에 무슨 일이 왜 벌어졌는지 이해하고"*(08:12~08:16) 결정하게 해 달라고 한다. 원문은 이 요령을 *The Art of Innovation* 에서 가져왔다고 밝힌다.
+- 이 페이지의 동사는 결과물을 **다듬는** 말(*distill*, *harden*)이고, 여기의 동사는 결과물이 사람에게 **일으킬 일** 이다. 같은 낱말이라도 자리가 다르다.

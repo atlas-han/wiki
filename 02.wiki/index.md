@@ -3,7 +3,7 @@ title: Index
 type: overview
 tags: [meta]
 created: 2026-05-25
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 
 # Index
@@ -223,6 +223,7 @@ updated: 2026-12-27
 - [[xqc]] — 게임 스트리머. 코딩을 모르는 채 [[codex|Codex]]에 말로 주문해 3D 레이싱 게임 *Ridge Rush* 를 만들었다 ([[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]]) ⚠️ 해설 전달
 - [[aaron-baughman]] — [[ibm|IBM]] 펠로. AI 네이티브 소프트웨어, 시스템 1과 2의 분담, AI 신분증과 자격증을 2027년 예측으로 냈다 ([[tech-bridge-ibm-eight-ai-predictions-2027]]) ⚠️ 해설 전달
 - [[philip-kiely]] — [[no-ai-slop-manifesto|안티 슬롭 선언]]의 편집자. 검토의 깊이는 틀렸을 때의 피해로 정하고, 과정이 아니라 결과를 보라고 한다 ([[tech-bridge-google-cloud-five-developer-predictions-2027]]) ⚠️ 소속 미기재
+- [[felix-rieseberg]] — [[anthropic|Anthropic]] 엔지니어링 매니저(Claude.ai · Cowork · Claude Code Desktop), Electron 공동 관리자. 무리한 목표를 주고, 오류 하나 대신 앱이 꺼지지 않게 하는 일을 맡긴다 ([[tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]]) ⚠️ 경험담
 
 ### Organizations
 - [[runlayer]] — "golden path for AI at your company". 원격 MCP 서버로 스킬 배포(내부 6개월), 트레이스 자동 증류, 인젝션·PII 검사 후 MCP gateway로 전사 배포. 자막 ASR "Rumlayer"·"run layer", en/ko "Runway"·"PromptLayer" ([[tech-bridge-runlayer-self-improving-skills-mcp]]) ⚠️ 당사자 진술
@@ -903,6 +904,7 @@ updated: 2026-12-27
 - [[failure-condition-brief]] — 잘 돌아가지만 재미없는 결과를 고칠 때 기능 대신 *왜 다른가* 와 *언제 실패해야 하는가* 를 적는다 → [[adjective-verb-steering]] · [[verifiable-goals]] ([[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]]) ⚠️ 게임 하나의 사례 · 이름은 위키가 붙임
 - [[prototype-wide-then-one-deep]] — 고르기 전에 작게 여러 개, 고른 뒤에는 하나를 끝까지, 그다음 나머지로 넓힌다 → [[agent-swarm]] · [[disposable-vs-durable-software]] ([[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]] · [[tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]]) ⚠️ 모델 회사의 시연에서 뽑은 순서 · 이름은 위키가 붙임
 - [[four-roles-for-ai]] — 지금 쓰는 AI에 자문가 · 동료 · 외주 담당자 · 코치를 차례로 맡긴다. 역할마다 내가 줄 것과 결정을 쥐는 자리가 다르다 → [[ai-assisted-learning]] · [[personal-agent-four-forces]] ([[tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles]]) ⚠️ 경험칙
+- [[directions-of-ambition]] — AI를 더 크게 쓰는 네 방향: 속도 · 고도 · 깊이 · 폭([[felix-rieseberg|Felix Rieseberg]]). 닿을 수 없어 보이는 숫자를 줘야 방식을 처음부터 다시 본다 → [[steering-altitude]] · [[verifiable-goals]] ([[tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]]) ⚠️ 경험담 · 난이도를 달리한 비교 없음
 
 ## Engineering (소프트웨어 엔지니어링)
 
@@ -1278,10 +1280,13 @@ updated: 2026-12-27
 - [[tech-bridge-boris-cherny-software-singularity-what-is-left]] — 한국어 해설(9:06, 챕터 9, 내레이션, 무캡션 없음, 2026-12-26 15:00 KST 공개 — 멤버 전용에서 전환): [[boris-cherny|Boris Cherny]]의 블로그 글 *소프트웨어 특이점*([[software-singularity]] 신규) — 반년치 로드맵이 한 달에 끝나 장기 계획을 접었다 · 모든 검사를 통과한 버그를 다음 모델의 시험지로([[production-trace-eval-flywheel]]) · 회의실 예약 앱으로 본 틀린 잣대([[verifiable-goals]]) ⚠️ 회의실 예는 해설이 만든 것 · 생산성 10~100배는 본인 추산 · 숫자는 원문 대조
 - [[tech-bridge-google-cloud-five-developer-predictions-2027]] — 한국어 해설(9:00, 챕터 10, 내레이션 + 영어 원음 발췌, 무캡션 없음, 2026-12-26 19:00 KST 게시): [[google-cloud|Google Cloud]] 공식 영상의 2027년 예측 다섯 — 본업은 판단([[no-ai-slop-manifesto|안티 슬롭 선언]]의 편집자 [[philip-kiely|Philip Kiely]] 신규) · 같은 모델이 12.8%와 39%([[harness-engineering]]) · 일을 통째로 맡기기 · 휴대폰 안의 작은 AI([[model-mixing-economics]]) · 비개발자가 더 많은 코드를 낸다([[non-engineer-software-majority]]) ⚠️ 자사 측정 · 벤치마크 이름 판독 불가 · 원본 `osjUnYNjDwE` 미열람
 - [[tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles]] — 한국어 해설(9:46, 챕터 8, 내레이션 + 영어 원음 발췌, 무캡션 없음, 2026-12-27 07:00 KST 게시 · `upload_date` 20261226): [[sandeep-swadia|Sandeep Swadia]] — 새 모델을 좇지 말고 지금 쓰는 AI에 자문가 · 동료 · 외주 담당자 · 코치를 맡겨라([[four-roles-for-ai]] 신규) · 멈추고 물어볼 자리 정하기 · 연봉 협상 백 번 연습([[ai-assisted-learning]]) · 내 값이 되는 일은 일부러 천천히([[cognitive-offloading]]) ⚠️ 측정 없음 · 해설이 보탠 예가 많음 · 원본 `d0b2sxvGz88` 미열람
+- [[tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now]] — 한국어 해설(9:13, 챕터 14, 내레이션, 무캡션 없음, 2026-12-27 18:00 KST 공개 — 멤버 전용에서 전환): [[boris-cherny|Boris Cherny]]가 X에 올린 요즘 사용법 열두 가지 — 일의 95%는 [[claude-code-projects|프로젝트]] · 거의 모든 일을 클라우드에서 · auto mode([[transcript-classifier]]) · 1년이 지나도 남은 것은 확인할 방법([[agent-verification-skill]]) · 가장 많이 틀리는 것은 너무 작게 시키는 것([[capability-time-window]]) ⚠️ 자기 도구 이야기 · X 글 미열람 · auto mode와 리뷰의 숫자는 Anthropic 글 대조
+- [[tech-bridge-addy-osmani-hand-claude-code-bigger-work]] — 한국어 해설(9:24, 챕터 9, 내레이션, 무캡션 없음, 2026-12-27 19:00 KST 게시): [[addy-osmani|Addy Osmani]]의 X 글 *How to hand Claude Code bigger work* — 신고 12건을 통째로 맡기고 *내가 없어도 되려면* 을 묻는다 · 3.2초 → 약 40밀리초, 그러나 있던 버그도 보존([[verifiable-goals]]) · 지적이 틀렸다고 증명하게 하기([[plausible-review-findings]]) · 388건 중 180건 반영([[scheduled-agent-automations]]) · 제일 되돌리기 힘든 것부터 읽기([[action-reversibility]]) ⚠️ 데모 프로젝트 · X 글 미열람
+- [[tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]] — 한국어 해설(9:20, 챕터 7, 내레이션 + 영어 원음 발췌, 무캡션 없음, 2026-12-28 07:00 KST 게시 · `upload_date` 20261227): [[nate-herk|Nate Herk]] × [[felix-rieseberg|Felix Rieseberg]](신규) — 10초를 0.2초로([[directions-of-ambition]] 신규) · 앱이 꺼지지 않게 맡기자 Claude가 Windows 컴퓨터를 요청([[goal-level-delegation]]) · 찍어서 맞힌 답보다 찾아보고 틀린 답([[generator-evaluator-pattern]]) · *넌 최고의 개발자야* 대신 행동을([[adjective-verb-steering]]) ⚠️ 0.2초는 목표이고 결과는 미기재 · 블로그 글 대조 · 인터뷰 `WAgDpy3XecM` 미열람
 
 ## 통계
 
-- 총 페이지 수: 1242 (1236 → 1242, + 2026-12-27 Tech Bridge 3편(12-26 업로드): source 3 · concept 2(software-singularity · four-roles-for-ai) · entity 1(philip-kiely) — 02.wiki 실측 `find 02.wiki -name "*.md" | wc -l` 1242와 일치)
+- 총 페이지 수: 1247 (1242 → 1247, + 2026-12-28 Tech Bridge 3편(12-27 업로드): source 3 · entity 1(felix-rieseberg) · concept 1(directions-of-ambition) — 02.wiki 실측 `find 02.wiki -name "*.md" | wc -l` 1247와 일치)
 - 마지막 TIL: 2026-07-08 ([[2026-07-08-obsidian-cli|Obsidian CLI]])
-- 마지막 ingest: 2026-12-27 (Tech Bridge **3편** — 12-26 업로드. [[tech-bridge-boris-cherny-software-singularity-what-is-left|AI가 코드를 다 짜는 시대, 개발자에게 남는 능력]] · [[tech-bridge-google-cloud-five-developer-predictions-2027|구글이 직접 밝힌 2027년 개발자의 본업, 코딩이 아니라 판단이다]] · [[tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles|제발, AI 따라잡으려 애쓰지 마세요]]. `Fhi5Ij1EiuE` 공개 전환 — 멤버 전용 대기 목록은 둘)
-- 직전 ingest: 2026-12-26 (Tech Bridge **2편** — 12-25 업로드. [[tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6|앤트로픽이 공개한 Opus 5.6 사용법, 순서 대신 채점 기준을 줘라]] · [[tech-bridge-ibm-eight-ai-predictions-2027|IBM이 직접 공개한 2027년 AI 변화 8가지]]. 멤버 전용 대기 목록은 셋)
+- 마지막 ingest: 2026-12-28 (Tech Bridge **3편** — 12-27 업로드. [[tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now|클로드 코드 만든 사람이 직접 공개한 요즘 사용법 12가지]] · [[tech-bridge-addy-osmani-hand-claude-code-bigger-work|앤트로픽 개발자가 AI에게 일을 통째로 맡기는 방법]] · [[tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious|클로드 개발 책임자가 일부러 불가능해 보이는 목표를 주는 이유]]. `ceRIXPaMvRY` 공개 전환 — 멤버 전용 대기 목록은 하나)
+- 직전 ingest: 2026-12-27 (Tech Bridge **3편** — 12-26 업로드. [[tech-bridge-boris-cherny-software-singularity-what-is-left|AI가 코드를 다 짜는 시대, 개발자에게 남는 능력]] · [[tech-bridge-google-cloud-five-developer-predictions-2027|구글이 직접 밝힌 2027년 개발자의 본업, 코딩이 아니라 판단이다]] · [[tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles|제발, AI 따라잡으려 애쓰지 마세요]]. `Fhi5Ij1EiuE` 공개 전환 — 멤버 전용 대기 목록은 둘)

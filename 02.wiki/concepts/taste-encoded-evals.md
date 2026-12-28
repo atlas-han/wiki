@@ -6,9 +6,9 @@ tags: [evals, llm-as-judge, taste, human-in-the-loop, calibration, ab-testing, m
 aliases: [taste into evals, codify taste into evals, 안목을 평가 지표로, eval calibration, judge calibration, 판정관 보정, HITL calibration]
 related: [taste-vs-judgment, agent-recipes, loop-is-the-product, valued-work-per-watt, generator-evaluator-pattern, skill-evals, skill-self-improvement, self-harness, verifiable-goals, production-trace-eval-flywheel, eval-platform-maturity-stages]
 first-seen: tech-bridge-introspection-loop-is-the-product
-sources: [tech-bridge-introspection-loop-is-the-product, tech-bridge-braintrust-eval-platform-systems-problem, tech-bridge-alexandr-wang-muse-launch, tech-bridge-dental-clinic-ax-transformation, tech-bridge-laurie-voss-product-engineer]
+sources: [tech-bridge-introspection-loop-is-the-product, tech-bridge-braintrust-eval-platform-systems-problem, tech-bridge-alexandr-wang-muse-launch, tech-bridge-dental-clinic-ax-transformation, tech-bridge-laurie-voss-product-engineer, tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]
 created: 2026-09-30
-updated: 2026-10-27
+updated: 2026-12-28
 ---
 
 # 제작자의 taste를 eval로 (Taste-Encoded Evals)
@@ -93,3 +93,11 @@ updated: 2026-10-27
 ## "best people's judgment into specs and rubrics and evals" (2026-10-27 · [[tech-bridge-laurie-voss-product-engineer]])
 
 [[laurie-voss|Voss]](Arize)가 팀 리더에게 주는 세 번째 처방이다. *"put your best people's judgment into specs and rubrics and evals. You knew I the arise guy was going to say evals at some point."*(06:29~06:35) 화자가 평가 플랫폼 회사 소속이라는 것을 **스스로 농담으로 밝힌다**. 앞 처방(검증이 싼 것은 자동 판정 수단을 만들어 에이전트에게 먹여라)과 짝을 이룬다.
+
+## 2026-12-28 — 서로 점수를 가리고 채점한다 ([[tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]])
+
+한국어 해설(내레이션 + 인터뷰의 영어 원음 발췌, 인용은 모두 ko-orig). 인터뷰는 열지 않았고 [[felix-rieseberg|Felix Rieseberg]]의 블로그 글(2026-10-13)은 원문을 열었다.
+
+- 취향을 처음부터 말로 풀기는 어렵다. *"똑같은 결과물을 두고 내가 한번 채점해 보고 클로드도 따로 채점해 봅니다. 서로 점수는 가려두고요."*(06:31~06:35)
+- 갈린 자리만 이야기한다: *"이 장면은 왜 별로였는지 얘기할 수는 있잖아요."*(06:44~06:46)
+- 이 페이지의 절차는 judge의 판단에 사람이 동의하는지 묻는다. 여기서는 사람이 먼저 독립적으로 채점해 judge의 점수에 끌려가지 않는다. ⚠️ 제안이고 해 본 결과는 나오지 않는다.

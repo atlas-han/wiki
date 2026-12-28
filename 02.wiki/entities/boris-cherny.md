@@ -5,9 +5,9 @@ category: person
 tags: [anthropic, claude-code]
 aliases: [보리스 체르니, Boris]
 links: []
-sources: [tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-claude-duet-proactive-assistant, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-frank-coyle-ontologies-as-guardrails, tech-bridge-uber-cto-ai-adoption-mandate-failed, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter, tech-bridge-boris-cherny-lex-fridman-unship-claude-code, tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers, tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day, tech-bridge-boris-cherny-software-singularity-what-is-left]
+sources: [tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-claude-duet-proactive-assistant, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-frank-coyle-ontologies-as-guardrails, tech-bridge-uber-cto-ai-adoption-mandate-failed, tech-bridge-katelyn-lesse-boris-cherny-anthropic-no-coding-interviews, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-katelyn-lesse-boris-cherny-language-migration-cost-zero, tech-bridge-boris-cherny-lex-fridman-more-agents-faster-not-smarter, tech-bridge-boris-cherny-lex-fridman-unship-claude-code, tech-bridge-boris-cherny-lex-fridman-most-software-by-non-engineers, tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day, tech-bridge-boris-cherny-software-singularity-what-is-left, tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now]
 created: 2026-10-23
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 
 # Boris Cherny
@@ -121,3 +121,12 @@ Karpathy 해설이 *루프에서 손을 떼려면 믿을 수 있어야 한다* �
 - 본인의 실수도 적었다. 3월에 내보낸 코드 때문에 Claude가 2주 동안 자꾸 잊어버렸는데 사람의 검토도 자동 검사도 통과한 코드였다. 이런 실패를 *"다음 검사에 쓸 문제로 남긴다고 합니다."*(04:37~04:39)
 - 여전히 어려운 것: 여러 팀이 얽힌 변경, 그리고 모델이 만든 코드를 쓸 만한 제품으로 이끄는 일이다.
 - 원문이 꼽는 자기 한계는 코드가 아니라 상상력이다: *"it is my own ability to imagine what's next."*
+
+## 2026-12-28 — X 글: 요즘 Claude Code를 쓰는 열두 가지 방법 ([[tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[boris-cherny|Boris Cherny]]의 X 글이고 위키는 열지 않았다.
+
+- 터미널은 거의 쓰지 않는다. 일의 95%는 [[claude-code-projects|프로젝트]], 나머지 5%는 [[claude-tag|태그]]다. 거의 모든 일이 클라우드에서 auto mode로 돈다.
+- 변하지 않은 것 하나로 스스로 확인할 방법을 꼽는다. → [[agent-verification-skill]]
+- 가장 많이 틀리는 것은 너무 작은 일만 시키는 것이다: *"너무 어려울 것 같은 일을 클로드에게 시켜 보라는 거예요."*(07:50~07:52) → [[capability-time-window]]
+- 같은 날 해설된 동료의 글에는 그의 숫자가 하나 더 있다. 여러 앱에서 매일 돌린 작업의 수정안 388건 가운데 180건이 반영됐다([[tech-bridge-addy-osmani-hand-claude-code-bigger-work]]).

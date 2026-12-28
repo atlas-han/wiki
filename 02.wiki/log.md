@@ -3517,3 +3517,24 @@ IBM 편은 **수치·사례·자사 제품이 하나도 없는** 10분 프레이
 - [[no-ai-slop-manifesto]] 본문의 *원문 미열람* 표시 세 곳을 원문 대조 절로 이었다.
 - index 정정: 12-26에 분류 제목 바로 위로 잘못 들어간 두 줄([[aaron-baughman]] → Persons, [[claude-opus-5-6]] → Models)을 제자리로 옮겼다.
 - [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).
+
+## [2026-12-28] ingest | Tech Bridge — 12-27 업로드 3편 (요즘 사용법 12가지 · 일을 통째로 맡기기 · 불가능해 보이는 목표)
+
+목록 `--flat-playlist --playlist-end 30` → 30줄. vault에 없는 롱폼 3편이 모두 공개라 전부 ingest. ✅ **`ceRIXPaMvRY` 멤버 전용 → `public` 전환**(`upload_date` 20261223 → 20261227). 신규 멤버 전용 없음. `Yhck-x6VuLs`는 단건 조회에서 여전히 `subscriber_only`. **대기 목록은 하나.** 자막 429 없음.
+
+**신규 source 3 · entity 1 · concept 1**, 기존 페이지 보강 20개(+ tech-bridge), index **1242 → 1247**(실측 일치).
+
+- `ceRIXPaMvRY`(9:13, 챕터 14) → [[tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now]]: Boris Cherny의 X 글(미열람) 한국어 해설. 12-27 18:00 KST 공개(멤버 전용 → `public`).
+  - 신규 페이지 없음
+  - 보강: [[boris-cherny]] · [[claude-code-projects]](90% → 95%) · [[claude-code]] · [[transcript-classifier]](원문 대조, 피로 수치) · [[agent-verification-skill]] · [[scheduled-agent-automations]] · [[cloud-agent-delegation]] · [[goal-level-delegation]] · [[capability-time-window]](사용자 쪽)
+  - 무캡션 0, 인용 34건 기계 대조 불일치 0. auto mode 글과 코드 리뷰 글 원문 대조, 어긋난 곳 없음.
+- `aUJ0X_J0s6U`(9:24, 챕터 9) → [[tech-bridge-addy-osmani-hand-claude-code-bigger-work]]: Addy Osmani의 X 글(미열람) 한국어 해설. 12-27 19:00 KST 게시.
+  - 신규 페이지 없음
+  - 보강: [[addy-osmani]] · [[agent-verification-skill]] · [[verifiable-goals]](불변 조건의 뒷면) · [[grill-with-docs]](멈추는 조건) · [[plausible-review-findings]](반박자) · [[hook-enforced-workflow]] · [[hard-vs-soft-enforcement]] · [[scheduled-agent-automations]](388건 중 180건) · [[action-reversibility]]
+  - 무캡션 0, 인용 32건 기계 대조 불일치 0.
+- `NlVrPR8pdYw`(9:20, 챕터 7) → [[tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]]: Nate Herk × Felix Rieseberg 인터뷰(`WAgDpy3XecM`, 미열람)의 한국어 해설. 12-28 07:00 KST 게시(`upload_date` 20261227).
+  - 신규: [[felix-rieseberg]](entity) · [[directions-of-ambition]](concept)
+  - 보강: [[nate-herk]] · [[goal-level-delegation]] · [[generator-evaluator-pattern]] · [[taste-encoded-evals]](점수 가리기) · [[adjective-verb-steering]](역할 부여는 끝났다)
+  - 무캡션 0, 인용 32건 기계 대조 불일치 0. Rieseberg의 블로그 글 원문 대조.
+- [[anthropic]]의 Felix Rieseberg 언급(이름 추정)을 확인된 철자로 고치고 새 페이지에 이었다.
+- [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).

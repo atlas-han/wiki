@@ -275,8 +275,11 @@ sources:
   - tech-bridge-boris-cherny-software-singularity-what-is-left
   - tech-bridge-google-cloud-five-developer-predictions-2027
   - tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles
+  - tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now
+  - tech-bridge-addy-osmani-hand-claude-code-bigger-work
+  - tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious
 created: 2026-06-03
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 
 # Tech Bridge
@@ -2612,3 +2615,25 @@ updated: 2026-12-27
 - ⚠️ 응답 시간 비교 · 월요일 보고서 · 팀장과의 문답은 해설이 이어 간 장면으로 보인다.
 
 **멤버 전용**: 신규 없음. ✅ `Fhi5Ij1EiuE` 공개 전환. `ceRIXPaMvRY` · `Yhck-x6VuLs` 지속(단건 조회 `subscriber_only`). **대기 목록은 둘.**
+
+## 2026-12-27 업로드 3편 — 요즘 사용법 12가지(Boris Cherny) · 일을 통째로 맡기기(Addy Osmani) · 불가능해 보이는 목표(Felix Rieseberg) (2026-12-28 ingest)
+
+[[tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now|클로드 코드 만든 사람이 직접 공개한 요즘 사용법 12가지]](`ceRIXPaMvRY`, 9:13, 공식 챕터 14) — Boris Cherny의 X 글 해설 ([[boris-cherny]] · [[claude-code-projects]] · [[claude-code]] · [[transcript-classifier]] · [[agent-verification-skill]] · [[scheduled-agent-automations]] · [[cloud-agent-delegation]] · [[goal-level-delegation]] · [[capability-time-window]])
+
+- 게시: 12-27 18:00 KST(멤버 전용 → `public`, `upload_date` 20261223 → 20261227).
+- 자막: ko-orig 내레이션, 원음 발췌 없음, 무캡션 0.
+- 설명란의 Anthropic 글 두 편을 열어 숫자를 대조했고, [[transcript-classifier]]의 *원 글 미열람* 수치를 확인했다. ⚠️ X 글은 열지 않았다.
+
+[[tech-bridge-addy-osmani-hand-claude-code-bigger-work|앤트로픽 개발자가 AI에게 일을 통째로 맡기는 방법]](`aUJ0X_J0s6U`, 9:24, 공식 챕터 9) — Addy Osmani의 *How to hand Claude Code bigger work* 해설 ([[addy-osmani]] · [[agent-verification-skill]] · [[verifiable-goals]] · [[grill-with-docs]] · [[plausible-review-findings]] · [[hook-enforced-workflow]] · [[hard-vs-soft-enforcement]] · [[scheduled-agent-automations]] · [[action-reversibility]])
+
+- 게시: 12-27 19:00 KST.
+- 자막: ko-orig 내레이션, 원음 발췌 없음, 무캡션 0.
+- ⚠️ X 글은 열지 않았다. 해설이 열두 가지에 번호를 붙이지 않는다.
+
+[[tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious|클로드 개발 책임자가 일부러 불가능해 보이는 목표를 주는 이유]](`NlVrPR8pdYw`, 9:20, 공식 챕터 7) — Nate Herk와 Felix Rieseberg의 인터뷰 해설 ([[felix-rieseberg]](신규) · [[directions-of-ambition]](신규) · [[nate-herk]] · [[goal-level-delegation]] · [[generator-evaluator-pattern]] · [[taste-encoded-evals]] · [[adjective-verb-steering]])
+
+- 게시: `upload_date` 20261227, `timestamp` 기준 12-28 07:00 KST.
+- 자막: ko-orig에 내레이션과 원음 발췌(약 13%)가 모두 잡혔고 무캡션 0.
+- 설명란의 블로그 글 원문을 열어 대조했다. ⚠️ 인터뷰는 열지 않았고, 0.2초를 이루었는지는 두 곳 모두에 없다.
+
+**멤버 전용**: 신규 없음. ✅ `ceRIXPaMvRY` 공개 전환. `Yhck-x6VuLs` 지속(단건 조회 `subscriber_only`). **대기 목록은 하나.**

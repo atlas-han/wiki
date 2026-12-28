@@ -6,9 +6,9 @@ tags: [product-strategy, model-capability, obsolescence, prior-assumptions, rebu
 aliases: [capability time window, right time window, 지금 / 곧 / 나중, 곧 될 것, 더하지 말고 다시 지어라, challenge your prior assumptions]
 related: [harness-pruning, sutton-bitter-lesson, agent-swarm, jagged-capability-frontier, taste-vs-judgment]
 first-seen: tech-bridge-ishaan-dey-judgement-is-the-last-job
-sources: [tech-bridge-ishaan-dey-judgement-is-the-last-job, tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app]
+sources: [tech-bridge-ishaan-dey-judgement-is-the-last-job, tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app, tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now]
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-28
 ---
 
 # 능력의 시간 창 (Capability Time Window)
@@ -53,3 +53,11 @@ updated: 2026-12-22
 - 지금의 조언: *"I've kind of gone around given the advice of like, hey, build for what works today because there's so much value in being able to kind of capture the intelligence of these models"*(08:32~08:41) ⚠️ 발췌는 *applying them to some* 에서 끊긴다.
 - 내레이션: *"정작 눈앞에 있던 일은 코드 한 줄 못 쓰는 사람도 자기 아이디어를 화면에 띄워 보게 하는 거였습니다."*(08:48~08:54)
 - 이 페이지의 *곧 될 것을 겨냥해 짓는다* 와 긴장한다. ⚠️ 겨냥하는 기간이 다를 수 있고(이 편은 Lovable *초기* 의 경험), 두 주장을 하나로 정리하지 않았다.
+
+## 2026-12-28 — 사용자 쪽의 시간 창: 안 되면 한두 달 뒤에 다시 ([[tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[boris-cherny|Boris Cherny]]의 X 글이고 위키는 열지 않았다.
+
+- 이 페이지는 제품을 만드는 사람의 시간 창을 다룬다. 여기서는 **쓰는 사람** 이 처음 배운 방식에 머무는 것이 문제다. 모델은 몇 달마다 달라진다.
+- 크기를 바꾼다: *"버그 하나 대신 사용자 의견을 지켜보면서 버그마다 고치고 확인하게 하고요."*(08:14~08:19)
+- 실패의 유효 기간도 짧다: *"한두 달 뒤에 다시 시켜 보라고 합니다."*(08:28~08:30) 못 한 일의 목록을 버리지 말고 다시 시험할 거리로 두라는 말로 읽힌다(위키의 읽기).

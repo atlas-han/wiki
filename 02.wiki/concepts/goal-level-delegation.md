@@ -3,11 +3,11 @@ title: Goal-Level Delegation
 type: concept
 category: pattern
 tags: [delegation, abstraction, slack-agent, claude-code, trust]
-related: [harness-pruning, dynamic-workflows, persistent-agent-teams, token-roles, intent-alignment, openai-astra, flaky-tests, software-factory, bare-model-baseline]
+related: [harness-pruning, dynamic-workflows, persistent-agent-teams, token-roles, intent-alignment, openai-astra, flaky-tests, software-factory, bare-model-baseline, directions-of-ambition]
 first-seen: tech-bridge-claude-code-team-workflow
-sources: [tech-bridge-claude-code-team-workflow, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-one-designer-plus-ai, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-knowledge-agents-not-coding-agents, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-codex-agents-that-dont-quit, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-walden-yan-cognition-no-laptop-development, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-owain-lewis-deleted-all-claude-code-skills, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps, tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]
+sources: [tech-bridge-claude-code-team-workflow, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-one-designer-plus-ai, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-knowledge-agents-not-coding-agents, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-codex-agents-that-dont-quit, tech-bridge-karpathy-hackertube-two-hours-five-words, tech-bridge-walden-yan-cognition-no-laptop-development, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-owain-lewis-deleted-all-claude-code-skills, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps, tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day, tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now, tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]
 created: 2026-09-05
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Goal-Level Delegation
@@ -187,3 +187,19 @@ Karpathy 해설(⚠️ 2차 전달). 목표 수준 위임의 가장 짧은 형�
 
 - [[boris-cherny|Boris Cherny]]: *"now my prompts are things like keep the codebase healthy and keep doing it forever."*(01:47~01:51) 계획도 함께 세우지 않는다: *"I just tell it broadly to do stuff."*(02:28~02:29)
 - 이 페이지의 목표는 대개 닿으면 끝난다. 이것은 **유지** 하는 목표라 완료 조건이 없다. ⚠️ 무엇을 건강으로 보는지, 누가 확인하는지는 캡션에 없다.
+
+## 2026-12-28 — 목적지는 말하고 핸들은 맡긴다 ([[tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[boris-cherny|Boris Cherny]]의 X 글이고 위키는 열지 않았다.
+
+- 나쁜 예는 걸음을 적은 지시, 좋은 예는 *"됐다 안 됐다 하는 테스트의 근본 원인을 고쳐줘."*(04:44~04:48)로 시작하는 두 문장이다.
+- ⭐ 목표 말고도 적어 줄 것이 남는다: *"어떤 자료를 볼지, 얼마나 꼼꼼히 할지, 얼마나 자주 할지요."*(04:59~05:03) 12-25 절의 *넓게 말한다* 를 좁혀 주는 단서다.
+
+## 2026-12-28 — 고르는 일에서 능력을 갖춰 주는 일로 ([[tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]])
+
+한국어 해설(내레이션 + 인터뷰의 영어 원음 발췌, 인용은 모두 ko-orig). 인터뷰는 열지 않았고 [[felix-rieseberg|Felix Rieseberg]]의 블로그 글(2026-10-13)은 원문을 열었다.
+
+- 오류를 하나씩 넘기던 때에는 다음 일을 늘 사람이 골랐다. 목표를 앱이 꺼지지 않는 것으로 올리자: *"My work became increasingly giving Claude abilities that it didn't have before."*(03:28~03:32)
+- Claude가 요청한 것: *"I need a Windows computer. Very reasonable request."*(03:37~03:40) 원문의 준비물은 오류 보고서 접근, 버전과 커밋의 연결, 세 운영체제의 컴퓨터다.
+- 위임이 거저가 아니라는 말도 있다: *"it ended up being a decent amount of work on my part, right?"*(03:18~03:21)
+- 한계(원문): *Claude, go make money* 같은 부탁은 2026년에는 대부분 되지 않는다. → [[directions-of-ambition]](신규)

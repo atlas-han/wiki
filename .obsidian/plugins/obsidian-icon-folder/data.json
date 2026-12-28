@@ -1593,5 +1593,13 @@
   "02.wiki/sources/tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles.md": "LiVideo",
   "02.wiki/concepts/software-singularity.md": "LiBookText",
   "02.wiki/entities/philip-kiely.md": "LiUser",
-  "02.wiki/concepts/four-roles-for-ai.md": "LiPuzzle"
+  "02.wiki/concepts/four-roles-for-ai.md": "LiPuzzle",
+  "01.raw/articles/2026-12-27_클로드 코드 만든 사람이 직접 공개한 요즘 사용법 12가지.md": "LiNewspaper",
+  "01.raw/articles/2026-12-27_앤트로픽 개발자가 AI에게 일을 통째로 맡기는 방법.md": "LiNewspaper",
+  "01.raw/articles/2026-12-27_클로드 개발 책임자가 일부러 불가능해 보이는 목표를 주는 이유.md": "LiNewspaper",
+  "02.wiki/sources/tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now.md": "LiVideo",
+  "02.wiki/sources/tech-bridge-addy-osmani-hand-claude-code-bigger-work.md": "LiVideo",
+  "02.wiki/sources/tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious.md": "LiVideo",
+  "02.wiki/entities/felix-rieseberg.md": "LiUser",
+  "02.wiki/concepts/directions-of-ambition.md": "LiPuzzle"
 }

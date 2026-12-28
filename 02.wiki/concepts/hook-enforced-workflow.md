@@ -3,11 +3,11 @@ title: Hook-Enforced Workflow
 type: concept
 category: pattern
 tags: [hooks, harness, enforcement, agent-skills]
-related: [agent-skills, agent-harness-design, hard-vs-soft-enforcement, self-harness, no-silent-write, deny-and-continue, human-loop-roles-relocation, ontology-guardrails, agent-runnable-tests]
+related: [agent-skills, agent-harness-design, hard-vs-soft-enforcement, self-harness, no-silent-write, deny-and-continue, human-loop-roles-relocation, ontology-guardrails, agent-runnable-tests, review-loop-termination]
 first-seen: tech-bridge-graft-code-knowledge-graph
-sources: [tech-bridge-graft-code-knowledge-graph, tech-bridge-skill-engineering-dark-arts, tech-bridge-rails-harness-engineering, tech-bridge-cooking-with-codex, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-frank-coyle-ontologies-as-guardrails, tech-bridge-lydia-hallie-best-practices-blog-login-example, tech-bridge-addy-osmani-testing-for-coding-agents]
+sources: [tech-bridge-graft-code-knowledge-graph, tech-bridge-skill-engineering-dark-arts, tech-bridge-rails-harness-engineering, tech-bridge-cooking-with-codex, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-frank-coyle-ontologies-as-guardrails, tech-bridge-lydia-hallie-best-practices-blog-login-example, tech-bridge-addy-osmani-testing-for-coding-agents, tech-bridge-addy-osmani-hand-claude-code-bigger-work]
 created: 2026-09-15
-updated: 2026-12-22
+updated: 2026-12-28
 ---
 
 # Hook-Enforced Workflow
@@ -118,3 +118,11 @@ updated: 2026-12-22
 - 메우는 법: *"그래서 코드를 합치기 전에도 자동으로 검사를 돌리고 테스트 파일을 바꾼 부분은 사람이 꼭 검토하도록 합니다."*(08:28~08:32) *"너무 느리다면 평소엔 결제처럼 중요한 것만 돌리고 나머지는 코드를 합치기 전에 확인하면 됩니다."*(08:34~08:38)
 
 11-02 절은 터미널 우회까지 막는 훅을 만들어 이 빈틈을 *조이는* 쪽이었다. 이 글은 훅 하나로 막지 않고 **층을 하나 더** 둔다 — 머지 전 CI와 테스트 파일 변경에 대한 사람의 검토. 11-13 절의 *프롬프트는 보장이 아니다* 에 *훅도 전부는 아니다* 가 덧붙은 셈이다. ⚠️ 어떤 편집 도구에 적용되는지는 캡션에 없고, 문서와 대조하지 않았다.
+
+## 2026-12-28 — Stop 훅이 지시와 부딪칠 때 ([[tech-bridge-addy-osmani-hand-claude-code-bigger-work]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[addy-osmani|Addy Osmani]]의 X 글이고 위키는 열지 않았다. 데모 프로젝트의 결과다.
+
+- 일을 끝내려 할 때마다 시험을 보고, 하나라도 떨어지면 돌아가 고친다(자막 *스터프기*, Stop 훅으로 판독).
+- 막다른 길: 사람은 파일 하나만 고치라고 했고 테스트는 옆 파일까지 고쳐야 통과했다. *"결국 클로드 코드가 개입해 반복을 끊었습니다."*(05:47~05:49)
+- 훅을 걸기 전에 볼 것: *"내가 내린 지시를 지키면서도 통과할 수 있는지부터 살펴봐야겠죠."*(05:50~05:54) 12-22 절의 *세 번에서 멈추기* 가 왜 필요한지 보여 주는 사례다.

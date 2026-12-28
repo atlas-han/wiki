@@ -5,9 +5,9 @@ category: pattern
 tags: [agent, multi-agent, gan, evaluation, feedback-loop, llm-as-judge, online-evals]
 related: [agent-harness-design, sprint-contract, dynamic-workflows, self-harness, token-roles, trusted-throughput, managed-agents, verifiable-goals, agent-skills, slop-probes, ai-slop, adjective-verb-steering, no-one-shot-design, system-1-model, jev, automated-ai-research, yaml-agent-eval-pipeline, cross-model-prior-intersection, three-level-agent-review, flaky-tests, generator-discriminator-gap, review-loop-termination]
 first-seen: anthropic-harness-design-long-running-apps
-sources: [anthropic-harness-design-long-running-apps, tech-bridge-claude-platform-agent-era, tech-bridge-trusted-throughput, tech-bridge-flutter-ai-workflow, tech-bridge-multimodal-commerce-agent, tech-bridge-claude-code-team-workflow, tech-bridge-ai-native-sdlc, tech-bridge-cursor-legacy-refactoring, tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-one-designer-plus-ai, tech-bridge-tokens-should-have-jobs, tech-bridge-jev-agent-harness, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-introspection-loop-is-the-product, tech-bridge-wandb-aria-self-improving-agent, tech-bridge-factory-software-factory, tech-bridge-pocock-pr-bottleneck, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-just-in-time-ontology, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-three-level-agent-review, tech-bridge-annie-wang-harness-four-designs, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-codex-agents-that-dont-quit, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]
+sources: [anthropic-harness-design-long-running-apps, tech-bridge-claude-platform-agent-era, tech-bridge-trusted-throughput, tech-bridge-flutter-ai-workflow, tech-bridge-multimodal-commerce-agent, tech-bridge-claude-code-team-workflow, tech-bridge-ai-native-sdlc, tech-bridge-cursor-legacy-refactoring, tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-one-designer-plus-ai, tech-bridge-tokens-should-have-jobs, tech-bridge-jev-agent-harness, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-introspection-loop-is-the-product, tech-bridge-wandb-aria-self-improving-agent, tech-bridge-factory-software-factory, tech-bridge-pocock-pr-bottleneck, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-just-in-time-ontology, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-three-level-agent-review, tech-bridge-annie-wang-harness-four-designs, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-codex-agents-that-dont-quit, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6, tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]
 created: 2026-05-25
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 # Generator–Evaluator Pattern
@@ -360,3 +360,10 @@ generator–evaluator가 아니라 **evaluator–evaluator**다. 회의적 평�
 - 공룡 영상에서 *"만드는 일에 참여하지 않은 새 AI를 불러서 어디가 가짜 같은지 찾게 했어요."*(05:54~05:58) 가장 어색한 곳을 고친 뒤 어느 쪽이 새것인지 가리고 비교해 *"새 것이 이겼을 때만 남겼어요."*(06:04~06:06)
 - 평가자를 새로 부르는 것에 더해, **고친 것이 정말 나아졌는지** 를 눈가림으로 확인하는 단계가 있다. 고칠수록 나빠지는 것을 막는 장치로 읽힌다(위키의 읽기).
 - 횟수는 정한다: *"웹페이지나 차트라면 최대 두 번까지 하고"*(06:18~06:21) → [[review-loop-termination]]
+
+## 2026-12-28 — 같은 대화창의 자기 채점, 그리고 찍어서 맞힌 답 ([[tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]])
+
+한국어 해설(내레이션 + 인터뷰의 영어 원음 발췌, 인용은 모두 ko-orig). 인터뷰는 열지 않았고 [[felix-rieseberg|Felix Rieseberg]]의 블로그 글(2026-10-13)은 원문을 열었다.
+
+- *"답을 만든 대화창에서 그대로 자기 답을 평가하게 하면 영 미덥지 못하다는 거예요."*(05:28~05:33) 순서는 결과를 재는 바깥 프로그램이 먼저, 어려우면 새 대화창이다. 원문은 모델이 좋아지면 풀릴 문제로 보면서도 2026년 10월에는 바깥 검증을 고집하라고 한다.
+- ⭐ 무엇을 채점할지도 말한다. 기온을 찍어서 맞힌 답보다 위치를 확인하고 찾아 0.5도 틀린 답을 높게 친다: *"내 위치에 맞게 찾아봤는지는 따로 살펴야죠."*(06:03~06:06) 내일도 맡길 일이라면 결과와 함께 과정을 채점하라는 뜻이다.

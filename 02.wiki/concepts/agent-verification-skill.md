@@ -6,9 +6,9 @@ tags: [verification, skills, tracing, cdp, correctness, agents]
 aliases: [verification skill, 에이전트가 스스로 확인하게 하기]
 related: [verification-bottleneck, feature-map, behavior-validated-trust, agent-trust-curve, generator-evaluator-pattern, verifiable-goals, skill-evals, ai-formal-verification, product-polish-patterns, three-level-agent-review, run-trace-skill-distillation, agent-drivable-app]
 first-seen: tech-bridge-lauren-tan-trusting-agents
-sources: [tech-bridge-lauren-tan-trusting-agents, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-railway-polished-internal-tools, tech-bridge-three-level-agent-review, tech-bridge-anthropic-30k-merges-verification, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-walden-yan-cognition-no-laptop-development, tech-bridge-lydia-hallie-best-practices-blog-login-example, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps]
+sources: [tech-bridge-lauren-tan-trusting-agents, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-railway-polished-internal-tools, tech-bridge-three-level-agent-review, tech-bridge-anthropic-30k-merges-verification, tech-bridge-nick-saraev-kimi-k3-1-vs-opus-5-5, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-walden-yan-cognition-no-laptop-development, tech-bridge-lydia-hallie-best-practices-blog-login-example, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps, tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now, tech-bridge-addy-osmani-hand-claude-code-bigger-work]
 created: 2026-09-13
-updated: 2026-12-22
+updated: 2026-12-28
 ---
 
 # 검증 스킬
@@ -157,3 +157,20 @@ Lightcone 인터뷰 해설(⚠️ 해설 전달 — Tan이 화면에 그린 고�
 - 증거: 녹화를 보내게 한다 — *"결제 화면을 2초 안으로 줄이고 고치기 전과 후를 녹화해 보내라고요."*(01:29~01:33)
 
 스킬보다 먼저 **앱 쪽의 손잡이**(시드 · 한 칸씩 넘기는 시계 · 자동 조정)가 있어야 스킬이 돌 수 있다는 순서를 준다. ⚠️ 설명란의 *How the Claude Code team thinks about verification* 은 위키 미열람.
+
+## 2026-12-28 — 1년이 지나도 남은 한 가지 ([[tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[boris-cherny|Boris Cherny]]의 X 글이고 위키는 열지 않았다.
+
+- *"1년 전에도 지금도 똑같이 중요한 건 어쩌면 이것 하나일지 모른다고 했어요."*(03:07~03:11) 앱이면 시뮬레이터, 웹이면 브라우저를 준다.
+- 공개한 verify 스킬은 짧다. 빌드한 다음 일부러 망가뜨려 보라고 하고 이렇게 끝난다: *"무엇을 실행했고 무엇이 나왔는지 말할 것. 안 되면 에러를 보여 줄 것."*(03:46~03:48)
+- 폴더마다 하나씩 여러 개를 두면 Claude가 상황에 맞는 것을 고른다.
+
+## 2026-12-28 — 한 번 켜 본 것을 적게 한다 ([[tech-bridge-addy-osmani-hand-claude-code-bigger-work]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[addy-osmani|Addy Osmani]]의 X 글이고 위키는 열지 않았다. 데모 프로젝트의 결과다.
+
+- 테스트는 통과했는데 앱이 켜지지 않는 일이 있다. 데이터베이스를 먼저 띄우거나 접속 열쇠를 챙겨야 하는 것을 새 대화마다 다시 알아내기 때문이다.
+- 만드는 순서가 분명하다. 실행에 한 번 성공한 다음 *"방금 한 일을 다음에도 그대로 따라 할 수 있게 적어달라고 합니다."*(02:16~02:18) 작은 서버에서는 30초쯤 걸렸다.
+- 적다가 버그도 찾았다. 잘못된 접속 번호를 주면 서버 전체가 멈췄다.
+- 읽어 보고 팀과 공유한다. 클라우드의 Claude도 같은 설명서를 따른다.

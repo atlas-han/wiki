@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [code-review, ai-review, review-loop, over-engineering, precision, benchmark-design, sycophancy, api-cost, theo, gpt-6-2]
 aliases: [plausible findings, plausible review findings, 그럴듯한 지적, believable but not certain, death loops, 리뷰 루프 폭주]
-related: [review-loop-termination, automated-code-review, sycophancy, capability-vs-coherency, ai-slop, model-temperament-routing, agent-prepared-evaluation]
+related: [review-loop-termination, automated-code-review, sycophancy, capability-vs-coherency, ai-slop, model-temperament-routing, agent-prepared-evaluation, generator-evaluator-pattern]
 first-seen: tech-bridge-theo-dont-use-gpt-6-2-for-code-review
-sources: [tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-theo-gpt-6-3-astra-openai-is-back, tech-bridge-lucas-meijer-agent-prepares-your-evaluation]
+sources: [tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-theo-gpt-6-3-astra-openai-is-back, tech-bridge-lucas-meijer-agent-prepares-your-evaluation, tech-bridge-addy-osmani-hand-claude-code-bigger-work]
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-28
 ---
 
 # 그럴듯한 지적 (Plausible Review Findings)
@@ -65,3 +65,11 @@ AI 리뷰어가 내는 지적 가운데 **맞을 수도 틀릴 수도 있는 —
 - 값과 반대쪽 위험: *"이렇게 검토하면 시간이 오래 걸리고 사용료를 매기는 단위인 토큰도 많이 듭니다."*(04:08~04:14) *"반대로 실제로 일어나지 모르는 일까지 하나하나 다 막으려 들면 애써 정리해 둔 코드가 또 복잡해지겠죠."*(04:21~04:29)
 
 그럴듯한 지적을 **받기 전에 걸러내는** 처방이다 — 재현 증거가 없는 지적은 고치지 않는다. 마지막 문장(다 막으려 들면 코드가 복잡해진다)은 이 페이지가 다루는 PR 팽창과 같은 걱정이다. ⚠️ 이 연결은 위키의 읽기이고, 효과 수치는 없다.
+
+## 2026-12-28 — 지적이 틀렸다는 것을 증명하게 한다 ([[tech-bridge-addy-osmani-hand-claude-code-bigger-work]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[addy-osmani|Addy Osmani]]의 X 글이고 위키는 열지 않았다. 데모 프로젝트의 결과다.
+
+- 앞 대화를 모르는 두 번째 Claude에게 정반대의 부탁을 한다: *"직접 코드를 돌려서 이 지적들이 틀렸다는 걸 증명해 봐."*(05:08~05:10) 반박을 견딘 것만 무엇을 실행했는지와 함께 받는다.
+- 데모에서는 서버를 멈추는 방법 두 가지가 남았다.
+- 바로 위 Lucas Meijer의 처방은 지적하는 쪽에 증거를 요구한다. 이쪽은 **따로 부른 반박자** 에게 짐을 지운다. ⚠️ 비용이 더 들어 중요한 코드에 쓰라는 조언이고, 걸러진 비율은 나오지 않는다.

@@ -6,9 +6,9 @@ tags: [agent-skills, requirements, glossary, naming, adr, alignment, spec-driven
 aliases: [grill-with-docs, grill me with docs, grill me, 그릴 위드 독스, 질문 먼저, grilling]
 related: [spec-driven-development, plan-to-ticket-pipeline, intent-md, fuzzy-intent-discovery, agent-skills, context-resets-and-compaction, codebase-gardening, tactical-vs-strategic-programming]
 first-seen: tech-bridge-pocock-21k-lines-questions-before-code
-sources: [tech-bridge-pocock-21k-lines-questions-before-code, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages]
+sources: [tech-bridge-pocock-21k-lines-questions-before-code, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-addy-osmani-hand-claude-code-bigger-work]
 created: 2026-11-22
-updated: 2026-11-24
+updated: 2026-12-28
 ---
 
 # Grill with Docs
@@ -66,3 +66,11 @@ NetworkChuck 대담 해설에서 같은 스킬이 다른 저장소(직접 만든
 - 도입: *"처음부터 다 갖출 필요는 없습니다."*(04:41) *"지금 손대는 곳부터 넓혀가면 됩니다."*(04:45~04:47) 해설의 권유도 여기서 시작한다 — *"다음 기능 하나를 시작할 때 AI가 먼저 질문하게 시키는 데서 시작해 보세요."*(13:30~13:34)
 
 ⚠️ 11-21 업로드 편의 *용어집 560줄* 과 이 편의 *ADR 31개* 가 같은 저장소의 수치인지는 캡션에 없다. 스킬 이름은 이 편에서 *그릴*(몰아세운다는 뜻)로만 불린다.
+
+## 2026-12-28 — 큰 갈림길부터 묻고, 차이가 없으면 멈춘다 ([[tech-bridge-addy-osmani-hand-claude-code-bigger-work]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[addy-osmani|Addy Osmani]]의 X 글이고 위키는 열지 않았다. 데모 프로젝트의 결과다.
+
+- 고객이 기록을 내려받게 해 달라고 하자 Claude가 먼저 물었다. 파일만 만들면 되는가, 요청한 사람을 확인하는 일까지인가.
+- 부탁의 문구: *"내 대답에 따라 만드는 방법이 크게 달라지는 것부터 하나씩 물어봐 줘."*(04:18~04:23) 추측을 함께 말하게 하는 것은 11-24 절과 같다.
+- 더하는 것 둘. **멈추는 조건**(나머지가 별 차이 없으면 그만 묻는다)과 **어긋났을 때의 기록**: *"더 안전한 쪽을 택하고 뭘 왜 바꿨는지 적어두라고 합니다."*(04:37~04:39)

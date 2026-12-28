@@ -4,9 +4,9 @@ type: entity
 category: product
 tags: [anthropic, claude-code, desktop-app, multi-agent, orchestration, agent-attention]
 aliases: [Claude Code projects, 클로드 코드 프로젝트]
-sources: [tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]
+sources: [tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day, tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 # Claude Code 프로젝트
@@ -44,3 +44,12 @@ updated: 2026-12-25
 ## References
 
 - [[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]] · [[claude-code]] · [[boris-cherny]] · [[agent-attention-management]]
+
+## 2026-12-28 — 일의 95%, 나머지는 태그 ([[tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[boris-cherny|Boris Cherny]]의 X 글이고 위키는 열지 않았다.
+
+- *"일의 95%를 프로젝트라는 곳에서"*(00:21) 한다. 12-25 절의 소스에서는 코딩의 약 90%였다. ⚠️ 두 말의 날짜와 기준이 같은지는 확인하지 못했다.
+- 맡기는 일의 크기: 밖으로 나가는 통신을 걸러 주는 프로그램을 통째로 만들어 달라는 것이 예시다.
+- 사람이 보는 화면: *"밤사이 끝낸 일이 표로 정리돼 승인을 기다리고 있어요."*(00:59~01:03)
+- 여는 곳은 같다. 데스크톱 앱의 코드 탭에서 새 프로젝트를 만든다.

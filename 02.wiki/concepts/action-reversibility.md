@@ -6,9 +6,9 @@ tags: [reversibility, blast-radius, sandbox, trust, undo]
 aliases: [가역성, undo 없음, 폭발 반경, one-way door, two-way door]
 related: [agent-governance-layers, knowledge-work-agent-gap, agentic-misbehavior, trusted-throughput, deny-and-continue, black-box-agent-approach, no-silent-write, build-time-vs-runtime-tools, secure-tool-evolution, risk-proportional-human-review, product-polish-patterns, shaping-the-build, human-loop-roles-relocation]
 first-seen: tech-bridge-knowledge-work-agent-infrastructure
-sources: [tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-agent-to-agent-as-search, tech-bridge-build-time-vs-runtime-tools, tech-bridge-pocock-pr-bottleneck, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-railway-polished-internal-tools, tech-bridge-claude-duet-proactive-assistant, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-andrew-ng-ai-engineering-skills-map, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-kent-c-dodds-closing-the-agentic-loop]
+sources: [tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-agent-to-agent-as-search, tech-bridge-build-time-vs-runtime-tools, tech-bridge-pocock-pr-bottleneck, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-railway-polished-internal-tools, tech-bridge-claude-duet-proactive-assistant, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-andrew-ng-ai-engineering-skills-map, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-kent-c-dodds-closing-the-agentic-loop, tech-bridge-addy-osmani-hand-claude-code-bigger-work]
 created: 2026-09-09
-updated: 2026-12-22
+updated: 2026-12-28
 ---
 
 # 행동 가역성
@@ -131,3 +131,11 @@ Composio 편이 *코드 vs 지식 노동* 으로 가역성을 갈랐다면, 이�
 - 백업은 시험해야 백업이다: *"그래서 그는 말합니다. 직접 시험해 보지 않았다면 그건 그냥 연극이라고."*(10:48~10:50) ⚠️ 사고의 경위(10:12~10:41)는 무캡션.
 
 가역성을 **에이전트가 PR마다 스스로 적는 칸** 으로 만들고 그 값으로 머지 여부를 가른다 — 사람의 개입 지점을 가역성으로 정하는 사례다.
+
+## 2026-12-28 — 읽기 전에 묻는다: 제일 되돌리기 힘든 게 뭐야 ([[tech-bridge-addy-osmani-hand-claude-code-bigger-work]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[addy-osmani|Addy Osmani]]의 X 글이고 위키는 열지 않았다. 데모 프로젝트의 결과다.
+
+- 코드를 읽기 전의 질문: *"이번에 고친 것 중에 잘못되면 제일 되돌리기 힘든 게 뭐야?"*(08:22~08:26) 확인하지 못한 것과 묻지 않고 결정한 것도 함께 말하게 한다.
+- 먼저 볼 곳: *"특히 결제나 로그인, 데이터 삭제처럼 되돌리기 힘든 변경부터 살펴보시고요."*(08:53~08:58)
+- 12-22 절이 PR 양식의 칸으로 만든 것을 여기서는 검토자가 묻는다. 가역성이 병합 여부뿐 아니라 **읽는 순서** 를 정한다.

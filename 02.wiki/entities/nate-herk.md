@@ -6,9 +6,9 @@ tags: [youtuber, ai-automation, claude-code, claude-md, prompting, harness]
 aliases: [Nate Herk, 네이트 허크, 네이트 워크 (ASR), Nate Walk (ASR)]
 links:
   - https://www.youtube.com/watch?v=QvQciQvf9Zo
-sources: [tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses, tech-bridge-nate-herk-chatgpt-skydive-games-not-spreadsheets]
+sources: [tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses, tech-bridge-nate-herk-chatgpt-skydive-games-not-spreadsheets, tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-28
 ---
 
 # Nate Herk
@@ -41,3 +41,10 @@ AI 도구를 다루는 유튜버. 이 위키에는 [[anthropic|Anthropic]] 블�
 - 커뮤니티: *"허크의 커뮤니티엔 초보자들이 일주일 동안 매일 과제를 하는 과정이 있어요."*(05:08~05:12)
 
 ⚠️ 설명란에 원본 영상 링크가 없다.
+
+## 2026-12-28 — Felix Rieseberg를 인터뷰하다 ([[tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]])
+
+한국어 해설(내레이션 + 인터뷰의 영어 원음 발췌, 인용은 모두 ko-orig). 인터뷰는 열지 않았고 [[felix-rieseberg|Felix Rieseberg]]의 블로그 글(2026-10-13)은 원문을 열었다.
+
+- [[felix-rieseberg|Felix Rieseberg]]와의 인터뷰(`WAgDpy3XecM`)가 바탕이다. 화면을 0.2초 안에 띄우라는 목표와 앱이 꺼지지 않게 맡기는 법을 묻는다. → [[directions-of-ambition]](신규)
+- 본인의 고민도 나온다. 자기가 좋아할 영상 편집을 어떻게 설명할지 막막했다고 한다(내레이션). 답은 같은 결과물을 서로 점수를 가리고 채점해 보라는 것이었다. → [[taste-encoded-evals]]

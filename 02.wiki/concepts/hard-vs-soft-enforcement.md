@@ -6,9 +6,9 @@ tags: [ci, lint, guardrails, code-review, enforcement, standards]
 aliases: [강제의 층, CI를 빨갛게, 소프트 강제에 의존하지 말라]
 related: [executable-standards, verifiable-goals, llm-coding-guidelines, agent-governance-layers, shortest-path-architecture, verification-bottleneck, behavior-validated-trust, codebase-gardening, structure-sensitive-tests, deep-modules, agent-state-machine, agent-plus-program-analysis, skill-linting, context-resets-and-compaction, human-loop-roles-relocation, tactical-vs-strategic-programming, mcp-elicitation, factory-is-trigger-and-loop]
 first-seen: tech-bridge-lauren-tan-trusting-agents
-sources: [tech-bridge-lauren-tan-trusting-agents, tech-bridge-graft-code-knowledge-graph, tech-bridge-lauren-tan-2000-prs, tech-bridge-skill-engineering-dark-arts, tech-bridge-pocock-pr-bottleneck, tech-bridge-rails-harness-engineering, tech-bridge-goodbye-slop-state-machines, tech-bridge-gitar-agentic-pr-validation, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-g2i-generation-cheap-evaluation-expensive, tech-bridge-braintrust-agentic-vs-vector-search-eval, tech-bridge-atlassian-build-your-own-sdlc, tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-kanat-alexander-disposable-vs-durable, tech-bridge-pocock-skills-implement-spec-pr-retro, tech-bridge-annie-wang-harness-four-designs, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-pocock-21k-lines-questions-before-code, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-tejas-kumar-harness-before-bigger-model, tech-bridge-lauren-tan-dont-build-factory-yet]
+sources: [tech-bridge-lauren-tan-trusting-agents, tech-bridge-graft-code-knowledge-graph, tech-bridge-lauren-tan-2000-prs, tech-bridge-skill-engineering-dark-arts, tech-bridge-pocock-pr-bottleneck, tech-bridge-rails-harness-engineering, tech-bridge-goodbye-slop-state-machines, tech-bridge-gitar-agentic-pr-validation, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-g2i-generation-cheap-evaluation-expensive, tech-bridge-braintrust-agentic-vs-vector-search-eval, tech-bridge-atlassian-build-your-own-sdlc, tech-bridge-stripe-collison-cherny-ai-dev-workflow, tech-bridge-kanat-alexander-disposable-vs-durable, tech-bridge-pocock-skills-implement-spec-pr-retro, tech-bridge-annie-wang-harness-four-designs, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-pocock-21k-lines-questions-before-code, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-chase-ai-mcp-2-0-biggest-upgrade, tech-bridge-tejas-kumar-harness-before-bigger-model, tech-bridge-lauren-tan-dont-build-factory-yet, tech-bridge-addy-osmani-hand-claude-code-bigger-work]
 created: 2026-09-13
-updated: 2026-12-22
+updated: 2026-12-28
 ---
 
 # 하드 강제와 소프트 강제
@@ -251,3 +251,11 @@ AI Engineer Code Summit 발표(한국어 해설)의 뒤집힌 피라미드는 **
 - 사람 리뷰의 값: *"PR 하나를 한 시간 꼼꼼히 보면 그 값은 토큰보다 훨씬 비쌀 가능성이 큽니다."*(05:44~05:48)
 
 11-17 판의 다섯 층(코드베이스 · 정적 분석 · 검증 · 글 · 사람 리뷰)이 그대로이고, 이번에는 **소프트 층의 비용** 을 이유로 댄다 — 글은 매 대화의 토큰과 모델마다 다시 돌리는 평가로, 사람 리뷰는 시급으로. → [[agent-skills]] · [[skill-evals]]
+
+## 2026-12-28 — 편집은 권한으로, 명령어는 말로도 ([[tech-bridge-addy-osmani-hand-claude-code-bigger-work]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 바탕은 [[addy-osmani|Addy Osmani]]의 X 글이고 위키는 열지 않았다. 데모 프로젝트의 결과다.
+
+- 예전 측정값을 모아 둔 폴더를 건드리지 말라고 말로만 적으면 auto mode에서는 *"프로젝트 안에서 파일을 편집할 때 그냥 지나칠 수 있습니다."*(06:52~06:53)
+- 그래서 파일 편집을 막는 권한을 따로 건다. 말로 쓴 규칙도 지우지 않는다. 명령어로 지우는 경우를 대비해 남긴다.
+- 두 층은 막는 **경로** 가 다르다. 하드 층이 있으니 소프트 층을 없애도 된다는 뜻이 아니라는 점을 더한다.
