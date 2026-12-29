@@ -4,11 +4,11 @@ type: concept
 category: framing
 tags: [reversibility, blast-radius, sandbox, trust, undo]
 aliases: [가역성, undo 없음, 폭발 반경, one-way door, two-way door]
-related: [agent-governance-layers, knowledge-work-agent-gap, agentic-misbehavior, trusted-throughput, deny-and-continue, black-box-agent-approach, no-silent-write, build-time-vs-runtime-tools, secure-tool-evolution, risk-proportional-human-review, product-polish-patterns, shaping-the-build, human-loop-roles-relocation]
+related: [agent-governance-layers, knowledge-work-agent-gap, agentic-misbehavior, trusted-throughput, deny-and-continue, black-box-agent-approach, no-silent-write, build-time-vs-runtime-tools, secure-tool-evolution, risk-proportional-human-review, product-polish-patterns, shaping-the-build, human-loop-roles-relocation, proactive-vs-aggressive-agents]
 first-seen: tech-bridge-knowledge-work-agent-infrastructure
-sources: [tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-agent-to-agent-as-search, tech-bridge-build-time-vs-runtime-tools, tech-bridge-pocock-pr-bottleneck, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-railway-polished-internal-tools, tech-bridge-claude-duet-proactive-assistant, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-andrew-ng-ai-engineering-skills-map, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-kent-c-dodds-closing-the-agentic-loop, tech-bridge-addy-osmani-hand-claude-code-bigger-work]
+sources: [tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-agent-to-agent-as-search, tech-bridge-build-time-vs-runtime-tools, tech-bridge-pocock-pr-bottleneck, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-railway-polished-internal-tools, tech-bridge-claude-duet-proactive-assistant, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-andrew-ng-ai-engineering-skills-map, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-kent-c-dodds-closing-the-agentic-loop, tech-bridge-addy-osmani-hand-claude-code-bigger-work, tech-bridge-josh-elman-peter-yang-personal-agents-2027]
 created: 2026-09-09
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # 행동 가역성
@@ -139,3 +139,11 @@ Composio 편이 *코드 vs 지식 노동* 으로 가역성을 갈랐다면, 이�
 - 코드를 읽기 전의 질문: *"이번에 고친 것 중에 잘못되면 제일 되돌리기 힘든 게 뭐야?"*(08:22~08:26) 확인하지 못한 것과 묻지 않고 결정한 것도 함께 말하게 한다.
 - 먼저 볼 곳: *"특히 결제나 로그인, 데이터 삭제처럼 되돌리기 힘든 변경부터 살펴보시고요."*(08:53~08:58)
 - 12-22 절이 PR 양식의 칸으로 만든 것을 여기서는 검토자가 묻는다. 가역성이 병합 여부뿐 아니라 **읽는 순서** 를 정한다.
+
+## 2026-12-29 — 묻지 않은 1,000달러 ([[tech-bridge-josh-elman-peter-yang-personal-agents-2027]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 인터뷰의 영어 자동 자막). [[josh-elman|Josh Elman]]과 [[peter-yang|Peter Yang]]의 사용 경험이고 측정은 없다.
+
+- 식당에 자리가 없자 비서가 되파는 예약을 산다면: *"did I actually authorize it to spend that amount of? money for me? You're not sure."*(04:58~05:02)
+- 해설의 답은 값을 찾은 순간에 보여 주는 것이다: *"비서가 이 자리를 찾은 순간에 가격을 보여 주면 내가 직접 고를 수 있죠."*(05:16~05:20)
+- 비밀번호 재설정은 되돌릴 수는 있어도 맡긴 적이 없는 일이다. 가역성만으로는 멈출 곳을 다 정하지 못한다(위키의 읽기). → [[proactive-vs-aggressive-agents]]

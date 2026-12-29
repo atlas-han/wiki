@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [security, permissions, connectors, least-privilege, agents]
 aliases: [읽기 전용으로 시작한다, least privilege]
-related: [secure-tool-evolution, confused-deputy-attack, bound-parameters, credential-injection-outside-sandbox, sentinel-agent, build-time-vs-runtime-tools, agent-sandboxing, claude-artifact-apps, silent-tool-choice, row-level-security, machine-trust-layers, maximizer-genie]
+related: [secure-tool-evolution, confused-deputy-attack, bound-parameters, credential-injection-outside-sandbox, sentinel-agent, build-time-vs-runtime-tools, agent-sandboxing, claude-artifact-apps, silent-tool-choice, row-level-security, machine-trust-layers, maximizer-genie, proactive-vs-aggressive-agents]
 first-seen: tech-bridge-zuckerberg-muse-personal-agent
-sources: [tech-bridge-zuckerberg-muse-personal-agent, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-alexandr-wang-muse-launch, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-claude-duet-proactive-assistant, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-nick-saraev-claude-artifacts-install-as-app, tech-bridge-utkarsh-shrivastava-netflix-tool-conflicts, tech-bridge-rob-shocks-how-hackers-get-into-your-app, tech-bridge-cj-avilla-machine-trust, tech-bridge-jeff-crume-ai-does-what-you-asked-and-still-breaks-things]
+sources: [tech-bridge-zuckerberg-muse-personal-agent, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-alexandr-wang-muse-launch, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-claude-duet-proactive-assistant, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-nick-saraev-claude-artifacts-install-as-app, tech-bridge-utkarsh-shrivastava-netflix-tool-conflicts, tech-bridge-rob-shocks-how-hackers-get-into-your-app, tech-bridge-cj-avilla-machine-trust, tech-bridge-jeff-crume-ai-does-what-you-asked-and-still-breaks-things, tech-bridge-josh-elman-peter-yang-personal-agents-2027]
 created: 2026-09-14
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 
 # 최소 권한 커넥터
@@ -154,3 +154,11 @@ Grok Bot 팀의 권한 계단([[agent-trust-curve]])에서 첫 칸이 이 원칙
 
 - *"둘째, AI가 내 뜻을 잘못 알아들었다면 어디까지 손댈 수 있을까요?"*(07:22~07:27) *"그건 내가 어떤 권한을 줬느냐에 달려 있습니다. 전화 화면에 경고를 띄우는 기능만 주면 AI가 내 번호를 바꾸는 게 최선이라고 판단해도 실행할 수는 없습니다."*(07:29~07:37)
 - 커넥터 얘기는 아니지만 같은 원칙의 소비자 쪽 예다 — 판단이 틀려도 **할 수 있는 일의 목록** 이 피해를 정한다. → [[maximizer-genie]](신규)
+
+## 2026-12-29 — 메일을 읽는 비서는 단톡방에 넣지 않는다 ([[tech-bridge-josh-elman-peter-yang-personal-agents-2027]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 인터뷰의 영어 자동 자막). [[josh-elman|Josh Elman]]과 [[peter-yang|Peter Yang]]의 사용 경험이고 측정은 없다.
+
+- Yang의 규칙: 자기 메일을 읽는 비서를 여럿이 있는 대화방에 데려가지 않는다. *"피터는 비서가 그 말을 듣고 메일 내용을 남에게 보여줄까 봐 걱정해요."*(06:53~06:57)
+- 원본의 이유: *"just in case someone tries to prompt inject them to share my email information"*(원본 19:39~19:43)
+- 권한을 줄이는 대신 **그 권한을 가진 비서에게 말을 걸 수 있는 사람** 을 줄이는 방법이다(위키의 읽기).

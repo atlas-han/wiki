@@ -5,9 +5,9 @@ category: person
 tags: [grokbot, xai, ai-teammate, routines, usage-cost]
 aliases: [Matt Palmer, 맷 파머, 맷 파모]
 links: []
-sources: [tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama, tech-bridge-lauren-tan-restate-in-own-words-skills, tech-bridge-lauren-tan-dont-build-factory-yet]
+sources: [tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama, tech-bridge-lauren-tan-restate-in-own-words-skills, tech-bridge-lauren-tan-dont-build-factory-yet, tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]
 created: 2026-11-25
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 
 # Matt Palmer
@@ -58,3 +58,12 @@ updated: 2026-12-22
 - 〔Matt Palmer, 추정〕 *"You haven't shipped anything and you want a software factory."*(08:38~08:40) *"Factory is a trigger and a loop. You heard it here first."*(12:08~12:09)
 
 11-25 X 라이브 Q&A에 이어 두 번째 등장이고, 이번엔 **진행자** 다. ⚠️ 발췌의 화자 이름은 캡션에 없다 — 질문 · 맞장구를 그로 본 것은 위키의 추정이다.
+
+## 2026-12-29 — 세 단계: 비서, 일 맡은 봇, 봇 팀 ([[tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 [[matt-palmer|Matt Palmer]] 영상의 영어 자동 자막). 만든 회사 사람의 시연이다.
+
+- 1단계는 출시일 변경처럼 여러 곳을 함께 고치는 일이다: *"it can keep all of these things in sync"*(01:03~01:05)
+- 2단계의 동기: *"always doing the same things over and over again, what I want to do is remove myself from that loop."*(02:28~02:33)
+- 3단계는 다른 팀의 봇이 내 봇을 부른다: *"it's able to hook into my bot very, very easily."*(07:51~07:54)
+- 하는 일(원본): *"I work on launches. I work on a little bit of marketing, I also write some code."*(원본 06:09~06:13) 위 *미해결* 의 직함은 여전히 나오지 않는다.

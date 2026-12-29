@@ -3,7 +3,7 @@ title: Overview
 type: overview
 tags: [meta, synthesis]
 created: 2026-05-25
-updated: 2026-12-28
+updated: 2026-12-29
 sources: []
 ---
 
@@ -378,6 +378,9 @@ Clavié 편은 반대쪽에서 온다. [[knowledge-agents-vs-coding-agents]]는 
   - [[tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now|요즘 사용법 12가지]]는 [[boris-cherny|Boris Cherny]]의 X 글 해설이다. 일의 95%를 [[claude-code-projects|프로젝트]]에서, 거의 모든 일을 클라우드에서 돌린다. 1년이 지나도 똑같이 중요한 것으로 스스로 확인할 방법을 꼽고([[agent-verification-skill]]), 사람들이 가장 많이 틀리는 것은 너무 작은 일만 시키는 것이라고 한다.
   - [[tech-bridge-addy-osmani-hand-claude-code-bigger-work|일을 통째로 맡기는 방법]]은 [[addy-osmani|Addy Osmani]]의 X 글 해설이다. 일이 끝나면 다음엔 내가 없어도 되려면 무엇이 더 필요한지 묻는다. 파일 생성을 약 40밀리초로 줄인 데모에서는 결과를 그대로 두라는 조건이 원래 있던 버그까지 지켰다([[verifiable-goals]]). 그래서 사람은 되돌리기 힘든 것부터 읽는다([[action-reversibility]]).
   - [[tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious|불가능해 보이는 목표]]는 [[felix-rieseberg|Felix Rieseberg]](신규)의 인터뷰와 블로그 글 해설이다. 10초를 0.2초로 줄이라고 해야 방식을 처음부터 다시 본다고 하고([[directions-of-ambition]] 신규), 오류 하나 대신 앱이 꺼지지 않게 하는 일을 맡기자 자기 일이 Claude에게 능력을 갖춰 주는 쪽으로 바뀌었다고 한다([[goal-level-delegation]]).
+- *2026-12-29*: [[tech-bridge]] **2편** ingest(12-28 업로드: 개인 AI 비서 총정리 · AI 개발팀을 만드는 3단계).
+  - [[tech-bridge-josh-elman-peter-yang-personal-agents-2027|개인 AI 비서 총정리]]는 [[josh-elman|Josh Elman]](신규)과 [[peter-yang|Peter Yang]](신규)의 인터뷰 해설이다. 식당 예약을 부탁받은 비서가 1,000달러짜리 자리를 묻지 않고 사도 되는지 묻는다. 원본은 먼저 말을 거는 것과 어디까지 밀어붙이는가를 나눈다([[proactive-vs-aggressive-agents]] 신규). 비서는 단톡방에 넣지 말고 비서끼리 뒤에서 맞추게 하자고 한다([[agent-collaboration-as-search]]).
+  - [[tech-bridge-matt-palmer-assistant-to-software-factory-three-levels|AI 개발팀을 만드는 3단계]]는 [[matt-palmer|Matt Palmer]]의 영상 해설이다. [[grokbot|Grok Bot]]이 기록을 읽어 추린 것만 코딩 에이전트에 넘기고([[manager-bot-coding-agent-split]]), 고객 지원 봇이 오류 담당 봇을 부른다. 해설은 그래도 코드 수정은 사람의 계정으로 허락해야 시작된다고 전하는데, 원본의 말에는 그 단계가 없다([[agent-identity-separation]]).
 
 ---
 

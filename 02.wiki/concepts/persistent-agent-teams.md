@@ -5,9 +5,9 @@ category: pattern
 tags: [agents, agent-ux, delegation, engineer-role, cost-efficiency]
 related: [agent-org-adoption, verifiable-goals, harness-engineering, self-harness, frontier-engineering, ai-privilege, goal-level-delegation, multiplayer-agent-context, agent-sandboxing, always-on-agent-architecture]
 first-seen: tech-bridge-grokbot-agent-teams
-sources: [tech-bridge-grokbot-agent-teams, tech-bridge-flutter-ai-workflow, tech-bridge-altman-astra-hardware, tech-bridge-altman-g20-economic-boom, tech-bridge-cursor-legacy-refactoring, tech-bridge-company-brain-security, tech-bridge-lauren-tan-trusting-agents, tech-bridge-altman-benioff-dreamforce, tech-bridge-altman-devday-dots, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-lee-robinson-always-on-agents, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama, tech-bridge-steve-yegge-software-factories-trash-mountain]
+sources: [tech-bridge-grokbot-agent-teams, tech-bridge-flutter-ai-workflow, tech-bridge-altman-astra-hardware, tech-bridge-altman-g20-economic-boom, tech-bridge-cursor-legacy-refactoring, tech-bridge-company-brain-security, tech-bridge-lauren-tan-trusting-agents, tech-bridge-altman-benioff-dreamforce, tech-bridge-altman-devday-dots, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-lee-robinson-always-on-agents, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]
 created: 2026-09-01
-updated: 2026-11-27
+updated: 2026-12-29
 ---
 
 # Persistent Agent Teams (지속형 에이전트 팀)
@@ -249,3 +249,11 @@ Grok Bot 팀의 Lightcone 인터뷰 해설(⚠️ 해설 전달, 원음 무캡�
 - 일반화: *"다들 에이전트 비서 실장을 두고 결국 측근 집단을 거느리게 된다는 겁니다."*(10:53~10:57)
 
 위 11-25 절(Lauren Tan — 50개를 꾸리려다 합쳤고 비서실장 자리는 남겼다)과 견주면, Yegge는 50개를 그대로 굴리지만 **비서실장 자리가 남는다는 관찰은 같다.** 새로 붙는 것은 지속형 에이전트가 **자기 역할을 스스로 고쳐 적는다** 는 점이다(반성 노트 · 메모) — 사람이 역할을 다시 말해 줘야 했다. ⚠️ 일화 둘이고, Lark에게 무슨 일이 있었는지는 무캡션이다.
+
+## 2026-12-29 — 팀마다 자기 봇을 갖고 서로 부른다 ([[tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 [[matt-palmer|Matt Palmer]] 영상의 영어 자동 자막). 만든 회사 사람의 시연이다.
+
+- 고객 지원 봇이 손님 글을 나누고 오류만 오류 담당 봇에 넘긴다: *"It's going from one bot to another exactly the same way humans would handle this interaction."*(08:01~08:06)
+- 관리도 나뉜다: *"두 팀이 같은 봇의 설정을 번갈아 고칠 필요가 없어요."*(08:19~08:24)
+- 이 페이지의 첫 정의는 한 사람이 거느린 봇들이다. 여기서는 **부서마다 주인이 다른 봇** 이 Slack에서 만난다.

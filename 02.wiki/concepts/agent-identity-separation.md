@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [identity, access-control, least-privilege, security, agent-safety, parameters]
 aliases: [3대 Identity 분리, 에이전트 신원, 에이전트 파라미터 vs 애플리케이션 파라미터]
-related: [confused-deputy-attack, lethal-trifecta, bound-parameters, credential-injection-outside-sandbox, agent-governance-layers, multiplayer-agent-context, agent-distributed-systems, secure-tool-evolution, agent-trust-curve]
+related: [confused-deputy-attack, lethal-trifecta, bound-parameters, credential-injection-outside-sandbox, agent-governance-layers, multiplayer-agent-context, agent-distributed-systems, secure-tool-evolution, agent-trust-curve, persistent-agent-teams]
 first-seen: tech-bridge-build-time-vs-runtime-tools
-sources: [tech-bridge-build-time-vs-runtime-tools, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-ibm-eight-ai-predictions-2027]
+sources: [tech-bridge-build-time-vs-runtime-tools, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-ibm-eight-ai-predictions-2027, tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]
 created: 2026-09-11
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 
 # 세 신원의 분리
@@ -79,3 +79,11 @@ updated: 2026-12-26
 - 신분증이 답하는 것: *"주인이 누구인지, 어떤 도구를 만질 수 있는지, 무슨 일까지 되는지가 확인됩니다."*(07:55~08:00)
 - 새로운 것은 신원과 **실력** 을 가르는 층이다: *"그런데 신분증만 봐서는 실력을 알 수 없습니다."*(08:00~08:03) 업무 기록으로 자격증을 주고, 기록이 쌓이면 더 큰 일을 맡긴다. → [[agent-trust-curve]]
 - ⚠️ 누가 발급하고 무엇을 기준으로 삼는지, 모델이 바뀌면 자격이 이어지는지는 나오지 않는다.
+
+## 2026-12-29 — 봇이 봇을 부를 때 누구의 계정으로 실행하나 ([[tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 [[matt-palmer|Matt Palmer]] 영상의 영어 자동 자막). 만든 회사 사람의 시연이다.
+
+- 봇마다 신원과 주인이 다르다. 원본: *"We have different identities for these bots. They're actually owned and maintained by different teams"*(원본 16:04~16:09)
+- 해설이 화면에서 읽은 조건: *"여기선 코드를 고치는 AI를 사람의 계정으로 실행해야 합니다."*(08:58~09:02) 그래서 오류 담당 봇이 시작해도 되는지 묻는다.
+- 봇의 호출은 **요청** 이고 실행 권한은 사람 계정에서 나온다. 손님 글이 봇 둘을 거쳐 코드 수정까지 가는 길을 여기서 끊는다(위키의 읽기). ⚠️ 원본의 말에는 이 조건이 없다.

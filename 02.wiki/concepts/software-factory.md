@@ -5,9 +5,9 @@ category: architecture
 tags: [software-factory, autonomy, sdlc, orchestrator-worker-validator, model-routing, verification, continuous-improvement, agent-org, factory-engineering, skill-loop, data-plane, open-source]
 related: [orchestras-not-factories, defense-factory, loop-is-the-product, automatic-model-routing, deferred-tool-context, agent-readiness, generator-evaluator-pattern, sprint-contract, agent-swarm, verifiable-goals, reward-hacking, agent-org-adoption, outcome-engineering, codebase-gardening, model-mixing-economics, verification-bottleneck, factory-engineering, build-in-the-open, skill-self-improvement, spec-driven-development, risk-proportional-human-review, slop-cannon, automated-code-review, inner-outer-meta-loops, agent-trust-curve, back-pressure, expected-pain-planning, agent-platform-layers, model-swap-acid-test, tactical-vs-strategic-programming, no-ai-slop-manifesto, workshop-before-factory, factory-and-renaissance, factory-is-trigger-and-loop]
 first-seen: tech-bridge-factory-software-factory
-sources: [tech-bridge-factory-software-factory, tech-bridge-conductor-orchestras-not-factories, tech-bridge-warp-factory-engineering, tech-bridge-pocock-pr-bottleneck, tech-bridge-kent-beck-craft-augmented-development, tech-bridge-agentcraft-strategy-game, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-tessl-harness-engineering-factory, tech-bridge-cooking-with-codex, tech-bridge-horthy-state-of-software-factory, tech-bridge-factory-bug-report-to-production, tech-bridge-anthropic-30k-merges-verification, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-nadella-pragmatic-engineer-after-code-is-cheap, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-walden-yan-cognition-no-laptop-development, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-ishaan-dey-judgement-is-the-last-job, tech-bridge-lauren-tan-dont-build-factory-yet]
+sources: [tech-bridge-factory-software-factory, tech-bridge-conductor-orchestras-not-factories, tech-bridge-warp-factory-engineering, tech-bridge-pocock-pr-bottleneck, tech-bridge-kent-beck-craft-augmented-development, tech-bridge-agentcraft-strategy-game, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-tessl-harness-engineering-factory, tech-bridge-cooking-with-codex, tech-bridge-horthy-state-of-software-factory, tech-bridge-factory-bug-report-to-production, tech-bridge-anthropic-30k-merges-verification, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-nadella-pragmatic-engineer-after-code-is-cheap, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-walden-yan-cognition-no-laptop-development, tech-bridge-thariq-shihipar-human-folder-unacceptable, tech-bridge-pocock-networkchuck-what-to-learn-instead-of-languages, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-ishaan-dey-judgement-is-the-last-job, tech-bridge-lauren-tan-dont-build-factory-yet, tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]
 created: 2026-10-02
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 
 # 소프트웨어 팩토리 (Software Factory)
@@ -388,3 +388,11 @@ Lightcone 인터뷰 해설: *"진행자들은 이걸 소프트웨어 공장이�
 - 초보자의 함정: *"They geek out on the factory, right?"*(08:06~08:08) *"just mute that word software factory"*(09:45~09:46)
 
 공장을 늦추는 쪽(공방 먼저 · 쓰레기 산 · 열두 규칙)에 서되, **정의를 줄여서** 늦춘다 — 지을 것은 *트리거 + 루프* 뿐이고 고칠 것은 루프다. 품질 신호를 *자리를 떠도 에이전트가 PR을 머지하는가* 로 둔 것은 같은 화자의 11-14 소스(*에이전트가 자기 PR을 직접 머지한다*)와 이어진다.
+
+## 2026-12-29 — 공장의 시작은 자기를 빼는 것 ([[tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 [[matt-palmer|Matt Palmer]] 영상의 영어 자동 자막). 만든 회사 사람의 시연이다.
+
+- 원본에서 Palmer는 봇이 원인을 찾고 코딩 에이전트가 PR을 여는 데까지를 *"This is the start to a software factory"*(원본 14:26)라고 부른다. 뜻은 *"taking yourself out of the loop, letting agents do more on your behalf, and then reviewing that code."*(원본 14:19~14:24)이다.
+- 한국어 해설은 *공장* 이라는 말을 쓰지 않고 개발팀에 빗댄다.
+- 자기를 빼도 허락과 검토는 남는다: *"시작을 허락하고 고친 코드를 살펴보는 일은 남았습니다."*(09:23~09:25)

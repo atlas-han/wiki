@@ -5,9 +5,9 @@ category: org
 tags: [assistant-agent, consumer, agent-to-agent, privacy]
 links:
   - https://town.com
-sources: [tech-bridge-agent-to-agent-as-search]
+sources: [tech-bridge-agent-to-agent-as-search, tech-bridge-josh-elman-peter-yang-personal-agents-2027]
 created: 2026-09-10
-updated: 2026-09-10
+updated: 2026-12-29
 ---
 
 # Town
@@ -25,3 +25,12 @@ updated: 2026-09-10
 ## References
 
 - [[tech-bridge-agent-to-agent-as-search]] · [[jean-denis-greze]] · [[agent-collaboration-as-search]]
+
+## 2026-12-29 — 첫 사용자 후기: 회의 준비와 후속 정리 ([[tech-bridge-josh-elman-peter-yang-personal-agents-2027]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 인터뷰의 영어 자동 자막). [[josh-elman|Josh Elman]]과 [[peter-yang|Peter Yang]]의 사용 경험이고 측정은 없다.
+
+- 만날 사람을 미리 조사한다: *"it knows to help me prepare a little dossier on the person that I'm meeting."*(02:17~02:21) 저녁에는 하루를 정리하고 할 일을 내놓는다.
+- 주말에는 다시 연락해 볼 사람을 몇 명 보여 준다. 고르는 것은 사람이다.
+- 비서를 여럿 둘 수 있고, 가르쳐 놓은 비서를 동료와 함께 쓴다. 제품 형태가 이 위키에 적힌 것은 처음이다.
+- ⚠️ 투자자 한 사람의 후기다. [[a16z]]와 Town의 투자 관계는 소스에서 확인하지 못했다.

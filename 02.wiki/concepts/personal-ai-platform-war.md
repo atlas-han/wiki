@@ -6,9 +6,9 @@ tags: [personal-agent, platform, concentration, open-source, social-media, atten
 aliases: [Five Kings, 다섯 왕, next browser war, 다음 브라우저 전쟁, Linux for personal AI, 개인 AI의 Linux, cognitive filter, 인지 필터]
 related: [personal-superintelligence, personal-agent-four-forces, agent-attention-management, balance-of-power-safety, regulatory-capture, intelligence-as-infrastructure]
 first-seen: tech-bridge-garry-tan-agents-two-years
-sources: [tech-bridge-garry-tan-agents-two-years]
+sources: [tech-bridge-garry-tan-agents-two-years, tech-bridge-josh-elman-peter-yang-personal-agents-2027]
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-29
 ---
 
 # 개인 AI의 플랫폼 전쟁 (Personal AI Platform War)
@@ -41,3 +41,11 @@ Tan의 구체 사례는 소셜 피드다. 앱 대신 *"that's just an API"*(09:0
 
 - [[tech-bridge-garry-tan-agents-two-years]] · [[garry-tan]]
 - 관련: [[personal-superintelligence]] · [[personal-agent-four-forces]] · [[agent-attention-management]] · [[balance-of-power-safety]]
+
+## 2026-12-29 — 첫 의도의 순간을 두고 다툰다 ([[tech-bridge-josh-elman-peter-yang-personal-agents-2027]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 인터뷰의 영어 자동 자막). [[josh-elman|Josh Elman]]과 [[peter-yang|Peter Yang]]의 사용 경험이고 측정은 없다.
+
+- 원본에서 Elman은 검색창이 갖던 자리를 비서들이 노린다고 본다: *"They're all competing to be that first moment of intent."*(원본 00:04~00:07) 한국어 해설은 이 대목을 옮기지 않는다.
+- 다만 한 곳이 다 갖는 그림은 아니다. Siri와 다른 비서의 관계를 *"I think it's very much a coexist."*(원본 27:21)라고 본다. 기본 비서 위에 전문 비서를 얹는 모습이다.
+- ⚠️ 이 시장에 투자하는 사람의 전망이다.

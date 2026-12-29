@@ -6,9 +6,9 @@ tags: [software-factory, automation, triggers, routines, agent-loop, quality-bef
 aliases: [factory is a trigger and a loop, 공장은 그냥 자동화, A factory is just an automation, 트리거 하나 루프 하나]
 related: [software-factory, workshop-before-factory, hard-vs-soft-enforcement, ai-slop]
 first-seen: tech-bridge-lauren-tan-dont-build-factory-yet
-sources: [tech-bridge-lauren-tan-dont-build-factory-yet]
+sources: [tech-bridge-lauren-tan-dont-build-factory-yet, tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 
 # 공장은 트리거 하나와 루프 하나 (Factory Is a Trigger and a Loop)
@@ -42,3 +42,11 @@ updated: 2026-12-22
 ## References
 
 - [[tech-bridge-lauren-tan-dont-build-factory-yet]] · [[lauren-tan]] · [[matt-palmer]] · [[software-factory]] · [[workshop-before-factory]] · [[hard-vs-soft-enforcement]]
+
+## 2026-12-29 — 트리거가 사람에서 봇으로 옮겨 간다 ([[tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 [[matt-palmer|Matt Palmer]] 영상의 영어 자동 자막). 만든 회사 사람의 시연이다.
+
+- 세 단계를 트리거로 다시 읽으면 사람의 부탁과 정해진 시간, 신고 글, 다른 봇의 호출 순서다. 루프(재현, 수정, 테스트, PR)는 2단계와 3단계가 같다(위키의 읽기).
+- 원본도 그렇게 말한다: *"the handoff triggers the exact same workflow on a prod triage bot"*(원본 16:16~16:18)
+- 이 페이지의 대담에서 *공장은 트리거와 루프* 라고 맞장구친 사람이 같은 Palmer다. 여기서는 그 정의를 시연한다.

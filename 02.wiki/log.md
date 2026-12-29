@@ -3538,3 +3538,20 @@ IBM 편은 **수치·사례·자사 제품이 하나도 없는** 10분 프레이
   - 무캡션 0, 인용 32건 기계 대조 불일치 0. Rieseberg의 블로그 글 원문 대조.
 - [[anthropic]]의 Felix Rieseberg 언급(이름 추정)을 확인된 철자로 고치고 새 페이지에 이었다.
 - [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).
+
+## [2026-12-29] ingest | Tech Bridge — 12-28 업로드 2편 (개인 AI 비서 총정리 · AI 개발팀을 만드는 3단계)
+
+목록 `--playlist-end 20`(`--skip-download --ignore-no-formats-error`) → 20줄. vault에 없는 롱폼 2편이 모두 공개라 전부 ingest. 신규 멤버 전용 없음. `Yhck-x6VuLs`는 단건 조회에서 여전히 `subscriber_only`. **대기 목록은 하나.** 자막 429 없음.
+
+**신규 source 2 · entity 2 · concept 1**, 기존 페이지 보강 16개(+ tech-bridge), index **1247 → 1252**(실측 일치).
+
+- `ym4Xrx8urSI`(9:26, 챕터 8) → [[tech-bridge-josh-elman-peter-yang-personal-agents-2027]]: Peter Yang × Josh Elman 인터뷰의 한국어 해설. 12-28 19:00 KST 게시.
+  - 신규: [[josh-elman]] · [[peter-yang]](entity) · [[proactive-vs-aggressive-agents]](concept)
+  - 보강: [[town]] · [[muse]] · [[a16z]] · [[action-reversibility]] · [[least-privilege-connectors]] · [[agent-collaboration-as-search]] · [[proactive-idea-feed]] · [[personal-ai-platform-war]]
+  - 무캡션 0. 원본 자막 대조: 카운트다운 시계의 주인이 다르고(딸), ASR *영국* 은 연극이다.
+- `sTbu1-fGKuo`(9:39, 챕터 8) → [[tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]]: Matt Palmer 영상의 한국어 해설. 12-29 07:00 KST 게시(`upload_date` 20261228).
+  - 신규 페이지 없음
+  - 보강: [[matt-palmer]] · [[grokbot]](Grok Build = 옛 Cursor, 두 번째 발화) · [[manager-bot-coding-agent-split]] · [[persistent-agent-teams]] · [[software-factory]] · [[factory-is-trigger-and-loop]] · [[scheduled-agent-automations]] · [[agent-identity-separation]]
+  - 무캡션 0. ⚠️ 모순 표시 하나: 3단계의 사람 허락이 해설에는 있고 원본의 말에는 없다.
+- 시각을 붙인 인용은 해설 자막과, `원본` 표시 인용은 원본 영상의 영어 자동 자막과 기계 대조해 불일치 0.
+- [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).

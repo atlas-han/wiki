@@ -3,9 +3,9 @@ title: GrokBot
 type: entity
 category: product
 tags: [persistent-agents, messaging-ui, agent-teams, cursor]
-sources: [tech-bridge-grokbot-agent-teams, tech-bridge-cursor-legacy-refactoring, tech-bridge-lauren-tan-trusting-agents, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-lee-robinson-always-on-agents, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama, tech-bridge-lauren-tan-restate-in-own-words-skills, tech-bridge-elon-musk-tim-pool-from-doing-to-directing, tech-bridge-lauren-tan-dont-build-factory-yet]
+sources: [tech-bridge-grokbot-agent-teams, tech-bridge-cursor-legacy-refactoring, tech-bridge-lauren-tan-trusting-agents, tech-bridge-lauren-tan-2000-prs, tech-bridge-lauren-tan-agent-dev-workflow, tech-bridge-lauren-tan-pocock-podcast-full, tech-bridge-lee-robinson-always-on-agents, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-anthropic-fold-subagents-into-skills, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-lauren-tan-agents-merge-own-prs, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-grok-bot-team-lightcone-ai-coworkers, tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama, tech-bridge-lauren-tan-restate-in-own-words-skills, tech-bridge-elon-musk-tim-pool-from-doing-to-directing, tech-bridge-lauren-tan-dont-build-factory-yet, tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]
 created: 2026-09-01
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 
 # GrokBot
@@ -205,3 +205,12 @@ Tim Pool Show 인터뷰의 한국어 해설 + 원음 발췌. GrokBot이 처음�
 - 릴리스 전 퍼징: *"before we do a client release for Graph Bolt, we will like our our bots, our Graph Bot will spawn a project, a Graph Bolt project, which is an orchestrator of agents"*(06:10~06:20)[=Grok Build · Grok Bot으로 보인다, 추정] *"boot it up on its own virtual machine, like the production build"*(06:25~06:28) *"And only when it passes those fuzz tests do we uh actually roll the the build out."*(06:42~06:48)
 
 ⚠️ *Grokbuild, formerly known as Crusor* 는 원음 ASR 그대로다 — Grok Build가 Cursor의 새 이름이라는 말로 들리나 이 위키의 다른 기록과 대조하지 않았다. *Graph Bolt* 의 판독도 추정이다.
+
+## 2026-12-29 — 팀 봇의 구조, 그리고 Grok Build의 옛 이름 ([[tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 [[matt-palmer|Matt Palmer]] 영상의 영어 자동 자막). 만든 회사 사람의 시연이다.
+
+- **팀 봇**: *"You're creating separate instances of this bot that have shared context and memory."*(03:27~03:31) 고치는 것은 만든 사람만 할 수 있다. 11-25 절에서 무캡션이던 Slack 버그 처리 흐름이 여기서 채워진다.
+- **시작 조건**: 원본은 시간뿐 아니라 이벤트와 웹훅으로도 시작한다고 한다.
+- **봇이 쓴 글의 한계**(해설이 화면에서 읽은 설정): *"봇이 쓴 글만으로는 코드를 고치는 AI를 실행할 수 없대요."*(08:53~08:58) ⚠️ 원본의 말에는 없는 조건이다.
+- ✅ **Grok Build = 옛 Cursor.** 12-22 절은 *formerly known as Crusor* 를 대조하지 못했다고 적었다. 이번 원본에서 같은 말이 한 번 더 나온다: *"Build, by contrast, formerly Cursor, right? Is a coding harness."*(원본 04:10~04:12) 같은 사람의 말이고 회사 문서는 열지 않았다.

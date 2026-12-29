@@ -6,9 +6,9 @@ tags: [automations, scheduling, webhooks, maintenance, proactive, memory]
 aliases: [automations, 예약 에이전트, 트리거 에이전트]
 related: [cloud-agent-delegation, persistent-agent-teams, agent-memory, skill-self-improvement, executable-standards, grokbot, sweeper-agent, always-on-agent-architecture, flaky-tests]
 first-seen: tech-bridge-cursor-legacy-refactoring
-sources: [tech-bridge-cursor-legacy-refactoring, tech-bridge-agent-to-agent-as-search, tech-bridge-lauren-tan-2000-prs, tech-bridge-tessl-harness-engineering-factory, tech-bridge-cooking-with-codex, tech-bridge-brockman-start-building-before-ready, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-lee-robinson-always-on-agents, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-codex-agents-that-dont-quit, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama, tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now, tech-bridge-addy-osmani-hand-claude-code-bigger-work]
+sources: [tech-bridge-cursor-legacy-refactoring, tech-bridge-agent-to-agent-as-search, tech-bridge-lauren-tan-2000-prs, tech-bridge-tessl-harness-engineering-factory, tech-bridge-cooking-with-codex, tech-bridge-brockman-start-building-before-ready, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-openhands-sandboxing-coding-agents, tech-bridge-lee-robinson-always-on-agents, tech-bridge-dan-martell-grokbot-daily-automation, tech-bridge-nick-saraev-shortest-claude-code-course, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-codex-agents-that-dont-quit, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama, tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now, tech-bridge-addy-osmani-hand-claude-code-bigger-work, tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]
 created: 2026-09-09
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # 예약형 에이전트 자동화
@@ -162,3 +162,11 @@ heartbeat는 위 Cursor 정의(*"예약되거나 트리거되는 cloud agent"*)�
 - 월요일 9시의 주문은 가장 들쭉날쭉한 테스트 하나를 고르고, 이미 수정안이 있는 것은 빼고, 증거를 요구한다: *"고치기 전엔 실패했고 고친 뒤엔 스무 번 연속 통과했다는 걸 보여줘."*(07:32~07:36)
 - 할 일이 없거나 실패를 재현하지 못하면 고치지 않고 살펴본 것만 알린다.
 - ⭐ 성적이 붙은 사례: [[boris-cherny|Boris Cherny]]가 몇 주 동안 매일 돌린 작업에서 *"수정안이 388건 올라왔고 그중 180건이 실제로 반영됐습니다."*(07:52~07:56) 약 46%다(위키 계산). ⚠️ 나머지가 왜 빠졌는지와 검토에 든 시간은 나오지 않는다.
+
+## 2026-12-29 — 날짜가 정해질 때까지 매일 대화방을 본다 ([[tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 [[matt-palmer|Matt Palmer]] 영상의 영어 자동 자막). 만든 회사 사람의 시연이다.
+
+- 출시일이 아직 없을 때의 예약: *"비서에게 매일 대화방을 살펴보라고 부탁할 수 있습니다."*(01:24~01:26)
+- 다음 단계는 예약을 버린다: *"누군가 오류를 신고하면 그때부터 봇이 일을 시작합니다."*(01:39~01:43)
+- 바뀔 때를 모르면 시간으로, 신호가 분명하면 이벤트로 시작한다(위키의 정리).

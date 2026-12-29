@@ -6,9 +6,9 @@ tags: [orchestration, grokbot, coding-agents, cloud-agents, first-mile, last-mil
 aliases: [manager bot, 매니저 봇, first mile, last mile, 봇은 매니저, bot as manager not coder, orchestrator bot]
 related: [inner-outer-meta-loops, cloud-agent-delegation, persistent-agent-teams, agent-manager-analogy, goal-level-delegation, agent-sandboxing, hard-vs-soft-enforcement, agent-change-evidence, review-loop-termination]
 first-seen: tech-bridge-rob-shocks-grokbot-manager-coding-agents
-sources: [tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama]
+sources: [tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-grok-bot-not-a-chatbot-ai-teammate-ama, tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]
 created: 2026-11-03
-updated: 2026-11-25
+updated: 2026-12-29
 ---
 
 # 매니저 봇 · 코딩 에이전트 분업
@@ -79,3 +79,12 @@ updated: 2026-11-25
 - 한 번에 시키는 예(Matt, 출시일이 바뀌었을 때): *"관련자에게 DM을 보내고 노션 문구를 고치고 코드는 클라우드 에이전트에게 맡기고 매 시간 슬랙을 확인하라고 한 번에 시킵니다."*(05:14~05:20)
 
 위 본문에서 발표자(Rob Shocks)가 든 근거 셋(비용 · 격리 · 매니저 역할의 여유)과 견주면, Lauren의 **점유** 는 셋째(*매니저 역할의 여유*)와, Matt의 **맥락의 분리** 는 둘째(*its own context*)와 같은 쪽이다. 첫째인 **비용**(사용량 풀)은 이 편에서 분업의 근거로 나오지 않는다 — 사용량은 루틴 쪽 이야기로만 나온다([[scheduled-agent-automations]]). 누가 누구에게서 배웠는지는 어느 소스도 말하지 않는다.
+
+## 2026-12-29 — 로그는 봇이 읽고 코딩 에이전트에는 추린 것만 ([[tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 [[matt-palmer|Matt Palmer]] 영상의 영어 자동 자막). 만든 회사 사람의 시연이다.
+
+- ⭐ *"Often if we pollute context in a coding agent, we get sub optimal results."*(05:14~05:18)
+- 나누는 자리: *"we can have Grok bot dig through the logs and find what is relevant, then kick off our cloud agent."*(05:21~05:27)
+- 원본의 다른 근거는 속도다. Bot은 가벼운 하네스라 더 빨리 뜨고, Build는 무거운 코딩 하네스다.
+- 11-25 절의 *맥락의 분리* 와 같은 논거인데 방향이 다르다. 그때는 봇이 코딩 맥락을 기억하지 않게 했고, 여기서는 **코딩 에이전트에 로그가 쏟아지지 않게** 한다. ⚠️ 나누지 않았을 때와의 비교는 없다.

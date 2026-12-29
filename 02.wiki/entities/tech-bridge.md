@@ -278,8 +278,10 @@ sources:
   - tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now
   - tech-bridge-addy-osmani-hand-claude-code-bigger-work
   - tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious
+  - tech-bridge-josh-elman-peter-yang-personal-agents-2027
+  - tech-bridge-matt-palmer-assistant-to-software-factory-three-levels
 created: 2026-06-03
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 
 # Tech Bridge
@@ -2637,3 +2639,19 @@ updated: 2026-12-28
 - 설명란의 블로그 글 원문을 열어 대조했다. ⚠️ 인터뷰는 열지 않았고, 0.2초를 이루었는지는 두 곳 모두에 없다.
 
 **멤버 전용**: 신규 없음. ✅ `ceRIXPaMvRY` 공개 전환. `Yhck-x6VuLs` 지속(단건 조회 `subscriber_only`). **대기 목록은 하나.**
+
+## 2026-12-28 업로드 2편 — 개인 AI 비서 총정리(Josh Elman × Peter Yang) · AI 개발팀을 만드는 3단계(Matt Palmer) (2026-12-29 ingest)
+
+[[tech-bridge-josh-elman-peter-yang-personal-agents-2027|2027년 개인 AI 비서 총정리, 그록봇부터 뮤즈까지]](`ym4Xrx8urSI`, 9:26, 공식 챕터 8) — Peter Yang과 Josh Elman의 인터뷰 해설 ([[josh-elman]](신규) · [[peter-yang]](신규) · [[proactive-vs-aggressive-agents]](신규) · [[town]] · [[muse]] · [[a16z]] · [[action-reversibility]] · [[least-privilege-connectors]] · [[agent-collaboration-as-search]] · [[proactive-idea-feed]] · [[personal-ai-platform-war]])
+
+- 게시: 12-28 19:00 KST.
+- 자막: ko-orig에 내레이션과 원음 발췌(약 26%)가 모두 잡혔고 무캡션 0.
+- 원본 인터뷰(`2hVMu9GBxDA`, 45:01)의 자동 자막과 대조했다. ⚠️ 해설은 능동성과 적극성의 구분을 빼고, 딸이 원한 카운트다운 시계를 Elman의 것으로 옮겼다.
+
+[[tech-bridge-matt-palmer-assistant-to-software-factory-three-levels|AI 비서 하나로 시작해 개발팀을 만드는 3단계]](`sTbu1-fGKuo`, 9:39, 공식 챕터 8) — Matt Palmer의 *From Assistant to Software Factory* 해설 ([[matt-palmer]] · [[grokbot]] · [[manager-bot-coding-agent-split]] · [[persistent-agent-teams]] · [[software-factory]] · [[factory-is-trigger-and-loop]] · [[scheduled-agent-automations]] · [[agent-identity-separation]])
+
+- 게시: `upload_date` 20261228, `timestamp` 기준 12-29 07:00 KST.
+- 자막: ko-orig에 내레이션과 원음 발췌(약 27%)가 모두 잡혔고 무캡션 0.
+- 원본(`nxi9M5jVTs0`, 17:58)의 자동 자막과 대조했다. ⚠️ 봇의 글만으로는 코딩 에이전트를 실행할 수 없다는 조건은 해설이 화면에서 읽은 것이고 원본의 말에는 없다.
+
+**멤버 전용**: 신규 없음. `Yhck-x6VuLs` 지속(단건 조회 `subscriber_only`). **대기 목록은 하나.**

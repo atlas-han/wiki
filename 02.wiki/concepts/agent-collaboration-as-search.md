@@ -6,9 +6,9 @@ tags: [agent-to-agent, multi-agent, search, retrieval, privacy, coase-theorem, c
 aliases: [A2A as search, 에이전트 대 에이전트, 단일 전지 에이전트]
 related: [context-engineering, retrieval-augmented-generation, long-context-agents, agent-distributed-systems, persistent-agent-teams, sweeper-agent, black-box-agent-approach, privacy-auto-mode, sutton-bitter-lesson]
 first-seen: tech-bridge-agent-to-agent-as-search
-sources: [tech-bridge-agent-to-agent-as-search, tech-bridge-bm25-agentic-search, tech-bridge-knowledge-agents-not-coding-agents, tech-bridge-agents-as-catalyst]
+sources: [tech-bridge-agent-to-agent-as-search, tech-bridge-bm25-agentic-search, tech-bridge-knowledge-agents-not-coding-agents, tech-bridge-agents-as-catalyst, tech-bridge-josh-elman-peter-yang-personal-agents-2027]
 created: 2026-09-10
-updated: 2026-09-27
+updated: 2026-12-29
 ---
 
 # 에이전트 간 협업은 검색 문제다
@@ -90,3 +90,12 @@ updated: 2026-09-27
 ## "A2A"의 다른 용법 — 표준 이름으로서 (2026-09-27 · [[tech-bridge-agents-as-catalyst]])
 
 이 페이지의 *A2A* 는 **에이전트 대 에이전트 협업 일반**이다. [[ibm|IBM Technology]] 계열 해설은 같은 약어를 **[[model-context-protocol|MCP]]와 나란히 놓인 표준화 "아이디어"** 로 쓴다 — *"MCP와 A2A 같은 아이디어들은 공통 패턴을 세우고, 외부 도구·시스템·에이전트와 통신하는 방식을 표준화하는 데 도움을 주었습니다"*(05:09~05:21). ⚠️ 영상·설명란 모두 **A2A를 풀어 말하지 않고**, ko·en 자막은 **"8020"** 으로 적었다. 이 위키는 두 용법을 **같은 것으로 보지 않는다** — 이 페이지의 논지(A2A는 검색 문제)는 그 표준과 무관하다.
+
+## 2026-12-29 — 사람 방에는 사람만, 비서끼리는 뒤에서 ([[tech-bridge-josh-elman-peter-yang-personal-agents-2027]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 인터뷰의 영어 자동 자막). [[josh-elman|Josh Elman]]과 [[peter-yang|Peter Yang]]의 사용 경험이고 측정은 없다.
+
+- Elman이 바라는 모습: *"I either talk to people or I talk to my agent. And if I'm talking to my agent, my agent is talking to other agents."*(07:25~07:30)
+- 약속 잡기의 순서: 내 비서에게 말한다 → 비서가 상대 쪽에 묻는다 → 찾은 시간을 두 사람에게 묻는다. *"원래 나누던 대화에는 비서가 끼어들지 않았죠."*(08:01~08:03)
+- 미해결(원본): 모두 같은 플랫폼에 있어야 하는지, 비서 사이의 프로토콜이 생길지 묻고 *"So much of this is open."*(원본 30:59~31:02)이라고 답한다.
+- 이 페이지는 비서 사이의 협업을 정보 검색으로 본다. 여기서는 사람의 대화를 침범하지 않는 **자리** 의 문제다.

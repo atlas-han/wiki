@@ -1601,5 +1601,12 @@
   "02.wiki/sources/tech-bridge-addy-osmani-hand-claude-code-bigger-work.md": "LiVideo",
   "02.wiki/sources/tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious.md": "LiVideo",
   "02.wiki/entities/felix-rieseberg.md": "LiUser",
-  "02.wiki/concepts/directions-of-ambition.md": "LiPuzzle"
+  "02.wiki/concepts/directions-of-ambition.md": "LiPuzzle",
+  "01.raw/articles/2026-12-28_2027년 개인 AI 비서 총정리, 그록봇부터 뮤즈까지.md": "LiNewspaper",
+  "01.raw/articles/2026-12-28_AI 비서 하나로 시작해 개발팀을 만드는 3단계.md": "LiNewspaper",
+  "02.wiki/sources/tech-bridge-josh-elman-peter-yang-personal-agents-2027.md": "LiVideo",
+  "02.wiki/sources/tech-bridge-matt-palmer-assistant-to-software-factory-three-levels.md": "LiVideo",
+  "02.wiki/entities/josh-elman.md": "LiUser",
+  "02.wiki/entities/peter-yang.md": "LiUser",
+  "02.wiki/concepts/proactive-vs-aggressive-agents.md": "LiLightbulb"
 }

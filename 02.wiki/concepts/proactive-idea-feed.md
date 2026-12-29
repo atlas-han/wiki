@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [ux, adoption, personal-agent, suggestion, meta, muse]
 aliases: [ideas feed, 아이디어 피드, 먼저 제안하는 에이전트]
-related: [agent-org-adoption, agent-persona-naming, fuzzy-intent-discovery, goal-level-delegation, scheduled-agent-automations, agent-memory, nightly-memory-consolidation]
+related: [agent-org-adoption, agent-persona-naming, fuzzy-intent-discovery, goal-level-delegation, scheduled-agent-automations, agent-memory, nightly-memory-consolidation, proactive-vs-aggressive-agents]
 first-seen: tech-bridge-zuckerberg-muse-personal-agent
-sources: [tech-bridge-zuckerberg-muse-personal-agent, tech-bridge-zuckerberg-muse-in-daily-use]
+sources: [tech-bridge-zuckerberg-muse-personal-agent, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-josh-elman-peter-yang-personal-agents-2027]
 created: 2026-09-17
-updated: 2026-09-17
+updated: 2026-12-29
 ---
 
 # 아이디어 피드
@@ -79,3 +79,11 @@ updated: 2026-09-17
 
 - [[tech-bridge-zuckerberg-muse-in-daily-use]] · [[muse]] · [[mark-zuckerberg]]
 - 관련: [[agent-persona-naming]] · [[agent-org-adoption]] · [[fuzzy-intent-discovery]] · [[agent-memory]] · [[nightly-memory-consolidation]] · [[agent-fleet-learning]] · [[agent-roi-measurement]] · [[scheduled-agent-automations]]
+
+## 2026-12-29 — 제안만 하고 실행하지 않는 Quest ([[tech-bridge-josh-elman-peter-yang-personal-agents-2027]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 인터뷰의 영어 자동 자막). [[josh-elman|Josh Elman]]과 [[peter-yang|Peter Yang]]의 사용 경험이고 측정은 없다.
+
+- 관심사를 기억해 매일 고른다: *"매일 새로 알아낸 소식 중에서 조시가 좋아할 만한 걸 골라서 알려줬습니다."*(03:14~03:18) 올린 글을 다듬을 방법과 답할 만한 글도 짚는다.
+- 원본의 한마디: *"it doesn't really take action for me."*(원본 08:34) 실행은 다른 비서에게 맡긴다. 녹화 때는 출시 전이었다.
+- 제안과 실행을 다른 제품이 맡는 예다. → [[proactive-vs-aggressive-agents]]

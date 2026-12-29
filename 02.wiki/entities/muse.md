@@ -3,9 +3,9 @@ title: Muse
 type: entity
 category: product
 tags: [meta, personal-agent, virtual-machine, privacy, agent-memory]
-sources: [tech-bridge-zuckerberg-muse-personal-agent, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-alexandr-wang-muse-launch, tech-bridge-zuckerberg-wang-muse-wonder-cheeky-pint]
+sources: [tech-bridge-zuckerberg-muse-personal-agent, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-alexandr-wang-muse-launch, tech-bridge-zuckerberg-wang-muse-wonder-cheeky-pint, tech-bridge-josh-elman-peter-yang-personal-agents-2027]
 created: 2026-09-14
-updated: 2026-10-22
+updated: 2026-12-29
 ---
 
 # Muse
@@ -189,3 +189,12 @@ updated: 2026-10-22
 - **외부 연결(해설만)**: 우선 브라우저로 웹사이트 사용, 협력 업체와는 **API 직접 연결**. 원음 구간(11:03→11:38)은 무캡션.
 - **개인용 Muse에 Wonder는 구독자부터 순차 적용 계획**(해설) → [[muse-wonder]].
 - ⚠️ 출시 후 실패·이용자 수는 이번에도 없다.
+
+## 2026-12-29 — 투자자의 쓰임: 연극표 ([[tech-bridge-josh-elman-peter-yang-personal-agents-2027]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 인터뷰의 영어 자동 자막). [[josh-elman|Josh Elman]]과 [[peter-yang|Peter Yang]]의 사용 경험이고 측정은 없다.
+
+- Elman은 Instinct와 Muse를 개인 생활용 비서로 묶는다. *"They've been like the simplest UI possible, almost down to like one back and forth text thread."*(00:54~00:58)
+- 쓰임은 연극표다. 원본: *"I use muse when I'm trying to book like theater tickets."*(원본 07:39~07:44) 여러 번 썼다고 한다.
+- 한계도 말한다. 웹사이트가 비서의 접근을 허용해야 일을 끝낼 수 있다(00:54~01:11 발췌).
+- ⚠️ 성공률이나 실패한 예는 말하지 않는다.
