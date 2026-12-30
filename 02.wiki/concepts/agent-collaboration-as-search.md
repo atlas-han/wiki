@@ -6,9 +6,9 @@ tags: [agent-to-agent, multi-agent, search, retrieval, privacy, coase-theorem, c
 aliases: [A2A as search, 에이전트 대 에이전트, 단일 전지 에이전트]
 related: [context-engineering, retrieval-augmented-generation, long-context-agents, agent-distributed-systems, persistent-agent-teams, sweeper-agent, black-box-agent-approach, privacy-auto-mode, sutton-bitter-lesson]
 first-seen: tech-bridge-agent-to-agent-as-search
-sources: [tech-bridge-agent-to-agent-as-search, tech-bridge-bm25-agentic-search, tech-bridge-knowledge-agents-not-coding-agents, tech-bridge-agents-as-catalyst, tech-bridge-josh-elman-peter-yang-personal-agents-2027]
+sources: [tech-bridge-agent-to-agent-as-search, tech-bridge-bm25-agentic-search, tech-bridge-knowledge-agents-not-coding-agents, tech-bridge-agents-as-catalyst, tech-bridge-josh-elman-peter-yang-personal-agents-2027, tech-bridge-pickle-korea-us-ai-assistant-apps]
 created: 2026-09-10
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # 에이전트 간 협업은 검색 문제다
@@ -99,3 +99,12 @@ updated: 2026-12-29
 - 약속 잡기의 순서: 내 비서에게 말한다 → 비서가 상대 쪽에 묻는다 → 찾은 시간을 두 사람에게 묻는다. *"원래 나누던 대화에는 비서가 끼어들지 않았죠."*(08:01~08:03)
 - 미해결(원본): 모두 같은 플랫폼에 있어야 하는지, 비서 사이의 프로토콜이 생길지 묻고 *"So much of this is open."*(원본 30:59~31:02)이라고 답한다.
 - 이 페이지는 비서 사이의 협업을 정보 검색으로 본다. 여기서는 사람의 대화를 침범하지 않는 **자리** 의 문제다.
+
+## 2026-12-30 — 이미 나온 제품: 내 피클과 친구의 피클 ([[tech-bridge-pickle-korea-us-ai-assistant-apps]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 숫자는 설명란의 기사와 조사 원문을 열어 대조했다.
+
+- *"둘 다 피클을 쓰면 내 피클과 친구의 피클이 서로 얘기를 해요."*(02:20~02:24) 두 사람의 빈 시간을 맞추고 식당까지 예약한다. → [[pickle]](신규)
+- 바로 위 절에서 [[josh-elman|Josh Elman]]이 바라던 모습이 한 제품 안에서는 이미 기능으로 나와 있다. 앱 설명은 비서끼리 나눈 대화를 사람이 언제든 볼 수 있다고 적는다.
+- 조건은 **둘 다 같은 앱을 쓰는 것** 이다. 그가 남긴 물음, 플랫폼이 다르면 어떻게 하는가는 그대로다.
+- ⚠️ 앱스토어 설명이다. 약속이 실제로 얼마나 잘 잡히는지는 소스에 없다.

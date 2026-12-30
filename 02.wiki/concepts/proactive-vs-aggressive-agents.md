@@ -6,9 +6,9 @@ tags: [personal-agents, permissions, trust, proactivity, payments, human-approva
 aliases: [proactive vs aggressive, 능동성과 적극성, 비서가 멈추고 물을 때]
 related: [action-reversibility, proactive-idea-feed, least-privilege-connectors, agent-trust-curve, maximizer-genie, one-time-virtual-card]
 first-seen: tech-bridge-josh-elman-peter-yang-personal-agents-2027
-sources: [tech-bridge-josh-elman-peter-yang-personal-agents-2027]
+sources: [tech-bridge-josh-elman-peter-yang-personal-agents-2027, tech-bridge-pickle-korea-us-ai-assistant-apps]
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # 능동성과 적극성은 다르다 (Proactive vs. Aggressive Agents)
@@ -50,3 +50,13 @@ updated: 2026-12-29
 ## References
 
 - [[tech-bridge-josh-elman-peter-yang-personal-agents-2027]] · [[josh-elman]] · [[action-reversibility]] · [[proactive-idea-feed]] · [[least-privilege-connectors]]
+
+## 2026-12-30 — 세 비서가 멈춘 자리: 동의 · 로그인 · 전화 ([[tech-bridge-pickle-korea-us-ai-assistant-apps]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 숫자는 설명란의 기사와 조사 원문을 열어 대조했다.
+
+- 버드는 케이크를 찾은 뒤 동의를 기다렸고, *"결제 비밀번호는 기자가 직접 눌렀어요."*(05:12~05:14)
+- 뮤즈는 로그인 앞에서 멈춰 사람을 불렀다.
+- [[pickle|피클]](신규)은 예약이 막히자 방법을 바꿔 가게에 전화하겠다고 **제안** 했다. 기사에 따르면 전화를 걸기 전에 말했다. 적극성을 높이되 묻고 나아간 예다(위키의 읽기).
+- 피클의 앱 설명은 기준을 둘로 적는다: *"Anything that spends money or can't easily be undone waits for your approval first."*(앱 설명) 지출은 이 페이지의 기준, 되돌리기는 [[action-reversibility]]의 기준이다.
+- ⚠️ 기자가 확정 직전까지만 진행하라고 미리 지시한 시험이다. 지시가 없을 때도 멈추는지는 알 수 없다.

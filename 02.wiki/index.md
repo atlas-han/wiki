@@ -3,7 +3,7 @@ title: Index
 type: overview
 tags: [meta]
 created: 2026-05-25
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # Index
@@ -406,6 +406,7 @@ updated: 2026-12-29
 - [[claude-code-projects]] — [[claude-code|Claude Code]] 데스크톱 앱의 기능. 프로젝트의 Claude 하나와 말하면 그 Claude가 다른 Claude들에게 일을 나눠 주고, 필요할 때만 사용자를 부른다 ([[tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]]) ⚠️ 만든 사람의 설명 · 제품 문서 미열람
 - [[critterz]] — 제작 중인 장편 애니메이션 영화이자 그 섬을 뛰어다니는 [[openai|OpenAI]]의 연구용 게임. 게임에서 다시 본 동굴이 영화로 돌아갔다 ([[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]]) ⚠️ 벤더 시연작
 - [[bite-size-town]] — 스테이플러가 집까지 깨물어 먹는 [[openai|OpenAI]]의 연구용 게임. 나무 오리 하나를 속까지 완성한 방법을 물건 약 600개로 넓혔다 ([[tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]]) ⚠️ 벤더 시연작
+- [[pickle]] — 피클: 전화 · 주문 · 예약을 대신 하는 개인 AI 비서. 한국인 여섯 명이 실리콘밸리에서 창업, 이용자 90% 이상이 한국. 12월 넷째 주 주간 314만 명 ([[tech-bridge-pickle-korea-us-ai-assistant-apps]]) ⚠️ 이용자 수는 와이즈앱 · 리테일 추정
 
 ### Tools
 - [[fx]] — Vercel Labs 코딩 CLI(ASR "effects", 설명란 fx.sh). 셸처럼 부팅, 6MB/11MB, 임베드 가능(fx0 데모: HTML → 샌드박스 Next.js → Eve 에이전트) ([[tech-bridge-vercel-rauch-agentic-workflow]]) ⚠️ 자사 진술
@@ -632,6 +633,7 @@ updated: 2026-12-29
 - [[intelligence-cap-agreement]] — AI 지능 상한선 합의: AI가 사람보다 얼마나 더 똑똑해져도 되는지 연구소들이 함께 선을 긋자([[sam-altman|Sam Altman]], *타고난 가속주의자* 의 브레이크). 첫걸음은 퍼플렉시티 공개, 선은 움직일 수 있다. 원칙은 핸들은 사람이 · 힘이 한 곳에 몰리지 않게. 반론: 한 회사만 멈춰서는 소용없다(Horowitz) → [[balance-of-power-safety]] · [[automated-ai-research]] ([[tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]]) ⚠️ 해설 전달 · 이름은 위키가 붙임 · 수준 · 측정 미상
 - [[maximizer-genie]] — 맥시마이저 지니: 악의도 오해도 없이 시킨 대로 하고도 망치는 에이전트([[jeff-crume|Jeff Crume]], IBM). 두 모양 — 말한 그대로(미다스 왕, *어디까지* 가 빠짐) · 끝없이 매달림(클립 공장 · 빗자루, *언제까지* 가 빠짐) — 과 맡기기 전 세 질문(이해 · 권한 · 감지): 정렬이 틀려도 권한이 상한을, 감지가 경보를 맡는다 → [[intent-alignment]] · [[reward-hacking]] ([[tech-bridge-jeff-crume-ai-does-what-you-asked-and-still-breaks-things]]) ⚠️ 사고 실험 중심 · 세 질문은 해설의 틀
 - [[software-singularity]] — 소프트웨어를 만드는 속도가 다음에 무엇을 만들지 정하는 속도를 앞지르는 시점([[boris-cherny|Boris Cherny]]). 남는 일은 문제를 또렷이 말하고 풀렸는지 확인하는 법을 정하는 것 ([[tech-bridge-boris-cherny-software-singularity-what-is-left]]) ⚠️ 한 팀의 자기 보고
+- [[compute-multiplier]] — 컴퓨트 배수: 같은 성능의 모델을 더 적은 칩으로 학습하게 하는 알고리즘 개선. 곱해지고, 글로 퍼지고, 되돌릴 수 없다. 칩은 통제해도 아이디어는 못 막는다는 것이 Anthropic이 사전학습 연구를 막은 근거다 → [[differential-capability-limitation]] · [[automated-ai-research]] ([[tech-bridge-theo-anthropic-blocks-pretraining-research]]) ⚠️ 이해 당사자의 설명
 
 ### Patterns
 - [[agentic-inquiry]] — 모든 줄을 읽지 말고 에이전트에게 "방금 무슨 일이"를 묻는다(호출 스택 다이어그램, API 형태 변경 Slack 알림). 같은 화자가 "자사 제품을 에이전트에게 깨 보게 하기"로도 씀 — 두 용법 ([[tech-bridge-vercel-rauch-agentic-workflow]], Rauch 자칭 조어)
@@ -1288,10 +1290,12 @@ updated: 2026-12-29
 - [[tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]] — 한국어 해설(9:20, 챕터 7, 내레이션 + 영어 원음 발췌, 무캡션 없음, 2026-12-28 07:00 KST 게시 · `upload_date` 20261227): [[nate-herk|Nate Herk]] × [[felix-rieseberg|Felix Rieseberg]](신규) — 10초를 0.2초로([[directions-of-ambition]] 신규) · 앱이 꺼지지 않게 맡기자 Claude가 Windows 컴퓨터를 요청([[goal-level-delegation]]) · 찍어서 맞힌 답보다 찾아보고 틀린 답([[generator-evaluator-pattern]]) · *넌 최고의 개발자야* 대신 행동을([[adjective-verb-steering]]) ⚠️ 0.2초는 목표이고 결과는 미기재 · 블로그 글 대조 · 인터뷰 `WAgDpy3XecM` 미열람
 - [[tech-bridge-josh-elman-peter-yang-personal-agents-2027]] — 한국어 해설(9:26, 챕터 8, 내레이션 + 영어 원음 발췌, 무캡션 없음, 2026-12-28 19:00 KST 게시): [[peter-yang|Peter Yang]](신규) × [[josh-elman|Josh Elman]](신규, [[a16z]]) — 비서 세 종류([[muse|Muse]] · [[town|Town]] · [[openai-dots|Dots]]) · 묻지 않은 1,000달러 예약([[proactive-vs-aggressive-agents]] 신규) · 메일 읽는 비서는 단톡방 밖에([[least-privilege-connectors]]) · 약속은 비서끼리([[agent-collaboration-as-search]]) ⚠️ 투자자의 사용 경험 · 원본 `2hVMu9GBxDA` 자막 대조
 - [[tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]] — 한국어 해설(9:39, 챕터 8, 내레이션 + 영어 원음 발췌, 무캡션 없음, 2026-12-29 07:00 KST 게시 · `upload_date` 20261228): [[matt-palmer|Matt Palmer]] — [[grokbot|Grok Bot]]을 비서, 오류 담당 봇, 봇 팀으로 키우기 · 로그는 봇이 읽고 코딩 에이전트에는 추린 것만([[manager-bot-coding-agent-split]]) · 봇이 봇을 불러도 실행은 사람 계정으로([[agent-identity-separation]]) · 자기를 빼는 것이 공장의 시작([[software-factory]]) ⚠️ 자사 제품 시연 · 허락 단계는 원본의 말에 없음 · 원본 `nxi9M5jVTs0` 자막 대조
+- [[tech-bridge-theo-anthropic-blocks-pretraining-research]] — 한국어 해설(8:44, 챕터 8, 내레이션 + Theo 영어 원음 발췌, 무캡션 없음, 2026-12-29 19:00 KST 게시): [[anthropic|Anthropic]]이 [[claude-opus-5-6|Opus 5.6]]부터 LLM 사전학습 연구를 막은 까닭([[compute-multiplier]] 신규)과 [[theo|Theo]]의 반론 — 내부 모델은 제외, 경쟁상의 이득 · 엉뚱하게 막힌 질문들 · 6주 연기와 14일 대기([[pacing-the-frontier]]) · 숨긴 정답([[reward-hacking]]) ⚠️ 막은 회사의 설명 · 오탐률 없음 · Theo 원본 `1O_OzyG6AuQ` 자막과 Anthropic 글 원문 대조
+- [[tech-bridge-pickle-korea-us-ai-assistant-apps]] — 한국어 해설(8:50, 챕터 9, 내레이션만, 무캡션 없음, 2026-12-30 07:00 KST 게시 · `upload_date` 20261229): 전화를 대신 거는 비서 [[pickle|피클]](신규)의 한국 주간 이용자 314만 명과 미국 앱스토어 150위대 · 한국 비서 앱 6종 순위([[muse|뮤즈]] 2위, [[claude-duet|클로드 듀엣]] 6위) · 같은 케이크를 맡긴 기자의 시험([[proactive-vs-aggressive-agents]]) · 내려받기와 하루 이용자의 차이 ⚠️ 이용자 수는 추정치 · 케이크 시험은 한 번 · 기사와 조사 원문 대조
 
 ## 통계
 
-- 총 페이지 수: 1252 (1247 → 1252, + 2026-12-29 Tech Bridge 2편(12-28 업로드): source 2 · entity 2(josh-elman · peter-yang) · concept 1(proactive-vs-aggressive-agents) — 02.wiki 실측 `find 02.wiki -name "*.md" | wc -l` 1252와 일치)
+- 총 페이지 수: 1256 (1252 → 1256, + 2026-12-30 Tech Bridge 2편(12-29 업로드): source 2 · concept 1(compute-multiplier) · entity 1(pickle) — 02.wiki 실측 `find 02.wiki -name "*.md" | wc -l` 1256와 일치)
 - 마지막 TIL: 2026-07-08 ([[2026-07-08-obsidian-cli|Obsidian CLI]])
-- 마지막 ingest: 2026-12-29 (Tech Bridge **2편** — 12-28 업로드. [[tech-bridge-josh-elman-peter-yang-personal-agents-2027|2027년 개인 AI 비서 총정리, 그록봇부터 뮤즈까지]] · [[tech-bridge-matt-palmer-assistant-to-software-factory-three-levels|AI 비서 하나로 시작해 개발팀을 만드는 3단계]]. 멤버 전용 대기 목록은 하나)
-- 직전 ingest: 2026-12-28 (Tech Bridge **3편** — 12-27 업로드. [[tech-bridge-boris-cherny-twelve-ways-i-use-claude-code-now|클로드 코드 만든 사람이 직접 공개한 요즘 사용법 12가지]] · [[tech-bridge-addy-osmani-hand-claude-code-bigger-work|앤트로픽 개발자가 AI에게 일을 통째로 맡기는 방법]] · [[tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious|클로드 개발 책임자가 일부러 불가능해 보이는 목표를 주는 이유]]. `ceRIXPaMvRY` 공개 전환 — 멤버 전용 대기 목록은 하나)
+- 마지막 ingest: 2026-12-30 (Tech Bridge **2편** — 12-29 업로드. [[tech-bridge-theo-anthropic-blocks-pretraining-research|앤트로픽이 새 클로드에서 일부러 막은 한 가지]] · [[tech-bridge-pickle-korea-us-ai-assistant-apps|한국에서 한 주에 314만 명이 쓴 피클, 미국 반응은 달랐을까]]. 멤버 전용 대기 목록은 하나)
+- 직전 ingest: 2026-12-29 (Tech Bridge **2편** — 12-28 업로드. [[tech-bridge-josh-elman-peter-yang-personal-agents-2027|2027년 개인 AI 비서 총정리, 그록봇부터 뮤즈까지]] · [[tech-bridge-matt-palmer-assistant-to-software-factory-three-levels|AI 비서 하나로 시작해 개발팀을 만드는 3단계]]. 멤버 전용 대기 목록은 하나)

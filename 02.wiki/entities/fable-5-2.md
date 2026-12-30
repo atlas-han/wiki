@@ -6,9 +6,9 @@ tags: [anthropic, frontier-model, coding, multi-agent, capability-limitation, my
 aliases: [Fable 5.2, 페이블 5.2, Claude Fable 5.2, Mythos 5.2, 미토스 5.2, Claude Mythos 5.2]
 links:
   - https://www.anthropic.com/claude-fable-and-mythos-5-2
-sources: [tech-bridge-claude-fable-5-2-announcement, tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-addy-osmani-which-claude-model, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-fable-5-2-start-with-opus, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-better-stack-claude-sabotage-drama-timeout, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-nick-saraev-gpt-6-3-astra-switch-now, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]
+sources: [tech-bridge-claude-fable-5-2-announcement, tech-bridge-chase-ai-fable-5-2-prompting-rules, tech-bridge-addy-osmani-which-claude-model, tech-bridge-lydia-hallie-rethinking-claude-code-best-practices, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-fable-5-2-start-with-opus, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-better-stack-claude-sabotage-drama-timeout, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-nick-saraev-gpt-6-3-astra-switch-now, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6, tech-bridge-theo-anthropic-blocks-pretraining-research]
 created: 2026-11-11
-updated: 2026-12-26
+updated: 2026-12-30
 ---
 
 # Claude Fable 5.2
@@ -195,3 +195,11 @@ GPT-6.2 [[openai-astra|Astra]] 반응 모음 해설(⚠️ 2차 전달)에서 Fa
 
 - [[claude-opus-5-6|Opus 5.6]](신규)과의 체스 엔진 100판에서 1승 6무 93패, 로봇 축구 144경기에서 5.6이 112번 이겼다.
 - 그런데도 *"여러 AI를 지휘하거나 며칠씩 혼자 돌아가야 하는 일이라면"*(07:26~07:29) Anthropic은 Fable 5.2를 고른다. 원문 표현은 *"Still the one we'd choose to lead other agents"* 이다. ⚠️ 이 선택을 받치는 측정은 글에 없다.
+
+## 2026-12-30 — *일부러 덜 키운 능력* 의 뒷이야기 ([[tech-bridge-theo-anthropic-blocks-pretraining-research]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 Theo 영상의 영어 자동 자막, `글` 표시는 Anthropic의 2026-12-18 글 원문).
+
+- 글은 11월 출시 때 학습 조치를 자세히 밝히지 않았다고 인정한다: *"that’s partly why I’m writing this post"*(글)
+- 조치 없이 학습한 판과 견준 내부 평가: 정직성은 같거나 높고, 환각 · 코딩 · 일반 머신러닝은 오차 범위(글). ⚠️ 자사 평가다.
+- 사전학습 요청을 막는 층은 다음 Opus인 [[claude-opus-5-6|Opus 5.6]]부터라고 글은 적는다. → [[differential-capability-limitation]]

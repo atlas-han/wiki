@@ -3,9 +3,9 @@ title: Muse
 type: entity
 category: product
 tags: [meta, personal-agent, virtual-machine, privacy, agent-memory]
-sources: [tech-bridge-zuckerberg-muse-personal-agent, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-alexandr-wang-muse-launch, tech-bridge-zuckerberg-wang-muse-wonder-cheeky-pint, tech-bridge-josh-elman-peter-yang-personal-agents-2027]
+sources: [tech-bridge-zuckerberg-muse-personal-agent, tech-bridge-zuckerberg-muse-in-daily-use, tech-bridge-alexandr-wang-muse-launch, tech-bridge-zuckerberg-wang-muse-wonder-cheeky-pint, tech-bridge-josh-elman-peter-yang-personal-agents-2027, tech-bridge-pickle-korea-us-ai-assistant-apps]
 created: 2026-09-14
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # Muse
@@ -198,3 +198,14 @@ updated: 2026-12-29
 - 쓰임은 연극표다. 원본: *"I use muse when I'm trying to book like theater tickets."*(원본 07:39~07:44) 여러 번 썼다고 한다.
 - 한계도 말한다. 웹사이트가 비서의 접근을 허용해야 일을 끝낼 수 있다(00:54~01:11 발췌).
 - ⚠️ 성공률이나 실패한 예는 말하지 않는다.
+
+## 2026-12-30 — 한국 2위, 미국 1위, 그리고 내려받기와 쓰기의 차이 ([[tech-bridge-pickle-korea-us-ai-assistant-apps]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 숫자는 설명란의 기사와 조사 원문을 열어 대조했다.
+
+이 페이지에 없던 **이용자 수** 가 처음 들어온다. 모두 제3자 추정치다.
+
+- 한국: 12-21~27 주간 1,727,001명(와이즈앱 · 리테일), 비서 앱 6종 중 [[pickle|피클]](신규) 다음이다. 전주보다 22.2% 늘었다.
+- 미국 Google Play, 10월: 무료 앱 1위. 내려받기 2,406,162회, 하루 이용자 1,906,786명(Similarweb). 내려받기가 비슷한 ChatGPT의 하루 이용자는 3.6배다.
+- 케이크 예약 시험: 1분 20초 만에 가장 싼 값(쿠폰가 40,800원)을 찾았지만 가입하지 않은 서비스의 로그인 앞에서 멈췄다.
+- 강점은 Instagram 기록이다. 저장하거나 좋아요를 누른 식당으로 추천을 만들었다.

@@ -6,9 +6,9 @@ tags: [personal-agent, platform, concentration, open-source, social-media, atten
 aliases: [Five Kings, 다섯 왕, next browser war, 다음 브라우저 전쟁, Linux for personal AI, 개인 AI의 Linux, cognitive filter, 인지 필터]
 related: [personal-superintelligence, personal-agent-four-forces, agent-attention-management, balance-of-power-safety, regulatory-capture, intelligence-as-infrastructure]
 first-seen: tech-bridge-garry-tan-agents-two-years
-sources: [tech-bridge-garry-tan-agents-two-years, tech-bridge-josh-elman-peter-yang-personal-agents-2027]
+sources: [tech-bridge-garry-tan-agents-two-years, tech-bridge-josh-elman-peter-yang-personal-agents-2027, tech-bridge-pickle-korea-us-ai-assistant-apps]
 created: 2026-11-07
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # 개인 AI의 플랫폼 전쟁 (Personal AI Platform War)
@@ -49,3 +49,12 @@ Tan의 구체 사례는 소셜 피드다. 앱 대신 *"that's just an API"*(09:0
 - 원본에서 Elman은 검색창이 갖던 자리를 비서들이 노린다고 본다: *"They're all competing to be that first moment of intent."*(원본 00:04~00:07) 한국어 해설은 이 대목을 옮기지 않는다.
 - 다만 한 곳이 다 갖는 그림은 아니다. Siri와 다른 비서의 관계를 *"I think it's very much a coexist."*(원본 27:21)라고 본다. 기본 비서 위에 전문 비서를 얹는 모습이다.
 - ⚠️ 이 시장에 투자하는 사람의 전망이다.
+
+## 2026-12-30 — 한국의 여섯 앱: 자기 예약망을 가진 쪽과 전화를 거는 쪽 ([[tech-bridge-pickle-korea-us-ai-assistant-apps]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 숫자는 설명란의 기사와 조사 원문을 열어 대조했다.
+
+- 한 주 이용자는 [[pickle|피클]](신규) 314만, [[muse|뮤즈]] 173만, SK텔레콤 에이닷올 120만, 네이버 버드 90만, KT 이음큐브 47만, [[claude-duet|클로드 듀엣]] 32만이다. 1위가 플랫폼 회사가 아니라 스타트업이다.
+- 버드는 출시 둘째 주에 163.6% 늘었다. ⚠️ 첫 주는 닷새뿐이었다.
+- 케이크 예약에서 버드는 네이버 예약과 네이버페이로 끝까지 갔다. 피클은 같은 네이버 예약 화면에서 막혔다. **길목을 가진 쪽이 자기 비서에 유리하다** 는 이 페이지의 걱정과 맞는 장면이다(위키의 읽기). 기자 한 사람의 한 번 시험이다.
+- 나라가 바뀌면 순위도 바뀐다. 미국 아이폰 생산성 차트(12-28)는 뮤즈, ChatGPT, Claude 순이고 피클은 150위대다.

@@ -6,9 +6,9 @@ tags: [anthropic, claude, opus, vision, computer-use, coding]
 aliases: [Opus 5.6, 오퍼스 5.6, 오푸스 5.6]
 links:
   - https://claude.dev/blog/getting-the-most-out-of-opus-5-6/
-sources: [tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]
+sources: [tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6, tech-bridge-theo-anthropic-blocks-pretraining-research]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-30
 ---
 
 # Claude Opus 5.6
@@ -47,3 +47,13 @@ updated: 2026-12-26
 ## References
 
 - [[tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6]] · [[claude-opus-5-5]] · [[fable-5-2]] · [[addy-osmani]] · [[verifiable-goals]]
+
+## 2026-12-30 — LLM 사전학습 연구가 막힌다 ([[tech-bridge-theo-anthropic-blocks-pretraining-research]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 Theo 영상의 영어 자동 자막, `글` 표시는 Anthropic의 2026-12-18 글 원문).
+
+- LLM의 사전학습 데이터, 토크나이저, 모델 구조, 옵티마이저, 스케일링 작업을 부탁하면 이전 모델로 바뀐다. 앱에서는 자동이고, *"프로그램에 클로드를 넣어 쓰는 개발자는 이 기능을 직접 켜야 해요."*(00:50~00:54)
+- 일반 코딩과 LLM이 아닌 머신러닝은 대상이 아니다. 강화학습과 커널 작업도 이번에는 대부분 막지 않는다(글).
+- 오탐 사례: 역계산이 되는 프로그래밍 언어, GPT-2 재현. Theo는 컴파일러의 바이트코드 최적화에서 한 번 막혔다. ⚠️ 비율은 없다.
+- 막히면 *"안내문부터 읽어 보세요. 이전 모델로 바꿔서 하던 일을 계속하면 됩니다."*(08:17~08:21)
+- 글의 목표는 이 분야에서 [[claude-opus-5-5|Opus 5.5]]를 크게 넘지 않게 하는 것이다. → [[differential-capability-limitation]]

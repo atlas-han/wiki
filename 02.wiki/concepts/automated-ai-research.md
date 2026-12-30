@@ -4,11 +4,11 @@ type: concept
 category: technique
 tags: [automated-ai-research, recursive-self-improvement, speedrun, optimizer-speedrun, benchmark, research-agent, discovery-loop, prime-intellect]
 aliases: [automated AI research, AI 연구 자동화, 자동화된 AI 연구, recursive self-improvement, 재귀적 자기 개선, optimizer speedrun, 옵티마이저 스피드런, research speedrun]
-related: [generator-evaluator-pattern, verifiable-goals, self-harness, reward-hacking, context-resets-and-compaction, taste-vs-judgment, jagged-capability-frontier, claude-code, codex, nanogpt, prime-intellect, production-trace-eval-flywheel, differential-capability-limitation, agentic-misbehavior, intelligence-cap-agreement]
+related: [generator-evaluator-pattern, verifiable-goals, self-harness, reward-hacking, context-resets-and-compaction, taste-vs-judgment, jagged-capability-frontier, claude-code, codex, nanogpt, prime-intellect, production-trace-eval-flywheel, differential-capability-limitation, agentic-misbehavior, intelligence-cap-agreement, compute-multiplier]
 first-seen: tech-bridge-agents-vs-humans-optimizer-speedrun
-sources: [tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-introspection-loop-is-the-product, tech-bridge-wandb-aria-self-improving-agent, tech-bridge-parakhin-shopify-ai-cost-barbell, tech-bridge-claude-fable-5-2-announcement, tech-bridge-kokotajlo-diary-of-a-ceo-two-million-signature, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-elon-musk-tim-pool-already-in-singularity, tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]
+sources: [tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-introspection-loop-is-the-product, tech-bridge-wandb-aria-self-improving-agent, tech-bridge-parakhin-shopify-ai-cost-barbell, tech-bridge-claude-fable-5-2-announcement, tech-bridge-kokotajlo-diary-of-a-ceo-two-million-signature, tech-bridge-thariq-shihipar-bottleneck-is-ambition-not-tokens, tech-bridge-elon-musk-tim-pool-already-in-singularity, tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap, tech-bridge-theo-anthropic-blocks-pretraining-research]
 created: 2026-09-28
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 # 자동화된 AI 연구 (Automated AI Research)
@@ -168,3 +168,12 @@ Google의 **AlphaEvolve**와 후속 논문에서 영감받은 **멀티에이전�
 - 같은 챕터의 제안: AI가 사람보다 얼마나 더 똑똑해져도 되는지 연구소들이 함께 선을 긋자 → [[intelligence-cap-agreement]](신규)
 
 ⚠️ RSI에 대해 [[sam-altman|Altman]]이 직접 한 말(05:59~06:37)은 무캡션이다. 내레이션의 용어 설명만 남았다.
+
+## 2026-12-30 — 사람이 헤맨 순간 129개에서 64%, 그리고 막힌 연구 ([[tech-bridge-theo-anthropic-blocks-pretraining-research]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 Theo 영상의 영어 자동 자막, `글` 표시는 Anthropic의 2026-12-18 글 원문).
+
+- Anthropic의 6월 글 *When AI builds itself* 의 시험이다. 연구원이 방법을 잘못 고른 순간만 모아 다음 수를 물었고, Mythos Preview의 답이 64%에서 더 나았다. 2025년 11월의 Opus 4.5는 51%였다(원문).
+- 해설과 원문 모두 단서를 붙인다: *"사람과 똑같은 조건으로 겨룰 시험이 아니라고 적었습니다."*(04:07~04:11)
+- 연구원의 하루 토큰 사용액 중간값이 2월 197달러에서 11월 23,000달러로 뛰었다. ⚠️ Theo가 읽은 그래프의 값이고 위키가 연 글의 본문에는 없다.
+- 이 페이지가 기록해 온 연구, 곧 학습을 더 빠르게 만드는 방법 찾기가 이제 Opus 5.6에서는 **막히는 작업** 이다. 공개 모델로 이런 스피드런을 하려는 제3자는 이전 모델로 넘어간다(위키의 읽기). → [[compute-multiplier]]

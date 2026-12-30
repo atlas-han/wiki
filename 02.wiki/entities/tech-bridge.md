@@ -280,8 +280,10 @@ sources:
   - tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious
   - tech-bridge-josh-elman-peter-yang-personal-agents-2027
   - tech-bridge-matt-palmer-assistant-to-software-factory-three-levels
+  - tech-bridge-theo-anthropic-blocks-pretraining-research
+  - tech-bridge-pickle-korea-us-ai-assistant-apps
 created: 2026-06-03
-updated: 2026-12-29
+updated: 2026-12-30
 ---
 
 # Tech Bridge
@@ -2653,5 +2655,21 @@ updated: 2026-12-29
 - 게시: `upload_date` 20261228, `timestamp` 기준 12-29 07:00 KST.
 - 자막: ko-orig에 내레이션과 원음 발췌(약 27%)가 모두 잡혔고 무캡션 0.
 - 원본(`nxi9M5jVTs0`, 17:58)의 자동 자막과 대조했다. ⚠️ 봇의 글만으로는 코딩 에이전트를 실행할 수 없다는 조건은 해설이 화면에서 읽은 것이고 원본의 말에는 없다.
+
+**멤버 전용**: 신규 없음. `Yhck-x6VuLs` 지속(단건 조회 `subscriber_only`). **대기 목록은 하나.**
+
+## 2026-12-29 업로드 2편 — 새 클로드에서 막은 한 가지(Theo · Anthropic) · 314만 명이 쓴 피클 (2026-12-30 ingest)
+
+[[tech-bridge-theo-anthropic-blocks-pretraining-research|앤트로픽이 새 클로드에서 일부러 막은 한 가지]](`09B63Zc0Wt0`, 8:44, 공식 챕터 8) — Theo의 *Anthropic is being weird again...* 과 Anthropic 글의 해설 ([[compute-multiplier]](신규) · [[theo]] · [[anthropic]] · [[claude-opus-5-6]] · [[fable-5-2]] · [[differential-capability-limitation]] · [[automated-ai-research]] · [[pacing-the-frontier]] · [[embedded-external-evaluators]] · [[reward-hacking]])
+
+- 게시: 12-29 19:00 KST.
+- 자막: ko-orig에 내레이션과 원음 발췌(약 18%)가 모두 잡혔고 무캡션 0.
+- Theo 원본(23:53)의 자동 자막과 Anthropic 글 세 편의 원문을 대조했다. ⚠️ 연구원의 하루 토큰 사용액은 세 글의 본문에 없고 Theo가 읽은 그래프 값이다.
+
+[[tech-bridge-pickle-korea-us-ai-assistant-apps|한국에서 한 주에 314만 명이 쓴 피클, 미국 반응은 달랐을까]](`vF0RRYzTC9I`, 8:50, 공식 챕터 9) — 기사, 앱스토어, Similarweb을 모은 비교 ([[pickle]](신규) · [[muse]] · [[claude-duet]] · [[personal-ai-platform-war]] · [[agent-collaboration-as-search]] · [[proactive-vs-aggressive-agents]])
+
+- 게시: `upload_date` 20261229, `timestamp` 기준 12-30 07:00 KST.
+- 자막: ko-orig 전부 내레이션, 무캡션 0.
+- 설명란의 기사 세 편과 Similarweb, 앱스토어를 열어 숫자를 대조했다. ⚠️ ko ASR이 앱 이름 셋을 잘못 적었다(클로드 듀엣 · 이음큐브 · 에이닷). 해설은 듀엣만 이용자가 줄었다는 사실을 뺐다.
 
 **멤버 전용**: 신규 없음. `Yhck-x6VuLs` 지속(단건 조회 `subscriber_only`). **대기 목록은 하나.**

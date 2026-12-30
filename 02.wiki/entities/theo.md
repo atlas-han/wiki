@@ -7,9 +7,9 @@ aliases: [Theo, t3.gg, Theo - t3.gg, 태오, 테오, Tae-o, Teo, T3 Code, T3 Cha
 links:
   - https://www.youtube.com/watch?v=GtJKFhztgdM
   - https://github.com/pingdotgg/t3code
-sources: [tech-bridge-theo-coding-is-gardening, tech-bridge-codex-app-server, tech-bridge-pstack-third-party-review, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-theo-gpt-6-3-astra-openai-is-back, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-theo-openai-skydive-no-mouse-keyboard]
+sources: [tech-bridge-theo-coding-is-gardening, tech-bridge-codex-app-server, tech-bridge-pstack-third-party-review, tech-bridge-rob-shocks-grokbot-manager-coding-agents, tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-gpt-6-2-astra-launch-day-reactions, tech-bridge-theo-gemini-4-neon-capability-vs-coherency, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-theo-gpt-6-3-astra-openai-is-back, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-theo-openai-skydive-no-mouse-keyboard, tech-bridge-theo-anthropic-blocks-pretraining-research]
 created: 2026-11-11
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 # Theo
@@ -139,3 +139,16 @@ GPT-6.2 [[openai-astra|Astra]] 출시 당일(2026-11-17) Theo는 *"오픈 AI가 
 - 유보: *"테오도 아직 허술한 데가 있고 완벽과는 거리가 멀다고 인정합니다."*(07:47~07:49)
 
 → [[openai-skydive]]. Theo의 OpenAI 평가가 모델(Astra · Sol)에는 박하고 이 제품에는 후하다 — 같은 회사라도 무엇을 보느냐로 갈린다(위키의 읽기).
+
+## 2026-12-30 — *Anthropic is being weird again*: 위험은 인정하고 동기는 의심한다 ([[tech-bridge-theo-anthropic-blocks-pretraining-research]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 Theo 영상의 영어 자동 자막, `글` 표시는 Anthropic의 2026-12-18 글 원문).
+
+원본은 `1O_OzyG6AuQ`(23:53, 2026-12-27).
+
+- 위험 쪽: *"If Opus 5.6 is smart enough to help another party recreate Opus 5.5 but without the safeguards, that is genuinely dangerous."*(04:53~05:00)
+- 동기 쪽: *"I'm nigh positive if there wasn't a competitive difference, it is unlikely they would be pursuing this the way they are."*(06:52~06:58)
+- 회사가 말한 상업적 손해는 작다고 본다: *"There aren't that many commercial cases they would be selling to"*(원본 18:08~18:09)
+- 본인 경험: T3 Code를 만들며 막힌 적은 없고, 컴파일러의 바이트코드 최적화에서 한 번 막혔다.
+- 맺음: *"I have no idea at all."*(07:52~07:53)
+- ⚠️ 출시 모델이 내부의 큰 모델로 학습됐고 회사 비밀이 이미 모델 안에 있다는 말은 그의 추정이다. 해설도 확인할 수 없다고 적는다.

@@ -1608,5 +1608,11 @@
   "02.wiki/sources/tech-bridge-matt-palmer-assistant-to-software-factory-three-levels.md": "LiVideo",
   "02.wiki/entities/josh-elman.md": "LiUser",
   "02.wiki/entities/peter-yang.md": "LiUser",
-  "02.wiki/concepts/proactive-vs-aggressive-agents.md": "LiLightbulb"
+  "02.wiki/concepts/proactive-vs-aggressive-agents.md": "LiLightbulb",
+  "01.raw/articles/2026-12-29_앤트로픽이 새 클로드에서 일부러 막은 한 가지.md": "LiNewspaper",
+  "01.raw/articles/2026-12-29_한국에서 한 주에 314만 명이 쓴 피클, 미국 반응은 달랐을까.md": "LiNewspaper",
+  "02.wiki/sources/tech-bridge-theo-anthropic-blocks-pretraining-research.md": "LiVideo",
+  "02.wiki/sources/tech-bridge-pickle-korea-us-ai-assistant-apps.md": "LiVideo",
+  "02.wiki/concepts/compute-multiplier.md": "LiLightbulb",
+  "02.wiki/entities/pickle.md": "LiBoxes"
 }

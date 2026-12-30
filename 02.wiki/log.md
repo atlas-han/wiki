@@ -3555,3 +3555,20 @@ IBM 편은 **수치·사례·자사 제품이 하나도 없는** 10분 프레이
   - 무캡션 0. ⚠️ 모순 표시 하나: 3단계의 사람 허락이 해설에는 있고 원본의 말에는 없다.
 - 시각을 붙인 인용은 해설 자막과, `원본` 표시 인용은 원본 영상의 영어 자동 자막과 기계 대조해 불일치 0.
 - [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).
+
+## [2026-12-30] ingest | Tech Bridge — 12-29 업로드 2편 (새 클로드에서 막은 한 가지 · 314만 명이 쓴 피클)
+
+목록 `--playlist-end 12`(`--skip-download --ignore-no-formats-error`)와 `--flat-playlist` 25편을 대조. vault에 없는 롱폼 2편이 모두 공개라 전부 ingest. 신규 멤버 전용 없음. `Yhck-x6VuLs`는 단건 조회에서 여전히 `subscriber_only`. **대기 목록은 하나.** 자막 429 없음.
+
+**신규 source 2 · concept 1 · entity 1**, 기존 페이지 보강 14개(+ tech-bridge), index **1252 → 1256**(실측 일치).
+
+- `09B63Zc0Wt0`(8:44, 챕터 8) → [[tech-bridge-theo-anthropic-blocks-pretraining-research]]: Theo 영상과 Anthropic 글(2026-12-18)의 한국어 해설. 12-29 19:00 KST 게시.
+  - 신규: [[compute-multiplier]](concept)
+  - 보강: [[theo]] · [[anthropic]] · [[claude-opus-5-6]] · [[fable-5-2]] · [[differential-capability-limitation]] · [[automated-ai-research]] · [[pacing-the-frontier]] · [[embedded-external-evaluators]] · [[reward-hacking]]
+  - 무캡션 0. 원문 대조: 6주 연기의 까닭, 60~90일 법안, Opus 4.5의 51%를 더했다. 하루 토큰 사용액은 원문에서 확인하지 못했다. 페이지화하지 않음: Sam McCandlish · Jeremy Howard.
+- `vF0RRYzTC9I`(8:50, 챕터 9) → [[tech-bridge-pickle-korea-us-ai-assistant-apps]]: 기사와 시장 조사를 모은 해설. 12-30 07:00 KST 게시(`upload_date` 20261229).
+  - 신규: [[pickle]](entity)
+  - 보강: [[muse]](첫 이용자 수) · [[claude-duet]] · [[personal-ai-platform-war]] · [[agent-collaboration-as-search]] · [[proactive-vs-aggressive-agents]]
+  - 무캡션 0. 연합뉴스 · 전자신문 · 헤럴드경제 · Similarweb · 앱스토어 원문 대조. 페이지화하지 않음: 버드 · 에이닷올 · 이음큐브 · 박채근.
+- 시각을 붙인 인용은 해설 자막 또는 Theo 원본의 자동 자막과, `글` · `원문` · `기사` · `앱 설명` 표시 인용은 웹 원문과 기계 대조해 불일치 0.
+- [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).

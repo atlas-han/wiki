@@ -6,9 +6,9 @@ tags: [ai-safety, governance, regulation, evaluation, third-party, speed-limit]
 aliases: [식품 검사관 모델, 제3자 상주 평가자, 평가자 처리량이 제한 속도]
 related: [regulatory-capture, training-time-risk, verification-bottleneck, swiss-cheese-defense-in-depth, race-to-the-top, joint-democratic-oversight, coordinated-vulnerability-disclosure, uk-aisi, existing-law-first]
 first-seen: tech-bridge-dario-amodei-cbs-interview
-sources: [tech-bridge-dario-amodei-cbs-interview, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-jensen-huang-cbs-interview, tech-bridge-nadella-copilot-autopilot]
+sources: [tech-bridge-dario-amodei-cbs-interview, tech-bridge-musk-shotwell-cross-lab-peer-review, tech-bridge-jensen-huang-cbs-interview, tech-bridge-nadella-copilot-autopilot, tech-bridge-theo-anthropic-blocks-pretraining-research]
 created: 2026-09-16
-updated: 2026-09-29
+updated: 2026-12-30
 ---
 
 # 상주 외부 평가자
@@ -90,3 +90,11 @@ CBS 진행자가 [[jensen-huang|Jensen Huang]]에게 *"왜 AI판 FDA나 FAA를 �
 - ⚠️ **독립성이 다르다.** Nadella가 *"있어 왔다"* 고 하는 평가자는 **제3자가 아니라 OpenAI와 MS가 서로의 안에서** 하는 테스트다 — 이해관계가 얽힌 두 파트너. 이 페이지의 정의(**소속은 회사 밖**)에 비추면 **1단계 이전**이다. Nadella 자신이 업계 단위라면 *"Sam and I"* 가 정하는 것이 아니어야 한다고 짚는 것이 그 한계의 인정이다.
 - ⚠️ **Contradiction (Huang 편과):** 같은 주(추정)에 [[jensen-huang|Huang]]은 *"새 법 전에 현행 법"*, Nadella는 *"사고 후가 아니라 사전"* + *"in time … new"*. 단 Nadella도 **엔지니어링 먼저, 그다음 규제**(16:42~16:52)라는 순서를 둔다.
 - ⚠️ ko가 *embedded evaluators* 를 **"통합 평가자"** 로(`en` *"integrated evaluators"*), *"Sam and I … not just"* 를 **"샘과 나만이 … 결정했습니다"** 로 뒤집는다(17:13~17:18). ko만 읽으면 **두 CEO가 이미 정했다**는 뜻이 된다.
+
+## 2026-12-30 — 직원 수준의 접근, 그리고 말할 수 없는 것 ([[tech-bridge-theo-anthropic-blocks-pretraining-research]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 Theo 영상의 영어 자동 자막, `글` 표시는 Anthropic의 2026-12-18 글 원문).
+
+- 글은 외부 평가자에게 직원과 비슷한 접근을 준다고 한다: *"so they can check our safety and security work"*(글)
+- Theo는 그 평가자들의 불만을 전한다: *"they complained a lot about what they were and weren't allowed to share."*(원본 06:25~06:28) 한국어 해설은 이 대목을 옮기지 않는다.
+- 접근과 공개는 다른 권한이다. 안을 볼 수 있어도 본 것을 말할 수 없으면 바깥의 검증은 거기서 멈춘다(위키의 읽기). ⚠️ 평가자의 보고서는 위키가 열지 않았다.

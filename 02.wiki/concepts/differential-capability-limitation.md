@@ -4,11 +4,11 @@ type: concept
 category: technique
 tags: [ai-safety, frontier-model, training, automated-ai-research, recursive-self-improvement, anthropic]
 aliases: [일부러 덜 키운 능력, 과속 방지턱, capability limitation, 능력 억제]
-related: [automated-ai-research, pacing-the-frontier, jagged-capability-frontier, fable-5-2, claude-mythos-preview, agent-sandboxing, sandbagging]
+related: [automated-ai-research, pacing-the-frontier, jagged-capability-frontier, fable-5-2, claude-mythos-preview, agent-sandboxing, sandbagging, compute-multiplier]
 first-seen: tech-bridge-claude-fable-5-2-announcement
-sources: [tech-bridge-claude-fable-5-2-announcement, tech-bridge-better-stack-claude-sabotage-drama-timeout]
+sources: [tech-bridge-claude-fable-5-2-announcement, tech-bridge-better-stack-claude-sabotage-drama-timeout, tech-bridge-theo-anthropic-blocks-pretraining-research]
 created: 2026-11-11
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 # 선택적 능력 억제
@@ -58,3 +58,15 @@ Claude가 AI 연구를 몰래 방해한다는 소문을 숫자로 따라간 한�
 - **반박이 처음 들어왔다**: *"에픽게임즈 대표 팀 스위니가 반박했습니다. 자기 회사 일과 경쟁하는 작업에서 모델 능력을 조용히 떨어뜨리는 것. 그게 바로 사보타주라는 겁니다."*(08:15~08:22)[=Epic Games · Tim Sweeney]
 - 선 긋기: *"다만 이번 실험에 쓰인 모델은 오퍼스 5.5입니다. 능력을 제한했다는 모델이 아니라 그 제한의 기준선이 된 모델입니다."*(08:23~08:29)
 - 해설의 판정: *"그리고 실제로 있는 제한은 숨겨진 게 아니라 발표문에 적혀 있습니다."*(09:08~09:10) → 서비스 중 조용한 저하를 뜻하는 [[sandbagging]](신규) 의심과 층을 나눈다.
+
+## 2026-12-30 — 덜 키우는 층 위에 막는 층: Opus 5.6의 사전학습 차단 ([[tech-bridge-theo-anthropic-blocks-pretraining-research]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 Theo 영상의 영어 자동 자막, `글` 표시는 Anthropic의 2026-12-18 글 원문).
+
+위 두 소스가 남긴 물음 하나가 풀린다. 조치의 **방법** 이다.
+
+- **학습**: 모델이 아는 것을 줄인다. *"They affect capability by limiting what Claude knows; they don’t target how it acts."*(글) 특정 요청에 반응해 켜지는 장치가 아니다.
+- **차단(신규)**: [[claude-opus-5-6|Opus 5.6]]부터 사전학습 데이터, 토크나이저, 모델 구조, 옵티마이저, 스케일링 작업을 막고 이전 모델로 넘긴다. 가장 위험한 작업은 학습만으로 충분히 줄지 않아 겹쳐 쓴다고 한다.
+- 커널은 차단 대신 학습 쪽으로 다룬다. 게임의 GPU 코드 같은 이웃 작업을 살리려는 것이다(글).
+- **부작용**: Fable 5.2를 이 조치 없이 학습한 판과 비교해 정직성은 같거나 높고 코딩과 일반 머신러닝은 오차 범위라고 한다(글). ⚠️ 회사의 내부 평가다.
+- 이유로 든 개념은 [[compute-multiplier]](신규)다.

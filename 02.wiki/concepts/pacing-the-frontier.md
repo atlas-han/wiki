@@ -3,11 +3,11 @@ title: 프론티어의 속도 조절 (Pacing the Frontier)
 type: concept
 category: theory
 tags: [ai-safety, governance, openai, deployment, alignment, bottleneck]
-related: [training-time-risk, slowdown-within-lead-margin, agi-definition, compute-constrained-growth, embedded-external-evaluators, joint-democratic-oversight, existing-law-first]
+related: [training-time-risk, slowdown-within-lead-margin, agi-definition, compute-constrained-growth, embedded-external-evaluators, joint-democratic-oversight, existing-law-first, compute-multiplier]
 first-seen: tech-bridge-brockman-agi-era-defender-window
-sources: [tech-bridge-brockman-agi-era-defender-window, tech-bridge-altman-benioff-dreamforce, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-jensen-huang-cbs-interview]
+sources: [tech-bridge-brockman-agi-era-defender-window, tech-bridge-altman-benioff-dreamforce, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-jensen-huang-cbs-interview, tech-bridge-theo-anthropic-blocks-pretraining-research]
 created: 2026-09-20
-updated: 2026-09-25
+updated: 2026-12-30
 ---
 
 # 프론티어의 속도 조절 (Pacing the Frontier)
@@ -88,3 +88,12 @@ CBS 진행자가 David Sacks의 말(*"AI 개발 속도를 늦추면 미국 경�
 ⚠️ **귀속 주의** — *"not faster than we should"* 는 **Huang이 Sacks에게 귀속한 해석**이고(*"맥락은 정확히 모르겠지만"*), Sacks의 전언된 원문은 **감속의 비용**만 말한다. 이 위키는 이것을 **Huang의 문장**으로 적는다.
 
 ⚠️ 같은 인터뷰에서 Huang은 *"누구와도 상관없이 가능한 한 빨리"*(16:01~16:07)라고도 하고, 랩들은 *"컴퓨팅의 상당 부분을 AI 안전으로 옮겨야"*(03:24~03:37) 한다고도 한다. **"해야 할 속도"가 실제로 무엇을 멈추는지는 이 페이지의 다른 화자들과 마찬가지로 말하지 않는다.**
+
+## 2026-12-30 — Anthropic판 속도 조절: 6주 연기 · 14일 대기 ([[tech-bridge-theo-anthropic-blocks-pretraining-research]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 Theo 영상의 영어 자동 자막, `글` 표시는 Anthropic의 2026-12-18 글 원문).
+
+- *"다음 번에 AI를 크게 학습시키는 일을 적어도 6주 미뤘습니다."*(06:31~06:33) 까닭은 주로 모델 가중치 보안과 정렬이다(글).
+- 새 모델을 능력 연구에 쓰기 전 14일을 기다리는 방법을 시험한다. 법으로는 60~90일을 제안한다(글).
+- 이 페이지의 앞선 화자들이 말하지 않은 것, **무엇을 얼마나 멈추는가** 에 숫자가 붙었다. ⚠️ 자발적 조치이고 지켰는지 확인할 방법은 글에 없다.
+- 다른 회사의 속도도 늦추려 한다는 점이 다르다. 공개 모델의 연구 능력을 막는 것은 자기 개발이 아니라 **남의 개발** 에 거는 제동이다(위키의 읽기).

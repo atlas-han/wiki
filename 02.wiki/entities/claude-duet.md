@@ -5,9 +5,9 @@ category: product
 tags: [anthropic, claude, proactive-assistant, always-on-agents, personal-agent, approval-gate, secondhand-claims]
 aliases: [Duet, 클로드 듀엣]
 links: []
-sources: [tech-bridge-claude-duet-proactive-assistant]
+sources: [tech-bridge-claude-duet-proactive-assistant, tech-bridge-pickle-korea-us-ai-assistant-apps]
 created: 2026-10-24
-updated: 2026-10-24
+updated: 2026-12-30
 ---
 
 # Claude Duet
@@ -42,3 +42,11 @@ updated: 2026-10-24
 ## References
 
 - [[tech-bridge-claude-duet-proactive-assistant]] · [[anthropic]] · [[claude-opus-5-5]] · [[claude-code]]
+
+## 2026-12-30 — 한국 주간 이용자 6위, 여섯 앱 중 혼자 줄었다 ([[tech-bridge-pickle-korea-us-ai-assistant-apps]])
+
+한국어 해설(내레이션 전달, 인용은 ko-orig). 숫자는 설명란의 기사와 조사 원문을 열어 대조했다.
+
+- 12-21~27 한국 주간 이용자 315,455명, 조사한 비서 앱 6종 중 6위다. 전주보다 9.6% 줄었고 나머지 다섯은 모두 늘었다(와이즈앱 · 리테일 추정, 연합뉴스).
+- 해설은 *"약 32만 명이 썼어요."*(03:51~03:54)라고만 하고 감소는 말하지 않는다. ko ASR은 이름을 *클로바더블* 로 적었다.
+- ⚠️ 모바일 앱만 센 값이다. 웹이나 데스크톱에서 쓰는 사람은 들어 있지 않을 수 있다.

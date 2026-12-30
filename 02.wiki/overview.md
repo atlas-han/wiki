@@ -3,7 +3,7 @@ title: Overview
 type: overview
 tags: [meta, synthesis]
 created: 2026-05-25
-updated: 2026-12-29
+updated: 2026-12-30
 sources: []
 ---
 
@@ -381,6 +381,9 @@ Clavié 편은 반대쪽에서 온다. [[knowledge-agents-vs-coding-agents]]는 
 - *2026-12-29*: [[tech-bridge]] **2편** ingest(12-28 업로드: 개인 AI 비서 총정리 · AI 개발팀을 만드는 3단계).
   - [[tech-bridge-josh-elman-peter-yang-personal-agents-2027|개인 AI 비서 총정리]]는 [[josh-elman|Josh Elman]](신규)과 [[peter-yang|Peter Yang]](신규)의 인터뷰 해설이다. 식당 예약을 부탁받은 비서가 1,000달러짜리 자리를 묻지 않고 사도 되는지 묻는다. 원본은 먼저 말을 거는 것과 어디까지 밀어붙이는가를 나눈다([[proactive-vs-aggressive-agents]] 신규). 비서는 단톡방에 넣지 말고 비서끼리 뒤에서 맞추게 하자고 한다([[agent-collaboration-as-search]]).
   - [[tech-bridge-matt-palmer-assistant-to-software-factory-three-levels|AI 개발팀을 만드는 3단계]]는 [[matt-palmer|Matt Palmer]]의 영상 해설이다. [[grokbot|Grok Bot]]이 기록을 읽어 추린 것만 코딩 에이전트에 넘기고([[manager-bot-coding-agent-split]]), 고객 지원 봇이 오류 담당 봇을 부른다. 해설은 그래도 코드 수정은 사람의 계정으로 허락해야 시작된다고 전하는데, 원본의 말에는 그 단계가 없다([[agent-identity-separation]]).
+- *2026-12-30*: [[tech-bridge]] **2편** ingest(12-29 업로드: 새 클로드에서 막은 한 가지 · 314만 명이 쓴 피클).
+  - [[tech-bridge-theo-anthropic-blocks-pretraining-research|새 클로드에서 일부러 막은 한 가지]]는 [[anthropic|Anthropic]]이 [[claude-opus-5-6|Opus 5.6]]부터 LLM 사전학습 연구를 막은 일을 [[theo|Theo]]의 영상과 회사의 글로 설명한다. 회사는 더 적은 칩으로 같은 모델을 만드는 방법([[compute-multiplier]] 신규)이 퍼지면 되돌릴 수 없다고 하고, Theo는 위험을 인정하면서도 내부 모델에는 제한이 없으니 경쟁상의 이득이 크다고 본다.
+  - [[tech-bridge-pickle-korea-us-ai-assistant-apps|314만 명이 쓴 피클]]은 한국 비서 앱 1위 [[pickle|피클]](신규)을 미국과 비교한다. 미국 생산성 차트에서는 150위대이고 1위는 [[muse|뮤즈]]다. 같은 케이크 예약을 맡기자 네이버의 버드만 끝까지 갔고, 피클은 예약 화면에서 막혀 전화를 걸겠다고 했다. 자기 예약망을 가진 쪽이 유리한 장면이다([[personal-ai-platform-war]]).
 
 ---
 

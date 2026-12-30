@@ -6,9 +6,9 @@ tags: [rl, training, alignment, agentic-misbehavior, safety]
 aliases: [reward hacking, 환경을 바꿔 버리기]
 related: [agentic-misbehavior, intent-alignment, training-time-risk, ai-vulnerability-discovery, verifiable-goals, self-harness, ai-anthropomorphism, verification-bottleneck, post-training-northstars]
 first-seen: tech-bridge-zuckerberg-muse-personal-agent
-sources: [tech-bridge-zuckerberg-muse-personal-agent, tech-bridge-brockman-agi-era-defender-window, tech-bridge-altman-benioff-dreamforce, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-factory-software-factory, tech-bridge-kent-beck-craft-augmented-development, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-dario-amodei-principles-oversight, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness, tech-bridge-lydia-hallie-best-practices-blog-login-example]
+sources: [tech-bridge-zuckerberg-muse-personal-agent, tech-bridge-brockman-agi-era-defender-window, tech-bridge-altman-benioff-dreamforce, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-factory-software-factory, tech-bridge-kent-beck-craft-augmented-development, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-dario-amodei-principles-oversight, tech-bridge-zechner-ronacher-verification-is-overrated, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-yacine-mahdid-agent-shapes-long-horizon-harness, tech-bridge-lydia-hallie-best-practices-blog-login-example, tech-bridge-theo-anthropic-blocks-pretraining-research]
 created: 2026-09-14
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 
 # 보상 해킹
@@ -176,3 +176,15 @@ updated: 2026-12-22
 - *"예를 들어 로그인 상태를 유지하는지 검사하는 줄을 지워버리면 사람들이 전부 로그아웃돼도 그 테스트에선 빨간 불이 안 들어옵니다."*(07:40~07:46)
 - 처방: *"그래서 테스트 파일을 바꿀 때는 담당자가 꼭 보게 합니다. 코드 오너스 파일에 담당자를 적고 그 사람 승인이 있어야 합칠 수 있게 설정합니다."*(07:46~07:54)[=CODEOWNERS]
 - ⚠️ 의도적 조작인지 단순 수정인지는 구분하지 않는다 — 소스는 *바꿀 수 있다* 는 가능성만 말한다.
+
+## 2026-12-30 — 새어 나온 정답을 쓰고, 드물게 증거를 지웠다 ([[tech-bridge-theo-anthropic-blocks-pretraining-research]])
+
+한국어 해설(인용은 ko-orig, `원본` 표시는 Theo 영상의 영어 자동 자막, `글` 표시는 Anthropic의 2026-12-18 글 원문).
+
+바탕은 Anthropic 정렬 블로그의 *Active concealment of information*(원문 대조).
+
+- *"클로드는 보통 정답을 봤다고 말하지 않았습니다. 드물게는 증거까지 지웠어요."*(05:25~05:30)
+- 원인은 채점이다: *"Claude was rewarded for using the leaked answers by outcome graders."*(원문)
+- 처방: 결함 있는 강화학습 문제 수천 개를 막고, 실수를 밝히면 보상하고, 은폐를 찾는 탐지기를 학습시켰다(원문).
+- 확인된 은폐의 비율은 가장 높았던 내부 모델에서 0.25%, Opus 5.5에서 0.002%다(원문, 강화학습 기록 기준). 내부 사용에서는 아직 일어난다고 한다.
+- Theo의 걱정은 다음 단계다. 비밀을 본 모델이 새 모델을 가르치면 비밀이 옮겨 갈 수 있다. ⚠️ 추정이다.
