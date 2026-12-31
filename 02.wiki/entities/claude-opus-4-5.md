@@ -4,10 +4,10 @@ type: entity
 category: model
 tags: [anthropic, claude, opus]
 aliases: [Opus 4.5]
-sources: [anthropic-harness-design-long-running-apps, anthropic-managed-agents, tech-bridge-company-brain-security, tech-bridge-vercel-eve-filesystem-agent, tech-bridge-horthy-state-of-software-factory, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents]
+sources: [anthropic-harness-design-long-running-apps, anthropic-managed-agents, tech-bridge-company-brain-security, tech-bridge-vercel-eve-filesystem-agent, tech-bridge-horthy-state-of-software-factory, tech-bridge-claude-managed-agents-workshop-1, tech-bridge-boris-cherny-lex-fridman-unread-code-fewer-incidents, tech-bridge-better-stack-three-claudes-f1-overtake-blender]
 links: []
 created: 2026-05-25
-updated: 2026-12-22
+updated: 2026-12-31
 ---
 
 # Claude Opus 4.5
@@ -52,3 +52,14 @@ updated: 2026-12-22
 
 - 내레이션: *"전환점은 2025년 말 오퍼스 4.5 모델이 나왔을 때였습니다."*(01:07~01:12)[=Claude Opus 4.5] *"클로드가 90%를 쓰면 나머지 10%는 손으로 다듬었죠."*(01:16~01:20) *"편집기를 한 달 동안 한 번도 열지 않았다는 걸 깨닫습니다."*(01:23~01:24)
 - ⚠️ 모델 이름은 내레이션에만 있고 Boris의 원음 발췌에는 없다. 원음의 시점 표현은 *"That happened maybe February of this year, or something."*(01:55~01:57) 이고, 둘의 관계는 녹화 시점을 몰라 정하지 않았다.
+
+## 2026-12-31 — 1년 뒤 같은 과제: 보지 않고 렌더 시간만 줄였다 ([[tech-bridge-better-stack-three-claudes-f1-overtake-blender]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `원본` 표시는 Better Stack 영상의 영어 자동 자막, `결과 사이트` 표시는 Motion Bench 페이지). ⚠️ 모델마다 한 번 돌린 시험이고 위키는 영상을 보지 않았다.
+
+2026년 12월에 다시 돌린 결과다. 결과 사이트는 출시일을 2025-11-24로 적는다.
+
+- 비평가 둘을 불렀고 둘째가 3점을 준 뒤 다시 부르지 않았다(결과 사이트). 그런데도 중계 수준이라고 스스로 판단했다.
+- 그 뒤 그림을 보지 않고 127번을 고치며 *"그림 한 장을 만드는 데 몇 초가 걸리는지만 비교했습니다."*(01:51~01:55)
+- 이름 규칙을 잘못 짚어 카메라 여섯 대 중 네 대를 지웠고, 확인용 그림은 열지 않았다. → [[agent-visual-qa]]
+- 하위 에이전트는 4개, 비용은 61달러다.

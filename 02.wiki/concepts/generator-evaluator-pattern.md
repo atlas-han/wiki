@@ -3,11 +3,11 @@ title: Generator–Evaluator Pattern
 type: concept
 category: pattern
 tags: [agent, multi-agent, gan, evaluation, feedback-loop, llm-as-judge, online-evals]
-related: [agent-harness-design, sprint-contract, dynamic-workflows, self-harness, token-roles, trusted-throughput, managed-agents, verifiable-goals, agent-skills, slop-probes, ai-slop, adjective-verb-steering, no-one-shot-design, system-1-model, jev, automated-ai-research, yaml-agent-eval-pipeline, cross-model-prior-intersection, three-level-agent-review, flaky-tests, generator-discriminator-gap, review-loop-termination]
+related: [agent-harness-design, sprint-contract, dynamic-workflows, self-harness, token-roles, trusted-throughput, managed-agents, verifiable-goals, agent-skills, slop-probes, ai-slop, adjective-verb-steering, no-one-shot-design, system-1-model, jev, automated-ai-research, yaml-agent-eval-pipeline, cross-model-prior-intersection, three-level-agent-review, flaky-tests, generator-discriminator-gap, review-loop-termination, plausibility-critic-trap]
 first-seen: anthropic-harness-design-long-running-apps
-sources: [anthropic-harness-design-long-running-apps, tech-bridge-claude-platform-agent-era, tech-bridge-trusted-throughput, tech-bridge-flutter-ai-workflow, tech-bridge-multimodal-commerce-agent, tech-bridge-claude-code-team-workflow, tech-bridge-ai-native-sdlc, tech-bridge-cursor-legacy-refactoring, tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-one-designer-plus-ai, tech-bridge-tokens-should-have-jobs, tech-bridge-jev-agent-harness, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-introspection-loop-is-the-product, tech-bridge-wandb-aria-self-improving-agent, tech-bridge-factory-software-factory, tech-bridge-pocock-pr-bottleneck, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-just-in-time-ontology, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-three-level-agent-review, tech-bridge-annie-wang-harness-four-designs, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-codex-agents-that-dont-quit, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6, tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]
+sources: [anthropic-harness-design-long-running-apps, tech-bridge-claude-platform-agent-era, tech-bridge-trusted-throughput, tech-bridge-flutter-ai-workflow, tech-bridge-multimodal-commerce-agent, tech-bridge-claude-code-team-workflow, tech-bridge-ai-native-sdlc, tech-bridge-cursor-legacy-refactoring, tech-bridge-knowledge-work-agent-infrastructure, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-one-designer-plus-ai, tech-bridge-tokens-should-have-jobs, tech-bridge-jev-agent-harness, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-introspection-loop-is-the-product, tech-bridge-wandb-aria-self-improving-agent, tech-bridge-factory-software-factory, tech-bridge-pocock-pr-bottleneck, tech-bridge-kimchi-cost-per-task-harness, tech-bridge-just-in-time-ontology, tech-bridge-claude-managed-agents-workshop-2, tech-bridge-three-level-agent-review, tech-bridge-annie-wang-harness-four-designs, tech-bridge-ai-labs-claude-code-verification-review-loop, tech-bridge-codex-agents-that-dont-quit, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6, tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious, tech-bridge-better-stack-three-claudes-f1-overtake-blender]
 created: 2026-05-25
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 
 # Generator–Evaluator Pattern
@@ -367,3 +367,16 @@ generator–evaluator가 아니라 **evaluator–evaluator**다. 회의적 평�
 
 - *"답을 만든 대화창에서 그대로 자기 답을 평가하게 하면 영 미덥지 못하다는 거예요."*(05:28~05:33) 순서는 결과를 재는 바깥 프로그램이 먼저, 어려우면 새 대화창이다. 원문은 모델이 좋아지면 풀릴 문제로 보면서도 2026년 10월에는 바깥 검증을 고집하라고 한다.
 - ⭐ 무엇을 채점할지도 말한다. 기온을 찍어서 맞힌 답보다 위치를 확인하고 찾아 0.5도 틀린 답을 높게 친다: *"내 위치에 맞게 찾아봤는지는 따로 살펴야죠."*(06:03~06:06) 내일도 맡길 일이라면 결과와 함께 과정을 채점하라는 뜻이다.
+
+## 2026-12-31 — 같은 과제, 비평가 쓰는 법의 1년 ([[tech-bridge-better-stack-three-claudes-f1-overtake-blender]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `원본` 표시는 Better Stack 영상의 영어 자동 자막, `결과 사이트` 표시는 Motion Bench 페이지). ⚠️ 모델마다 한 번 돌린 시험이고 위키는 영상을 보지 않았다.
+
+| | 비평가 | 결과 |
+|---|---|---|
+| Opus 4.5 | 둘을 부르고 3점을 받은 뒤 그만둠 | 스스로 합격시키고 속도만 줄임 |
+| Opus 5 | 2점을 넘긴 적 없음, 눈가림 시험 두 번 | 엄격했지만 차의 방향을 놓침 |
+| Opus 5.6 | 눈가림 평가 여섯 차례, 216건 | 5.2 → 6.1, 대신 실제와 같던 부분을 고침 |
+
+- 평가자를 나누는 것만으로 풀리지 않는 두 가지가 보인다. 평가를 **그만둘 자유** 가 만드는 쪽에 있었고(1월), 평가가 **그럴듯함** 을 물으면 사실이 지워진다(12월). → [[plausibility-critic-trap]](신규)
+- ⚠️ 비평가는 모델마다 스스로 부른 것이라 점수를 모델끼리 비교할 수 없다.

@@ -282,8 +282,10 @@ sources:
   - tech-bridge-matt-palmer-assistant-to-software-factory-three-levels
   - tech-bridge-theo-anthropic-blocks-pretraining-research
   - tech-bridge-pickle-korea-us-ai-assistant-apps
+  - tech-bridge-anthropic-claude-desktop-device-check-apology
+  - tech-bridge-better-stack-three-claudes-f1-overtake-blender
 created: 2026-06-03
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # Tech Bridge
@@ -2671,5 +2673,21 @@ updated: 2026-12-30
 - 게시: `upload_date` 20261229, `timestamp` 기준 12-30 07:00 KST.
 - 자막: ko-orig 전부 내레이션, 무캡션 0.
 - 설명란의 기사 세 편과 Similarweb, 앱스토어를 열어 숫자를 대조했다. ⚠️ ko ASR이 앱 이름 셋을 잘못 적었다(클로드 듀엣 · 이음큐브 · 에이닷). 해설은 듀엣만 이용자가 줄었다는 사실을 뺐다.
+
+**멤버 전용**: 신규 없음. `Yhck-x6VuLs` 지속(단건 조회 `subscriber_only`). **대기 목록은 하나.**
+
+## 2026-12-30 업로드 2편 — 클로드 데스크톱 기기 검사(Anthropic) · 세 클로드의 F1 재현(Better Stack) (2026-12-31 ingest)
+
+[[tech-bridge-anthropic-claude-desktop-device-check-apology|VPN부터 백신까지 확인한 클로드, 결국 사과했습니다]](`AekGeDRhjRM`, 8:47, 공식 챕터 5) — Anthropic 도움말과 사과문의 해설 ([[device-fingerprinting]](신규) · [[anthropic]] · [[addy-osmani]] · [[hidden-harness-calls]])
+
+- 게시: 12-30 19:00 KST.
+- 자막: ko-orig 전부 내레이션, 무캡션 0.
+- 도움말 원문을 대조했다. 해설이 뺀 것은 보안 칩의 공개 키, 프록시, 버전 번호다. ⚠️ BleepingComputer 기사는 403, X의 사과문은 열지 않았다.
+
+[[tech-bridge-better-stack-three-claudes-f1-overtake-blender|같은 F1 장면을 클로드에 맡겼더니 1년 사이 이렇게 달라졌다]](`39lAsFV0NX4`, 8:33, 공식 챕터 7) — Better Stack의 *Claude in January vs December (Same Prompt)* 해설 ([[plausibility-critic-trap]](신규) · [[better-stack]] · [[claude-opus-5-6]] · [[claude-opus-4-5]] · [[agent-visual-qa]] · [[generator-evaluator-pattern]] · [[viewpoint-bug-report]] · [[verifiable-goals]])
+
+- 게시: `upload_date` 20261230, `timestamp` 기준 12-31 07:00 KST.
+- 자막: ko-orig 전부 내레이션. ⚠️ 무캡션 네 곳(02:28~02:41 · 04:12~04:25 · 07:21~07:39 · 07:45~07:51)은 영상 재생 자리로 보인다.
+- 원본(`MN0w_7LUGec`, 10:23)의 자동 자막과 결과 사이트를 대조했다. 7월 모델이 기억으로 경기장을 만든 까닭(지도 서버가 응답하지 않음)은 결과 사이트에만 있다.
 
 **멤버 전용**: 신규 없음. `Yhck-x6VuLs` 지속(단건 조회 `subscriber_only`). **대기 목록은 하나.**

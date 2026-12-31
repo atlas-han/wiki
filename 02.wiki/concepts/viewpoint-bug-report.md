@@ -6,9 +6,9 @@ tags: [visual-debugging, bug-report, screenshot, reproduction, regression-test, 
 aliases: [viewpoint bug report, 같은 자리에 서서 보게 하기, 화면과 한마디]
 related: [agent-visual-qa, agent-verification-skill, agent-drivable-app, verifiable-goals, failure-condition-brief]
 first-seen: tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game
-sources: [tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game, tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching]
+sources: [tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game, tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching, tech-bridge-better-stack-three-claudes-f1-overtake-blender]
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-31
 ---
 
 # 시점 붙은 버그 보고 (Viewpoint Bug Report)
@@ -55,3 +55,11 @@ updated: 2026-12-25
 
 - [[thariq-shihipar|Thariq]]: *"record yourself playing the game and point at things and be like, Hey, this is what I like. this is what I don't like"*(07:35~07:41)
 - 이 페이지의 둘째 사례(깜빡임)는 화면 한 장으로 모자라 말을 보탰다. 녹화는 **자리와 동작을 함께** 준다. 대신 에이전트가 영상을 읽을 수 있어야 하고, 어느 순간인지는 여전히 사람이 가리킨다. ⚠️ 권한 방법이고, xQc가 실제로 써 본 결과는 영상에 없다.
+
+## 2026-12-31 — 한마디로 충분했던 경우: 차의 방향 ([[tech-bridge-better-stack-three-claudes-f1-overtake-blender]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `원본` 표시는 Better Stack 영상의 영어 자동 자막, `결과 사이트` 표시는 Motion Bench 페이지). ⚠️ 모델마다 한 번 돌린 시험이고 위키는 영상을 보지 않았다.
+
+- 사람의 한마디는 차의 방향을 고치라는 것이었다. Opus 5는 *"50분 만에 원인을 찾았습니다."*(04:41~04:43) 원인은 시작 14분 뒤에 쓴 코드 한 줄이었다.
+- 이 페이지의 사례들과 달리 시점이 필요 없었다. 결함이 모든 차, 모든 순간에 있었기 때문이다. 자리를 붙이는 일은 **한곳에서만 보이는 결함** 에 값이 있다(위키의 읽기).
+- 고친 뒤 스스로 다시 검사해, 고치다가 만든 결함(바퀴가 최대 361mm 뜸)도 찾았다(결과 사이트).

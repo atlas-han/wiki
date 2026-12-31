@@ -3,7 +3,7 @@ title: Overview
 type: overview
 tags: [meta, synthesis]
 created: 2026-05-25
-updated: 2026-12-30
+updated: 2026-12-31
 sources: []
 ---
 
@@ -384,6 +384,9 @@ Clavié 편은 반대쪽에서 온다. [[knowledge-agents-vs-coding-agents]]는 
 - *2026-12-30*: [[tech-bridge]] **2편** ingest(12-29 업로드: 새 클로드에서 막은 한 가지 · 314만 명이 쓴 피클).
   - [[tech-bridge-theo-anthropic-blocks-pretraining-research|새 클로드에서 일부러 막은 한 가지]]는 [[anthropic|Anthropic]]이 [[claude-opus-5-6|Opus 5.6]]부터 LLM 사전학습 연구를 막은 일을 [[theo|Theo]]의 영상과 회사의 글로 설명한다. 회사는 더 적은 칩으로 같은 모델을 만드는 방법([[compute-multiplier]] 신규)이 퍼지면 되돌릴 수 없다고 하고, Theo는 위험을 인정하면서도 내부 모델에는 제한이 없으니 경쟁상의 이득이 크다고 본다.
   - [[tech-bridge-pickle-korea-us-ai-assistant-apps|314만 명이 쓴 피클]]은 한국 비서 앱 1위 [[pickle|피클]](신규)을 미국과 비교한다. 미국 생산성 차트에서는 150위대이고 1위는 [[muse|뮤즈]]다. 같은 케이크 예약을 맡기자 네이버의 버드만 끝까지 갔고, 피클은 예약 화면에서 막혀 전화를 걸겠다고 했다. 자기 예약망을 가진 쪽이 유리한 장면이다([[personal-ai-platform-war]]).
+- *2026-12-31*: [[tech-bridge]] **2편** ingest(12-30 업로드: 클로드 데스크톱 기기 검사 · 세 클로드의 F1 재현).
+  - [[tech-bridge-anthropic-claude-desktop-device-check-apology|VPN부터 백신까지 확인한 클로드]]는 [[anthropic|Anthropic]]이 계정을 대량으로 파는 쪽을 찾으려고 데스크톱 앱에서 일부 개인 계정의 기기 정보를 모았다가 중단한 일을 다룬다([[device-fingerprinting]] 신규). 회사는 대화와 문서는 읽지 않았다고 하면서도 코드가 필요보다 넓었다고 인정했다. 기기에 남은 파일로는 내 정보가 넘어갔는지 알 수 없다.
+  - [[tech-bridge-better-stack-three-claudes-f1-overtake-blender|같은 F1 장면을 맡긴 세 클로드]]는 [[better-stack|Better Stack]]의 3D 재현 시험을 옮긴다. 1월 모델은 확인용 그림을 뽑고 열지 않았고, 7월 모델의 에이전트 48개는 차가 옆으로 달리는 것을 놓쳤다. 12월의 [[claude-opus-5-6|Opus 5.6]]은 가장 비슷했지만 비평가의 지적에 밀려 실제로 부서져 있던 날개를 멀쩡하게 고쳤다([[plausibility-critic-trap]] 신규).
 
 ---
 

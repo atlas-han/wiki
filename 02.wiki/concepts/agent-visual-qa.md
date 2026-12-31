@@ -3,11 +3,11 @@ title: Agent Visual QA
 type: concept
 category: technique
 tags: [qa, verification, multimodal, completeness, design]
-related: [generator-evaluator-pattern, agent-verification-skill, verification-bottleneck, skill-evals, multimodal-elicitation, design-handoff-friction, watermelon-slicing-review, agent-prepared-evaluation, viewpoint-bug-report]
+related: [generator-evaluator-pattern, agent-verification-skill, verification-bottleneck, skill-evals, multimodal-elicitation, design-handoff-friction, watermelon-slicing-review, agent-prepared-evaluation, viewpoint-bug-report, plausibility-critic-trap]
 first-seen: tech-bridge-one-designer-plus-ai
-sources: [tech-bridge-one-designer-plus-ai, tech-bridge-factory-software-factory, tech-bridge-agentcraft-strategy-game, tech-bridge-railway-polished-internal-tools, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-lauren-tan-dont-build-factory-yet, tech-bridge-yk-sugi-google-ai-code-review-watermelon, tech-bridge-lucas-meijer-agent-prepares-your-evaluation, tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game, tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]
+sources: [tech-bridge-one-designer-plus-ai, tech-bridge-factory-software-factory, tech-bridge-agentcraft-strategy-game, tech-bridge-railway-polished-internal-tools, tech-bridge-greptile-daksh-gupta-build-review-agent, tech-bridge-lauren-tan-dont-build-factory-yet, tech-bridge-yk-sugi-google-ai-code-review-watermelon, tech-bridge-lucas-meijer-agent-prepares-your-evaluation, tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game, tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town, tech-bridge-better-stack-three-claudes-f1-overtake-blender]
 created: 2026-09-15
-updated: 2026-12-25
+updated: 2026-12-31
 ---
 
 # Agent Visual QA
@@ -106,3 +106,11 @@ updated: 2026-12-25
 
 - [[openai|OpenAI]]가 공개한 프롬프트(내레이션 전달): *"참고 그림과 결과를 비교해서 가장 크게 어긋난 것부터 고치라고 시켰거든요."*(07:06~07:10)
 - 비교할 기준 그림과 **고치는 순서** 를 함께 준 시각 검증이다. 긴 작업이 작은 흠에 시간을 쓰는 것을 막는 지시로 읽힌다(위키의 읽기). 원문 프롬프트는 확인하지 않았다.
+
+## 2026-12-31 — 뽑아 놓고 열지 않은 확인, 봤지만 묻지 않은 방향 ([[tech-bridge-better-stack-three-claudes-f1-overtake-blender]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `원본` 표시는 Better Stack 영상의 영어 자동 자막, `결과 사이트` 표시는 Motion Bench 페이지). ⚠️ 모델마다 한 번 돌린 시험이고 위키는 영상을 보지 않았다.
+
+- **열지 않았다**(Opus 4.5): *"클로드는 확인용 그림까지 뽑아 놓고 열어보지 않았습니다."*(02:18~02:22) 검증 단계가 있다는 것과 결과를 봤다는 것은 다르다. 그림을 읽은 기록이 있는지를 확인해야 한다(위키의 읽기).
+- **보고도 놓쳤다**(Opus 5): 비평가들은 장난감 같은 질감과 23도 기울기를 찾았지만, 모든 차가 옆을 보고 달리는 것은 말하지 않았다. 진행자의 말: *"it just seems odd to me that none of them were able to see this issue."*(원본 05:59~06:02)
+- 고친 뒤의 확인은 그림이 아니라 숫자였다. 825프레임의 방향 오차를 쟀다(결과 사이트). 잴 수 있는 성질은 재고, 시각 검증은 잴 수 없는 것에 쓴다.

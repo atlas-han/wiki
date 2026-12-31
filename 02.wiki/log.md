@@ -3572,3 +3572,20 @@ IBM 편은 **수치·사례·자사 제품이 하나도 없는** 10분 프레이
   - 무캡션 0. 연합뉴스 · 전자신문 · 헤럴드경제 · Similarweb · 앱스토어 원문 대조. 페이지화하지 않음: 버드 · 에이닷올 · 이음큐브 · 박채근.
 - 시각을 붙인 인용은 해설 자막 또는 Theo 원본의 자동 자막과, `글` · `원문` · `기사` · `앱 설명` 표시 인용은 웹 원문과 기계 대조해 불일치 0.
 - [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).
+
+## [2026-12-31] ingest | Tech Bridge — 12-30 업로드 2편 (클로드 데스크톱 기기 검사 · 세 클로드의 F1 재현)
+
+목록 `--flat-playlist` 30편을 대조. vault에 없는 롱폼 2편이 모두 공개라 전부 ingest. 신규 멤버 전용 없음. `Yhck-x6VuLs`는 단건 조회에서 여전히 `subscriber_only`. **대기 목록은 하나.** 자막 429 없음.
+
+**신규 source 2 · concept 2**, 기존 페이지 보강 10개(+ tech-bridge), index **1256 → 1260**(실측 일치).
+
+- `AekGeDRhjRM`(8:47, 챕터 5) → [[tech-bridge-anthropic-claude-desktop-device-check-apology]]: Anthropic 도움말과 [[addy-osmani|Addy Osmani]] 사과문의 한국어 해설. 12-30 19:00 KST 게시.
+  - 신규: [[device-fingerprinting]](concept)
+  - 보강: [[anthropic]] · [[addy-osmani]] · [[hidden-harness-calls]]
+  - 무캡션 0. 도움말 원문 대조. ⚠️ BleepingComputer 403, X 글 미열람 — 두 자료의 내용은 해설의 전달로 표시했다.
+- `39lAsFV0NX4`(8:33, 챕터 7) → [[tech-bridge-better-stack-three-claudes-f1-overtake-blender]]: Better Stack 영상의 한국어 해설. 12-31 07:00 KST 게시(`upload_date` 20261230).
+  - 신규: [[plausibility-critic-trap]](concept)
+  - 보강: [[better-stack]] · [[claude-opus-5-6]](제3자 시험, 출시일 · 가격) · [[claude-opus-4-5]] · [[agent-visual-qa]] · [[generator-evaluator-pattern]] · [[viewpoint-bug-report]] · [[verifiable-goals]]
+  - ⚠️ 무캡션 네 곳 약 52초(영상 재생 자리). 원본 자동 자막과 결과 사이트 대조. 페이지화하지 않음: Opus 5 · Motion Bench.
+- 시각을 붙인 인용은 해설 자막 또는 Better Stack 원본의 자동 자막과, `도움말` · `결과 사이트` 표시 인용은 웹 원문과 기계 대조해 불일치 0.
+- [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).

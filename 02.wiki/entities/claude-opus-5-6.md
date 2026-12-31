@@ -6,9 +6,9 @@ tags: [anthropic, claude, opus, vision, computer-use, coding]
 aliases: [Opus 5.6, 오퍼스 5.6, 오푸스 5.6]
 links:
   - https://claude.dev/blog/getting-the-most-out-of-opus-5-6/
-sources: [tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6, tech-bridge-theo-anthropic-blocks-pretraining-research]
+sources: [tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6, tech-bridge-theo-anthropic-blocks-pretraining-research, tech-bridge-better-stack-three-claudes-f1-overtake-blender]
 created: 2026-12-26
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # Claude Opus 5.6
@@ -57,3 +57,14 @@ updated: 2026-12-30
 - 오탐 사례: 역계산이 되는 프로그래밍 언어, GPT-2 재현. Theo는 컴파일러의 바이트코드 최적화에서 한 번 막혔다. ⚠️ 비율은 없다.
 - 막히면 *"안내문부터 읽어 보세요. 이전 모델로 바꿔서 하던 일을 계속하면 됩니다."*(08:17~08:21)
 - 글의 목표는 이 분야에서 [[claude-opus-5-5|Opus 5.5]]를 크게 넘지 않게 하는 것이다. → [[differential-capability-limitation]]
+
+## 2026-12-31 — 제3자의 3D 재현 시험: 재고, 되받고, 비평에 졌다 ([[tech-bridge-better-stack-three-claudes-f1-overtake-blender]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `원본` 표시는 Better Stack 영상의 영어 자동 자막, `결과 사이트` 표시는 Motion Bench 페이지). ⚠️ 모델마다 한 번 돌린 시험이고 위키는 영상을 보지 않았다.
+
+이 페이지가 벤더 자료뿐이던 데에 제3자의 시험 하나가 더해졌다. 결과 사이트는 출시일을 2026-12-21, 가격을 백만 토큰당 입력 $4 · 출력 $20으로 적는다.
+
+- 지도에서 경주로를, 실제 영상에서 차마다의 경로를 구한 뒤 일을 아홉 갈래로 나눴다. 하위 에이전트는 모두 84개, 비용은 403달러다.
+- 하위 에이전트의 반박을 받아들였다: *"You were right and my instruction was wrong."*(결과 사이트) 이번에는 근거(실제 관중석)가 있는 반대였다. 위의 *근거 없이 멈출 때* 와 짝이 된다.
+- 비평가에 밀려 실제로 부서져 있던 날개를 멀쩡하게 고쳤다. → [[plausibility-critic-trap]](신규)
+- 스스로의 평가는 낮다: *"tonight’s film will be a strong CG recreation, not one that passes as real."*(결과 사이트) 진행자는 그 평가가 가혹하다고 본다.

@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [harness-design, token-cost, usage-limits, observability, opentelemetry, background-agents, agent-summary, prompt-caching, claude-code, cost-attribution]
 aliases: [hidden harness calls, 숨은 하네스 호출, 하네스 자체 호출, agent summary cost, 에이전트 요약 비용, background agent summary, query source, 보이지 않는 토큰]
-related: [prompt-caching, fork-subagent, harness-engineering, agent-harness-design, token-minimization-trap, true-cost-to-perfect-answer, subagent-vs-thread-handoff, review-loop-termination, token-economizer]
+related: [prompt-caching, fork-subagent, harness-engineering, agent-harness-design, token-minimization-trap, true-cost-to-perfect-answer, subagent-vs-thread-handoff, review-loop-termination, token-economizer, device-fingerprinting]
 first-seen: tech-bridge-better-stack-claude-code-agent-summary-cost
-sources: [tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-ai-labs-token-economizer]
+sources: [tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-ai-labs-token-economizer, tech-bridge-anthropic-claude-desktop-device-check-apology]
 created: 2026-11-03
-updated: 2026-11-04
+updated: 2026-12-31
 ---
 
 # 숨은 하네스 호출 (Hidden Harness Calls)
@@ -69,3 +69,10 @@ Agent summary는 하네스 자체의 호출이었다. [[token-economizer|Token E
 - 첫머리 비용: *"it can even cost you more while it's still learning."*(06:48~06:52)
 
 이번에는 호출의 존재를 도구 쪽이 드러낸다. 그래도 호출 크기 · 모델 · 합계는 발화되지 않았다. 발표자의 21%(*"the whole thing cost about 21% less"* 10:34~10:37)가 이 호출들을 포함하는지도 말하지 않는다.
+
+## 2026-12-31 — 호출이 아니라 수집: 앱이 말하지 않은 일의 다른 갈래 ([[tech-bridge-anthropic-claude-desktop-device-check-apology]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `도움말` 표시는 Anthropic 지원 문서 원문). ⚠️ 수집 범위는 회사의 설명이다.
+
+- 클로드 데스크톱이 일부 계정에서 사용자에게 제대로 알리지 않고 기기 정보를 모았다. 모델 호출도 사용량도 아니어서 이 페이지의 정의에는 들지 않지만, **사용자가 바깥 도구로 뜯어봐야 알 수 있었다** 는 점이 같다. → [[device-fingerprinting]](신규)
+- 남은 흔적을 읽는 법도 배울 만하다. Umber Finch 파일은 검사가 돌았다는 증거가 아니라 서버에 허가를 물었다는 흔적이다: *"파일만 봐서는 알 수 없다고 합니다."*(06:50~06:52)

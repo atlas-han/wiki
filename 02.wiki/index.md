@@ -3,7 +3,7 @@ title: Index
 type: overview
 tags: [meta]
 created: 2026-05-25
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # Index
@@ -500,6 +500,7 @@ updated: 2026-12-30
 - [[differential-capability-limitation]] — 훈련에서 AI 개발을 가장 직접 앞당길 능력(가속기 커널 최적화 · 언어 모델 구조 개선)만 골라 덜 키우는 조치. 배포 제한(누가 쓰나)과 다른 훈련 층. *AI가 AI를 더 빨리 만드는 길목의 과속 방지턱* ([[tech-bridge-claude-fable-5-2-announcement]]) ⚠️ 한 소스 · 벤더 발표문 2차 전달, 방법 미기술
 - [[reasoning-effort-levels]] — 추론 강도(low~max). Fable 5.2는 high가 가성비 꼭짓점(Frontier Code 2.0 high 45.3% · $6.72 ≈ Opus 5.5 max $12.82), max는 피함. 강도가 바꾸는 것(생각의 양 · 완주 · 서브에이전트) vs 프롬프트로만 바뀌는 것(생각 여부 · 말투 · 길이) ([[tech-bridge-chase-ai-fable-5-2-prompting-rules]]) ⚠️ 실무자의 시스템 카드 해석
 - [[property-based-testing]] — 속성 기반 테스트: 예시 대신 꼭 지켜야 할 규칙(*결제 금액은 절대 마이너스가 될 수 없다*)을 주면 도구가 입력을 만들어 보고 깨는 경우를 가장 간단한 반례(빈 장바구니 + 1센트 쿠폰)까지 줄인다. AI도 문제를 미리 모르니 정해진 답만으론 어렵다. ⚠️ 함정 — 0원을 돌려줘도 통과하므로 정확성 규칙(가격 × 수량의 합)을 짝으로. 규칙 제안은 AI, 고르기는 사람 → [[agent-runnable-tests]] · [[model-proof-tests]] ([[tech-bridge-addy-osmani-testing-for-coding-agents]]) ⚠️ 해설 전달 · 예시 하나 · 도구 이름 없음
+- [[device-fingerprinting]] — 기기 지문: 기기 번호 · 부품 · 설정을 모아 같은 컴퓨터인지 알아보는 방법. 해시는 이름을 가리지만 연결은 남긴다. *읽을 수 있다 · 읽었다 · 보냈다* 를 구별해서 읽는다 → [[hidden-harness-calls]] ([[tech-bridge-anthropic-claude-desktop-device-check-apology]]) ⚠️ 사례 하나
 
 ### Architectures
 - [[always-on-agent-architecture]] — 하네스를 서버로: 루프·상태는 서버와 DB, 컴퓨터는 따로 자고 깨는 VM, 트리거 → dedupe router → 알림 heuristic → 우선순위 큐, thin client와 단일 도구 send user, 재시도해도 안전한 durable workflow, 사용자는 사다리 맨 끝 ([[tech-bridge-lee-robinson-always-on-agents]]) ⚠️ 단일 당사자 소스
@@ -910,6 +911,7 @@ updated: 2026-12-30
 - [[four-roles-for-ai]] — 지금 쓰는 AI에 자문가 · 동료 · 외주 담당자 · 코치를 차례로 맡긴다. 역할마다 내가 줄 것과 결정을 쥐는 자리가 다르다 → [[ai-assisted-learning]] · [[personal-agent-four-forces]] ([[tech-bridge-sandeep-swadia-fall-behind-on-ai-four-roles]]) ⚠️ 경험칙
 - [[directions-of-ambition]] — AI를 더 크게 쓰는 네 방향: 속도 · 고도 · 깊이 · 폭([[felix-rieseberg|Felix Rieseberg]]). 닿을 수 없어 보이는 숫자를 줘야 방식을 처음부터 다시 본다 → [[steering-altitude]] · [[verifiable-goals]] ([[tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]]) ⚠️ 경험담 · 난이도를 달리한 비교 없음
 - [[proactive-vs-aggressive-agents]] — 먼저 말을 거는 것(능동성)과 시킨 일을 어디까지 밀어붙이는가(적극성)는 따로 조절할 두 축이다([[josh-elman|Josh Elman]]). 지출과 권한 변경 앞에서 묻는다 → [[action-reversibility]] · [[proactive-idea-feed]] ([[tech-bridge-josh-elman-peter-yang-personal-agents-2027]]) ⚠️ 경험담 · 이름은 위키가 붙임
+- [[plausibility-critic-trap]] — 그럴듯함 심사의 함정: 평가자가 *원본과 같은가* 대신 *그럴듯한가* 를 보면 사실이지만 이상한 부분이 결함으로 지적되어 지워진다. 실제로 부서져 있던 F1 앞날개가 멀쩡해진 사례 → [[generator-evaluator-pattern]] · [[reward-hacking]] ([[tech-bridge-better-stack-three-claudes-f1-overtake-blender]]) ⚠️ 이름은 위키 · 사례 하나
 
 ## Engineering (소프트웨어 엔지니어링)
 
@@ -1292,10 +1294,12 @@ updated: 2026-12-30
 - [[tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]] — 한국어 해설(9:39, 챕터 8, 내레이션 + 영어 원음 발췌, 무캡션 없음, 2026-12-29 07:00 KST 게시 · `upload_date` 20261228): [[matt-palmer|Matt Palmer]] — [[grokbot|Grok Bot]]을 비서, 오류 담당 봇, 봇 팀으로 키우기 · 로그는 봇이 읽고 코딩 에이전트에는 추린 것만([[manager-bot-coding-agent-split]]) · 봇이 봇을 불러도 실행은 사람 계정으로([[agent-identity-separation]]) · 자기를 빼는 것이 공장의 시작([[software-factory]]) ⚠️ 자사 제품 시연 · 허락 단계는 원본의 말에 없음 · 원본 `nxi9M5jVTs0` 자막 대조
 - [[tech-bridge-theo-anthropic-blocks-pretraining-research]] — 한국어 해설(8:44, 챕터 8, 내레이션 + Theo 영어 원음 발췌, 무캡션 없음, 2026-12-29 19:00 KST 게시): [[anthropic|Anthropic]]이 [[claude-opus-5-6|Opus 5.6]]부터 LLM 사전학습 연구를 막은 까닭([[compute-multiplier]] 신규)과 [[theo|Theo]]의 반론 — 내부 모델은 제외, 경쟁상의 이득 · 엉뚱하게 막힌 질문들 · 6주 연기와 14일 대기([[pacing-the-frontier]]) · 숨긴 정답([[reward-hacking]]) ⚠️ 막은 회사의 설명 · 오탐률 없음 · Theo 원본 `1O_OzyG6AuQ` 자막과 Anthropic 글 원문 대조
 - [[tech-bridge-pickle-korea-us-ai-assistant-apps]] — 한국어 해설(8:50, 챕터 9, 내레이션만, 무캡션 없음, 2026-12-30 07:00 KST 게시 · `upload_date` 20261229): 전화를 대신 거는 비서 [[pickle|피클]](신규)의 한국 주간 이용자 314만 명과 미국 앱스토어 150위대 · 한국 비서 앱 6종 순위([[muse|뮤즈]] 2위, [[claude-duet|클로드 듀엣]] 6위) · 같은 케이크를 맡긴 기자의 시험([[proactive-vs-aggressive-agents]]) · 내려받기와 하루 이용자의 차이 ⚠️ 이용자 수는 추정치 · 케이크 시험은 한 번 · 기사와 조사 원문 대조
+- [[tech-bridge-anthropic-claude-desktop-device-check-apology]] — 한국어 해설(8:47, 챕터 5, 내레이션만, 무캡션 없음, 2026-12-30 19:00 KST 게시): [[anthropic|Anthropic]]이 12월 15~27일 클로드 데스크톱의 개인 계정 10% 미만에서 기기 정보를 모은 일과 중단([[device-fingerprinting]] 신규) — 수집 목록 · 회사 노트북의 개인 계정 · Umber Finch 파일이 뜻하지 않는 것 · [[addy-osmani|Addy Osmani]]의 사과 ⚠️ 범위는 회사의 설명 · 도움말 원문 대조, 보도(403)와 X 글은 미열람
+- [[tech-bridge-better-stack-three-claudes-f1-overtake-blender]] — 한국어 해설(8:33, 챕터 7, 내레이션만, 영상 재생 자리 네 곳 약 52초 무캡션, 2026-12-31 07:00 KST 게시 · `upload_date` 20261230): [[better-stack|Better Stack]]이 [[claude-opus-4-5|Opus 4.5]] · Opus 5 · [[claude-opus-5-6|Opus 5.6]]에 같은 F1 추월 장면을 3D로 재현하게 한 시험 — 열어 보지 않은 확인용 그림 · 48개 에이전트가 놓친 차의 방향 · 비평가에 밀려 고친 부서진 날개([[plausibility-critic-trap]] 신규) ⚠️ 모델마다 한 번 · 점수는 모델끼리 비교 불가 · 원본 자막과 결과 사이트 대조
 
 ## 통계
 
-- 총 페이지 수: 1256 (1252 → 1256, + 2026-12-30 Tech Bridge 2편(12-29 업로드): source 2 · concept 1(compute-multiplier) · entity 1(pickle) — 02.wiki 실측 `find 02.wiki -name "*.md" | wc -l` 1256와 일치)
+- 총 페이지 수: 1260 (1256 → 1260, + 2026-12-31 Tech Bridge 2편(12-30 업로드): source 2 · concept 2(device-fingerprinting · plausibility-critic-trap) — 02.wiki 실측 `find 02.wiki -name "*.md" | wc -l` 1260와 일치)
 - 마지막 TIL: 2026-07-08 ([[2026-07-08-obsidian-cli|Obsidian CLI]])
-- 마지막 ingest: 2026-12-30 (Tech Bridge **2편** — 12-29 업로드. [[tech-bridge-theo-anthropic-blocks-pretraining-research|앤트로픽이 새 클로드에서 일부러 막은 한 가지]] · [[tech-bridge-pickle-korea-us-ai-assistant-apps|한국에서 한 주에 314만 명이 쓴 피클, 미국 반응은 달랐을까]]. 멤버 전용 대기 목록은 하나)
-- 직전 ingest: 2026-12-29 (Tech Bridge **2편** — 12-28 업로드. [[tech-bridge-josh-elman-peter-yang-personal-agents-2027|2027년 개인 AI 비서 총정리, 그록봇부터 뮤즈까지]] · [[tech-bridge-matt-palmer-assistant-to-software-factory-three-levels|AI 비서 하나로 시작해 개발팀을 만드는 3단계]]. 멤버 전용 대기 목록은 하나)
+- 마지막 ingest: 2026-12-31 (Tech Bridge **2편** — 12-30 업로드. [[tech-bridge-anthropic-claude-desktop-device-check-apology|VPN부터 백신까지 확인한 클로드, 결국 사과했습니다]] · [[tech-bridge-better-stack-three-claudes-f1-overtake-blender|같은 F1 장면을 클로드에 맡겼더니 1년 사이 이렇게 달라졌다]]. 멤버 전용 대기 목록은 하나)
+- 직전 ingest: 2026-12-30 (Tech Bridge **2편** — 12-29 업로드. [[tech-bridge-theo-anthropic-blocks-pretraining-research|앤트로픽이 새 클로드에서 일부러 막은 한 가지]] · [[tech-bridge-pickle-korea-us-ai-assistant-apps|한국에서 한 주에 314만 명이 쓴 피클, 미국 반응은 달랐을까]]. 멤버 전용 대기 목록은 하나)

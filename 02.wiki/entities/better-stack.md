@@ -6,9 +6,9 @@ tags: [observability, opentelemetry, logging, youtube, content, devtools]
 aliases: [BetterStack, 베터 스택]
 links:
   - https://betterstack.com
-sources: [tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-better-stack-claude-sabotage-drama-timeout]
+sources: [tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-better-stack-claude-sabotage-drama-timeout, tech-bridge-better-stack-three-claudes-f1-overtake-blender]
 created: 2026-11-03
-updated: 2026-12-22
+updated: 2026-12-31
 ---
 
 # Better Stack
@@ -38,3 +38,14 @@ Tech Bridge 해설의 바탕 영상으로 설명란에 *Better Stack, "The Claud
 - 진행자의 역할: 소문이 쉽게 믿긴 둘째 이유를 꼽고(무캡션 03:47~04:16), 머신러닝과 상관없는 과제로 **직접 웹 API 10번 시험** 을 했다(본문 07:10~07:43 무캡션 — 조건 · 숫자 미상). 내레이션: *"열 번 짜리 확인이라 연구라고 부르긴 어렵습니다."*(07:43~07:45)
 - 원음(두 트랙에 같은 영어로 잡힌 유일한 자리): *"Overall, I would say that the viral version of this story is more based on vibes about Anthropic and frustrations at their safeguards, and what's actually being tested here just proved that Claude works longer."*(08:42~08:51)
 - ⚠️ 진행자 이름은 이번에도 캡션 · 설명란에 없다(내레이션은 *원본 영상의 진행자*). → [[sandbagging]]
+
+## 2026-12-31 — 세 번째 원본: *Claude in January vs December (Same Prompt)* ([[tech-bridge-better-stack-three-claudes-f1-overtake-blender]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `원본` 표시는 Better Stack 영상의 영어 자동 자막, `결과 사이트` 표시는 Motion Bench 페이지). ⚠️ 모델마다 한 번 돌린 시험이고 위키는 영상을 보지 않았다.
+
+원본은 `MN0w_7LUGec`(10:23, 2026-12-28)이고 결과 사이트 이름은 Motion Bench다.
+
+- Opus 4.5 · Opus 5 · [[claude-opus-5-6|Opus 5.6]]에 같은 F1 추월 장면을 3D로 재현하게 했다. API 환산 비용은 61 · 379 · 403달러다.
+- 이번에는 영상 말고도 실행 기록(시각별 행동, 하위 에이전트 수, 토큰)을 사이트에 올렸다. 해설과 원본이 말하지 않은 사실이 거기 있다: *"OpenStreetMap is too busy to answer, so it builds Silverstone from memory."*(결과 사이트)
+- 진행자의 맺음: 차이는 모델의 똑똑함만이 아니라 에이전트가 다른 에이전트를 얼마나 잘 지휘하는가에서도 온다.
+- ⚠️ 진행자 이름은 이번 자막과 설명란에도 없다.

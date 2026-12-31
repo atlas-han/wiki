@@ -5,9 +5,9 @@ category: person
 tags: [anthropic, claude-code, software-factory, verification, code-review, accountability]
 aliases: [Addy Osmani, 애디 오스마니, Addy]
 links: []
-sources: [tech-bridge-anthropic-30k-merges-verification, tech-bridge-addy-osmani-which-claude-model, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-fable-5-2-start-with-opus, tech-bridge-addy-osmani-testing-for-coding-agents, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps, tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6, tech-bridge-addy-osmani-hand-claude-code-bigger-work]
+sources: [tech-bridge-anthropic-30k-merges-verification, tech-bridge-addy-osmani-which-claude-model, tech-bridge-theo-fable-vs-opus-when-to-use, tech-bridge-fable-5-2-start-with-opus, tech-bridge-addy-osmani-testing-for-coding-agents, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps, tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6, tech-bridge-addy-osmani-hand-claude-code-bigger-work, tech-bridge-anthropic-claude-desktop-device-check-apology]
 created: 2026-10-31
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 
 # Addy Osmani
@@ -83,3 +83,13 @@ Tech Bridge가 그의 X 글 하나를 100달러 쇼핑몰 예시로 풀어 쓴 �
 - 열두 가지 중 하나만 고른다면 앱을 켜고 확인하는 법을 가르치는 것이다. → [[agent-verification-skill]]
 - 데모의 숫자: 신고 12건 중 11건의 원인은 두 가지, 파일 생성은 3.2초에서 약 40밀리초.
 - 한계도 함께 보인다. 한 건은 설명하지 못했고, 빨라진 파일은 원래의 버그를 그대로 간직했다. → [[verifiable-goals]]
+
+## 2026-12-31 — 데스크톱 앱 기기 검사의 사과문 ([[tech-bridge-anthropic-claude-desktop-device-check-apology]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `도움말` 표시는 Anthropic 지원 문서 원문). ⚠️ 수집 범위는 회사의 설명이다.
+
+이번에는 사용법이 아니라 사과다. ⚠️ 원문 X 글은 열지 않아 모두 해설의 전달이다.
+
+- 필요한 범위보다 많은 정보를 볼 수 있게 코드를 만들었다고 인정했다.
+- 정보가 어떻게 쓰이는지 알아내려고 사용자가 *"별도 프로그램까지 구해야 하는 건 잘못됐다고 했습니다."*(07:26~07:29)
+- 책임의 자리: *"앱에 어떤 기능을 넣을지는 사람이 결정한다고 했습니다."*(07:31~07:33) 이 페이지 첫 절의 *I'm still on the hook* 과 같은 방향이다. → [[named-human-accountability]]

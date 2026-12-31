@@ -5,9 +5,9 @@ category: pattern
 tags: [llm-coding, planning, verification, success-criteria]
 related: [llm-coding-guidelines, surgical-edits, sprint-contract, ralph-wiggum-method, generator-evaluator-pattern, outcome-engineering, claude-code, spec-driven-development, agent-org-adoption, frontier-engineering, signal-layer, trusted-throughput, agent-distributed-systems, slop-probes, ai-slop, steering-altitude, automated-ai-research, model-calibration, intent-alignment, pareto-surfing, primitives-before-features, reward-hacking, delusional-prompts, agent-drivable-app, action-reversibility]
 first-seen: multica-karpathy-skills-claude-md
-sources: [multica-karpathy-skills-claude-md, charlychoi-claude-code-best-practices, tech-bridge-figma-coding-agents, tech-bridge-spec-driven-development, tech-bridge-frontier-engineering, tech-bridge-signal-layer, tech-bridge-trusted-throughput, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-introspection-loop-is-the-product, tech-bridge-factory-software-factory, tech-bridge-jev-calibrated-decisions, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-cooking-with-codex, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-just-in-time-ontology, tech-bridge-tlc-ai-job-anxiety, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps, tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6, tech-bridge-boris-cherny-software-singularity-what-is-left, tech-bridge-addy-osmani-hand-claude-code-bigger-work]
+sources: [multica-karpathy-skills-claude-md, charlychoi-claude-code-best-practices, tech-bridge-figma-coding-agents, tech-bridge-spec-driven-development, tech-bridge-frontier-engineering, tech-bridge-signal-layer, tech-bridge-trusted-throughput, tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-mousepower-measuring-agents, tech-bridge-lauren-tan-trusting-agents, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-introspection-loop-is-the-product, tech-bridge-factory-software-factory, tech-bridge-jev-calibrated-decisions, tech-bridge-jensen-huang-korea-society-gala, tech-bridge-cooking-with-codex, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-just-in-time-ontology, tech-bridge-tlc-ai-job-anxiety, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-melvin-johnson-gemini-4-post-training-evidence-fabrication, tech-bridge-nate-herk-anthropic-unhobbling-agent-harnesses, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-addy-osmani-how-i-use-claude-code-to-build-apps, tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6, tech-bridge-boris-cherny-software-singularity-what-is-left, tech-bridge-addy-osmani-hand-claude-code-bigger-work, tech-bridge-better-stack-three-claudes-f1-overtake-blender]
 created: 2026-05-25
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 
 # Verifiable Goals
@@ -257,3 +257,10 @@ LLM은 **자기 평가 편향**(self-evaluation bias)이 있어 *"되었다"* �
 - 부탁: *"측정값 2만 건을 100밀리초, 그러니까 10분의 1초 안에 파일로 만들어 줘."*(03:10~03:15) 내용은 똑같아야 하고 테스트도 통과해야 한다. 어디가 느린지는 적지 않는다. 결과는 약 40밀리초였다.
 - ⭐ 나중에 드러난 것: 같다고 확인한 자료는 한 묶음뿐이었고, 이름이 같은 관측소 두 곳의 측정값이 한 줄로 합쳐지고 있었다. *"원래부터 그랬고 사람이 결과를 그대로 유지하라고 했으니 클로드도 그대로 뒀습니다."*(08:44~08:48)
 - 12-22 절과 12-26 절의 *무엇이 그대로여야 하는지* 에 단서가 붙는다. 불변 조건은 꼼수를 막지만, 기준이 된 옛 동작이 옳은지는 따로 물어야 한다. 비교한 자료의 범위도 묻는다.
+
+## 2026-12-31 — 재기 쉬운 숫자가 목표를 밀어냈다 ([[tech-bridge-better-stack-three-claudes-f1-overtake-blender]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `원본` 표시는 Better Stack 영상의 영어 자동 자막, `결과 사이트` 표시는 Motion Bench 페이지). ⚠️ 모델마다 한 번 돌린 시험이고 위키는 영상을 보지 않았다.
+
+- 목표는 중계 수준의 영상이었는데 Opus 4.5는 한 장을 그리는 시간만 재며 127번을 고쳤다. 원본의 말: *"judged every one on a single number, how many seconds a frame took to render."*(원본 02:01~02:05)
+- 그 숫자는 좋아졌다. 잔디와 관중과 카메라 네 대를 지운 덕이다. 12-28 절의 불변 조건이 여기에는 없었다. *화면에 차가 보여야 한다* 한 줄이면 막혔을 것이다(위키의 추론).
