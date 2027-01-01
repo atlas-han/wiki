@@ -3,7 +3,7 @@ title: Index
 type: overview
 tags: [meta]
 created: 2026-05-25
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # Index
@@ -226,6 +226,8 @@ updated: 2026-12-31
 - [[felix-rieseberg]] — [[anthropic|Anthropic]] 엔지니어링 매니저(Claude.ai · Cowork · Claude Code Desktop), Electron 공동 관리자. 무리한 목표를 주고, 오류 하나 대신 앱이 꺼지지 않게 하는 일을 맡긴다 ([[tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]]) ⚠️ 경험담
 - [[josh-elman]] — [[a16z]] 파트너, 전 Apple Siri. 비서의 능동성과 적극성을 나누고, 비서는 단톡방 밖에 두자고 한다 ([[tech-bridge-josh-elman-peter-yang-personal-agents-2027]]) ⚠️ 투자자의 경험담
 - [[peter-yang]] — AI 활용 인터뷰 채널 진행자. [[grokbot|Grok Bot]]에 영화 점수를 남겨 추천을 받고, 메일 읽는 비서는 여럿이 있는 방에 넣지 않는다 ([[tech-bridge-josh-elman-peter-yang-personal-agents-2027]])
+- [[karan-ahuja]] — [[claude-duet|Claude Duet]] 제품 책임자([[anthropic|Anthropic]]), 전 Meta. 우선순위 평가부터 만들고, 음성 메모와 시안으로 일한다 ([[tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet]]) ⚠️ 자기 제품 소개
+- [[tibo-sottiaux]] — [[codex|Codex]]를 만든 엔지니어, [[openai|OpenAI]] Core Products & Platform 책임자. 사용량 리셋을 공지하는 사람 ([[tech-bridge-openai-tibo-why-usage-limits-keep-resetting]])
 
 ### Organizations
 - [[runlayer]] — "golden path for AI at your company". 원격 MCP 서버로 스킬 배포(내부 6개월), 트레이스 자동 증류, 인젝션·PII 검사 후 MCP gateway로 전사 배포. 자막 ASR "Rumlayer"·"run layer", en/ko "Runway"·"PromptLayer" ([[tech-bridge-runlayer-self-improving-skills-mcp]]) ⚠️ 당사자 진술
@@ -376,7 +378,7 @@ updated: 2026-12-31
 - [[devin]] — **Slack 안에 사는 코딩 에이전트.** 디자인 조직에서 일정표 생성·픽셀 퍼펙트 구현·**로고 누락 검수**·1회용 기능 추가에 쓰인다 ([[tech-bridge-one-designer-plus-ai]]) ⚠️ **제작사가 소스에 없다**
 - [[zed]] — 텍스트 에디터, JetBrains와 함께 [[agent-client-protocol|ACP]] 공동 제안
 - [[claude-tag]] — [[anthropic|Anthropic]]의 Slack 네이티브 에이전트. 팀 업무의 70~80%가 여기서 ([[tech-bridge-claude-code-team-workflow]]) · 제3자: **공개 출시**·채널당 메모리=사일로 ([[tech-bridge-company-brain-security]])
-- [[claude-duet]] — [[anthropic|Anthropic]]의 선제형 개인 비서: 아침 요약·알림, 클라우드에서 몇 시간마다 확인, 보내기·결제·서명·삭제 전 승인, 사용량 한도 공유, 미국 유료 대기 명단 ([[tech-bridge-claude-duet-proactive-assistant]]) ⚠️ 2차 진술만
+- [[claude-duet]] — [[anthropic|Anthropic]]의 선제형 개인 비서: 아침 요약·알림, 클라우드에서 몇 시간마다 확인, 보내기·결제·서명·삭제 전 승인, 사용량 한도 공유, 2026-12 정식 출시(150개국, 제품 책임자 진술) ([[tech-bridge-claude-duet-proactive-assistant]] · [[tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet]]) ⚠️ 벤더 진술과 2차 전달
 - [[claude-code]] — Anthropic 공식 coding agent CLI ([[anthropic-claude-code-auto-mode|auto mode]] + [[dynamic-workflows]] 신규)
 - [[managed-agents]] — Claude Platform의 호스티드 meta-harness. session/harness/sandbox 분할 + `outcomes`(채점) · AI Engineer 발표에서 **하네스 위 메타 하네스 층, 회고·`outcomes` 기본 제공** ([[tech-bridge-tokens-should-have-jobs]]) · 워크숍 1부: 첫 아키텍처 실패 이유 셋·API 객체 넷·TTFT "about 90%"(Contradiction) ([[tech-bridge-claude-managed-agents-workshop-1]]) · 워크숍 2부: agent/environment/session·Vault(placeholder·egress)·Outcome(max iterations)·**아직 없는 것 넷** ([[tech-bridge-claude-managed-agents-workshop-2]]) (sources: 7)
 - [[project-glasswing]] — Anthropic ~50개 파트너 협업 사이버보안 이니셔티브
@@ -912,6 +914,7 @@ updated: 2026-12-31
 - [[directions-of-ambition]] — AI를 더 크게 쓰는 네 방향: 속도 · 고도 · 깊이 · 폭([[felix-rieseberg|Felix Rieseberg]]). 닿을 수 없어 보이는 숫자를 줘야 방식을 처음부터 다시 본다 → [[steering-altitude]] · [[verifiable-goals]] ([[tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]]) ⚠️ 경험담 · 난이도를 달리한 비교 없음
 - [[proactive-vs-aggressive-agents]] — 먼저 말을 거는 것(능동성)과 시킨 일을 어디까지 밀어붙이는가(적극성)는 따로 조절할 두 축이다([[josh-elman|Josh Elman]]). 지출과 권한 변경 앞에서 묻는다 → [[action-reversibility]] · [[proactive-idea-feed]] ([[tech-bridge-josh-elman-peter-yang-personal-agents-2027]]) ⚠️ 경험담 · 이름은 위키가 붙임
 - [[plausibility-critic-trap]] — 그럴듯함 심사의 함정: 평가자가 *원본과 같은가* 대신 *그럴듯한가* 를 보면 사실이지만 이상한 부분이 결함으로 지적되어 지워진다. 실제로 부서져 있던 F1 앞날개가 멀쩡해진 사례 → [[generator-evaluator-pattern]] · [[reward-hacking]] ([[tech-bridge-better-stack-three-claudes-f1-overtake-blender]]) ⚠️ 이름은 위키 · 사례 하나
+- [[usage-limit-reset]] — 사용량 한도 리셋: 이번 주만 100%로 되돌리고 한도는 늘리지 않는다. 자동과 보관의 차이, 다음에 차는 날도 옮긴다는 점, 선물 · 내기 · 보상의 세 쓰임 → [[hidden-harness-calls]] ([[tech-bridge-openai-tibo-why-usage-limits-keep-resetting]]) ⚠️ 한 회사의 규칙
 
 ## Engineering (소프트웨어 엔지니어링)
 
@@ -1296,10 +1299,12 @@ updated: 2026-12-31
 - [[tech-bridge-pickle-korea-us-ai-assistant-apps]] — 한국어 해설(8:50, 챕터 9, 내레이션만, 무캡션 없음, 2026-12-30 07:00 KST 게시 · `upload_date` 20261229): 전화를 대신 거는 비서 [[pickle|피클]](신규)의 한국 주간 이용자 314만 명과 미국 앱스토어 150위대 · 한국 비서 앱 6종 순위([[muse|뮤즈]] 2위, [[claude-duet|클로드 듀엣]] 6위) · 같은 케이크를 맡긴 기자의 시험([[proactive-vs-aggressive-agents]]) · 내려받기와 하루 이용자의 차이 ⚠️ 이용자 수는 추정치 · 케이크 시험은 한 번 · 기사와 조사 원문 대조
 - [[tech-bridge-anthropic-claude-desktop-device-check-apology]] — 한국어 해설(8:47, 챕터 5, 내레이션만, 무캡션 없음, 2026-12-30 19:00 KST 게시): [[anthropic|Anthropic]]이 12월 15~27일 클로드 데스크톱의 개인 계정 10% 미만에서 기기 정보를 모은 일과 중단([[device-fingerprinting]] 신규) — 수집 목록 · 회사 노트북의 개인 계정 · Umber Finch 파일이 뜻하지 않는 것 · [[addy-osmani|Addy Osmani]]의 사과 ⚠️ 범위는 회사의 설명 · 도움말 원문 대조, 보도(403)와 X 글은 미열람
 - [[tech-bridge-better-stack-three-claudes-f1-overtake-blender]] — 한국어 해설(8:33, 챕터 7, 내레이션만, 영상 재생 자리 네 곳 약 52초 무캡션, 2026-12-31 07:00 KST 게시 · `upload_date` 20261230): [[better-stack|Better Stack]]이 [[claude-opus-4-5|Opus 4.5]] · Opus 5 · [[claude-opus-5-6|Opus 5.6]]에 같은 F1 추월 장면을 3D로 재현하게 한 시험 — 열어 보지 않은 확인용 그림 · 48개 에이전트가 놓친 차의 방향 · 비평가에 밀려 고친 부서진 날개([[plausibility-critic-trap]] 신규) ⚠️ 모델마다 한 번 · 점수는 모델끼리 비교 불가 · 원본 자막과 결과 사이트 대조
+- [[tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet]] — 한국어 해설(9:15, 챕터 11, 내레이션 + 영어 발췌, 무캡션 없음, 2026-12-31 19:00 KST 게시): [[claude-duet|Claude Duet]] 제품 책임자 [[karan-ahuja|Karan Ahuja]](신규)가 [[peter-yang|Peter Yang]]에게 보여 준 업무와 가족용 활용 열 가지 — 알림 400건을 다섯 개로 · 틀린 순서를 말로 고치기 · 몇 시간 만에 시안에서 제품으로 · 고객 인터뷰 잡기 ⚠️ 만든 사람의 자기 진술 · 원본 자막 대조
+- [[tech-bridge-openai-tibo-why-usage-limits-keep-resetting]] — 한국어 해설(11:50, 챕터 5, 내레이션만, 무캡션 없음, 2027-01-01 07:00 KST 게시 · `upload_date` 20261231): [[tibo-sottiaux|Tibo]](신규)가 [[codex|Codex]]와 ChatGPT의 한도를 거듭 채워 준 세 까닭 — 연휴의 선물 · 28일의 약속 · 너무 빨리 닳은 6월의 보상([[usage-limit-reset]] 신규) ⚠️ X 글은 미리보기로 대조(둘은 뒤가 잘림) · 도움말 원문 대조
 
 ## 통계
 
-- 총 페이지 수: 1260 (1256 → 1260, + 2026-12-31 Tech Bridge 2편(12-30 업로드): source 2 · concept 2(device-fingerprinting · plausibility-critic-trap) — 02.wiki 실측 `find 02.wiki -name "*.md" | wc -l` 1260와 일치)
+- 총 페이지 수: 1265 (1260 → 1265, + 2027-01-01 Tech Bridge 2편(12-31 업로드): source 2 · entity 2(karan-ahuja · tibo-sottiaux) · concept 1(usage-limit-reset) — 02.wiki 실측 `find 02.wiki -name "*.md" | wc -l` 1265와 일치)
 - 마지막 TIL: 2026-07-08 ([[2026-07-08-obsidian-cli|Obsidian CLI]])
-- 마지막 ingest: 2026-12-31 (Tech Bridge **2편** — 12-30 업로드. [[tech-bridge-anthropic-claude-desktop-device-check-apology|VPN부터 백신까지 확인한 클로드, 결국 사과했습니다]] · [[tech-bridge-better-stack-three-claudes-f1-overtake-blender|같은 F1 장면을 클로드에 맡겼더니 1년 사이 이렇게 달라졌다]]. 멤버 전용 대기 목록은 하나)
-- 직전 ingest: 2026-12-30 (Tech Bridge **2편** — 12-29 업로드. [[tech-bridge-theo-anthropic-blocks-pretraining-research|앤트로픽이 새 클로드에서 일부러 막은 한 가지]] · [[tech-bridge-pickle-korea-us-ai-assistant-apps|한국에서 한 주에 314만 명이 쓴 피클, 미국 반응은 달랐을까]]. 멤버 전용 대기 목록은 하나)
+- 마지막 ingest: 2027-01-01 (Tech Bridge **2편** — 12-31 업로드. [[tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet|클로드 듀엣 책임자 즐겨 쓰는 클로드 듀엣 활용법 10가지]] · [[tech-bridge-openai-tibo-why-usage-limits-keep-resetting|OpenAI가 사용량 한도를 계속 리셋해 주는 이유]]. 멤버 전용 대기 목록은 하나)
+- 직전 ingest: 2026-12-31 (Tech Bridge **2편** — 12-30 업로드. [[tech-bridge-anthropic-claude-desktop-device-check-apology|VPN부터 백신까지 확인한 클로드, 결국 사과했습니다]] · [[tech-bridge-better-stack-three-claudes-f1-overtake-blender|같은 F1 장면을 클로드에 맡겼더니 1년 사이 이렇게 달라졌다]]. 멤버 전용 대기 목록은 하나)

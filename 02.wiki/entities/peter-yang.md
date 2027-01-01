@@ -7,9 +7,9 @@ aliases: [피터 양, Peter Yang]
 links:
   - https://creatoreconomy.so/
   - https://www.behindthecraft.com/
-sources: [tech-bridge-josh-elman-peter-yang-personal-agents-2027]
+sources: [tech-bridge-josh-elman-peter-yang-personal-agents-2027, tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet]
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2027-01-01
 ---
 
 # Peter Yang
@@ -25,3 +25,13 @@ AI 활용을 다루는 인터뷰 채널의 진행자. 위키에는 [[josh-elman|
 ## References
 
 - [[tech-bridge-josh-elman-peter-yang-personal-agents-2027]] · [[josh-elman]]
+
+## 2027-01-01 — 두 번째 인터뷰: Claude Duet의 Karan Ahuja ([[tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `원본` 표시는 Peter Yang 영상의 영어 자동 자막). ⚠️ 제품 책임자의 자기 진술이고 잰 값은 없다.
+
+원본은 `0mBU9pch-SI`(37:53, 2026-12-20 게시, 12-14 녹화)다. 진행자가 밝힌 자기 사용법:
+
+- 고객 지원 전용 채널에서 환불 같은 되풀이되는 일을 시킨다. 비서실장과 인생 조언자는 따로 둔다.
+- 메일은 초안까지만 맡긴다: *"I don't actually want to automatically send emails"*(원본 26:27~26:29) 예외는 일부 경우뿐이다.
+- 너무 나서는 비서에 지친 적이 있다고 한다. → [[proactive-vs-aggressive-agents]]

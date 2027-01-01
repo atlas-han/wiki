@@ -3589,3 +3589,20 @@ IBM 편은 **수치·사례·자사 제품이 하나도 없는** 10분 프레이
   - ⚠️ 무캡션 네 곳 약 52초(영상 재생 자리). 원본 자동 자막과 결과 사이트 대조. 페이지화하지 않음: Opus 5 · Motion Bench.
 - 시각을 붙인 인용은 해설 자막 또는 Better Stack 원본의 자동 자막과, `도움말` · `결과 사이트` 표시 인용은 웹 원문과 기계 대조해 불일치 0.
 - [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).
+
+## [2027-01-01] ingest | Tech Bridge — 12-31 업로드 2편 (클로드 듀엣 활용법 10가지 · OpenAI 한도 리셋)
+
+목록 `--playlist-end 15`(`--skip-download --ignore-no-formats-error`)와 `--flat-playlist` 30편을 대조. vault에 없는 롱폼 2편이 모두 공개라 전부 ingest. 신규 멤버 전용 없음. `Yhck-x6VuLs`는 단건 조회에서 여전히 `subscriber_only`. **대기 목록은 하나.** 자막 429 없음.
+
+**신규 source 2 · entity 2 · concept 1**, 기존 페이지 보강 8개(+ tech-bridge), index **1260 → 1265**(실측 일치).
+
+- `aGDArwGk-Ww`(9:15, 챕터 11) → [[tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet]]: Peter Yang × Karan Ahuja 인터뷰의 한국어 해설. 12-31 19:00 KST 게시.
+  - 신규: [[karan-ahuja]](entity)
+  - 보강: [[claude-duet]](정식 출시, 보내기 기본값) · [[peter-yang]] · [[agent-attention-management]] · [[taste-encoded-evals]] · [[proactive-vs-aggressive-agents]]
+  - 무캡션 0. 원본 자동 자막 대조.
+- `2_Lasw90ZsM`(11:50, 챕터 5) → [[tech-bridge-openai-tibo-why-usage-limits-keep-resetting]]: Tibo의 X 글과 OpenAI 도움말의 한국어 해설. 2027-01-01 07:00 KST 게시(`upload_date` 20261231).
+  - 신규: [[tibo-sottiaux]](entity) · [[usage-limit-reset]](concept)
+  - 보강: [[codex]](공동 한도 확인) · [[openai]] · [[hidden-harness-calls]](두 번째 제품)
+  - 무캡션 0. 도움말 원문 대조. ⚠️ X 글은 공개 미리보기(둘은 뒤가 잘림), 12월 30일 공지는 미대조.
+- 시각을 붙인 인용은 해설 자막 또는 Peter Yang 원본의 자동 자막과, `도움말` · `X 글` 표시 인용은 웹 원문과 기계 대조해 불일치 0.
+- [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).

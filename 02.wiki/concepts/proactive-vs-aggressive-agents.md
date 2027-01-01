@@ -6,9 +6,9 @@ tags: [personal-agents, permissions, trust, proactivity, payments, human-approva
 aliases: [proactive vs aggressive, 능동성과 적극성, 비서가 멈추고 물을 때]
 related: [action-reversibility, proactive-idea-feed, least-privilege-connectors, agent-trust-curve, maximizer-genie, one-time-virtual-card]
 first-seen: tech-bridge-josh-elman-peter-yang-personal-agents-2027
-sources: [tech-bridge-josh-elman-peter-yang-personal-agents-2027, tech-bridge-pickle-korea-us-ai-assistant-apps]
+sources: [tech-bridge-josh-elman-peter-yang-personal-agents-2027, tech-bridge-pickle-korea-us-ai-assistant-apps, tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet]
 created: 2026-12-29
-updated: 2026-12-30
+updated: 2027-01-01
 ---
 
 # 능동성과 적극성은 다르다 (Proactive vs. Aggressive Agents)
@@ -60,3 +60,11 @@ updated: 2026-12-30
 - [[pickle|피클]](신규)은 예약이 막히자 방법을 바꿔 가게에 전화하겠다고 **제안** 했다. 기사에 따르면 전화를 걸기 전에 말했다. 적극성을 높이되 묻고 나아간 예다(위키의 읽기).
 - 피클의 앱 설명은 기준을 둘로 적는다: *"Anything that spends money or can't easily be undone waits for your approval first."*(앱 설명) 지출은 이 페이지의 기준, 되돌리기는 [[action-reversibility]]의 기준이다.
 - ⚠️ 기자가 확정 직전까지만 진행하라고 미리 지시한 시험이다. 지시가 없을 때도 멈추는지는 알 수 없다.
+
+## 2027-01-01 — 능동성의 셋째 물음: 알리기만 하는가 ([[tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `원본` 표시는 Peter Yang 영상의 영어 자동 자막). ⚠️ 제품 책임자의 자기 진술이고 잰 값은 없다.
+
+- 만든 사람도 [[claude-duet|Duet]]이 귀찮던 때가 있었다고 인정한다. 까닭은 횟수보다 내용이었다. 이미 아는 일을 알리기만 하면 *"that sounds like an intern who's just letting me know what I need to do."*(원본 25:32~25:35)
+- 그래서 목표는 말을 거는 횟수를 줄이는 것이 아니라 **일을 앞으로 옮겨 놓고 말을 거는 것** 이다. 아침 요약에서 일의 80%까지 해 두는 것을 다음 목표로 든다(원본).
+- 적극성의 한계는 그대로다. 초안은 만들되 *"you have to hit send"*(원본 26:54)

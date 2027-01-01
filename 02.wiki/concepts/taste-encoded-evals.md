@@ -6,9 +6,9 @@ tags: [evals, llm-as-judge, taste, human-in-the-loop, calibration, ab-testing, m
 aliases: [taste into evals, codify taste into evals, 안목을 평가 지표로, eval calibration, judge calibration, 판정관 보정, HITL calibration]
 related: [taste-vs-judgment, agent-recipes, loop-is-the-product, valued-work-per-watt, generator-evaluator-pattern, skill-evals, skill-self-improvement, self-harness, verifiable-goals, production-trace-eval-flywheel, eval-platform-maturity-stages]
 first-seen: tech-bridge-introspection-loop-is-the-product
-sources: [tech-bridge-introspection-loop-is-the-product, tech-bridge-braintrust-eval-platform-systems-problem, tech-bridge-alexandr-wang-muse-launch, tech-bridge-dental-clinic-ax-transformation, tech-bridge-laurie-voss-product-engineer, tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious]
+sources: [tech-bridge-introspection-loop-is-the-product, tech-bridge-braintrust-eval-platform-systems-problem, tech-bridge-alexandr-wang-muse-launch, tech-bridge-dental-clinic-ax-transformation, tech-bridge-laurie-voss-product-engineer, tech-bridge-felix-rieseberg-unreasonable-goals-more-ambitious, tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet]
 created: 2026-09-30
-updated: 2026-12-28
+updated: 2027-01-01
 ---
 
 # 제작자의 taste를 eval로 (Taste-Encoded Evals)
@@ -101,3 +101,12 @@ updated: 2026-12-28
 - 취향을 처음부터 말로 풀기는 어렵다. *"똑같은 결과물을 두고 내가 한번 채점해 보고 클로드도 따로 채점해 봅니다. 서로 점수는 가려두고요."*(06:31~06:35)
 - 갈린 자리만 이야기한다: *"이 장면은 왜 별로였는지 얘기할 수는 있잖아요."*(06:44~06:46)
 - 이 페이지의 절차는 judge의 판단에 사람이 동의하는지 묻는다. 여기서는 사람이 먼저 독립적으로 채점해 judge의 점수에 끌려가지 않는다. ⚠️ 제안이고 해 본 결과는 나오지 않는다.
+
+## 2027-01-01 — 우선순위 평가: 자기 일은 자기가 채점한다 ([[tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `원본` 표시는 Peter Yang 영상의 영어 자동 자막). ⚠️ 제품 책임자의 자기 진술이고 잰 값은 없다.
+
+- 과제: *"given 50 to 100 tasks going on for. A certain user, are you able to identify the top five or 10?"*(02:40~02:45)
+- 채점: 팀원이 결과를 나란히 놓고 **자기 사례의** 순위를 매겼다. 그다음 외부 시험 사용자로 넓혔다.
+- 우선순위에는 남이 정해 줄 정답이 없다. 그 일의 주인만 판정할 수 있으니 채점자를 늘리려면 사용자를 늘려야 한다(위키의 읽기).
+- 둘째 잣대는 **다음 걸음을 뗐는가** 다. 알리기만 했는지, 다른 맥락과 엮어 초안까지 만들었는지를 본다. 어디까지 해 두기를 바라는지는 직급마다 달라 아직 맞추는 중이다(원본).

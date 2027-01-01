@@ -5,9 +5,9 @@ category: product
 tags: [anthropic, claude, proactive-assistant, always-on-agents, personal-agent, approval-gate, secondhand-claims]
 aliases: [Duet, 클로드 듀엣]
 links: []
-sources: [tech-bridge-claude-duet-proactive-assistant, tech-bridge-pickle-korea-us-ai-assistant-apps]
+sources: [tech-bridge-claude-duet-proactive-assistant, tech-bridge-pickle-korea-us-ai-assistant-apps, tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet]
 created: 2026-10-24
-updated: 2026-12-30
+updated: 2027-01-01
 ---
 
 # Claude Duet
@@ -50,3 +50,16 @@ updated: 2026-12-30
 - 12-21~27 한국 주간 이용자 315,455명, 조사한 비서 앱 6종 중 6위다. 전주보다 9.6% 줄었고 나머지 다섯은 모두 늘었다(와이즈앱 · 리테일 추정, 연합뉴스).
 - 해설은 *"약 32만 명이 썼어요."*(03:51~03:54)라고만 하고 감소는 말하지 않는다. ko ASR은 이름을 *클로바더블* 로 적었다.
 - ⚠️ 모바일 앱만 센 값이다. 웹이나 데스크톱에서 쓰는 사람은 들어 있지 않을 수 있다.
+
+## 2027-01-01 — 제품 책임자가 직접 쓰는 법, 그리고 정식 출시 ([[tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `원본` 표시는 Peter Yang 영상의 영어 자동 자막). ⚠️ 제품 책임자의 자기 진술이고 잰 값은 없다.
+
+신원이 확인된 내부 사람의 진술은 이 페이지에서 처음이다. 제품 책임자 [[karan-ahuja|Karan Ahuja]](신규)가 화면을 보이며 말했다.
+
+- **제공 범위가 바뀌었다**: 위 표의 *미국 유료 요금제 대기 명단* 은 10월의 상태다. 12월에 정식 출시했다: *"So we launched in 150 countries"*(원본 05:35~05:37)
+- **구조**: everything 채널의 비서실장 에이전트 하나가 중심이고, 일마다 채널을 나눈다. 중심은 다른 채널의 일도 안다.
+- **보내기**: 기본값은 초안까지다. *"By default, Claude Duet will never send anything on on your behalf."*(원본 26:40~26:43) 사용자가 정해 둔 규칙이 있으면 따른다. 위 표의 승인 게이트와 맞는다.
+- **연결**: 커넥터와 플러그인 15,000개(원본). 몇 시간마다 스스로 깨어나 살핀다.
+- **Claude Projects와의 구분**: 깊이 팔 때는 Projects, 여럿을 엮을 때는 Duet. 합칠지는 정하지 않았다(원본).
+- **아직 안 되는 것**: 채널에 동료나 가족을 함께 들이는 일. 식당 열두 곳의 사장이 요청했고, 다음에 다루겠다고 한다(원본).

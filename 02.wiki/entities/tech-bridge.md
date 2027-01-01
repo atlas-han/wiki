@@ -284,8 +284,10 @@ sources:
   - tech-bridge-pickle-korea-us-ai-assistant-apps
   - tech-bridge-anthropic-claude-desktop-device-check-apology
   - tech-bridge-better-stack-three-claudes-f1-overtake-blender
+  - tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet
+  - tech-bridge-openai-tibo-why-usage-limits-keep-resetting
 created: 2026-06-03
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # Tech Bridge
@@ -2689,5 +2691,21 @@ updated: 2026-12-31
 - 게시: `upload_date` 20261230, `timestamp` 기준 12-31 07:00 KST.
 - 자막: ko-orig 전부 내레이션. ⚠️ 무캡션 네 곳(02:28~02:41 · 04:12~04:25 · 07:21~07:39 · 07:45~07:51)은 영상 재생 자리로 보인다.
 - 원본(`MN0w_7LUGec`, 10:23)의 자동 자막과 결과 사이트를 대조했다. 7월 모델이 기억으로 경기장을 만든 까닭(지도 서버가 응답하지 않음)은 결과 사이트에만 있다.
+
+**멤버 전용**: 신규 없음. `Yhck-x6VuLs` 지속(단건 조회 `subscriber_only`). **대기 목록은 하나.**
+
+## 2026-12-31 업로드 2편 — 클로드 듀엣 활용법(Karan Ahuja) · OpenAI 한도 리셋(Tibo Sottiaux) (2027-01-01 ingest)
+
+[[tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet|클로드 듀엣 책임자 즐겨 쓰는 클로드 듀엣 활용법 10가지]](`aGDArwGk-Ww`, 9:15, 공식 챕터 11) — Peter Yang의 *I Lead Claude Duet. Here Are My 10 Favorite Use Cases* 해설 ([[karan-ahuja]](신규) · [[claude-duet]] · [[peter-yang]] · [[agent-attention-management]] · [[taste-encoded-evals]] · [[proactive-vs-aggressive-agents]])
+
+- 게시: 12-31 19:00 KST.
+- 자막: ko-orig가 내레이션과 영어 발췌를 모두 적는다. 무캡션 0.
+- 원본(`0mBU9pch-SI`, 37:53)의 자동 자막을 대조했다. 해설이 뺀 것은 보내기의 기본값(초안까지), 150개국 정식 출시, Projects와의 구분이다.
+
+[[tech-bridge-openai-tibo-why-usage-limits-keep-resetting|OpenAI가 사용량 한도를 계속 리셋해 주는 이유]](`2_Lasw90ZsM`, 11:50, 공식 챕터 5) — Tibo의 X 글과 OpenAI 도움말의 해설 ([[tibo-sottiaux]](신규) · [[usage-limit-reset]](신규) · [[codex]] · [[openai]] · [[hidden-harness-calls]])
+
+- 게시: `upload_date` 20261231, `timestamp` 기준 2027-01-01 07:00 KST.
+- 자막: ko-orig 전부 내레이션, 무캡션 0.
+- 도움말 두 편을 원문으로 대조했다. ⚠️ X 글 네 편은 공개 미리보기라 둘은 뒤가 잘려 있다. 12월 30일 공지는 링크가 없어 대조하지 못했다.
 
 **멤버 전용**: 신규 없음. `Yhck-x6VuLs` 지속(단건 조회 `subscriber_only`). **대기 목록은 하나.**

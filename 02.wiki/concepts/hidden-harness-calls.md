@@ -4,11 +4,11 @@ type: concept
 category: pattern
 tags: [harness-design, token-cost, usage-limits, observability, opentelemetry, background-agents, agent-summary, prompt-caching, claude-code, cost-attribution]
 aliases: [hidden harness calls, 숨은 하네스 호출, 하네스 자체 호출, agent summary cost, 에이전트 요약 비용, background agent summary, query source, 보이지 않는 토큰]
-related: [prompt-caching, fork-subagent, harness-engineering, agent-harness-design, token-minimization-trap, true-cost-to-perfect-answer, subagent-vs-thread-handoff, review-loop-termination, token-economizer, device-fingerprinting]
+related: [prompt-caching, fork-subagent, harness-engineering, agent-harness-design, token-minimization-trap, true-cost-to-perfect-answer, subagent-vs-thread-handoff, review-loop-termination, token-economizer, device-fingerprinting, usage-limit-reset]
 first-seen: tech-bridge-better-stack-claude-code-agent-summary-cost
-sources: [tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-ai-labs-token-economizer, tech-bridge-anthropic-claude-desktop-device-check-apology]
+sources: [tech-bridge-better-stack-claude-code-agent-summary-cost, tech-bridge-ai-labs-token-economizer, tech-bridge-anthropic-claude-desktop-device-check-apology, tech-bridge-openai-tibo-why-usage-limits-keep-resetting]
 created: 2026-11-03
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # 숨은 하네스 호출 (Hidden Harness Calls)
@@ -76,3 +76,21 @@ Agent summary는 하네스 자체의 호출이었다. [[token-economizer|Token E
 
 - 클로드 데스크톱이 일부 계정에서 사용자에게 제대로 알리지 않고 기기 정보를 모았다. 모델 호출도 사용량도 아니어서 이 페이지의 정의에는 들지 않지만, **사용자가 바깥 도구로 뜯어봐야 알 수 있었다** 는 점이 같다. → [[device-fingerprinting]](신규)
 - 남은 흔적을 읽는 법도 배울 만하다. Umber Finch 파일은 검사가 돌았다는 증거가 아니라 서버에 허가를 물었다는 흔적이다: *"파일만 봐서는 알 수 없다고 합니다."*(06:50~06:52)
+
+## 2027-01-01 — 두 번째 제품: Codex의 겹친 제안과 잦은 재시도 ([[tech-bridge-openai-tibo-why-usage-limits-keep-resetting]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `도움말` 표시는 OpenAI 지원 문서, `X 글` 표시는 Tibo의 글). ⚠️ 6월 사건의 자세한 원인은 해설의 전달이다.
+
+[[codex|Codex]]에서 같은 일이 **사고** 로 드러난 사례다. 이번에는 만든 회사가 조사해 공개했다.
+
+| 부르지 않은 호출 | 무엇이 잘못됐나 |
+|---|---|
+| 다음 할 일 제안 | 같은 제안을 두 번씩 만듦 |
+| 제안의 재시도 | 실패하면 너무 자주 되풀이 |
+| 자동 코드 검사 | 전보다 잦아짐 |
+| 하위 에이전트 | 전보다 많이 맡김 |
+
+- 사용자는 그동안 *"새로 부탁한 게 없었습니다."*(07:55~07:57)
+- 이름표도 틀렸다. 자동 검토의 사용량이 GPT 5.4로 표시돼, 고른 적 없는 모델이 한도를 쓴 것처럼 보였다. 이 페이지의 *용도 태그로 묶기* 가 왜 필요한지 보여 준다.
+- 고친 뒤에는 자동 검토의 양을 따로 보여 준다. 이미 쓴 양은 리셋으로 돌려줬다. → [[usage-limit-reset]](신규)
+- ⚠️ 각 원인이 한도를 얼마나 먹었는지는 소스에 없다.

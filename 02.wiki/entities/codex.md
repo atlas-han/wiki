@@ -3,11 +3,11 @@ title: Codex
 type: entity
 category: product
 tags: [openai, coding-agent, gpt, fast-mode]
-sources: [openai-nextdoor-codex, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-brockman-agi-era-defender-window, tech-bridge-lopopolo-agent-harness, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-death-of-code-review, tech-bridge-altman-devday-dots, tech-bridge-cooking-with-codex, tech-bridge-brockman-start-building-before-ready, tech-bridge-codex-app-server, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-codex-agents-that-dont-quit, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-nate-herk-chatgpt-skydive-games-not-spreadsheets, tech-bridge-vb-junior-hired-irrefutable-proof, tech-bridge-theo-openai-skydive-no-mouse-keyboard, tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game, tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching, tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town]
+sources: [openai-nextdoor-codex, tech-bridge-altman-astra-hardware, tech-bridge-altman-agi-superintelligence, tech-bridge-brockman-agi-era-defender-window, tech-bridge-lopopolo-agent-harness, tech-bridge-openai-huggingface-incident-black-hat, tech-bridge-agents-vs-humans-optimizer-speedrun, tech-bridge-skill-engineering-dark-arts, tech-bridge-death-of-code-review, tech-bridge-altman-devday-dots, tech-bridge-cooking-with-codex, tech-bridge-brockman-start-building-before-ready, tech-bridge-codex-app-server, tech-bridge-ben-davis-codex-product-cohesion, tech-bridge-nick-saraev-gpt-6-1-terra-vs-opus-5-5, tech-bridge-codex-agents-that-dont-quit, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-nate-herk-chatgpt-skydive-games-not-spreadsheets, tech-bridge-vb-junior-hired-irrefutable-proof, tech-bridge-theo-openai-skydive-no-mouse-keyboard, tech-bridge-openai-afterlight-gpt-6-3-astra-browser-game, tech-bridge-xqc-ridge-rush-lauren-tan-thariq-game-coaching, tech-bridge-openai-two-games-in-two-weeks-critterz-bite-size-town, tech-bridge-openai-tibo-why-usage-limits-keep-resetting]
 links:
   - "https://openai.com/index/nextdoor/"
 created: 2026-06-27
-updated: 2026-12-25
+updated: 2027-01-01
 ---
 
 # Codex
@@ -218,3 +218,12 @@ DevDay 2026 발표 *"What Will You Build With Coding Agents That Don't Quit?"* �
 
 - [[critterz|CRITTERZ]] 팀은 캐릭터의 표정과 털을 시험하는 도구부터 만들었다: *"we built this tool from scratch in Codex."*(05:05~05:07)
 - [[bite-size-town|Bite Size Town]]에서는 단계별로 커지는 게임의 거친 시제품을 곁에서 만들게 했다: *"I had Codex create just like very loosely some type of game that had tiers."*(01:57~02:01)
+
+## 2027-01-01 — 한도가 빨리 닳은 6월, 그리고 세 가지 리셋 ([[tech-bridge-openai-tibo-why-usage-limits-keep-resetting]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `도움말` 표시는 OpenAI 지원 문서, `X 글` 표시는 Tibo의 글). ⚠️ 6월 사건의 자세한 원인은 해설의 전달이다.
+
+- **6월 말의 조사**: 다음 할 일 제안을 두 번씩 만들고, 실패하면 너무 자주 다시 시도하고, 자동 코드 검사와 하위 에이전트 위임이 늘어 있었다. 표시도 틀렸다. 거절된 요청이 그래프에 찍혔고 자동 검토가 쓴 양이 GPT 5.4라는 이름 아래 나왔다.
+- 공지: *"There wasn't one central issue"*(X 글) 전체 리셋과 리셋권 하나로 돌려줬다.
+- **한 지갑**: 위의 12-22 절이 대조하지 못한 공동 한도를 도움말에서 확인했다. *"Activity in ChatGPT and Codex counts toward your usage allowance."*(도움말) 12월부터 Plus · Pro · Business가 해당한다. Plus와 Business Standard는 5시간과 주간 한도가 함께 있고, Pro와 Business Premium은 주간만 있다.
+- 리셋의 종류와 규칙은 [[usage-limit-reset]](신규), 공지하는 사람은 [[tibo-sottiaux]](신규).

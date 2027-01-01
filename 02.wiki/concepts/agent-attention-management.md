@@ -6,9 +6,9 @@ tags: [human-attention, multi-agent, orchestration-ui, supervision, burnout, vis
 aliases: [주의 관리, 사람 주의가 병목, we are the bottleneck, raise the ceiling lower the floor, 천장 높이기 바닥 낮추기, 게임식 에이전트 감독]
 related: [verification-bottleneck, agent-manager-analogy, orchestras-not-factories, steering-altitude, agent-visual-qa, multiplayer-agent-context, software-factory, loop-is-the-product, capability-discovery-burden, minimizing-reader-load, persistent-agent-teams, goal-level-delegation, manager-bot-coding-agent-split, workshop-before-factory, ai-mania]
 first-seen: tech-bridge-agentcraft-strategy-game
-sources: [tech-bridge-agentcraft-strategy-game, tech-bridge-lee-robinson-always-on-agents, tech-bridge-claude-duet-proactive-assistant, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-mehul-mohan-herdr-app-vs-cmux, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-garry-tan-agents-two-years, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-scott-tolinski-more-productive-never-so-tired, tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day]
+sources: [tech-bridge-agentcraft-strategy-game, tech-bridge-lee-robinson-always-on-agents, tech-bridge-claude-duet-proactive-assistant, tech-bridge-jediah-katz-harness-whats-left, tech-bridge-mehul-mohan-herdr-app-vs-cmux, tech-bridge-sandeep-swadia-personal-ai-agent, tech-bridge-garry-tan-agents-two-years, tech-bridge-anthropic-code-review-seven-layers, tech-bridge-ryan-carson-managing-20-agents, tech-bridge-armin-ronacher-workshop-before-software-factory, tech-bridge-steve-yegge-software-factories-trash-mountain, tech-bridge-simon-willison-coding-solved-why-harder, tech-bridge-scott-tolinski-more-productive-never-so-tired, tech-bridge-boris-cherny-lex-fridman-thousands-of-agents-day, tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet]
 created: 2026-10-09
-updated: 2026-12-25
+updated: 2027-01-01
 ---
 
 # 에이전트 주의 관리 (Agent Attention Management)
@@ -150,3 +150,13 @@ updated: 2026-12-25
 - [[boris-cherny|Boris Cherny]]: *"Your attention is fragmented. It's like scrolling through a feed."*(07:03~07:05) *"it honestly feels bad."*(07:16~07:17)
 - 처방은 층 하나를 더하는 것이다. [[claude-code-projects|프로젝트]](신규)의 Claude가 거르고 *"only when it needs your attention will it surface stuff."*(07:44~07:46)
 - ⚠️ 두 부담이 남는다. 팀은 동시에 *"10, 20 like projects"*(08:30) 를 돌리고, [[katelyn-lesse|Katelyn Lesse]]에게는 **남의** Claude가 승인을 받으러 온다. 이 페이지가 주로 다룬 것은 내 에이전트의 알림이었다.
+
+## 2027-01-01 — 400건을 다섯 개로: 줄이는 일과 고쳐 주는 일 ([[tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `원본` 표시는 Peter Yang 영상의 영어 자동 자막). ⚠️ 제품 책임자의 자기 진술이고 잰 값은 없다.
+
+- [[claude-duet|Claude Duet]]의 아침 요약은 하루 알림 400건을 네다섯 개로 줄인다. 카란은 이것으로 그날 볼 것을 정한다.
+- 틀리면 한마디로 고친다: *"Actually, this is a higher priority. And then the next day it gets better and better."*(02:16~02:19) 줄이는 기능만큼 **고쳐 줄 자리** 가 중요하다(위키의 읽기).
+- 맡긴 일이 늘면 그 일들이 다시 주의를 먹는다. 일을 50개 맡긴 채널에서 끝난 것 · 하는 중인 것 · 나를 기다리는 것을 가르는 화면을 따로 만들었다.
+- 알릴 기준도 있다. 사용자가 이미 봤고 스스로 처리할 메일이면 알리지 않으려 한다(원본).
+- ⚠️ 추려서 빠진 395건 가운데 중요한 것이 얼마나 있었는지는 말하지 않는다.

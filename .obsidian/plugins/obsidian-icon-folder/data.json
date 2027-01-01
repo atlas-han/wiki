@@ -1620,5 +1620,12 @@
   "02.wiki/sources/tech-bridge-anthropic-claude-desktop-device-check-apology.md": "LiVideo",
   "02.wiki/sources/tech-bridge-better-stack-three-claudes-f1-overtake-blender.md": "LiVideo",
   "02.wiki/concepts/device-fingerprinting.md": "LiLightbulb",
-  "02.wiki/concepts/plausibility-critic-trap.md": "LiLightbulb"
+  "02.wiki/concepts/plausibility-critic-trap.md": "LiLightbulb",
+  "01.raw/articles/2026-12-31_클로드 듀엣 책임자 즐겨 쓰는 클로드 듀엣 활용법 10가지.md": "LiNewspaper",
+  "01.raw/articles/2026-12-31_OpenAI가 사용량 한도를 계속 리셋해 주는 이유.md": "LiNewspaper",
+  "02.wiki/sources/tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet.md": "LiVideo",
+  "02.wiki/sources/tech-bridge-openai-tibo-why-usage-limits-keep-resetting.md": "LiVideo",
+  "02.wiki/entities/karan-ahuja.md": "LiUser",
+  "02.wiki/entities/tibo-sottiaux.md": "LiUser",
+  "02.wiki/concepts/usage-limit-reset.md": "LiRefreshCw"
 }

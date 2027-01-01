@@ -3,7 +3,7 @@ title: Overview
 type: overview
 tags: [meta, synthesis]
 created: 2026-05-25
-updated: 2026-12-31
+updated: 2027-01-01
 sources: []
 ---
 
@@ -387,6 +387,9 @@ Clavié 편은 반대쪽에서 온다. [[knowledge-agents-vs-coding-agents]]는 
 - *2026-12-31*: [[tech-bridge]] **2편** ingest(12-30 업로드: 클로드 데스크톱 기기 검사 · 세 클로드의 F1 재현).
   - [[tech-bridge-anthropic-claude-desktop-device-check-apology|VPN부터 백신까지 확인한 클로드]]는 [[anthropic|Anthropic]]이 계정을 대량으로 파는 쪽을 찾으려고 데스크톱 앱에서 일부 개인 계정의 기기 정보를 모았다가 중단한 일을 다룬다([[device-fingerprinting]] 신규). 회사는 대화와 문서는 읽지 않았다고 하면서도 코드가 필요보다 넓었다고 인정했다. 기기에 남은 파일로는 내 정보가 넘어갔는지 알 수 없다.
   - [[tech-bridge-better-stack-three-claudes-f1-overtake-blender|같은 F1 장면을 맡긴 세 클로드]]는 [[better-stack|Better Stack]]의 3D 재현 시험을 옮긴다. 1월 모델은 확인용 그림을 뽑고 열지 않았고, 7월 모델의 에이전트 48개는 차가 옆으로 달리는 것을 놓쳤다. 12월의 [[claude-opus-5-6|Opus 5.6]]은 가장 비슷했지만 비평가의 지적에 밀려 실제로 부서져 있던 날개를 멀쩡하게 고쳤다([[plausibility-critic-trap]] 신규).
+- *2027-01-01*: [[tech-bridge]] **2편** ingest(12-31 업로드: 클로드 듀엣 활용법 10가지 · OpenAI 한도 리셋).
+  - [[tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet|클로드 듀엣 책임자의 활용법 10가지]]는 [[karan-ahuja|Karan Ahuja]](신규)가 자기 제품 [[claude-duet|Claude Duet]]을 업무와 가족에 쓰는 법을 옮긴다. 하루 알림 400건을 다섯 개로 줄이되 틀린 순서는 사람이 말로 고치고, 밖으로 보내는 일은 초안까지가 기본이다. 나아졌다는 말에 수치는 없다.
+  - [[tech-bridge-openai-tibo-why-usage-limits-keep-resetting|OpenAI가 한도를 계속 리셋해 주는 이유]]는 [[tibo-sottiaux|Tibo Sottiaux]](신규)의 리셋을 선물 · 약속 · 보상으로 나눈다([[usage-limit-reset]] 신규). 6월에는 [[codex|Codex]]가 사용자가 부르지 않은 제안을 두 번씩 만들고 잦게 재시도해 한도를 먹었다. 리셋은 이번 주만 채우고 다음에 차는 날도 옮긴다.
 
 ---
 
