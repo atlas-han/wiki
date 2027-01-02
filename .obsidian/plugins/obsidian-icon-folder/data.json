@@ -1627,5 +1627,12 @@
   "02.wiki/sources/tech-bridge-openai-tibo-why-usage-limits-keep-resetting.md": "LiVideo",
   "02.wiki/entities/karan-ahuja.md": "LiUser",
   "02.wiki/entities/tibo-sottiaux.md": "LiUser",
-  "02.wiki/concepts/usage-limit-reset.md": "LiRefreshCw"
+  "02.wiki/concepts/usage-limit-reset.md": "LiRefreshCw",
+  "01.raw/articles/2027-01-01_IBM이 직접 밝힌 2027년 보안 변화, 공격도 방어도 AI가 한다.md": "LiNewspaper",
+  "01.raw/articles/2027-01-01_AI에게 그냥 맡기면 남들과 똑같은 게임이 나옵니다.md": "LiNewspaper",
+  "02.wiki/sources/tech-bridge-jeff-crume-cybersecurity-trends-2027.md": "LiVideo",
+  "02.wiki/sources/tech-bridge-himanshu-kattelu-why-everyone-makes-the-same-ai-game.md": "LiVideo",
+  "02.wiki/concepts/agentic-ransomware.md": "LiShield",
+  "02.wiki/entities/himanshu-kattelu.md": "LiUser",
+  "02.wiki/concepts/default-convergence.md": "LiCopy"
 }

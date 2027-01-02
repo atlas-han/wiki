@@ -5,9 +5,9 @@ category: org
 tags: [ibm, enterprise, education, content]
 links:
   - https://www.youtube.com/@IBMTechnology
-sources: [tech-bridge-agent-knowledge-four-ways, tech-bridge-ai-era-code-quality, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-shift-left-security-ai-code, tech-bridge-legacy-code-modernization-ai, tech-bridge-tokenmaxxing-to-valuemaxxing, tech-bridge-agents-as-catalyst, tech-bridge-ai-data-exposure-hidden-risk, tech-bridge-jev-calibrated-decisions, tech-bridge-prompt-to-production, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-context-engineering-four-failure-modes, tech-bridge-sdd-vs-waterfall, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding, tech-bridge-ibm-martin-keen-proving-ai-data-provenance, tech-bridge-bri-kopecki-seven-ai-skills-beyond-tools, tech-bridge-tejas-kumar-harness-before-bigger-model, tech-bridge-ibm-eight-ai-predictions-2027]
+sources: [tech-bridge-agent-knowledge-four-ways, tech-bridge-ai-era-code-quality, tech-bridge-ai-engineer-three-tier-skill-stack, tech-bridge-shift-left-security-ai-code, tech-bridge-legacy-code-modernization-ai, tech-bridge-tokenmaxxing-to-valuemaxxing, tech-bridge-agents-as-catalyst, tech-bridge-ai-data-exposure-hidden-risk, tech-bridge-jev-calibrated-decisions, tech-bridge-prompt-to-production, tech-bridge-five-concepts-coding-with-ai-agents, tech-bridge-context-engineering-four-failure-modes, tech-bridge-sdd-vs-waterfall, tech-bridge-grace-ableidinger-vibe-vs-agentic-coding, tech-bridge-ibm-martin-keen-proving-ai-data-provenance, tech-bridge-bri-kopecki-seven-ai-skills-beyond-tools, tech-bridge-tejas-kumar-harness-before-bigger-model, tech-bridge-ibm-eight-ai-predictions-2027, tech-bridge-jeff-crume-cybersecurity-trends-2027]
 created: 2026-09-08
-updated: 2026-12-26
+updated: 2027-01-02
 ---
 
 # IBM
@@ -276,3 +276,11 @@ Granite는 한 장면의 데모라 따로 페이지를 만들지 않았다. ⚠�
 
 - [[martin-keen|Martin Keen]]과 새 화자 [[aaron-baughman|Aaron Baughman]](신규, IBM 펠로)이 예측을 나눠 말한다. AI 네이티브 소프트웨어 · AI 전용 창구 · 시스템 1과 2 · 일하며 배우기 · 오래 일하기 · AI 과학자 · 신분증과 자격증 · 코딩 밖의 짝꿍이다.
 - 여기서도 자사 제품은 나오지 않는다. ⚠️ 다만 AI 신분 관리와 전용 창구는 기업용 벤더의 사업 영역과 겹친다(위키의 읽기).
+
+## 2027-01-02 — 2027년 보안 전망과 유출 비용 보고서 ([[tech-bridge-jeff-crume-cybersecurity-trends-2027]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `원본` 표시는 IBM Technology 영상의 영어 자동 자막, 그 밖의 표시는 웹 원문).
+
+[[jeff-crume|Jeff Crume]]의 연례 전망이다. 12-26의 여덟 가지 예측([[tech-bridge-ibm-eight-ai-predictions-2027]])과는 다른 영상이고 보안만 다룬다.
+
+이 회사가 해마다 내는 *Cost of a Data Breach* 보고서가 처음 위키에 들어왔다. 2026년판의 보도에 따르면 평균 비용은 499만 달러로 가장 높았고, 찾아서 막는 데 걸린 평균 기간은 *"rose to 247 days, reversing five straight years of decline."*(Help Net) ⚠️ 위키는 보고서 원문이 아니라 보도를 읽었다.

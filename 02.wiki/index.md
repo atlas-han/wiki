@@ -3,7 +3,7 @@ title: Index
 type: overview
 tags: [meta]
 created: 2026-05-25
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # Index
@@ -228,6 +228,7 @@ updated: 2027-01-01
 - [[peter-yang]] — AI 활용 인터뷰 채널 진행자. [[grokbot|Grok Bot]]에 영화 점수를 남겨 추천을 받고, 메일 읽는 비서는 여럿이 있는 방에 넣지 않는다 ([[tech-bridge-josh-elman-peter-yang-personal-agents-2027]])
 - [[karan-ahuja]] — [[claude-duet|Claude Duet]] 제품 책임자([[anthropic|Anthropic]]), 전 Meta. 우선순위 평가부터 만들고, 음성 메모와 시안으로 일한다 ([[tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet]]) ⚠️ 자기 제품 소개
 - [[tibo-sottiaux]] — [[codex|Codex]]를 만든 엔지니어, [[openai|OpenAI]] Core Products & Platform 책임자. 사용량 리셋을 공지하는 사람 ([[tech-bridge-openai-tibo-why-usage-limits-keep-resetting]])
+- [[himanshu-kattelu]] — 게임 개발자 · 블로거. AI 브라우저 게임이 서로 닮은 까닭을 셀 수 있는 자료로 따진 글의 저자 ([[tech-bridge-himanshu-kattelu-why-everyone-makes-the-same-ai-game]])
 
 ### Organizations
 - [[runlayer]] — "golden path for AI at your company". 원격 MCP 서버로 스킬 배포(내부 6개월), 트레이스 자동 증류, 인젝션·PII 검사 후 MCP gateway로 전사 배포. 자막 ASR "Rumlayer"·"run layer", en/ko "Runway"·"PromptLayer" ([[tech-bridge-runlayer-self-improving-skills-mcp]]) ⚠️ 당사자 진술
@@ -915,6 +916,8 @@ updated: 2027-01-01
 - [[proactive-vs-aggressive-agents]] — 먼저 말을 거는 것(능동성)과 시킨 일을 어디까지 밀어붙이는가(적극성)는 따로 조절할 두 축이다([[josh-elman|Josh Elman]]). 지출과 권한 변경 앞에서 묻는다 → [[action-reversibility]] · [[proactive-idea-feed]] ([[tech-bridge-josh-elman-peter-yang-personal-agents-2027]]) ⚠️ 경험담 · 이름은 위키가 붙임
 - [[plausibility-critic-trap]] — 그럴듯함 심사의 함정: 평가자가 *원본과 같은가* 대신 *그럴듯한가* 를 보면 사실이지만 이상한 부분이 결함으로 지적되어 지워진다. 실제로 부서져 있던 F1 앞날개가 멀쩡해진 사례 → [[generator-evaluator-pattern]] · [[reward-hacking]] ([[tech-bridge-better-stack-three-claudes-f1-overtake-blender]]) ⚠️ 이름은 위키 · 사례 하나
 - [[usage-limit-reset]] — 사용량 한도 리셋: 이번 주만 100%로 되돌리고 한도는 늘리지 않는다. 자동과 보관의 차이, 다음에 차는 날도 옮긴다는 점, 선물 · 내기 · 보상의 세 쓰임 → [[hidden-harness-calls]] ([[tech-bridge-openai-tibo-why-usage-limits-keep-resetting]]) ⚠️ 한 회사의 규칙
+- [[agentic-ransomware]] — 에이전트 랜섬웨어: 사람이 표적을 고르고 모델이 정찰부터 협박까지 잇는다. JADEPUFFER 사례와 사람 · 에이전트의 몫 → [[ai-vulnerability-discovery]] ([[tech-bridge-jeff-crume-cybersecurity-trends-2027]]) ⚠️ 보안 회사의 자체 보고
+- [[default-convergence]] — 기본값 수렴: 부탁에서 정하지 않은 부분이 회사가 다른 모델에서도 같은 이름 · 소품 · 조작으로 채워진다. 선호 데이터라는 설명과 처방 → [[anti-attractor]] ([[tech-bridge-himanshu-kattelu-why-everyone-makes-the-same-ai-game]]) ⚠️ 위키가 붙인 이름 · 사람 작품과 견준 기준선 없음
 
 ## Engineering (소프트웨어 엔지니어링)
 
@@ -1301,10 +1304,12 @@ updated: 2027-01-01
 - [[tech-bridge-better-stack-three-claudes-f1-overtake-blender]] — 한국어 해설(8:33, 챕터 7, 내레이션만, 영상 재생 자리 네 곳 약 52초 무캡션, 2026-12-31 07:00 KST 게시 · `upload_date` 20261230): [[better-stack|Better Stack]]이 [[claude-opus-4-5|Opus 4.5]] · Opus 5 · [[claude-opus-5-6|Opus 5.6]]에 같은 F1 추월 장면을 3D로 재현하게 한 시험 — 열어 보지 않은 확인용 그림 · 48개 에이전트가 놓친 차의 방향 · 비평가에 밀려 고친 부서진 날개([[plausibility-critic-trap]] 신규) ⚠️ 모델마다 한 번 · 점수는 모델끼리 비교 불가 · 원본 자막과 결과 사이트 대조
 - [[tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet]] — 한국어 해설(9:15, 챕터 11, 내레이션 + 영어 발췌, 무캡션 없음, 2026-12-31 19:00 KST 게시): [[claude-duet|Claude Duet]] 제품 책임자 [[karan-ahuja|Karan Ahuja]](신규)가 [[peter-yang|Peter Yang]]에게 보여 준 업무와 가족용 활용 열 가지 — 알림 400건을 다섯 개로 · 틀린 순서를 말로 고치기 · 몇 시간 만에 시안에서 제품으로 · 고객 인터뷰 잡기 ⚠️ 만든 사람의 자기 진술 · 원본 자막 대조
 - [[tech-bridge-openai-tibo-why-usage-limits-keep-resetting]] — 한국어 해설(11:50, 챕터 5, 내레이션만, 무캡션 없음, 2027-01-01 07:00 KST 게시 · `upload_date` 20261231): [[tibo-sottiaux|Tibo]](신규)가 [[codex|Codex]]와 ChatGPT의 한도를 거듭 채워 준 세 까닭 — 연휴의 선물 · 28일의 약속 · 너무 빨리 닳은 6월의 보상([[usage-limit-reset]] 신규) ⚠️ X 글은 미리보기로 대조(둘은 뒤가 잘림) · 도움말 원문 대조
+- [[tech-bridge-jeff-crume-cybersecurity-trends-2027]] — 한국어 해설(8:28, 챕터 5, 내레이션 + 영어 발췌, 무캡션 없음, 2027-01-01 19:00 KST 게시): [[ibm|IBM]] [[jeff-crume|Jeff Crume]]의 2027년 보안 전망 — 에이전트가 돌리는 랜섬웨어([[agentic-ransomware]] 신규) · AI마다 다른 계정 · AI를 감시하는 AI · 패스키 · 지금 훔쳐 나중에 여는 공격 ⚠️ 한 사람의 전망 · 원본 자막과 METR · Sysdig · NIST 원문 대조
+- [[tech-bridge-himanshu-kattelu-why-everyone-makes-the-same-ai-game]] — 한국어 해설(8:20, 챕터 5, 내레이션 + 영어 발췌, 무캡션 없음, 2027-01-02 07:00 KST 게시 · `upload_date` 20270101): [[himanshu-kattelu|Himanshu Kattelu]](신규)가 모은 이름까지 같은 AI 게임들과 그 까닭([[default-convergence]] 신규) — 부탁은 달랐는데 결과가 같았다 · 같은 질문 20번 시험 · 547개 중 476개가 한 계정 ⚠️ 눈에 띈 사례 모음 · 글 원문 대조
 
 ## 통계
 
-- 총 페이지 수: 1265 (1260 → 1265, + 2027-01-01 Tech Bridge 2편(12-31 업로드): source 2 · entity 2(karan-ahuja · tibo-sottiaux) · concept 1(usage-limit-reset) — 02.wiki 실측 `find 02.wiki -name "*.md" | wc -l` 1265와 일치)
+- 총 페이지 수: 1270 (1265 → 1270, + 2027-01-02 Tech Bridge 2편(01-01 업로드): source 2 · concept 2(agentic-ransomware · default-convergence) · entity 1(himanshu-kattelu) — 02.wiki 실측 `find 02.wiki -name "*.md" | wc -l` 1270와 일치)
 - 마지막 TIL: 2026-07-08 ([[2026-07-08-obsidian-cli|Obsidian CLI]])
-- 마지막 ingest: 2027-01-01 (Tech Bridge **2편** — 12-31 업로드. [[tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet|클로드 듀엣 책임자 즐겨 쓰는 클로드 듀엣 활용법 10가지]] · [[tech-bridge-openai-tibo-why-usage-limits-keep-resetting|OpenAI가 사용량 한도를 계속 리셋해 주는 이유]]. 멤버 전용 대기 목록은 하나)
-- 직전 ingest: 2026-12-31 (Tech Bridge **2편** — 12-30 업로드. [[tech-bridge-anthropic-claude-desktop-device-check-apology|VPN부터 백신까지 확인한 클로드, 결국 사과했습니다]] · [[tech-bridge-better-stack-three-claudes-f1-overtake-blender|같은 F1 장면을 클로드에 맡겼더니 1년 사이 이렇게 달라졌다]]. 멤버 전용 대기 목록은 하나)
+- 마지막 ingest: 2027-01-02 (Tech Bridge **2편** — 01-01 업로드. [[tech-bridge-jeff-crume-cybersecurity-trends-2027|IBM이 직접 밝힌 2027년 보안 변화, 공격도 방어도 AI가 한다]] · [[tech-bridge-himanshu-kattelu-why-everyone-makes-the-same-ai-game|AI에게 그냥 맡기면 남들과 똑같은 게임이 나옵니다]]. 멤버 전용 대기 목록은 하나)
+- 직전 ingest: 2027-01-01 (Tech Bridge **2편** — 12-31 업로드. [[tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet|클로드 듀엣 책임자 즐겨 쓰는 클로드 듀엣 활용법 10가지]] · [[tech-bridge-openai-tibo-why-usage-limits-keep-resetting|OpenAI가 사용량 한도를 계속 리셋해 주는 이유]]. 멤버 전용 대기 목록은 하나)

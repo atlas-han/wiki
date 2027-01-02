@@ -4,11 +4,11 @@ type: concept
 category: theory
 tags: [ai-slop, design, quality, homogenization, generation, taste]
 aliases: [slop, 슬롭, AI slop]
-related: [taste-vs-judgment, slop-probes, intentional-out-of-distribution, structured-brand-context, no-one-shot-design, signal-layer, generator-evaluator-pattern, cognitive-offloading, adjective-verb-steering, agent-state-machine, human-provenance-value, slopcodebench, compressed-review-surface, high-agency, no-ai-slop-manifesto, generator-discriminator-gap, plausible-review-findings, delusional-prompts]
+related: [taste-vs-judgment, slop-probes, intentional-out-of-distribution, structured-brand-context, no-one-shot-design, signal-layer, generator-evaluator-pattern, cognitive-offloading, adjective-verb-steering, agent-state-machine, human-provenance-value, slopcodebench, compressed-review-surface, high-agency, no-ai-slop-manifesto, generator-discriminator-gap, plausible-review-findings, delusional-prompts, default-convergence]
 first-seen: tech-bridge-taste-labs-measuring-slop
-sources: [tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-lauren-tan-trusting-agents, tech-bridge-ambitious-software-agent-era, tech-bridge-one-designer-plus-ai, tech-bridge-brockman-agi-era-defender-window, tech-bridge-skill-engineering-dark-arts, tech-bridge-conductor-orchestras-not-factories, tech-bridge-death-of-code-review, tech-bridge-goodbye-slop-state-machines, tech-bridge-hassabis-fry-creativity-future, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-g2i-generation-cheap-evaluation-expensive, tech-bridge-peter-steinberger-2027-developer, tech-bridge-theo-coding-is-gardening, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-kent-c-dodds-closing-the-agentic-loop, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app]
+sources: [tech-bridge-taste-labs-measuring-slop, tech-bridge-impeccable-design-steering, tech-bridge-lauren-tan-trusting-agents, tech-bridge-ambitious-software-agent-era, tech-bridge-one-designer-plus-ai, tech-bridge-brockman-agi-era-defender-window, tech-bridge-skill-engineering-dark-arts, tech-bridge-conductor-orchestras-not-factories, tech-bridge-death-of-code-review, tech-bridge-goodbye-slop-state-machines, tech-bridge-hassabis-fry-creativity-future, tech-bridge-sentry-stop-prompting-codify-linters, tech-bridge-horthy-state-of-software-factory, tech-bridge-g2i-generation-cheap-evaluation-expensive, tech-bridge-peter-steinberger-2027-developer, tech-bridge-theo-coding-is-gardening, tech-bridge-lauren-tan-all-code-is-slop, tech-bridge-dex-horthy-twelve-rules-no-slop-factory, tech-bridge-jason-liu-unlimited-tokens-what-he-grew-instead, tech-bridge-jarred-sumner-bun-aot-compiler-trusting-unreadable-code, tech-bridge-kent-c-dodds-closing-the-agentic-loop, tech-bridge-theo-dont-use-gpt-6-2-for-code-review, tech-bridge-theo-prompts-should-feel-delusional, tech-bridge-fabian-hedin-lovable-hundred-agents-picking-good-app, tech-bridge-himanshu-kattelu-why-everyone-makes-the-same-ai-game]
 created: 2026-09-12
-updated: 2026-12-22
+updated: 2027-01-02
 ---
 
 # AI 슬롭
@@ -304,3 +304,13 @@ Paul의 정의는 Thais의 *낮은 의도* 를 한 문장으로 압축한다.
 - 처방: *"Um we've put a lot of Effort into the generation of Lovable to to be more opinionated."*(05:50~05:54) 디자인 팀이 첫 시안들을 큰 eval 셋으로 돌려 *사용자가 의견이 없을 때의 방향* 을 정했다.
 - 해설의 그림: *"커다란 제목 아래 둥근 버튼이 있고 배경에는 [음악] 보라색이 은은하게 번집니다. 분명 처음 온 가게인데 왠지 낯이 익죠."*(05:24~05:29)
 - 이 페이지의 다른 정의들이 생성과 판단의 비율을 본다면, 이 정의는 **흔해짐** 이 슬롭을 만든다고 본다 — 같은 결과물도 처음엔 슬롭이 아니었다. ⚠️ 이 대비는 위키의 읽기다.
+
+## 2027-01-02 — 하나는 멀쩡한데 모아 놓으면 같다 ([[tech-bridge-himanshu-kattelu-why-everyone-makes-the-same-ai-game]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `글` 표시는 Himanshu Kattelu의 블로그 원문).
+
+[[himanshu-kattelu|Himanshu Kattelu]](신규)의 글은 슬롭의 다른 얼굴을 보인다. 게임 하나하나는 돌아가고 화면도 그럴듯하다. 옆에 놓아야 이름과 조작키와 소개 문구가 같다는 것이 보인다. → [[default-convergence]](신규)
+
+- 게임 엔진을 쓰지 않았다는 자랑이 서핑 게임 네 개의 소개에 똑같이 나왔다. 글은 이 말을 게임을 전혀 모르는 사람이나 글을 대신 쓴 AI의 표시로 읽는다.
+- 슬롭이 가는 곳도 달라졌다. 예전의 이미지와 영상과 달리 이번 유행은 *"seems to be doing better in “techy” and “professional” feeds."*(글)
+- 만든 사람이 내세우는 것은 걸린 시간이다. 유튜버의 반응: *"no one is giving me a reason to actually play the game."*(06:39~06:42)

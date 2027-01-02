@@ -286,8 +286,10 @@ sources:
   - tech-bridge-better-stack-three-claudes-f1-overtake-blender
   - tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet
   - tech-bridge-openai-tibo-why-usage-limits-keep-resetting
+  - tech-bridge-jeff-crume-cybersecurity-trends-2027
+  - tech-bridge-himanshu-kattelu-why-everyone-makes-the-same-ai-game
 created: 2026-06-03
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # Tech Bridge
@@ -2707,5 +2709,21 @@ updated: 2027-01-01
 - 게시: `upload_date` 20261231, `timestamp` 기준 2027-01-01 07:00 KST.
 - 자막: ko-orig 전부 내레이션, 무캡션 0.
 - 도움말 두 편을 원문으로 대조했다. ⚠️ X 글 네 편은 공개 미리보기라 둘은 뒤가 잘려 있다. 12월 30일 공지는 링크가 없어 대조하지 못했다.
+
+**멤버 전용**: 신규 없음. `Yhck-x6VuLs` 지속(단건 조회 `subscriber_only`). **대기 목록은 하나.**
+
+## 2027-01-01 업로드 2편 — IBM 2027년 보안 전망(Jeff Crume) · 남들과 똑같은 AI 게임(Himanshu Kattelu) (2027-01-02 ingest)
+
+[[tech-bridge-jeff-crume-cybersecurity-trends-2027|IBM이 직접 밝힌 2027년 보안 변화, 공격도 방어도 AI가 한다]](`g2uyQOhK3Pc`, 8:28, 공식 챕터 5) — IBM Technology의 *Cybersecurity Trends 2027* 해설 ([[jeff-crume]] · [[agentic-ransomware]](신규) · [[ibm]] · [[hugging-face]] · [[emergent-agent-collective]] · [[agent-identity-separation]] · [[ai-vulnerability-discovery]] · [[post-quantum-transition]])
+
+- 게시: 2027-01-01 19:00 KST.
+- 자막: ko-orig가 내레이션과 영어 발췌를 모두 적는다. 무캡션 0.
+- 원본(`Yw-A3DE1V0w`, 20:29)의 자동 자막과 METR · Sysdig · ITPro · Help Net Security · NIST 원문을 대조했다. 해설이 원본의 말 두 곳(랜섬웨어의 자율 범위, 유출 대응 기간)을 바로잡는다. ⚠️ FIDO 얼라이언스 글은 접속이 막혀 대조하지 못했다.
+
+[[tech-bridge-himanshu-kattelu-why-everyone-makes-the-same-ai-game|AI에게 그냥 맡기면 남들과 똑같은 게임이 나옵니다]](`TztKG5cwTUI`, 8:20, 공식 챕터 5) — Himanshu Kattelu의 글 *Why is everyone making the same game?* 해설과 자체 시험 ([[himanshu-kattelu]](신규) · [[default-convergence]](신규) · [[anti-attractor]] · [[ai-slop]] · [[usage-limit-reset]] · [[claude-opus-5-6]])
+
+- 게시: `upload_date` 20270101, `timestamp` 기준 2027-01-02 07:00 KST.
+- 자막: ko-orig가 내레이션과 유튜버 발췌의 영어를 모두 적는다. 무캡션 0.
+- 글 원문과 논문 초록을 대조했다. ⚠️ 20번 시험은 해설의 것이고 질문 문장이 공개되지 않았다.
 
 **멤버 전용**: 신규 없음. `Yhck-x6VuLs` 지속(단건 조회 `subscriber_only`). **대기 목록은 하나.**

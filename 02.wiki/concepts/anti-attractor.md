@@ -4,11 +4,11 @@ type: concept
 category: technique
 tags: [divergence, sampling, ai-slop, agent-skills, subagents, creativity, homogenization]
 aliases: [anti-attractor, 안티 어트랙터, force divergence, 발산 강제, random seed, 창의적 시드]
-related: [ai-slop, agent-skills, generator-evaluator-pattern, adjective-verb-steering, intentional-out-of-distribution, slop-probes, scripts-that-talk-back]
+related: [ai-slop, agent-skills, generator-evaluator-pattern, adjective-verb-steering, intentional-out-of-distribution, slop-probes, scripts-that-talk-back, default-convergence]
 first-seen: tech-bridge-skill-engineering-dark-arts
-sources: [tech-bridge-skill-engineering-dark-arts]
+sources: [tech-bridge-skill-engineering-dark-arts, tech-bridge-himanshu-kattelu-why-everyone-makes-the-same-ai-game]
 created: 2026-09-28
-updated: 2026-09-28
+updated: 2027-01-02
 ---
 
 # Anti-attractor
@@ -54,3 +54,11 @@ updated: 2026-09-28
 
 - [[tech-bridge-skill-engineering-dark-arts]] (기법 2, 16:47~20:26)
 - [[paul-bakaus]] · [[impeccable]] · [[ai-slop]] · [[scripts-that-talk-back]]
+
+## 2027-01-02 — 스무 번 물어 스무 번 같은 답 ([[tech-bridge-himanshu-kattelu-why-everyone-makes-the-same-ai-game]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `글` 표시는 Himanshu Kattelu의 블로그 원문).
+
+*중앙값의 중력* 이 숫자로 나타난 예가 생겼다. Tech Bridge가 새 대화로 좀비 게임의 이름을 물었더니 Opus 5.6은 *"스무 번 모두 같은 이름이었습니다."*(04:25) GPT-6.3 Astra의 답 스무 개는 모두 *데드* 로 시작했다.
+
+이 페이지의 처방이 상대하는 현상을 [[default-convergence]](신규)로 따로 적었다. 거기서는 회사가 다른 모델끼리도 같은 곳에 모인다. ⚠️ 작은 시험이고 질문 문장은 공개되지 않았다. 무작위 씨앗을 넣으면 얼마나 흩어지는지는 재지 않았다.

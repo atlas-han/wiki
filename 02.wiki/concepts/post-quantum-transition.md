@@ -6,9 +6,9 @@ tags: [cryptography, post-quantum-cryptography, ai-math, security, migration, de
 aliases: [post-quantum cryptography, PQC, 포스트 퀀텀 암호, 양자내성암호]
 related: [ai-formal-verification, ai-vulnerability-discovery, intelligence-cap-agreement, action-reversibility]
 first-seen: tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap
-sources: [tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]
+sources: [tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap, tech-bridge-jeff-crume-cybersecurity-trends-2027]
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2027-01-02
 ---
 
 # 포스트 퀀텀 암호 전환 (Post-Quantum Transition)
@@ -43,3 +43,14 @@ updated: 2026-12-22
 ## References
 
 - [[tech-bridge-sam-altman-a16z-math-crypto-intelligence-cap]] · [[sam-altman]] · [[ben-horowitz]] · [[ai-formal-verification]] · [[intelligence-cap-agreement]]
+
+## 2027-01-02 — 지금 훔쳐 나중에 여는 공격과 갈아 끼우는 암호 ([[tech-bridge-jeff-crume-cybersecurity-trends-2027]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `원본` 표시는 IBM Technology 영상의 영어 자동 자막, 그 밖의 표시는 웹 원문).
+
+12-22의 소스가 서두를 까닭으로 AI의 수학 능력을 들었다면, [[jeff-crume|Jeff Crume]]은 오래된 까닭 하나를 더한다. **오늘 복사해 두면 나중에 열 수 있다**(harvest now, decrypt later).
+
+- *"이미 가져간 복사본은 되찾을 수 없습니다."*(07:38~07:39) 그래서 오래 지켜야 할 자료일수록 급하다.
+- 두 까닭은 만난다. 양자 컴퓨터는 더 많은 답을 넣어 보게 하고, AI는 다 넣어 보지 않는 길을 찾을지도 모른다.
+- **암호 민첩성(crypto agility)**: 새 암호도 깨질 수 있으니 프로그램을 그대로 두고 암호만 바꿀 수 있게 만든다.
+- NIST는 2024년에 첫 표준 셋을 냈다. 담당자의 말: *"We encourage organizations to begin their transition to these standards immediately"*(NIST) 새 알고리즘이 퍼지는 데 10~20년이 걸릴 수 있다고도 적는다.

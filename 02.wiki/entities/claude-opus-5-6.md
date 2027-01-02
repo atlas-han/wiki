@@ -6,9 +6,9 @@ tags: [anthropic, claude, opus, vision, computer-use, coding]
 aliases: [Opus 5.6, 오퍼스 5.6, 오푸스 5.6]
 links:
   - https://claude.dev/blog/getting-the-most-out-of-opus-5-6/
-sources: [tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6, tech-bridge-theo-anthropic-blocks-pretraining-research, tech-bridge-better-stack-three-claudes-f1-overtake-blender]
+sources: [tech-bridge-addy-osmani-getting-the-most-out-of-opus-5-6, tech-bridge-theo-anthropic-blocks-pretraining-research, tech-bridge-better-stack-three-claudes-f1-overtake-blender, tech-bridge-himanshu-kattelu-why-everyone-makes-the-same-ai-game]
 created: 2026-12-26
-updated: 2026-12-31
+updated: 2027-01-02
 ---
 
 # Claude Opus 5.6
@@ -68,3 +68,11 @@ updated: 2026-12-31
 - 하위 에이전트의 반박을 받아들였다: *"You were right and my instruction was wrong."*(결과 사이트) 이번에는 근거(실제 관중석)가 있는 반대였다. 위의 *근거 없이 멈출 때* 와 짝이 된다.
 - 비평가에 밀려 실제로 부서져 있던 날개를 멀쩡하게 고쳤다. → [[plausibility-critic-trap]](신규)
 - 스스로의 평가는 낮다: *"tonight’s film will be a strong CG recreation, not one that passes as real."*(결과 사이트) 진행자는 그 평가가 가혹하다고 본다.
+
+## 2027-01-02 — 이름 짓기에서 보인 치우침 ([[tech-bridge-himanshu-kattelu-why-everyone-makes-the-same-ai-game]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `글` 표시는 Himanshu Kattelu의 블로그 원문).
+
+Tech Bridge의 자체 시험이다. 새 대화로 스무 번씩 물었을 때 던전 게임은 네 번 *엠버딥* 이었고, 좀비 게임은 스무 번 모두 *데드탭 라이징* 이었다(ASR 표기, 영어 이름은 미확인).
+
+⚠️ 질문 문장과 설정은 공개되지 않았고 해설도 작은 시험이라고 밝힌다. 이 모델만의 성질도 아니다. GPT-6.3 Astra의 좀비 게임 이름도 모두 같은 낱말로 시작했다. → [[default-convergence]](신규)

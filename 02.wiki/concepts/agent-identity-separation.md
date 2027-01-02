@@ -6,9 +6,9 @@ tags: [identity, access-control, least-privilege, security, agent-safety, parame
 aliases: [3대 Identity 분리, 에이전트 신원, 에이전트 파라미터 vs 애플리케이션 파라미터]
 related: [confused-deputy-attack, lethal-trifecta, bound-parameters, credential-injection-outside-sandbox, agent-governance-layers, multiplayer-agent-context, agent-distributed-systems, secure-tool-evolution, agent-trust-curve, persistent-agent-teams]
 first-seen: tech-bridge-build-time-vs-runtime-tools
-sources: [tech-bridge-build-time-vs-runtime-tools, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-ibm-eight-ai-predictions-2027, tech-bridge-matt-palmer-assistant-to-software-factory-three-levels]
+sources: [tech-bridge-build-time-vs-runtime-tools, tech-bridge-tailscale-aperture-ai-without-lock-in, tech-bridge-ibm-eight-ai-predictions-2027, tech-bridge-matt-palmer-assistant-to-software-factory-three-levels, tech-bridge-jeff-crume-cybersecurity-trends-2027]
 created: 2026-09-11
-updated: 2026-12-29
+updated: 2027-01-02
 ---
 
 # 세 신원의 분리
@@ -87,3 +87,15 @@ updated: 2026-12-29
 - 봇마다 신원과 주인이 다르다. 원본: *"We have different identities for these bots. They're actually owned and maintained by different teams"*(원본 16:04~16:09)
 - 해설이 화면에서 읽은 조건: *"여기선 코드를 고치는 AI를 사람의 계정으로 실행해야 합니다."*(08:58~09:02) 그래서 오류 담당 봇이 시작해도 되는지 묻는다.
 - 봇의 호출은 **요청** 이고 실행 권한은 사람 계정에서 나온다. 손님 글이 봇 둘을 거쳐 코드 수정까지 가는 길을 여기서 끊는다(위키의 읽기). ⚠️ 원본의 말에는 이 조건이 없다.
+
+## 2027-01-02 — 내 계정으로 에이전트 열을 돌리지 말라 ([[tech-bridge-jeff-crume-cybersecurity-trends-2027]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `원본` 표시는 IBM Technology 영상의 영어 자동 자막, 그 밖의 표시는 웹 원문).
+
+[[jeff-crume|Jeff Crume]]의 비유는 관리자와 팀원이다. 열 사람이 한 관리자 밑에서 일한다고 해서 *"that doesn't mean that all 10 of those people should be able to do everything that that manager is authorized to do."*(04:21~04:26)
+
+- 해설의 예: 메일을 읽는 AI에는 메일만 연다. 속더라도 돈을 보낼 수는 없다.
+- 원본이 더한 것: 이런 신원은 대개 잠깐 쓰고 버리는 것이라 만들고 없애는 일이 쉬워야 한다.
+- 프로그램에 적어 둔 비밀번호는 그 프로그램을 본 사람이 가져간다.
+
+이 페이지의 *에이전트 ≠ 애플리케이션* 에 더해 **에이전트 ≠ 나** 를 말하는 판본이다.

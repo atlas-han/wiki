@@ -3,7 +3,7 @@ title: Overview
 type: overview
 tags: [meta, synthesis]
 created: 2026-05-25
-updated: 2027-01-01
+updated: 2027-01-02
 sources: []
 ---
 
@@ -390,6 +390,9 @@ Clavié 편은 반대쪽에서 온다. [[knowledge-agents-vs-coding-agents]]는 
 - *2027-01-01*: [[tech-bridge]] **2편** ingest(12-31 업로드: 클로드 듀엣 활용법 10가지 · OpenAI 한도 리셋).
   - [[tech-bridge-karan-ahuja-ten-ways-i-use-claude-duet|클로드 듀엣 책임자의 활용법 10가지]]는 [[karan-ahuja|Karan Ahuja]](신규)가 자기 제품 [[claude-duet|Claude Duet]]을 업무와 가족에 쓰는 법을 옮긴다. 하루 알림 400건을 다섯 개로 줄이되 틀린 순서는 사람이 말로 고치고, 밖으로 보내는 일은 초안까지가 기본이다. 나아졌다는 말에 수치는 없다.
   - [[tech-bridge-openai-tibo-why-usage-limits-keep-resetting|OpenAI가 한도를 계속 리셋해 주는 이유]]는 [[tibo-sottiaux|Tibo Sottiaux]](신규)의 리셋을 선물 · 약속 · 보상으로 나눈다([[usage-limit-reset]] 신규). 6월에는 [[codex|Codex]]가 사용자가 부르지 않은 제안을 두 번씩 만들고 잦게 재시도해 한도를 먹었다. 리셋은 이번 주만 채우고 다음에 차는 날도 옮긴다.
+- *2027-01-02*: [[tech-bridge]] **2편** ingest(01-01 업로드: IBM 2027년 보안 전망 · 남들과 똑같은 AI 게임).
+  - [[tech-bridge-jeff-crume-cybersecurity-trends-2027|IBM의 2027년 보안 전망]]은 [[jeff-crume|Jeff Crume]]의 예측을 공격 · 방어 · 암호로 묶는다. 첫 [[agentic-ransomware|에이전트 랜섬웨어]](신규)에서도 표적은 사람이 골랐다. 방어는 나누는 일이다. AI마다 계정을 나누고, 감시하는 AI는 다른 모델로 만들고, 암호는 갈아 끼울 수 있게 둔다.
+  - [[tech-bridge-himanshu-kattelu-why-everyone-makes-the-same-ai-game|남들과 똑같은 AI 게임]]은 [[himanshu-kattelu|Himanshu Kattelu]](신규)의 사례 모음을 따라간다. 부탁한 글은 달랐는데 이름과 조작키가 같았고, 회사가 다른 모델끼리도 겹쳤다([[default-convergence]] 신규). 해설의 시험에서 Opus 5.6은 좀비 게임 이름을 스무 번 모두 같게 답했다. 갈리는 것은 사람이 먼저 정한 부분이다.
 
 ---
 

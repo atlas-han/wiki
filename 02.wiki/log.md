@@ -3606,3 +3606,20 @@ IBM 편은 **수치·사례·자사 제품이 하나도 없는** 10분 프레이
   - 무캡션 0. 도움말 원문 대조. ⚠️ X 글은 공개 미리보기(둘은 뒤가 잘림), 12월 30일 공지는 미대조.
 - 시각을 붙인 인용은 해설 자막 또는 Peter Yang 원본의 자동 자막과, `도움말` · `X 글` 표시 인용은 웹 원문과 기계 대조해 불일치 0.
 - [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).
+
+## [2027-01-02] ingest | Tech Bridge — 01-01 업로드 2편 (IBM 2027년 보안 전망 · 남들과 똑같은 AI 게임)
+
+목록 `--playlist-end 15`(`--skip-download --ignore-no-formats-error`)와 `--flat-playlist` 25편을 대조. vault에 없는 롱폼 2편이 모두 공개라 전부 ingest. 신규 멤버 전용 없음. `Yhck-x6VuLs`는 단건 조회에서 여전히 `subscriber_only`. **대기 목록은 하나.** 자막 429 없음.
+
+**신규 source 2 · concept 2 · entity 1**, 기존 페이지 보강 11개(+ tech-bridge), index **1265 → 1270**(실측 일치).
+
+- `g2uyQOhK3Pc`(8:28, 챕터 5) → [[tech-bridge-jeff-crume-cybersecurity-trends-2027]]: IBM Technology 영상의 한국어 해설. 2027-01-01 19:00 KST 게시.
+  - 신규: [[agentic-ransomware]](concept)
+  - 보강: [[jeff-crume]](네 번째 소스) · [[ibm]] · [[hugging-face]](METR 외부 조사) · [[emergent-agent-collective]] · [[agent-identity-separation]] · [[ai-vulnerability-discovery]] · [[post-quantum-transition]]
+  - 무캡션 0. 원본 자동 자막과 웹 원문 다섯 곳 대조. ⚠️ FIDO 글은 403.
+- `TztKG5cwTUI`(8:20, 챕터 5) → [[tech-bridge-himanshu-kattelu-why-everyone-makes-the-same-ai-game]]: Himanshu Kattelu 글의 한국어 해설과 자체 시험. 2027-01-02 07:00 KST 게시(`upload_date` 20270101).
+  - 신규: [[himanshu-kattelu]](entity) · [[default-convergence]](concept)
+  - 보강: [[anti-attractor]] · [[ai-slop]] · [[usage-limit-reset]](두 번째 소스) · [[claude-opus-5-6]]
+  - 무캡션 0. 글 원문과 논문 초록 대조. 시험의 질문 문장은 미공개.
+- 시각을 붙인 인용은 해설 자막 또는 IBM 원본의 자동 자막과, 그 밖의 표시가 붙은 인용은 웹 원문과 기계 대조해 불일치 0.
+- [[tech-bridge]] · index · overview 갱신, iconize(오늘 파일만).

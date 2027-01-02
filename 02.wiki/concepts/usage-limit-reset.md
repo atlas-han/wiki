@@ -6,9 +6,9 @@ tags: [usage-limits, pricing, subscription, codex, chatgpt, compensation, produc
 aliases: [usage limit reset, 한도 리셋, 리셋권, banked reset, global reset]
 related: [hidden-harness-calls, bring-your-own-subscription, compute-constrained-growth, reserve-then-settle]
 first-seen: tech-bridge-openai-tibo-why-usage-limits-keep-resetting
-sources: [tech-bridge-openai-tibo-why-usage-limits-keep-resetting]
+sources: [tech-bridge-openai-tibo-why-usage-limits-keep-resetting, tech-bridge-himanshu-kattelu-why-everyone-makes-the-same-ai-game]
 created: 2027-01-01
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # 사용량 한도 리셋 (Usage Limit Reset)
@@ -55,3 +55,15 @@ updated: 2027-01-01
 
 - [[tech-bridge-openai-tibo-why-usage-limits-keep-resetting]] · [[tibo-sottiaux]]
 - https://help.openai.com/en/articles/20001498-how-resets-work-in-codex
+
+## 2027-01-02 — 사라질 한도가 만든 게임 ([[tech-bridge-himanshu-kattelu-why-everyone-makes-the-same-ai-game]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `글` 표시는 Himanshu Kattelu의 블로그 원문).
+
+어제의 소스가 한도를 채워 주는 쪽을 다뤘다면 이번 글은 **채워진 한도가 어디로 갔는가** 를 본다.
+
+- *"Subscription usage expires if you don’t use it, and a browser game is an easy thing to spend it on"*(글)
+- 서핑 게임의 설명에는 크리스마스에 두 배로 받은 토큰을 다 태워야 했다고 적혀 있다.
+- Anthropic도 12월 21일부터 1월 3일까지 일부 요금제의 사용량을 두 배로 늘렸다(글). 이 페이지의 *한 회사의 사례* 에 둘째 회사가 더해진다. 다만 리셋이 아니라 한시적 증량이다.
+
+⚠️ 한도가 유행의 큰 까닭이라는 것은 Kattelu의 추정이다. 해설도 *"확인된 사실은 아니고 그의 생각입니다."*(05:12~05:14) 라고 선을 긋는다.

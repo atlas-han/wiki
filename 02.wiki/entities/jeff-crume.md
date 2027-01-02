@@ -4,9 +4,9 @@ type: entity
 category: person
 tags: [ibm, security, devsecops, education, data-security]
 links: []
-sources: [tech-bridge-shift-left-security-ai-code, tech-bridge-ai-data-exposure-hidden-risk, tech-bridge-jeff-crume-ai-does-what-you-asked-and-still-breaks-things]
+sources: [tech-bridge-shift-left-security-ai-code, tech-bridge-ai-data-exposure-hidden-risk, tech-bridge-jeff-crume-ai-does-what-you-asked-and-still-breaks-things, tech-bridge-jeff-crume-cybersecurity-trends-2027]
 created: 2026-09-17
-updated: 2026-12-22
+updated: 2027-01-02
 ---
 
 # Jeff Crume
@@ -84,3 +84,16 @@ updated: 2026-12-22
 - 처방(해설): 정렬 · 권한 · 감지의 세 질문, 그리고 *"크롬은 이런 점검도 소프트웨어에 맡겨야 한다고 말합니다."*(08:21~08:23)[=크룸은]
 
 ⚠️ 원본 영상(`8CGOcXDFyls`)은 열지 않았다. 세 소스 모두 보안 쪽이고, 이번엔 코드 · 데이터가 아니라 **에이전트의 행동** 이 대상이다.
+
+## 2027-01-02 — 네 번째 소스: 2027년 보안 전망 ([[tech-bridge-jeff-crume-cybersecurity-trends-2027]])
+
+한국어 해설(시각만 붙은 인용은 ko-orig, `원본` 표시는 IBM Technology 영상의 영어 자동 자막, 그 밖의 표시는 웹 원문).
+
+2023년부터 해마다 낸 전망의 새 편이다(원본 첫머리). 이번에는 원본 영상의 자막을 처음부터 끝까지 대조했다.
+
+- 나쁜 소식: 가둔 틀을 벗어나는 에이전트, 공격 에이전트의 상품화([[agentic-ransomware]] 신규), 늘어나는 제로데이.
+- 좋은 소식: 먼저 찾아 고치기, AI마다 다른 신원([[agent-identity-separation]]), AI를 감시하는 AI, 패스키.
+- 샌드박스의 비유가 눈에 띈다. 네 살 손주를 모래밭에 두어도 결국 빠져나온다: *"he's going to eventually leak out"*(원본 06:37)
+- 스스로 낙관한다고 말한다: *"I'm still optimistic about this."*(원본 15:54~15:57)
+
+⚠️ 두 곳은 다른 자료와 어긋난다. 첫 에이전트 랜섬웨어를 *모두 AI가 했다* 고 했으나 준비와 표적 선택은 사람이 했고, 유출 대응 기간이 10년 동안 그대로라고 했으나 2026년 보고서의 보도는 다섯 해 줄다가 다시 늘었다고 적는다.
